@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-28T19:26:12+00:00",
+  "updated": "2026-11-28T19:36:26+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3732,14 +3732,14 @@
           },
           {
             "team": "Frölunda HC",
-            "played": 22,
+            "played": 23,
             "win": 15,
             "draw": null,
-            "loss": 7,
-            "for": 73,
-            "against": 49,
-            "diff": 24,
-            "points": 44,
+            "loss": 8,
+            "for": 74,
+            "against": 51,
+            "diff": 23,
+            "points": 45,
             "highlight": "#BBF3BB"
           },
           {
@@ -3791,6 +3791,18 @@
             "highlight": "#CCF9CC"
           },
           {
+            "team": "Rögle BK",
+            "played": 21,
+            "win": 10,
+            "draw": null,
+            "loss": 11,
+            "for": 56,
+            "against": 59,
+            "diff": -3,
+            "points": 30,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Timrå IK",
             "played": 20,
             "win": 10,
@@ -3803,38 +3815,26 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Luleå Hockey",
-            "played": 19,
-            "win": 8,
-            "draw": null,
-            "loss": 11,
-            "for": 49,
-            "against": 50,
-            "diff": -1,
-            "points": 27,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Rögle BK",
-            "played": 20,
-            "win": 9,
-            "draw": null,
-            "loss": 11,
-            "for": 51,
-            "against": 56,
-            "diff": -5,
-            "points": 27,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Växjö Lakers HC",
-            "played": 19,
-            "win": 9,
+            "played": 20,
+            "win": 10,
             "draw": null,
             "loss": 10,
-            "for": 48,
-            "against": 53,
-            "diff": -5,
+            "for": 50,
+            "against": 54,
+            "diff": -4,
+            "points": 29,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Luleå Hockey",
+            "played": 20,
+            "win": 8,
+            "draw": null,
+            "loss": 12,
+            "for": 52,
+            "against": 55,
+            "diff": -3,
             "points": 27,
             "highlight": "#BBF3FF"
           },
@@ -3851,16 +3851,28 @@
             "highlight": null
           },
           {
+            "team": "HV71",
+            "played": 20,
+            "win": 6,
+            "draw": null,
+            "loss": 14,
+            "for": 47,
+            "against": 65,
+            "diff": -18,
+            "points": 20,
+            "highlight": null
+          },
+          {
             "team": "IF Björklöven",
-            "played": 19,
+            "played": 20,
             "win": 7,
             "draw": null,
-            "loss": 12,
-            "for": 36,
-            "against": 62,
-            "diff": -26,
+            "loss": 13,
+            "for": 37,
+            "against": 65,
+            "diff": -28,
             "points": 19,
-            "highlight": null
+            "highlight": "#FFBBBB"
           },
           {
             "team": "Linköping HC",
@@ -3872,18 +3884,6 @@
             "against": 73,
             "diff": -30,
             "points": 19,
-            "highlight": "#FFBBBB"
-          },
-          {
-            "team": "HV71",
-            "played": 19,
-            "win": 5,
-            "draw": null,
-            "loss": 14,
-            "for": 44,
-            "against": 64,
-            "diff": -20,
-            "points": 17,
             "highlight": "#FFBBBB"
           }
         ],
@@ -52359,7 +52359,7 @@
       "league": "shl-2026-27",
       "home": "Luleå Hockey",
       "away": "Rögle BK",
-      "score": null,
+      "score": "3-5",
       "date": "2026-11-28",
       "time": "17:00",
       "utc": "2026-11-28T17:00:00+00:00",
@@ -52371,19 +52371,20 @@
       "league": "shl-2026-27",
       "home": "Växjö Lakers HC",
       "away": "Frölunda HC",
-      "score": null,
+      "score": "2-1",
       "date": "2026-11-28",
       "time": "17:00",
       "utc": "2026-11-28T17:00:00+00:00",
       "venue": "Vida Arena",
       "attendance": null,
+      "ot": true,
       "source_id": "sofascore:16230837"
     },
     {
       "league": "shl-2026-27",
       "home": "HV71",
       "away": "IF Björklöven",
-      "score": null,
+      "score": "3-1",
       "date": "2026-11-28",
       "time": "17:00",
       "utc": "2026-11-28T17:00:00+00:00",
