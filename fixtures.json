@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-28T16:43:20+00:00",
+  "updated": "2026-11-28T16:54:26+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3756,39 +3756,51 @@
           },
           {
             "team": "Örebro HK",
-            "played": 20,
+            "played": 21,
             "win": 12,
             "draw": null,
-            "loss": 8,
+            "loss": 9,
             "for": 51,
-            "against": 55,
-            "diff": -4,
+            "against": 58,
+            "diff": -7,
             "points": 37,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Malmö Redhawks",
-            "played": 19,
+            "played": 20,
             "win": 11,
             "draw": null,
-            "loss": 8,
-            "for": 56,
-            "against": 43,
-            "diff": 13,
+            "loss": 9,
+            "for": 57,
+            "against": 45,
+            "diff": 12,
             "points": 32,
             "highlight": "#CCF9CC"
           },
           {
             "team": "Brynäs IF",
-            "played": 19,
-            "win": 9,
+            "played": 20,
+            "win": 10,
             "draw": null,
             "loss": 10,
-            "for": 62,
+            "for": 65,
             "against": 49,
-            "diff": 13,
-            "points": 27,
+            "diff": 16,
+            "points": 30,
             "highlight": "#CCF9CC"
+          },
+          {
+            "team": "Timrå IK",
+            "played": 20,
+            "win": 10,
+            "draw": null,
+            "loss": 10,
+            "for": 51,
+            "against": 49,
+            "diff": 2,
+            "points": 29,
+            "highlight": "#BBF3FF"
           },
           {
             "team": "Luleå Hockey",
@@ -3827,39 +3839,15 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Timrå IK",
-            "played": 19,
-            "win": 9,
-            "draw": null,
-            "loss": 10,
-            "for": 45,
-            "against": 49,
-            "diff": -4,
-            "points": 26,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Djurgårdens IF",
-            "played": 20,
-            "win": 7,
+            "played": 21,
+            "win": 8,
             "draw": null,
             "loss": 13,
-            "for": 38,
-            "against": 60,
-            "diff": -22,
-            "points": 20,
-            "highlight": null
-          },
-          {
-            "team": "Linköping HC",
-            "played": 19,
-            "win": 6,
-            "draw": null,
-            "loss": 13,
-            "for": 43,
-            "against": 67,
-            "diff": -24,
-            "points": 19,
+            "for": 40,
+            "against": 61,
+            "diff": -21,
+            "points": 23,
             "highlight": null
           },
           {
@@ -3871,6 +3859,18 @@
             "for": 36,
             "against": 62,
             "diff": -26,
+            "points": 19,
+            "highlight": null
+          },
+          {
+            "team": "Linköping HC",
+            "played": 20,
+            "win": 6,
+            "draw": null,
+            "loss": 14,
+            "for": 43,
+            "against": 73,
+            "diff": -30,
             "points": 19,
             "highlight": "#FFBBBB"
           },
@@ -52118,7 +52118,7 @@
       "league": "shl-2026-27",
       "home": "Brynäs IF",
       "away": "Örebro HK",
-      "score": null,
+      "score": "3-0",
       "date": "2026-11-28",
       "time": "14:15",
       "utc": "2026-11-28T14:15:00+00:00",
@@ -52142,7 +52142,7 @@
       "league": "shl-2026-27",
       "home": "Malmö Redhawks",
       "away": "Djurgårdens IF",
-      "score": null,
+      "score": "1-2",
       "date": "2026-11-28",
       "time": "14:15",
       "utc": "2026-11-28T14:15:00+00:00",
@@ -52154,7 +52154,7 @@
       "league": "shl-2026-27",
       "home": "Timrå IK",
       "away": "Linköping HC",
-      "score": null,
+      "score": "6-0",
       "date": "2026-11-28",
       "time": "14:15",
       "utc": "2026-11-28T14:15:00+00:00",
@@ -65324,42 +65324,6 @@
       "source_id": "sofascore:16230922"
     },
     {
-      "league": "shl-2026-27",
-      "home": "HV71",
-      "away": "Luleå Hockey",
-      "score": null,
-      "date": "2027-01-16",
-      "time": "14:15",
-      "utc": "2027-01-16T14:15:00+00:00",
-      "venue": "Husqvarna Garden",
-      "attendance": null,
-      "source_id": "sofascore:16230929"
-    },
-    {
-      "league": "shl-2026-27",
-      "home": "Örebro HK",
-      "away": "Malmö Redhawks",
-      "score": null,
-      "date": "2027-01-16",
-      "time": "14:15",
-      "utc": "2027-01-16T14:15:00+00:00",
-      "venue": "Behrn Arena (ice hockey)",
-      "attendance": null,
-      "source_id": "sofascore:16230925"
-    },
-    {
-      "league": "shl-2026-27",
-      "home": "IF Björklöven",
-      "away": "Timrå IK",
-      "score": null,
-      "date": "2027-01-16",
-      "time": "14:15",
-      "utc": "2027-01-16T14:15:00+00:00",
-      "venue": "Winpos arena",
-      "attendance": null,
-      "source_id": "sofascore:16230918"
-    },
-    {
       "league": "liiga-2026-27",
       "home": "Rauman Lukko",
       "away": "Jokerit Helsinki",
@@ -65466,18 +65430,6 @@
       "venue": "Saab Arena",
       "attendance": null,
       "source_id": "sofascore:16230932"
-    },
-    {
-      "league": "shl-2026-27",
-      "home": "Färjestad BK",
-      "away": "Frölunda HC",
-      "score": null,
-      "date": "2027-01-16",
-      "time": "17:00",
-      "utc": "2027-01-16T17:00:00+00:00",
-      "venue": "Löfbergs Arena",
-      "attendance": null,
-      "source_id": "sofascore:16230930"
     },
     {
       "league": "shl-2026-27",
@@ -71325,18 +71277,6 @@
     },
     {
       "league": "shl-2026-27",
-      "home": "Örebro HK",
-      "away": "HV71",
-      "score": null,
-      "date": "2027-02-16",
-      "time": "18:00",
-      "utc": "2027-02-16T18:00:00+00:00",
-      "venue": "Behrn Arena (ice hockey)",
-      "attendance": null,
-      "source_id": "sofascore:16231003"
-    },
-    {
-      "league": "shl-2026-27",
       "home": "Skellefteå AIK",
       "away": "Malmö Redhawks",
       "score": null,
@@ -71373,18 +71313,6 @@
     },
     {
       "league": "shl-2026-27",
-      "home": "Rögle BK",
-      "away": "Växjö Lakers HC",
-      "score": null,
-      "date": "2027-02-16",
-      "time": "18:00",
-      "utc": "2027-02-16T18:00:00+00:00",
-      "venue": "Catena Arena",
-      "attendance": null,
-      "source_id": "sofascore:16230988"
-    },
-    {
-      "league": "shl-2026-27",
       "home": "IF Björklöven",
       "away": "Färjestad BK",
       "score": null,
@@ -71394,18 +71322,6 @@
       "venue": "Winpos arena",
       "attendance": null,
       "source_id": "sofascore:16230981"
-    },
-    {
-      "league": "shl-2026-27",
-      "home": "Linköping HC",
-      "away": "Timrå IK",
-      "score": null,
-      "date": "2027-02-16",
-      "time": "18:00",
-      "utc": "2027-02-16T18:00:00+00:00",
-      "venue": "Saab Arena",
-      "attendance": null,
-      "source_id": "sofascore:16230986"
     },
     {
       "league": "liiga-2026-27",
@@ -71754,18 +71670,6 @@
       "venue": "SCA Arena",
       "attendance": null,
       "source_id": "sofascore:16230996"
-    },
-    {
-      "league": "shl-2026-27",
-      "home": "Frölunda HC",
-      "away": "Rögle BK",
-      "score": null,
-      "date": "2027-02-18",
-      "time": "18:00",
-      "utc": "2027-02-18T18:00:00+00:00",
-      "venue": "Scandinavium",
-      "attendance": null,
-      "source_id": "sofascore:16230991"
     },
     {
       "league": "shl-2026-27",
@@ -73328,6 +73232,42 @@
       "source_id": "sofascore:16337710"
     },
     {
+      "league": "shl-2026-27",
+      "home": "Skellefteå AIK",
+      "away": "Brynäs IF",
+      "score": null,
+      "date": "2027-02-27",
+      "time": "14:15",
+      "utc": "2027-02-27T14:15:00+00:00",
+      "venue": "Skellefteå Kraft Arena",
+      "attendance": null,
+      "source_id": "sofascore:16231013"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "Rögle BK",
+      "away": "Örebro HK",
+      "score": null,
+      "date": "2027-02-27",
+      "time": "14:15",
+      "utc": "2027-02-27T14:15:00+00:00",
+      "venue": "Catena Arena",
+      "attendance": null,
+      "source_id": "sofascore:16231012"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "IF Björklöven",
+      "away": "Timrå IK",
+      "score": null,
+      "date": "2027-02-27",
+      "time": "14:15",
+      "utc": "2027-02-27T14:15:00+00:00",
+      "venue": "Winpos arena",
+      "attendance": null,
+      "source_id": "sofascore:16231011"
+    },
+    {
       "league": "championship-2026",
       "home": "Ealing Trailfinders",
       "away": "Cornish Pirates",
@@ -73566,6 +73506,42 @@
       "venue": "Saab Arena",
       "attendance": null,
       "source_id": "sofascore:16231019"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "Djurgårdens IF",
+      "away": "Färjestad BK",
+      "score": null,
+      "date": "2027-02-27",
+      "time": "17:00",
+      "utc": "2027-02-27T17:00:00+00:00",
+      "venue": "Hovet",
+      "attendance": null,
+      "source_id": "sofascore:16231015"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "Malmö Redhawks",
+      "away": "Frölunda HC",
+      "score": null,
+      "date": "2027-02-27",
+      "time": "17:00",
+      "utc": "2027-02-27T17:00:00+00:00",
+      "venue": "Malmö Arena",
+      "attendance": null,
+      "source_id": "sofascore:16231016"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "Luleå Hockey",
+      "away": "HV71",
+      "score": null,
+      "date": "2027-02-27",
+      "time": "17:00",
+      "utc": "2027-02-27T17:00:00+00:00",
+      "venue": "Coop Norrbotten Arena",
+      "attendance": null,
+      "source_id": "sofascore:16231014"
     },
     {
       "league": "urc-2026",
@@ -75759,18 +75735,6 @@
     },
     {
       "league": "shl-2026-27",
-      "home": "Malmö Redhawks",
-      "away": "Djurgårdens IF",
-      "score": null,
-      "date": "2027-03-11",
-      "time": "18:00",
-      "utc": "2027-03-11T18:00:00+00:00",
-      "venue": "Malmö Arena",
-      "attendance": null,
-      "source_id": "sofascore:16231047"
-    },
-    {
-      "league": "shl-2026-27",
       "home": "Växjö Lakers HC",
       "away": "Örebro HK",
       "score": null,
@@ -75792,42 +75756,6 @@
       "venue": "SCA Arena",
       "attendance": null,
       "source_id": "sofascore:16231045"
-    },
-    {
-      "league": "shl-2026-27",
-      "home": "IF Björklöven",
-      "away": "Luleå Hockey",
-      "score": null,
-      "date": "2027-03-11",
-      "time": "18:00",
-      "utc": "2027-03-11T18:00:00+00:00",
-      "venue": "Winpos arena",
-      "attendance": null,
-      "source_id": "sofascore:16231046"
-    },
-    {
-      "league": "shl-2026-27",
-      "home": "Linköping HC",
-      "away": "HV71",
-      "score": null,
-      "date": "2027-03-11",
-      "time": "18:00",
-      "utc": "2027-03-11T18:00:00+00:00",
-      "venue": "Saab Arena",
-      "attendance": null,
-      "source_id": "sofascore:16231048"
-    },
-    {
-      "league": "shl-2026-27",
-      "home": "Färjestad BK",
-      "away": "Brynäs IF",
-      "score": null,
-      "date": "2027-03-11",
-      "time": "18:00",
-      "utc": "2027-03-11T18:00:00+00:00",
-      "venue": "Löfbergs Arena",
-      "attendance": null,
-      "source_id": "sofascore:16231050"
     },
     {
       "league": "shl-2026-27",
