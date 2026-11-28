@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-28T22:28:13+00:00",
+  "updated": "2026-11-28T22:28:52+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -991,7 +991,7 @@
               "seed2": "B2",
               "team2": "France",
               "score2": null,
-              "date": null,
+              "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             },
             {
@@ -1001,7 +1001,7 @@
               "seed2": "A2",
               "team2": "South Africa",
               "score2": null,
-              "date": null,
+              "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             }
           ]
@@ -1055,7 +1055,7 @@
               "seed2": "B4",
               "team2": "New Zealand",
               "score2": null,
-              "date": null,
+              "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             },
             {
@@ -1065,7 +1065,7 @@
               "seed2": "A4",
               "team2": "United States",
               "score2": null,
-              "date": null,
+              "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             }
           ]
@@ -12706,9 +12706,9 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-11-28T19:25:53.931199+00:00",
-    "torpedo": "2026-11-28T20:51:45.016173+00:00",
-    "velez:playoffs": "2026-11-28T19:25:53.931199+00:00"
+    "velez": "2026-11-28T22:28:44.289576+00:00",
+    "torpedo": "2026-11-28T22:28:44.289576+00:00",
+    "velez:playoffs": "2026-11-28T22:28:44.289576+00:00"
   },
   "matches": [
     {
@@ -52758,6 +52758,54 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16534981"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Australia",
+      "away": "New Zealand",
+      "score": null,
+      "date": "2026-11-29",
+      "time": "07:32",
+      "utc": "2026-11-29T07:32:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17654543"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Spain",
+      "away": "United States",
+      "score": null,
+      "date": "2026-11-29",
+      "time": "07:54",
+      "utc": "2026-11-29T07:54:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17654542"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Argentina",
+      "away": "France",
+      "score": null,
+      "date": "2026-11-29",
+      "time": "10:06",
+      "utc": "2026-11-29T10:06:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17654541"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Fiji",
+      "away": "South Africa",
+      "score": null,
+      "date": "2026-11-29",
+      "time": "10:28",
+      "utc": "2026-11-29T10:28:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17654544"
     },
     {
       "league": "khl-2026-27",
