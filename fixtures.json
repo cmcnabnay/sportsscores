@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-28T20:41:21+00:00",
+  "updated": "2026-11-28T20:51:56+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -10543,6 +10543,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Torpedo Moscow",
+            "played": 20,
+            "win": 11,
+            "draw": 5,
+            "loss": 4,
+            "for": 32,
+            "against": 16,
+            "diff": 16,
+            "points": 38,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Ural Yekaterinburg",
             "played": 19,
             "win": 11,
@@ -10552,18 +10564,6 @@
             "against": 12,
             "diff": 20,
             "points": 38,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Torpedo Moscow",
-            "played": 19,
-            "win": 10,
-            "draw": 5,
-            "loss": 4,
-            "for": 30,
-            "against": 16,
-            "diff": 14,
-            "points": 35,
             "highlight": "#CCF9CC"
           },
           {
@@ -10676,13 +10676,13 @@
           },
           {
             "team": "SKA-Khabarovsk",
-            "played": 19,
+            "played": 20,
             "win": 5,
             "draw": 5,
-            "loss": 9,
+            "loss": 10,
             "for": 25,
-            "against": 29,
-            "diff": -4,
+            "against": 31,
+            "diff": -6,
             "points": 20,
             "highlight": "transparent"
           },
@@ -12364,7 +12364,7 @@
   },
   "matrix_last_fetch": {
     "velez": "2026-11-28T19:25:53.931199+00:00",
-    "torpedo": "2026-11-27T20:49:56.180508+00:00",
+    "torpedo": "2026-11-28T20:51:45.016173+00:00",
     "velez:playoffs": "2026-11-28T19:25:53.931199+00:00"
   },
   "matches": [
