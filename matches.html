@@ -437,7 +437,7 @@
   .bracket-cols {
     position: relative;
     display: flex;
-    align-items: stretch;
+    align-items: flex-start;
     gap: 46px;
     width: max-content;
     min-width: 100%;
@@ -448,6 +448,15 @@
     width: 230px;
     flex: 0 0 230px;
   }
+  /* A column's own round (label + matches). Every column's main part is
+     set to the same height after layout (layoutBracketColumns), so later
+     rounds centre between their feeders; a standalone round (third place
+     etc.) stacks below it. */
+  .bracket-col-main {
+    display: flex;
+    flex-direction: column;
+  }
+  .bracket-col-main.final-with-standalone .bracket-col-matches { justify-content: flex-end; }
   .bracket-col-matches {
     flex: 1;
     min-height: 0;
@@ -473,7 +482,7 @@
     font-weight: 700;
     text-align: center;
   }
-  .bracket-round-label-standalone { padding-top: 24px; }
+  .bracket-round-label-standalone { padding-top: 14px; }
   .bracket-match {
     background: white;
     border-radius: 10px;
@@ -2000,18 +2009,51 @@ function renderBracket(bracket, leagueKey) {
 
     const col = document.createElement('div');
     col.className = 'bracket-col';
+    const main = document.createElement('div');
+    main.className = 'bracket-col-main';
     label.className = 'bracket-round-label';
     label.textContent = round.label || '';
     matchesWrap.className = 'bracket-col-matches';
-    col.appendChild(label);
-    col.appendChild(matchesWrap);
+    main.appendChild(label);
+    main.appendChild(matchesWrap);
+    col.appendChild(main);
     cols.appendChild(col);
     lastCol = col;
     roundMatchWraps.push(matchesWrap);
   });
 
-  requestAnimationFrame(() => drawBracketConnectors(outer, svg, cols, roundMatchWraps));
+  requestAnimationFrame(() => {
+    layoutBracketColumns(cols);
+    drawBracketConnectors(outer, svg, cols, roundMatchWraps);
+  });
   return outer;
+}
+
+// Give every column's main part the tallest one's height, so each round's
+// matches spread out (space-around) and centre between the two feeding
+// them. A column that also holds a standalone round (Final + Bronze final)
+// instead ends its main part right below its single match, sat at the
+// same centre line - so the standalone match follows directly beneath the
+// final, as on Wikipedia's brackets, rather than below the whole bracket.
+function layoutBracketColumns(cols) {
+  const mains = Array.from(cols.querySelectorAll('.bracket-col-main'));
+  mains.forEach(m => { m.style.height = ''; m.classList.remove('final-with-standalone'); });
+  const tallest = Math.max(0, ...mains.map(m => m.offsetHeight));
+  if (!tallest) return;
+  for (const main of mains) {
+    const hasStandalone = main.nextElementSibling !== null;
+    const label = main.querySelector('.bracket-round-label');
+    const cards = main.querySelector('.bracket-col-matches').children;
+    if (hasStandalone && cards.length === 1) {
+      const labelH = label.offsetHeight;
+      const cardH = cards[0].offsetHeight;
+      const centre = labelH + (tallest - labelH) / 2;
+      main.style.height = `${Math.max(centre + cardH / 2, labelH + cardH)}px`;
+      main.classList.add('final-with-standalone');
+    } else {
+      main.style.height = `${tallest}px`;
+    }
+  }
 }
 
 // Draws the lines joining each pair of matches in round r to the single
