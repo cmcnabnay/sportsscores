@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-28T16:22:07+00:00",
+  "updated": "2026-11-28T16:33:19+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3459,6 +3459,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Torpedo Nizhny Novgorod",
+            "played": 30,
+            "win": 17,
+            "draw": null,
+            "loss": 9,
+            "for": 75,
+            "against": 66,
+            "diff": 9,
+            "points": 38,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Severstal Cherepovets",
             "played": 31,
             "win": 18,
@@ -3471,26 +3483,14 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Torpedo Nizhny Novgorod",
-            "played": 29,
-            "win": 16,
-            "draw": null,
-            "loss": 9,
-            "for": 74,
-            "against": 66,
-            "diff": 8,
-            "points": 36,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Spartak Moscow",
-            "played": 31,
+            "played": 32,
             "win": 15,
             "draw": null,
-            "loss": 11,
+            "loss": 12,
             "for": 80,
-            "against": 71,
-            "diff": 9,
+            "against": 72,
+            "diff": 8,
             "points": 35,
             "highlight": "#BBF3BB"
           },
@@ -3532,14 +3532,26 @@
           },
           {
             "team": "Shanghai Dragons",
-            "played": 28,
+            "played": 29,
             "win": 14,
             "draw": null,
-            "loss": 11,
-            "for": 73,
-            "against": 77,
-            "diff": -4,
+            "loss": 12,
+            "for": 75,
+            "against": 80,
+            "diff": -5,
             "points": 30,
+            "highlight": null
+          },
+          {
+            "team": "HC Sochi",
+            "played": 31,
+            "win": 9,
+            "draw": null,
+            "loss": 20,
+            "for": 56,
+            "against": 106,
+            "diff": -50,
+            "points": 20,
             "highlight": null
           },
           {
@@ -3552,18 +3564,6 @@
             "against": 100,
             "diff": -51,
             "points": 19,
-            "highlight": null
-          },
-          {
-            "team": "HC Sochi",
-            "played": 30,
-            "win": 8,
-            "draw": null,
-            "loss": 20,
-            "for": 53,
-            "against": 104,
-            "diff": -51,
-            "points": 18,
             "highlight": null
           }
         ],
@@ -52040,6 +52040,7 @@
       "utc": "2026-11-28T11:00:00+00:00",
       "venue": null,
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4900559"
     },
     {
@@ -52093,7 +52094,7 @@
       "league": "khl-2026-27",
       "home": "HC Sochi",
       "away": "Shanghai Dragons",
-      "score": null,
+      "score": "3-2",
       "date": "2026-11-28",
       "time": "14:00",
       "utc": "2026-11-28T14:00:00+00:00",
@@ -52105,7 +52106,7 @@
       "league": "khl-2026-27",
       "home": "Spartak Moscow",
       "away": "Torpedo Nizhny Novgorod",
-      "score": null,
+      "score": "0-1",
       "date": "2026-11-28",
       "time": "14:00",
       "utc": "2026-11-28T14:00:00+00:00",
