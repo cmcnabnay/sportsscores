@@ -1177,6 +1177,15 @@ function enrichMatch(m) {
 // even if it actually finished early, and flips to FT/upcoming outside
 // this window based on whether a score has been parsed.
 const LIVE_WINDOW_MS = 2 * 60 * 60 * 1000; // 2 hours
+// Rugby sevens games are two 7-minute halves - LIVE for 22 minutes after
+// kickoff (allowing for half-time, stoppages and extra time) instead.
+// Matched by league-key prefix (svns-2027, and an svns3-... tier later).
+const SEVENS_LEAGUE_PREFIXES = ['svns'];
+const SEVENS_LIVE_WINDOW_MS = 22 * 60 * 1000; // 22 minutes
+function liveWindowMs(m) {
+  const league = m.league || '';
+  return SEVENS_LEAGUE_PREFIXES.some(p => league.startsWith(p)) ? SEVENS_LIVE_WINDOW_MS : LIVE_WINDOW_MS;
+}
 
 function getMatchStatus(m, now) {
   // Set by fetch_fixtures.py's MANUAL_MATCH_STATUS.
@@ -1188,7 +1197,7 @@ function getMatchStatus(m, now) {
   const start = new Date(m.utc);
   const elapsed = now - start;
   if (elapsed < 0) return 'upcoming';
-  if (elapsed <= LIVE_WINDOW_MS) return 'live';
+  if (elapsed <= liveWindowMs(m)) return 'live';
   return (m.score !== null && m.score !== undefined) ? 'final' : 'upcoming';
 }
 
