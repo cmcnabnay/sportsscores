@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-28T22:28:52+00:00",
+  "updated": "2026-11-28T22:38:23+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -2526,13 +2526,13 @@
         "rows": [
           {
             "team": "Stade Toulousain",
-            "played": 9,
+            "played": 10,
             "win": 7,
             "draw": null,
-            "loss": 2,
-            "for": 277,
-            "against": 209,
-            "diff": 68,
+            "loss": 3,
+            "for": 299,
+            "against": 244,
+            "diff": 55,
             "points": 32,
             "highlight": "#BBF3BB"
           },
@@ -2561,6 +2561,18 @@
             "highlight": "#CCF9CC"
           },
           {
+            "team": "Lyon",
+            "played": 10,
+            "win": 6,
+            "draw": null,
+            "loss": 4,
+            "for": 326,
+            "against": 297,
+            "diff": 29,
+            "points": 28,
+            "highlight": "#CCF9CC"
+          },
+          {
             "team": "Montpellier Herault",
             "played": 10,
             "win": 6,
@@ -2579,8 +2591,8 @@
             "draw": null,
             "loss": 4,
             "for": 243,
-            "against": 251,
-            "diff": -8,
+            "against": 244,
+            "diff": -1,
             "points": 26,
             "highlight": "#CCF9CC"
           },
@@ -2594,18 +2606,6 @@
             "against": 197,
             "diff": 42,
             "points": 26,
-            "highlight": "#CCF9CC"
-          },
-          {
-            "team": "Lyon",
-            "played": 9,
-            "win": 5,
-            "draw": null,
-            "loss": 4,
-            "for": 291,
-            "against": 275,
-            "diff": 16,
-            "points": 24,
             "highlight": "#BBF3FF"
           },
           {
@@ -2662,9 +2662,9 @@
             "win": 3,
             "draw": null,
             "loss": 7,
-            "for": 279,
+            "for": 272,
             "against": 359,
-            "diff": -80,
+            "diff": -87,
             "points": 15,
             "highlight": "#F8F9FA"
           },
@@ -52751,7 +52751,7 @@
       "league": "top14-2026",
       "home": "Lyon",
       "away": "Stade Toulousain",
-      "score": null,
+      "score": "35-22",
       "date": "2026-11-28",
       "time": "20:00",
       "utc": "2026-11-28T20:00:00+00:00",
