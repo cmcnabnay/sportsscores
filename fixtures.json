@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-28T21:13:21+00:00",
+  "updated": "2026-11-28T21:23:40+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -972,6 +972,134 @@
               "venue": null
             }
           ]
+        }
+      ]
+    },
+    "svns-2027|Dubai|cup": {
+      "name": "SVNS 2026-27 · Dubai · Cup",
+      "league": "svns-2027",
+      "standings_tab": "Dubai",
+      "title": "Cup",
+      "rounds": [
+        {
+          "label": "Semi-finals",
+          "matches": [
+            {
+              "seed1": "A1",
+              "team1": "Argentina",
+              "score1": null,
+              "seed2": "B2",
+              "team2": "France",
+              "score2": null,
+              "date": null,
+              "venue": "The Sevens Stadium, Dubai"
+            },
+            {
+              "seed1": "B1",
+              "team1": "Fiji",
+              "score1": null,
+              "seed2": "A2",
+              "team2": "South Africa",
+              "score2": null,
+              "date": null,
+              "venue": "The Sevens Stadium, Dubai"
+            }
+          ]
+        },
+        {
+          "label": "Final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "The Sevens Stadium, Dubai"
+            }
+          ]
+        },
+        {
+          "label": "Bronze final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "The Sevens Stadium, Dubai"
+            }
+          ],
+          "standalone": true
+        }
+      ]
+    },
+    "svns-2027|Dubai|5th": {
+      "name": "SVNS 2026-27 · Dubai · 5th place",
+      "league": "svns-2027",
+      "standings_tab": "Dubai",
+      "title": "5th place",
+      "rounds": [
+        {
+          "label": "5th place semi-finals",
+          "matches": [
+            {
+              "seed1": "A3",
+              "team1": "Australia",
+              "score1": null,
+              "seed2": "B4",
+              "team2": "New Zealand",
+              "score2": null,
+              "date": null,
+              "venue": "The Sevens Stadium, Dubai"
+            },
+            {
+              "seed1": "B3",
+              "team1": "Spain",
+              "score1": null,
+              "seed2": "A4",
+              "team2": "United States",
+              "score2": null,
+              "date": null,
+              "venue": "The Sevens Stadium, Dubai"
+            }
+          ]
+        },
+        {
+          "label": "5th place final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "The Sevens Stadium, Dubai"
+            }
+          ]
+        },
+        {
+          "label": "7th place final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "The Sevens Stadium, Dubai"
+            }
+          ],
+          "standalone": true
         }
       ]
     }
@@ -12153,106 +12281,321 @@
       }
     },
     "svns-2027": {
-      "SVNS 2027": {
+      "Series · Men's series": {
         "rows": [
           {
-            "team": "Fiji 7s",
-            "played": 3,
-            "win": 3,
-            "draw": null,
-            "loss": 0,
-            "for": 94,
-            "against": 35,
-            "diff": 59,
-            "points": 0,
+            "team": "Argentina",
+            "legs": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": null,
+            "diff": null,
             "highlight": null
           },
           {
-            "team": "Argentina 7s",
+            "team": "Australia",
+            "legs": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": null,
+            "diff": null,
+            "highlight": null
+          },
+          {
+            "team": "Fiji",
+            "legs": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": null,
+            "diff": null,
+            "highlight": null
+          },
+          {
+            "team": "France",
+            "legs": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": null,
+            "diff": null,
+            "highlight": null
+          },
+          {
+            "team": "New Zealand",
+            "legs": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": null,
+            "diff": null,
+            "highlight": null
+          },
+          {
+            "team": "South Africa",
+            "legs": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": null,
+            "diff": null,
+            "highlight": null
+          },
+          {
+            "team": "Spain",
+            "legs": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": null,
+            "diff": null,
+            "highlight": null
+          },
+          {
+            "team": "United States",
+            "legs": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": null,
+            "diff": null,
+            "highlight": null
+          }
+        ],
+        "legend": {
+          "gold": "Event champions",
+          "silver": "Event runners-up",
+          "#CD7F32": "Event third place"
+        },
+        "columns": [
+          "Dubai",
+          "Cape Town",
+          "Singapore",
+          "Perth",
+          "Vancouver",
+          "New York"
+        ],
+        "order": 0
+      },
+      "Dubai · Pool A": {
+        "rows": [
+          {
+            "team": "Argentina",
             "played": 3,
             "win": 3,
             "draw": null,
             "loss": 0,
             "for": 87,
             "against": 60,
+            "bonus": 0,
+            "points": 9,
             "diff": 27,
-            "points": 0,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
-            "team": "South Africa 7s",
+            "team": "South Africa",
             "played": 3,
             "win": 1,
             "draw": null,
             "loss": 2,
             "for": 73,
             "against": 50,
+            "bonus": 2,
+            "points": 5,
             "diff": 23,
-            "points": 0,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
-            "team": "France 7s",
-            "played": 3,
-            "win": 1,
-            "draw": null,
-            "loss": 2,
-            "for": 47,
-            "against": 53,
-            "diff": -6,
-            "points": 0,
-            "highlight": null
-          },
-          {
-            "team": "USA 7s",
-            "played": 3,
-            "win": 1,
-            "draw": null,
-            "loss": 2,
-            "for": 58,
-            "against": 78,
-            "diff": -20,
-            "points": 0,
-            "highlight": null
-          },
-          {
-            "team": "New Zealand 7s",
-            "played": 3,
-            "win": 1,
-            "draw": null,
-            "loss": 2,
-            "for": 38,
-            "against": 64,
-            "diff": -26,
-            "points": 0,
-            "highlight": null
-          },
-          {
-            "team": "Spain 7s",
-            "played": 3,
-            "win": 1,
-            "draw": null,
-            "loss": 2,
-            "for": 38,
-            "against": 65,
-            "diff": -27,
-            "points": 0,
-            "highlight": null
-          },
-          {
-            "team": "Australia 7s",
+            "team": "Australia",
             "played": 3,
             "win": 1,
             "draw": null,
             "loss": 2,
             "for": 39,
             "against": 69,
+            "bonus": 0,
+            "points": 3,
             "diff": -30,
-            "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "United States",
+            "played": 3,
+            "win": 1,
+            "draw": null,
+            "loss": 2,
+            "for": 58,
+            "against": 78,
+            "bonus": 0,
+            "points": 3,
+            "diff": -20,
             "highlight": null
           }
         ],
-        "legend": {}
+        "legend": {
+          "#BBF3BB": "Cup semi-finals",
+          "white": "5th place semi-finals"
+        },
+        "order": 1
+      },
+      "Dubai · Pool B": {
+        "rows": [
+          {
+            "team": "Fiji",
+            "played": 3,
+            "win": 3,
+            "draw": null,
+            "loss": 0,
+            "for": 94,
+            "against": 35,
+            "bonus": 0,
+            "points": 9,
+            "diff": 59,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "France",
+            "played": 3,
+            "win": 1,
+            "draw": null,
+            "loss": 2,
+            "for": 47,
+            "against": 53,
+            "bonus": 1,
+            "points": 4,
+            "diff": -6,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Spain",
+            "played": 3,
+            "win": 1,
+            "draw": null,
+            "loss": 2,
+            "for": 38,
+            "against": 65,
+            "bonus": 1,
+            "points": 4,
+            "diff": -27,
+            "highlight": null
+          },
+          {
+            "team": "New Zealand",
+            "played": 3,
+            "win": 1,
+            "draw": null,
+            "loss": 2,
+            "for": 38,
+            "against": 64,
+            "bonus": 0,
+            "points": 3,
+            "diff": -26,
+            "highlight": null
+          }
+        ],
+        "legend": {
+          "#BBF3BB": "Cup semi-finals",
+          "white": "5th place semi-finals"
+        },
+        "order": 2
       }
     }
   },
@@ -52348,7 +52691,7 @@
       "league": "nations-championship-2026",
       "home": "England",
       "away": "New Zealand",
-      "score": null,
+      "score": "8-26",
       "date": "2026-11-28",
       "time": "16:40",
       "utc": "2026-11-28T16:40:00+00:00",
