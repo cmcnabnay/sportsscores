@@ -439,8 +439,11 @@ LEAGUES = {
     # draw is set, so knockout games appear as the pools finish. Team names
     # come as "Fiji 7s" etc. - "sevens": True maps them onto the plain
     # national names teams.json already has flags for (see
-    # sevens_team_name). Standings are the series points table, which
-    # SofaScore only publishes once the first event has been played.
+    # sevens_team_name). Standings deliberately do NOT come from SofaScore:
+    # "svns" below drives update_svns_standings() - a "Series" tab with the
+    # series points table from Wikipedia, plus one tab per leg whose pool
+    # tables and Cup / 5th-place brackets are built here from the results
+    # (Wikipedia's per-leg tables are too unreliable to copy).
     "svns-2027": {
         "name": "SVNS 2026-27",
         "sport": "rugby",
@@ -448,7 +451,42 @@ LEAGUES = {
         "sevens": True,
         "sofascore_tournament_id": 10055,  # "World Rugby Sevens World Series"
         "sofascore_season_id": 107538,     # "SVNS 2027"
-        "standings": {"sofascore_tournament_id": 10055, "sofascore_season_id": 107538},
+        "svns": {
+            "series_page": "2026–27_SVNS",
+            # Each leg: "label" is the tab name (the city, as the series
+            # table's column headers put it); "start"/"end" are the local
+            # match days, used to tell one leg's games from the next.
+            # "pools" (team names as the matches store them) is only set by
+            # hand when the leg's Wikipedia page doesn't exist yet - other
+            # legs read pool membership off "page" once it lists the pools.
+            # The last three legs are the 12-team Grand Finals (3 pools);
+            # their pools get tables, but brackets are only built for the
+            # 8-team 2 x 4 format.
+            "legs": [
+                {"label": "Dubai", "page": "2026_Dubai_Sevens",
+                 "start": "2026-11-28", "end": "2026-11-29", "venue": "The Sevens Stadium, Dubai",
+                 "pools": {
+                     "Pool A": ["Argentina", "South Africa", "Australia", "United States"],
+                     "Pool B": ["Fiji", "France", "Spain", "New Zealand"],
+                 }},
+                {"label": "Cape Town", "page": "2026_South_Africa_Sevens",
+                 "start": "2026-12-05", "end": "2026-12-06", "venue": "DHL Stadium, Cape Town"},
+                {"label": "Singapore", "page": "2027_Singapore_Sevens",
+                 "start": "2027-01-30", "end": "2027-01-31", "venue": "National Stadium, Singapore"},
+                {"label": "Perth", "page": "2027_Australia_Sevens",
+                 "start": "2027-02-06", "end": "2027-02-07", "venue": "HBF Park, Perth"},
+                {"label": "Vancouver", "page": "2027_Canada_Sevens",
+                 "start": "2027-03-06", "end": "2027-03-07", "venue": "BC Place, Vancouver"},
+                {"label": "New York", "page": "2027_USA_Sevens",
+                 "start": "2027-03-13", "end": "2027-03-14", "venue": "Sports Illustrated Stadium, Harrison"},
+                {"label": "Hong Kong", "page": "2027_Hong_Kong_Sevens",
+                 "start": "2027-04-09", "end": "2027-04-11", "venue": "Kai Tak Sports Park, Hong Kong"},
+                {"label": "Valladolid", "page": "2027_Spain_Sevens",
+                 "start": "2027-05-21", "end": "2027-05-23", "venue": "José Zorrilla Stadium, Valladolid"},
+                {"label": "Bordeaux", "page": "2027_France_Sevens",
+                 "start": "2027-05-28", "end": "2027-05-30", "venue": "Stade Atlantique, Bordeaux"},
+            ],
+        },
     },
     # SVNS 3 (third tier, one Dubai event 27-28 Nov 2026 alongside SVNS
     # Dubai): SofaScore has the men's tour as unique-tournament 36222, but as of 2026-11-27 only the January 2026 edition (season
@@ -5519,6 +5557,397 @@ def insert_playoff_matches(matches, key, cfg, bracket):
 
 
 # ---------------------------------------------------------------------------
+# SVNS (World Rugby Sevens Series) standings - a league config's "svns"
+# block. Stored under data["standings"][key] as breadcrumb groups, so
+# matches.html's round-picker gives one tab per prefix:
+#   "Series · Men's series"   the series points table (from Wikipedia)
+#   "Series · Grand Finals"   once Wikipedia fills in its team names
+#   "<Leg> · Pool A" ...      built here from the stored results
+# and each leg's two brackets go in data["playoffs"] under
+# "<key>|<Leg>|cup" / "<key>|<Leg>|5th", tagged with "league" and
+# "standings_tab" so the Standings view can draw them under that leg's
+# pools (they also show up in the Playoffs view's dropdown).
+#
+# Pool ranking, as World Rugby applies it (checked against every 2024-25
+# and 2025-26 leg on Wikipedia - e.g. 2025 Dubai: Argentina above South
+# Africa on 4 points each by beating them, despite a worse points
+# difference; 2025 USA Sevens: Spain/NZ/Australia all on 7 points and one
+# win each, ordered by overall pool points difference):
+#   * 3 points a win, 2 a draw, 0 a loss, +1 bonus point for losing by 7
+#     or fewer.
+#   * Two teams level on points: the winner of their pool game.
+#   * Three or more level: pool points difference, then pool points
+#     scored. (World Rugby's next steps are tries difference and tries
+#     scored - not available, scores only come as a total.) Any two left
+#     level after that go back to their head-to-head.
+# ---------------------------------------------------------------------------
+SVNS_WIN_POINTS, SVNS_DRAW_POINTS, SVNS_LOSS_POINTS = 3, 2, 0
+SVNS_BONUS_MARGIN = 7
+SVNS_ADVANCE_COLOUR = "#BBF3BB"
+SVNS_POOL_LEGEND = {
+    SVNS_ADVANCE_COLOUR: "Cup semi-finals",
+    "white": "5th place semi-finals",
+}
+SVNS_SERIES_LEGEND = {
+    "gold": "Event champions",
+    "silver": "Event runners-up",
+    "#CD7F32": "Event third place",
+}
+# How many days before a leg starts its Wikipedia page is checked for the
+# pools (the draw is made a week or two out; red-link pages before that).
+SVNS_POOL_LOOKAHEAD_DAYS = 14
+
+
+def _svns_score(m):
+    """(home points, away points) for a scored match, else None."""
+    s = m.get("score")
+    if not s:
+        return None
+    parts = re.match(r"^\s*(\d+)\s*[-–]\s*(\d+)", str(s))
+    return (int(parts.group(1)), int(parts.group(2))) if parts else None
+
+
+def _svns_leg_matches(matches, key, leg):
+    """The league's matches played during this leg, earliest first. The
+    stored "date" is the UTC date (SofaScore), so the window gets a day of
+    slack each side - legs are always at least a week apart."""
+    start = (datetime.strptime(leg["start"], "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+    end = (datetime.strptime(leg["end"], "%Y-%m-%d") + timedelta(days=1)).strftime("%Y-%m-%d")
+    games = [m for m in matches if m.get("league") == key and m.get("date") and start <= m["date"] <= end]
+    return sorted(games, key=lambda m: (m.get("utc") or m["date"], m.get("time") or ""))
+
+
+def _svns_pool_games(pool_teams, leg_games):
+    """Each pair's first meeting inside the pool - a later game between
+    the same two (a Cup final between pool-mates) is knockout, not pool."""
+    teams = set(pool_teams)
+    seen, games = set(), []
+    for m in leg_games:
+        pair = frozenset((m["home"], m["away"]))
+        if m["home"] in teams and m["away"] in teams and m["home"] != m["away"] and pair not in seen:
+            seen.add(pair)
+            games.append(m)
+    return games
+
+
+def rank_svns_pool(pool_teams, pool_games):
+    """Pool table rows, ranked by the rules above."""
+    stats = {t: {"team": t, "played": 0, "win": 0, "draw": 0, "loss": 0, "for": 0,
+                 "against": 0, "bonus": 0, "points": 0} for t in pool_teams}
+    h2h = {}  # (winner, loser) pairs
+    for m in pool_games:
+        sc = _svns_score(m)
+        if not sc:
+            continue
+        for team, own, opp in ((m["home"], sc[0], sc[1]), (m["away"], sc[1], sc[0])):
+            row = stats[team]
+            row["played"] += 1
+            row["for"] += own
+            row["against"] += opp
+            if own > opp:
+                row["win"] += 1
+                row["points"] += SVNS_WIN_POINTS
+            elif own == opp:
+                row["draw"] += 1
+                row["points"] += SVNS_DRAW_POINTS
+            else:
+                row["loss"] += 1
+                row["points"] += SVNS_LOSS_POINTS
+                if opp - own <= SVNS_BONUS_MARGIN:
+                    row["bonus"] += 1
+                    row["points"] += 1
+        if sc[0] != sc[1]:
+            winner, loser = (m["home"], m["away"]) if sc[0] > sc[1] else (m["away"], m["home"])
+            h2h[(winner, loser)] = True
+    for row in stats.values():
+        row["diff"] = row["for"] - row["against"]
+
+    def head_to_head(a, b):
+        if h2h.get((a, b)):
+            return [a, b]
+        if h2h.get((b, a)):
+            return [b, a]
+        return None
+
+    def break_tie(teams):
+        if len(teams) == 1:
+            return teams
+        if len(teams) == 2:
+            decided = head_to_head(*teams)
+            if decided:
+                return decided
+        # 3+ level (or two who drew): points difference, then points
+        # scored; any sub-group still level is broken again from the top.
+        keyed = sorted(teams, key=lambda t: (-stats[t]["diff"], -stats[t]["for"]))
+        out, i = [], 0
+        while i < len(keyed):
+            j = i
+            k = (stats[keyed[i]]["diff"], stats[keyed[i]]["for"])
+            while j < len(keyed) and (stats[keyed[j]]["diff"], stats[keyed[j]]["for"]) == k:
+                j += 1
+            group = keyed[i:j]
+            if len(group) == 2 and len(teams) > 2:
+                out.extend(head_to_head(*group) or sorted(group))
+            else:
+                out.extend(sorted(group))  # level on everything we know
+            i = j
+        return out
+
+    by_points = {}
+    for t in pool_teams:
+        by_points.setdefault(stats[t]["points"], []).append(t)
+    order = []
+    for pts in sorted(by_points, reverse=True):
+        order.extend(break_tie(by_points[pts]))
+
+    has_draws = any(stats[t]["draw"] for t in pool_teams)
+    rows = []
+    for t in order:
+        row = dict(stats[t])
+        if not has_draws:
+            row["draw"] = None
+        row["highlight"] = None
+        rows.append(row)
+    return rows
+
+
+def fetch_svns_leg_pools(page):
+    """{"Pool A": [team, ...], ...} for the men's tournament on a leg's
+    Wikipedia page - pool membership only; the tables themselves are
+    rebuilt from results. {} if the page or its pools don't exist yet."""
+    try:
+        soup = BeautifulSoup(fetch_page_html(page), "html.parser")
+    except Exception as e:
+        print(f"  .. SVNS: no pools from {page} yet ({e})")
+        return {}
+    pools = {}
+    for h in soup.find_all(re.compile(r"^h[2-4]$")):
+        text = h.get_text(" ", strip=True)
+        if h.name == "h2" and re.match(r"^Women", text, re.I):
+            break  # men's pools only
+        pm = re.match(r"^Pool ([A-Z])$", text)
+        if not pm:
+            continue
+        table = h.find_next("table", class_="wikitable")
+        if not table:
+            continue
+        teams = []
+        for tr in table.find_all("tr"):
+            tds = tr.find_all("td")
+            if len(tds) >= 2:
+                name = canonicalize_team_name(tds[1].get_text(" ", strip=True))
+                if name:
+                    teams.append(name)
+        if teams:
+            pools[f"Pool {pm.group(1)}"] = teams
+    return pools
+
+
+def _cell_background(cell):
+    style = cell.get("style") or ""
+    m = re.search(r"background(?:-color)?\s*:\s*([^;]+)", style)
+    if m:
+        return m.group(1).strip()
+    return cell.get("bgcolor")
+
+
+def _int_or_none(text):
+    text = (text or "").replace("–", "-").replace("−", "-").replace("+", "").strip()
+    return int(text) if re.fullmatch(r"-?\d+", text) else None
+
+
+def fetch_svns_series_tables(page):
+    """The series page's men's standings tables, as standings groups:
+    {"Men's series": {...}, "Grand Finals": {...}}. Each row carries
+    "legs" (the per-event points, as shown - "20", "—", "16*") and
+    "leg_highlights" (gold/silver/bronze cell colours); the group carries
+    "columns" (the event names). A table with no team names yet (the Grand
+    Finals before they're seeded) is left out."""
+    soup = BeautifulSoup(fetch_page_html(page), "html.parser")
+    wanted = {"Men's": "Men's series", "Men's Grand Finals": "Grand Finals"}
+    out = {}
+    for h in soup.find_all("h3"):
+        label = wanted.get(h.get_text(" ", strip=True).replace("’", "'"))
+        if not label:
+            continue
+        table = h.find_next("table", class_="wikitable")
+        if not table:
+            continue
+        trs = table.find_all("tr")
+        header = next((tr for tr in trs if tr.find("th") and not tr.find("td")), None)
+        if not header:
+            continue
+        heads = [th.get_text(" ", strip=True) for th in header.find_all("th")]
+        try:
+            total_i = next(i for i, t in enumerate(heads) if t.lower().startswith("points total"))
+        except StopIteration:
+            continue
+        columns = heads[2:total_i]
+        rows = []
+        for tr in trs:
+            cells = tr.find_all(["td", "th"])
+            if not tr.find("td") or len(cells) < total_i + 1:
+                continue
+            team = canonicalize_team_name(cells[1].get_text(" ", strip=True))
+            if not team:
+                continue
+            leg_cells = cells[2:total_i]
+            rows.append({
+                "team": team,
+                "legs": [c.get_text(" ", strip=True) or None for c in leg_cells],
+                "leg_highlights": [_cell_background(c) for c in leg_cells],
+                "points": _int_or_none(cells[total_i].get_text(" ", strip=True)),
+                "diff": _int_or_none(cells[total_i + 1].get_text(" ", strip=True)) if len(cells) > total_i + 1 else None,
+                "highlight": _cell_background(cells[0]),
+            })
+        if rows:
+            out[label] = {"rows": rows, "legend": SVNS_SERIES_LEGEND, "columns": columns}
+    return out
+
+
+def _svns_find_game(leg_games, a, b, after_utc):
+    """The game between a and b after the pool stage, or None."""
+    for m in leg_games:
+        if {m["home"], m["away"]} == {a, b} and (m.get("utc") or "") > after_utc:
+            return m
+    return None
+
+
+def _svns_bracket_match(leg, slot1, slot2, leg_games, after_utc):
+    """A bracket card for slot1 v slot2, each (seed label, team or None).
+    Returns (card, winner, loser) - winner/loser None until it's played."""
+    (seed1, t1), (seed2, t2) = slot1, slot2
+    card = {"seed1": seed1, "team1": t1, "score1": None,
+            "seed2": seed2, "team2": t2, "score2": None,
+            "date": None, "venue": leg.get("venue")}
+    if not (t1 and t2):
+        return card, None, None
+    game = _svns_find_game(leg_games, t1, t2, after_utc)
+    if not game:
+        return card, None, None
+    card["date"] = game.get("date")
+    sc = _svns_score(game)
+    if not sc:
+        return card, None, None
+    s1, s2 = sc if game["home"] == t1 else (sc[1], sc[0])
+    card["score1"], card["score2"] = s1, s2
+    if s1 == s2:
+        return card, None, None
+    return card, (t1 if s1 > s2 else t2), (t2 if s1 > s2 else t1)
+
+
+def build_svns_brackets(key, league_name, leg, pool_rows, pool_complete, leg_games, pool_games):
+    """The Cup (A1 v B2, B1 v A2 -> final + bronze final) and 5th place
+    (A3 v B4, B3 v A4 -> 5th + 7th place finals) brackets for a 2 x 4 leg.
+    A slot names its team once that pool is finished; until then it shows
+    only its seed (e.g. "A1")."""
+    after_utc = max((m.get("utc") or "" for m in pool_games), default="")
+
+    def slot(pool, pos):
+        letter = pool[-1]
+        rows = pool_rows[pool]
+        team = rows[pos - 1]["team"] if pool_complete[pool] and len(rows) >= pos else None
+        return (f"{letter}{pos}", team)
+
+    def bracket(semi_slots, labels, title):
+        (sf1, w1, l1), (sf2, w2, l2) = (_svns_bracket_match(leg, a, b, leg_games, after_utc)
+                                        for a, b in semi_slots)
+        fin, _, _ = _svns_bracket_match(leg, (None, w1), (None, w2), leg_games, after_utc)
+        cons, _, _ = _svns_bracket_match(leg, (None, l1), (None, l2), leg_games, after_utc)
+        return {
+            "name": f"{league_name} · {leg['label']} · {title}",
+            "league": key,
+            "standings_tab": leg["label"],
+            "title": title,
+            "rounds": [
+                {"label": labels[0], "matches": [sf1, sf2]},
+                {"label": labels[1], "matches": [fin]},
+                {"label": labels[2], "matches": [cons], "standalone": True},
+            ],
+        }
+
+    cup = bracket([(slot("Pool A", 1), slot("Pool B", 2)), (slot("Pool B", 1), slot("Pool A", 2))],
+                  ("Semi-finals", "Final", "Bronze final"), "Cup")
+    fifth = bracket([(slot("Pool A", 3), slot("Pool B", 4)), (slot("Pool B", 3), slot("Pool A", 4))],
+                    ("5th place semi-finals", "5th place final", "7th place final"), "5th place")
+    return {f"{key}|{leg['label']}|cup": cup, f"{key}|{leg['label']}|5th": fifth}
+
+
+def update_svns_standings(data, key, cfg, now, fetch_series=True):
+    """Rebuild data["standings"][key] (series table + every leg's pools)
+    and the legs' brackets in data["playoffs"]. Pools and brackets come
+    only from stored matches, so this is cheap to run every time; the
+    Wikipedia requests are the series page (when fetch_series, or nothing
+    is stored yet) and a leg page's pool draw (only for a leg starting
+    within SVNS_POOL_LOOKAHEAD_DAYS with no pools known yet)."""
+    svns = cfg["svns"]
+    previous = data["standings"].get(key) or {}
+    groups = {}
+
+    series = None
+    if fetch_series or not any(label.startswith("Series · ") for label in previous):
+        try:
+            series = fetch_svns_series_tables(svns["series_page"])
+        except Exception as e:
+            print(f"  !! SVNS series table failed: {e}", file=sys.stderr)
+    if series:
+        for label, group in series.items():
+            groups[f"Series · {label}"] = group
+    else:  # keep whatever series table was stored
+        for label, group in previous.items():
+            if label.startswith("Series · "):
+                groups[label] = group
+
+    for name in [k for k, b in data["playoffs"].items() if b.get("league") == key]:
+        del data["playoffs"][name]
+
+    today = now.date()
+    for leg in svns["legs"]:
+        pools = leg.get("pools")
+        if not pools:  # a previous run's draw, read back off the stored tables
+            prefix = f"{leg['label']} · "
+            pools = {label[len(prefix):]: [r["team"] for r in g.get("rows", [])]
+                     for label, g in previous.items() if label.startswith(prefix)}
+        if not pools:
+            start = datetime.strptime(leg["start"], "%Y-%m-%d").date()
+            end = datetime.strptime(leg["end"], "%Y-%m-%d").date()
+            if start - timedelta(days=SVNS_POOL_LOOKAHEAD_DAYS) <= today <= end + timedelta(days=1):
+                pools = fetch_svns_leg_pools(leg["page"])
+        if not pools:
+            continue
+
+        leg_games = _svns_leg_matches(data["matches"], key, leg)
+        pool_rows, pool_complete, all_pool_games = {}, {}, []
+        for pool in sorted(pools):
+            teams = pools[pool]
+            games = _svns_pool_games(teams, leg_games)
+            all_pool_games.extend(games)
+            rows = rank_svns_pool(teams, games)
+            n = len(teams)
+            complete = sum(1 for g in games if _svns_score(g)) == n * (n - 1) // 2
+            if complete and len(pools) == 2:
+                for row in rows[:2]:
+                    row["highlight"] = SVNS_ADVANCE_COLOUR
+            pool_rows[pool], pool_complete[pool] = rows, complete
+            groups[f"{leg['label']} · {pool}"] = {
+                "rows": rows,
+                "legend": SVNS_POOL_LEGEND if len(pools) == 2 else {},
+            }
+
+        if sorted(pools) == ["Pool A", "Pool B"] and all(len(t) == 4 for t in pools.values()):
+            data["playoffs"].update(build_svns_brackets(
+                key, cfg["name"], leg, pool_rows, pool_complete, leg_games, all_pool_games))
+
+    # Explicit tab/group order - the stored JSON's key order isn't kept
+    # by every store this passes through.
+    for i, group in enumerate(groups.values()):
+        group["order"] = i
+    data["standings"][key] = groups
+    legs_shown = len({label.split(" · ")[0] for label in groups} - {"Series"})
+    print(f"  -> SVNS standings: {len(groups)} table(s), {legs_shown} leg(s) with pools")
+
+
+# ---------------------------------------------------------------------------
 # Supabase storage. matches.html reads from Supabase rather than a deployed
 # fixtures.json (every push used to store a new ~1.8 MB copy of it in Vercel
 # deployment storage). Two tables - see supabase/schema.sql:
@@ -7093,6 +7522,13 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
                         print(f"  -> standings: {len(standings)} table(s) for {cfg['name']} (none stored before)")
                 except Exception as e:
                     print(f"  !! standings failed: {e}", file=sys.stderr)
+            if cfg.get("svns"):
+                # Built from stored matches - re-run so a rules/config
+                # change lands without waiting for a new result.
+                try:
+                    update_svns_standings(data, key, cfg, now, fetch_series=False)
+                except Exception as e:
+                    print(f"  !! SVNS standings failed: {e}", file=sys.stderr)
             continue
 
         if "team_pages" in cfg:
@@ -7161,6 +7597,12 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
             # standings just because this particular run didn't refresh them.
         except Exception as e:
             print(f"  !! standings failed: {e}", file=sys.stderr)
+
+        if cfg.get("svns"):
+            try:
+                update_svns_standings(data, key, cfg, now)
+            except Exception as e:
+                print(f"  !! SVNS standings failed: {e}", file=sys.stderr)
 
         try:
             attendance_rows = fetch_attendance_table(cfg, key)

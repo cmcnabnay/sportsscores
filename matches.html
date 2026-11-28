@@ -1328,8 +1328,43 @@ const STANDINGS_COLUMNS = [
   { key: 'diff', label: '+/-' },
   { key: 'try_bonus', label: 'TB' },
   { key: 'losing_bonus', label: 'LB' },
+  { key: 'bonus', label: 'BP' },
   { key: 'points', label: 'Pts' },
 ];
+
+// A series table (SVNS - see update_svns_standings() in fetch_fixtures.py):
+// the group names its per-event columns and each row carries that
+// event's points (as Wikipedia shows them, e.g. "20", "—", "16*") plus
+// the gold/silver/bronze cell colour, then the season total and points
+// difference.
+function renderSeriesTable(groupData, leagueKey) {
+  const columns = groupData.columns || [];
+  const rows = groupRows(groupData);
+  const headerCells = [
+    '<th class="pos-col">#</th>',
+    '<th class="team-col">Team</th>',
+    ...columns.map(c => `<th>${escapeHtml(c)}</th>`),
+    '<th>Pts</th>',
+    '<th>+/-</th>',
+  ].join('');
+  const bodyRows = rows.map((r, i) => {
+    const legs = r.legs || [];
+    const hl = r.leg_highlights || [];
+    const legCells = columns.map((_, j) => {
+      const val = legs[j];
+      const bg = hl[j] ? ` style="background:${escapeHtml(hl[j])}"` : '';
+      return `<td${bg}>${val === null || val === undefined || val === '' ? '–' : escapeHtml(String(val))}</td>`;
+    }).join('');
+    const pts = r.points === null || r.points === undefined ? '–' : `<strong>${r.points}</strong>`;
+    const diff = typeof r.diff === 'number' ? r.diff : null;
+    const diffCls = diff === null ? '' : (diff > 0 ? 'diff-positive' : (diff < 0 ? 'diff-negative' : ''));
+    const diffText = diff === null ? '–' : (diff > 0 ? '+' + diff : diff);
+    const rowStyle = r.highlight ? ` style="background:${escapeHtml(r.highlight)}"` : '';
+    const team = displayTeamName(leagueKey, r.team);
+    return `<tr${rowStyle}><td class="pos-col">${i + 1}</td><td class="team-col">${teamBadges(leagueKey, team)}${escapeHtml(team)}</td>${legCells}<td>${pts}</td><td class="${diffCls}">${diffText}</td></tr>`;
+  }).join('');
+  return `<table class="standings-table"><thead><tr>${headerCells}</tr></thead><tbody>${bodyRows}</tbody></table>`;
+}
 
 // A wiki-sourced highlight color is usually a pale tint (e.g. #E8FFD8 for
 // "advances"), light enough to use directly as a full row background
@@ -1493,13 +1528,20 @@ function renderStandings() {
   // e.g. FIBA qualification) get a round-picker; everything else (a
   // league with no breadcrumb, e.g. Currie Cup's plain "Premier
   // Division") just lists its groups directly, as before.
+  // Groups that state an "order" (SVNS: Series tab first, then each leg
+  // in calendar order) are shown in that order - the stored object's own
+  // key order isn't guaranteed to survive the trip through Supabase.
+  const orderedLabels = Object.keys(groups).sort((a, b) => {
+    const oa = groups[a] && groups[a].order, ob = groups[b] && groups[b].order;
+    return (oa === undefined || ob === undefined) ? 0 : oa - ob;
+  });
   const roundPaths = [];
-  for (const label of Object.keys(groups)) {
+  for (const label of orderedLabels) {
     const { roundPath } = splitBreadcrumb(label);
     if (roundPath && !roundPaths.includes(roundPath)) roundPaths.push(roundPath);
   }
 
-  let visibleEntries = Object.entries(groups);
+  let visibleEntries = orderedLabels.map(label => [label, groups[label]]);
 
   if (roundPaths.length > 1) {
     if (!standingsRoundKey[standingsLeagueKey] || !roundPaths.includes(standingsRoundKey[standingsLeagueKey])) {
@@ -1535,11 +1577,28 @@ function renderStandings() {
     // generic restatement of the league itself (e.g. skip a redundant
     // "Standings" sub-heading, but keep "West Division" / "Pool A" etc).
     const showGroupLabel = !/^(standings?|table|ladder)$/i.test(groupOnly.trim());
+    const table = Array.isArray(groupData.columns)
+      ? renderSeriesTable(groupData, standingsLeagueKey)
+      : renderStandingsTable(rows, standingsLeagueKey);
     wrap.innerHTML = `
       <h3>${leagueName}${showGroupLabel ? ' · ' + groupOnly : ''}</h3>
-      ${renderStandingsTable(rows, standingsLeagueKey)}
+      ${table}
       ${renderLegend(groupLegend(groupData))}
     `;
+    standingsView.appendChild(wrap);
+  }
+
+  // Brackets that belong under this tab (SVNS: each leg's Cup and 5th
+  // place brackets, built alongside its pools - see build_svns_brackets()
+  // in fetch_fixtures.py).
+  const currentTab = roundPaths.length > 1 ? standingsRoundKey[standingsLeagueKey] : null;
+  for (const bracket of Object.values(playoffs)) {
+    if (bracket.league !== standingsLeagueKey || !bracket.standings_tab) continue;
+    if (currentTab && bracket.standings_tab !== currentTab) continue;
+    const wrap = document.createElement('div');
+    wrap.className = 'standings-group';
+    wrap.innerHTML = `<h3>${escapeHtml(leagueName)} · ${escapeHtml(bracket.standings_tab)} · ${escapeHtml(bracket.title || 'Knockout')}</h3>`;
+    wrap.appendChild(renderBracket(bracket, standingsLeagueKey));
     standingsView.appendChild(wrap);
   }
 }
@@ -2017,9 +2076,10 @@ function drawBracketConnectors(outer, svg, cols, roundMatchWraps) {
 
 let bracketResizeTimer = null;
 window.addEventListener('resize', () => {
-  if (currentView !== 'playoffs') return;
+  // Standings too: an SVNS leg tab draws brackets under its pools.
+  if (currentView !== 'playoffs' && currentView !== 'standings') return;
   clearTimeout(bracketResizeTimer);
-  bracketResizeTimer = setTimeout(renderPlayoffs, 150);
+  bracketResizeTimer = setTimeout(currentView === 'playoffs' ? renderPlayoffs : renderStandings, 150);
 });
 
 function renderPlayoffs() {
@@ -2074,7 +2134,9 @@ function renderPlayoffs() {
   const wrap = document.createElement('div');
   wrap.className = 'standings-group';
   wrap.innerHTML = `<h3>${escapeHtml(bracket.name || (leagues[playoffsLeagueKey] && leagues[playoffsLeagueKey].name) || playoffsLeagueKey)}</h3>`;
-  wrap.appendChild(renderBracket(bracket, playoffsLeagueKey));
+  // A bracket stored under its own key (SVNS legs: "<league>|<leg>|cup")
+  // names the league it belongs to, for team flags/names.
+  wrap.appendChild(renderBracket(bracket, bracket.league || playoffsLeagueKey));
   playoffsView.appendChild(wrap);
 }
 
