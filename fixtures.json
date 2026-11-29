@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-29T01:54:41+00:00",
+  "updated": "2026-11-29T03:18:41+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -894,10 +894,10 @@
             {
               "seed1": null,
               "team1": "Instituto",
-              "score1": null,
+              "score1": 0,
               "seed2": null,
               "team2": "River Plate",
-              "score2": null,
+              "score2": 1,
               "date": "2026-11-28",
               "venue": "Estadio Monumental Presidente Perón"
             },
@@ -939,7 +939,7 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
+              "team1": "River Plate",
               "score1": null,
               "seed2": null,
               "team2": "Independiente",
@@ -12707,9 +12707,9 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-11-29T01:54:28.325775+00:00",
+    "velez": "2026-11-29T03:18:20.315865+00:00",
     "torpedo": "2026-11-28T22:28:44.289576+00:00",
-    "velez:playoffs": "2026-11-29T01:54:28.325775+00:00"
+    "velez:playoffs": "2026-11-29T03:18:20.315865+00:00"
   },
   "matches": [
     {
