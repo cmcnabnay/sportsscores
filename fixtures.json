@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-29T17:51:25+00:00",
+  "updated": "2026-11-29T18:02:31+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3398,14 +3398,14 @@
           },
           {
             "team": "EHC Red Bull München",
-            "played": 20,
-            "win": 14,
+            "played": 21,
+            "win": 15,
             "draw": null,
             "loss": 6,
-            "for": 68,
+            "for": 72,
             "against": 58,
-            "diff": 10,
-            "points": 42,
+            "diff": 14,
+            "points": 45,
             "highlight": "#BBF3BB"
           },
           {
@@ -3446,13 +3446,13 @@
           },
           {
             "team": "Straubing Tigers",
-            "played": 20,
+            "played": 21,
             "win": 11,
             "draw": null,
-            "loss": 9,
+            "loss": 10,
             "for": 69,
-            "against": 60,
-            "diff": 9,
+            "against": 64,
+            "diff": 5,
             "points": 32,
             "highlight": "#BBF3BB"
           },
@@ -8119,9 +8119,9 @@
             "win": 4,
             "draw": null,
             "loss": 0,
-            "for": 379,
-            "against": 271,
-            "diff": 108,
+            "for": 382,
+            "against": 268,
+            "diff": 114,
             "points": 8,
             "try_bonus": null,
             "losing_bonus": null,
@@ -8133,9 +8133,9 @@
             "win": 2,
             "draw": null,
             "loss": 2,
-            "for": 318,
-            "against": 317,
-            "diff": 1,
+            "for": 315,
+            "against": 320,
+            "diff": -5,
             "points": 6,
             "try_bonus": null,
             "losing_bonus": null,
@@ -8649,6 +8649,20 @@
       "Qualifiers · Second Round · Group I": {
         "rows": [
           {
+            "team": "Georgia",
+            "played": 10,
+            "win": 7,
+            "draw": null,
+            "loss": 3,
+            "for": 868,
+            "against": 827,
+            "diff": 41,
+            "points": 17,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Spain",
             "played": 9,
             "win": 6,
@@ -8677,29 +8691,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Georgia",
-            "played": 9,
-            "win": 6,
-            "draw": null,
-            "loss": 3,
-            "for": 776,
-            "against": 749,
-            "diff": 27,
-            "points": 15,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Portugal",
-            "played": 9,
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 765,
-            "against": 726,
-            "diff": 39,
-            "points": 14,
+            "loss": 5,
+            "for": 843,
+            "against": 818,
+            "diff": 25,
+            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -8739,14 +8739,14 @@
         "rows": [
           {
             "team": "Turkey",
-            "played": 9,
-            "win": 8,
+            "played": 10,
+            "win": 9,
             "draw": null,
             "loss": 1,
-            "for": 807,
-            "against": 667,
-            "diff": 140,
-            "points": 17,
+            "for": 908,
+            "against": 750,
+            "diff": 158,
+            "points": 19,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
@@ -8795,14 +8795,14 @@
           },
           {
             "team": "Iceland",
-            "played": 9,
+            "played": 10,
             "win": 4,
             "draw": null,
-            "loss": 5,
-            "for": 763,
-            "against": 851,
-            "diff": -88,
-            "points": 13,
+            "loss": 6,
+            "for": 846,
+            "against": 952,
+            "diff": -106,
+            "points": 14,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -52956,7 +52956,7 @@
       "league": "del-2026-27",
       "home": "Krefeld Pinguine",
       "away": "Iserlohn Roosters",
-      "score": null,
+      "score": "2-3",
       "date": "2026-11-29",
       "time": "15:30",
       "utc": "2026-11-29T15:30:00+00:00",
@@ -52968,7 +52968,7 @@
       "league": "del-2026-27",
       "home": "EHC Red Bull München",
       "away": "Straubing Tigers",
-      "score": null,
+      "score": "4-0",
       "date": "2026-11-29",
       "time": "15:30",
       "utc": "2026-11-29T15:30:00+00:00",
@@ -52980,7 +52980,7 @@
       "league": "del-2026-27",
       "home": "Nürnberg Ice Tigers",
       "away": "Löwen Frankfurt",
-      "score": null,
+      "score": "1-2",
       "date": "2026-11-29",
       "time": "15:30",
       "utc": "2026-11-29T15:30:00+00:00",
@@ -53115,7 +53115,7 @@
       "league": "fiba-wcq-europe-2027",
       "home": "Turkey",
       "away": "Iceland",
-      "score": null,
+      "score": "101-83",
       "date": "2026-11-29",
       "time": "19:00",
       "utc": "2026-11-29T16:00:00+00:00",
@@ -53137,12 +53137,12 @@
       "league": "fiba-wcq-europe-2027",
       "home": "Georgia",
       "away": "Portugal",
-      "score": null,
+      "score": "92-78",
       "date": "2026-11-29",
       "time": "19:30",
       "utc": "2026-11-29T15:30:00+00:00",
       "venue": "Tbilisi Arena, Tbilisi",
-      "attendance": null
+      "attendance": "8960"
     },
     {
       "league": "fiba-wcq-asia-2027",
@@ -72862,30 +72862,6 @@
     },
     {
       "league": "del-2026-27",
-      "home": "Pinguins Bremerhaven",
-      "away": "Löwen Frankfurt",
-      "score": null,
-      "date": "2027-02-21",
-      "time": "13:00",
-      "utc": "2027-02-21T13:00:00+00:00",
-      "venue": "Eisarena Bremerhaven",
-      "attendance": null,
-      "source_id": "sofascore:16422796"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "Iserlohn Roosters",
-      "away": "Straubing Tigers",
-      "score": null,
-      "date": "2027-02-21",
-      "time": "13:00",
-      "utc": "2027-02-21T13:00:00+00:00",
-      "venue": "Eissporthalle Iserlohn",
-      "attendance": null,
-      "source_id": "sofascore:16422797"
-    },
-    {
-      "league": "del-2026-27",
       "home": "Kölner Haie",
       "away": "Krefeld Pinguine",
       "score": null,
@@ -72895,30 +72871,6 @@
       "venue": "Lanxess Arena",
       "attendance": null,
       "source_id": "sofascore:16422795"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "Grizzlys Wolfsburg",
-      "away": "Augsburger Panther",
-      "score": null,
-      "date": "2027-02-21",
-      "time": "15:30",
-      "utc": "2027-02-21T15:30:00+00:00",
-      "venue": "EisArena Wolfsburg",
-      "attendance": null,
-      "source_id": "sofascore:16422799"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "Nürnberg Ice Tigers",
-      "away": "Schwenningen Wild Wings",
-      "score": null,
-      "date": "2027-02-21",
-      "time": "15:30",
-      "utc": "2027-02-21T15:30:00+00:00",
-      "venue": "Arena Nuernberger Versicherung",
-      "attendance": null,
-      "source_id": "sofascore:16422798"
     },
     {
       "league": "championship-2026",
@@ -72931,18 +72883,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16662893"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "Adler Mannheim",
-      "away": "Eisbären Berlin",
-      "score": null,
-      "date": "2027-02-21",
-      "time": "18:00",
-      "utc": "2027-02-21T18:00:00+00:00",
-      "venue": "SAP Arena",
-      "attendance": null,
-      "source_id": "sofascore:16422800"
     },
     {
       "league": "liiga-2026-27",
@@ -73039,18 +72979,6 @@
       "venue": "Kalevankankaan jäähalli",
       "attendance": null,
       "source_id": "sofascore:16337696"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "EHC Red Bull München",
-      "away": "ERC Ingolstadt",
-      "score": null,
-      "date": "2027-02-24",
-      "time": "18:30",
-      "utc": "2027-02-24T18:30:00+00:00",
-      "venue": "SAP Garden",
-      "attendance": null,
-      "source_id": "sofascore:16422801"
     },
     {
       "league": "prod2-2026",
