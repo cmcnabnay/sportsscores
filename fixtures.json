@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-29T16:26:25+00:00",
+  "updated": "2026-11-29T16:38:30+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3577,14 +3577,26 @@
           },
           {
             "team": "Lokomotiv Yaroslavl",
-            "played": 30,
+            "played": 31,
             "win": 22,
             "draw": null,
-            "loss": 7,
-            "for": 81,
-            "against": 45,
-            "diff": 36,
+            "loss": 8,
+            "for": 84,
+            "against": 49,
+            "diff": 35,
             "points": 45,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Severstal Cherepovets",
+            "played": 32,
+            "win": 19,
+            "draw": null,
+            "loss": 11,
+            "for": 75,
+            "against": 71,
+            "diff": 4,
+            "points": 40,
             "highlight": "#BBF3FF"
           },
           {
@@ -3596,18 +3608,6 @@
             "for": 75,
             "against": 66,
             "diff": 9,
-            "points": 38,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Severstal Cherepovets",
-            "played": 31,
-            "win": 18,
-            "draw": null,
-            "loss": 11,
-            "for": 71,
-            "against": 68,
-            "diff": 3,
             "points": 38,
             "highlight": "#BBF3FF"
           },
@@ -52920,7 +52920,7 @@
       "league": "khl-2026-27",
       "home": "Severstal Cherepovets",
       "away": "Lokomotiv Yaroslavl",
-      "score": null,
+      "score": "4-3",
       "date": "2026-11-29",
       "time": "14:00",
       "utc": "2026-11-29T14:00:00+00:00",
