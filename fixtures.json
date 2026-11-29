@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-29T18:23:26+00:00",
+  "updated": "2026-11-29T18:34:32+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -7219,17 +7219,31 @@
           },
           {
             "team": "South Korea",
-            "played": 9,
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 701,
-            "against": 685,
-            "diff": 16,
-            "points": 14,
+            "loss": 5,
+            "for": 785,
+            "against": 770,
+            "diff": 15,
+            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Saudi Arabia",
+            "played": 10,
+            "win": 5,
+            "draw": null,
+            "loss": 5,
+            "for": 778,
+            "against": 801,
+            "diff": -23,
+            "points": 15,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3FF"
           },
           {
             "team": "China",
@@ -7243,7 +7257,7 @@
             "points": 14,
             "try_bonus": null,
             "losing_bonus": null,
-            "highlight": "#BBF3FF"
+            "highlight": "transparent"
           },
           {
             "team": "Qatar",
@@ -7258,20 +7272,6 @@
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#CCF9CC"
-          },
-          {
-            "team": "Saudi Arabia",
-            "played": 9,
-            "win": 4,
-            "draw": null,
-            "loss": 5,
-            "for": 693,
-            "against": 717,
-            "diff": -24,
-            "points": 13,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "transparent"
           }
         ],
         "legend": {}
@@ -7293,15 +7293,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "China",
-            "played": 9,
+            "team": "Saudi Arabia",
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 756,
-            "against": 735,
-            "diff": 21,
-            "points": 14,
+            "loss": 5,
+            "for": 778,
+            "against": 801,
+            "diff": -23,
+            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -8663,6 +8663,20 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Ukraine",
+            "played": 10,
+            "win": 6,
+            "draw": null,
+            "loss": 4,
+            "for": 845,
+            "against": 796,
+            "diff": 49,
+            "points": 16,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Spain",
             "played": 9,
             "win": 6,
@@ -8671,20 +8685,6 @@
             "for": 814,
             "against": 692,
             "diff": 122,
-            "points": 15,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Ukraine",
-            "played": 9,
-            "win": 6,
-            "draw": null,
-            "loss": 3,
-            "for": 774,
-            "against": 719,
-            "diff": 55,
             "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
@@ -8705,6 +8705,20 @@
             "highlight": "transparent"
           },
           {
+            "team": "Montenegro",
+            "played": 10,
+            "win": 5,
+            "draw": null,
+            "loss": 5,
+            "for": 713,
+            "against": 797,
+            "diff": -84,
+            "points": 15,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "transparent"
+          },
+          {
             "team": "Greece",
             "played": 9,
             "win": 4,
@@ -8713,20 +8727,6 @@
             "for": 705,
             "against": 688,
             "diff": 17,
-            "points": 13,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "transparent"
-          },
-          {
-            "team": "Montenegro",
-            "played": 9,
-            "win": 4,
-            "draw": null,
-            "loss": 5,
-            "for": 636,
-            "against": 726,
-            "diff": -90,
             "points": 13,
             "try_bonus": null,
             "losing_bonus": null,
@@ -53013,8 +53013,8 @@
     },
     {
       "league": "nations-championship-2026",
-      "home": "France",
-      "away": "South Africa",
+      "home": "South Africa",
+      "away": "France",
       "score": null,
       "date": "2026-11-29",
       "time": "16:40",
@@ -53093,23 +53093,23 @@
       "league": "fiba-wcq-europe-2027",
       "home": "Ukraine",
       "away": "Montenegro",
-      "score": null,
+      "score": "71-77",
       "date": "2026-11-29",
       "time": "18:30",
       "utc": "2026-11-29T16:30:00+00:00",
       "venue": "Xiaomi Arena, Riga, Latvia",
-      "attendance": null
+      "attendance": "500"
     },
     {
       "league": "fiba-wcq-asia-2027",
       "home": "Saudi Arabia",
       "away": "South Korea",
-      "score": null,
+      "score": "85-84",
       "date": "2026-11-29",
       "time": "19:00",
       "utc": "2026-11-29T16:00:00+00:00",
       "venue": "Al Janoub Stadium, Al Wakrah, Qatar",
-      "attendance": null
+      "attendance": "120"
     },
     {
       "league": "fiba-wcq-europe-2027",
@@ -53120,7 +53120,7 @@
       "time": "19:00",
       "utc": "2026-11-29T16:00:00+00:00",
       "venue": "Basketball Development Center, Istanbul",
-      "attendance": null
+      "attendance": "7035"
     },
     {
       "league": "fiba-wcq-europe-2027",
@@ -53153,7 +53153,7 @@
       "time": "20:00",
       "utc": "2026-11-29T12:00:00+00:00",
       "venue": "Karisma Arena, Seremban, Malaysia",
-      "attendance": "162"
+      "attendance": "283"
     },
     {
       "league": "top14-2026",
