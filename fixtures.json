@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-29T07:16:19+00:00",
+  "updated": "2026-11-29T13:19:50+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -988,20 +988,20 @@
             {
               "seed1": "A1",
               "team1": "Argentina",
-              "score1": null,
+              "score1": 15,
               "seed2": "B2",
               "team2": "France",
-              "score2": null,
+              "score2": 12,
               "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             },
             {
               "seed1": "B1",
               "team1": "Fiji",
-              "score1": null,
+              "score1": 19,
               "seed2": "A2",
               "team2": "South Africa",
-              "score2": null,
+              "score2": 17,
               "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             }
@@ -1012,12 +1012,12 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
+              "team1": "Argentina",
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "Fiji",
               "score2": null,
-              "date": null,
+              "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             }
           ]
@@ -1027,12 +1027,12 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
+              "team1": "France",
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "South Africa",
               "score2": null,
-              "date": null,
+              "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             }
           ],
@@ -1052,20 +1052,20 @@
             {
               "seed1": "A3",
               "team1": "Australia",
-              "score1": null,
+              "score1": 0,
               "seed2": "B4",
               "team2": "New Zealand",
-              "score2": null,
+              "score2": 31,
               "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             },
             {
               "seed1": "B3",
               "team1": "Spain",
-              "score1": null,
+              "score1": 22,
               "seed2": "A4",
               "team2": "United States",
-              "score2": null,
+              "score2": 15,
               "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             }
@@ -1076,12 +1076,12 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
+              "team1": "New Zealand",
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "Spain",
               "score2": null,
-              "date": null,
+              "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             }
           ]
@@ -1091,12 +1091,12 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
-              "score1": null,
+              "team1": "Australia",
+              "score1": 17,
               "seed2": null,
-              "team2": null,
-              "score2": null,
-              "date": null,
+              "team2": "United States",
+              "score2": 7,
+              "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
             }
           ],
@@ -7116,13 +7116,27 @@
           },
           {
             "team": "New Zealand",
-            "played": 9,
-            "win": 7,
+            "played": 10,
+            "win": 8,
             "draw": null,
             "loss": 2,
-            "for": 881,
-            "against": 702,
-            "diff": 179,
+            "for": 997,
+            "against": 785,
+            "diff": 212,
+            "points": 18,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Iran",
+            "played": 10,
+            "win": 6,
+            "draw": null,
+            "loss": 4,
+            "for": 751,
+            "against": 698,
+            "diff": 53,
             "points": 16,
             "try_bonus": null,
             "losing_bonus": null,
@@ -7130,28 +7144,14 @@
           },
           {
             "team": "Philippines",
-            "played": 9,
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 712,
-            "against": 672,
-            "diff": 40,
-            "points": 14,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Iran",
-            "played": 9,
-            "win": 5,
-            "draw": null,
-            "loss": 4,
-            "for": 666,
-            "against": 626,
-            "diff": 40,
-            "points": 14,
+            "loss": 5,
+            "for": 784,
+            "against": 757,
+            "diff": 27,
+            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3FF"
@@ -7172,14 +7172,14 @@
           },
           {
             "team": "Syria",
-            "played": 9,
+            "played": 10,
             "win": 2,
             "draw": null,
-            "loss": 7,
-            "for": 592,
-            "against": 816,
-            "diff": -224,
-            "points": 11,
+            "loss": 8,
+            "for": 675,
+            "against": 932,
+            "diff": -257,
+            "points": 12,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -7279,15 +7279,15 @@
       "Second Round · Best fourth placed team": {
         "rows": [
           {
-            "team": "Iran",
-            "played": 9,
+            "team": "Philippines",
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 666,
-            "against": 626,
-            "diff": 40,
-            "points": 14,
+            "loss": 5,
+            "for": 784,
+            "against": 757,
+            "diff": 27,
+            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
@@ -12707,7 +12707,7 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-11-29T07:16:06.217491+00:00",
+    "velez": "2026-11-29T13:19:33.587657+00:00",
     "torpedo": "2026-11-28T22:28:44.289576+00:00",
     "velez:playoffs": "2026-11-29T03:18:20.315865+00:00"
   },
@@ -52420,7 +52420,7 @@
       "time": "13:10",
       "utc": "2026-11-28T13:10:00+00:00",
       "venue": "Twickenham Stadium, London",
-      "attendance": null
+      "attendance": "60040"
     },
     {
       "league": "top14-2026",
@@ -52697,7 +52697,7 @@
       "time": "16:40",
       "utc": "2026-11-28T16:40:00+00:00",
       "venue": "Twickenham Stadium, London",
-      "attendance": null
+      "attendance": "60040"
     },
     {
       "league": "shl-2026-27",
@@ -52740,13 +52740,14 @@
       "league": "argentina-liga-profesional-2026",
       "home": "Vélez Sarsfield",
       "away": "Independiente",
-      "score": null,
+      "score": "1-1",
       "date": "2026-11-28",
       "time": "20:00",
       "utc": "2026-11-28T23:00:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4898845"
+      "source_id": "365scores:4898845",
+      "pens": "1-3"
     },
     {
       "league": "top14-2026",
@@ -52764,7 +52765,7 @@
       "league": "svns-2027",
       "home": "Australia",
       "away": "New Zealand",
-      "score": null,
+      "score": "0-31",
       "date": "2026-11-29",
       "time": "07:32",
       "utc": "2026-11-29T07:32:00+00:00",
@@ -52776,7 +52777,7 @@
       "league": "svns-2027",
       "home": "Spain",
       "away": "United States",
-      "score": null,
+      "score": "22-15",
       "date": "2026-11-29",
       "time": "07:54",
       "utc": "2026-11-29T07:54:00+00:00",
@@ -52788,7 +52789,7 @@
       "league": "svns-2027",
       "home": "Argentina",
       "away": "France",
-      "score": null,
+      "score": "15-12",
       "date": "2026-11-29",
       "time": "10:06",
       "utc": "2026-11-29T10:06:00+00:00",
@@ -52800,13 +52801,25 @@
       "league": "svns-2027",
       "home": "Fiji",
       "away": "South Africa",
-      "score": null,
+      "score": "19-17",
       "date": "2026-11-29",
       "time": "10:28",
       "utc": "2026-11-29T10:28:00+00:00",
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:17654544"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Australia",
+      "away": "United States",
+      "score": "17-7",
+      "date": "2026-11-29",
+      "time": "10:58",
+      "utc": "2026-11-29T10:58:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17656795"
     },
     {
       "league": "khl-2026-27",
@@ -52869,6 +52882,18 @@
       "source_id": "sofascore:16422571"
     },
     {
+      "league": "svns-2027",
+      "home": "New Zealand",
+      "away": "Spain",
+      "score": null,
+      "date": "2026-11-29",
+      "time": "13:06",
+      "utc": "2026-11-29T13:06:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17656796"
+    },
+    {
       "league": "nations-championship-2026",
       "home": "Scotland",
       "away": "Argentina",
@@ -52883,12 +52908,12 @@
       "league": "fiba-wcq-asia-2027",
       "home": "Syria",
       "away": "New Zealand",
-      "score": null,
+      "score": "83-116",
       "date": "2026-11-29",
       "time": "14:00",
       "utc": "2026-11-29T06:00:00+00:00",
       "venue": "Karisma Arena, Seremban, Malaysia",
-      "attendance": null
+      "attendance": "162"
     },
     {
       "league": "khl-2026-27",
@@ -52913,6 +52938,18 @@
       "venue": "Gatorade Center",
       "attendance": null,
       "source_id": "sofascore:17505266"
+    },
+    {
+      "league": "svns-2027",
+      "home": "France",
+      "away": "South Africa",
+      "score": null,
+      "date": "2026-11-29",
+      "time": "15:06",
+      "utc": "2026-11-29T15:06:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17657746"
     },
     {
       "league": "del-2026-27",
@@ -52962,6 +52999,18 @@
       "attendance": null
     },
     {
+      "league": "svns-2027",
+      "home": "Argentina",
+      "away": "Fiji",
+      "score": null,
+      "date": "2026-11-29",
+      "time": "16:11",
+      "utc": "2026-11-29T16:11:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17657747"
+    },
+    {
       "league": "nations-championship-2026",
       "home": "France",
       "away": "South Africa",
@@ -52976,12 +53025,12 @@
       "league": "fiba-wcq-asia-2027",
       "home": "Iran",
       "away": "Philippines",
-      "score": null,
+      "score": "85-72",
       "date": "2026-11-29",
       "time": "17:00",
       "utc": "2026-11-29T09:00:00+00:00",
       "venue": "Karisma Arena, Seremban, Malaysia",
-      "attendance": null
+      "attendance": "852"
     },
     {
       "league": "fiba-wcq-europe-2027",
