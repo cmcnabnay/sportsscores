@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-29T01:43:39+00:00",
+  "updated": "2026-11-29T01:54:41+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -904,12 +904,13 @@
             {
               "seed1": null,
               "team1": "Independiente",
-              "score1": null,
+              "score1": "1 (3)",
               "seed2": null,
               "team2": "Vélez Sarsfield",
-              "score2": null,
+              "score2": "1 (1)",
               "date": "2026-11-28",
-              "venue": "Jose Amalfitani"
+              "venue": "Jose Amalfitani",
+              "winner": 1
             },
             {
               "seed1": null,
@@ -941,7 +942,7 @@
               "team1": null,
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "Independiente",
               "score2": null,
               "date": null,
               "venue": null
@@ -12706,9 +12707,9 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-11-29T01:43:28.360422+00:00",
+    "velez": "2026-11-29T01:54:28.325775+00:00",
     "torpedo": "2026-11-28T22:28:44.289576+00:00",
-    "velez:playoffs": "2026-11-29T01:43:28.360422+00:00"
+    "velez:playoffs": "2026-11-29T01:54:28.325775+00:00"
   },
   "matches": [
     {
