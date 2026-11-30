@@ -664,6 +664,7 @@ let currentView = 'fixtures'; // 'fixtures' | 'standings' | 'attendance' | 'play
 let standingsLeagueKey = null; // which league is selected in the Standings view
 let attendanceLeagueKey = null; // which league is selected in the Attendance view
 let playoffsLeagueKey = null; // which league is selected in the Playoffs view
+let playoffsLegKey = {}; // { leagueKey: leg label } - SVNS: which leg's pill is active in the Playoffs view
 let standingsShowArchived = false; // Standings view: dropdown showing completed leagues instead of active ones
 let attendanceShowArchived = false; // Attendance view: same, independent of the Standings toggle
 
@@ -2133,15 +2134,64 @@ window.addEventListener('resize', () => {
   bracketResizeTimer = setTimeout(currentView === 'playoffs' ? renderPlayoffs : renderStandings, 150);
 });
 
+// SVNS-style brackets: one per leg and competition, stored under
+// "<league>|<leg>|cup" / "<league>|<leg>|5th" and tagged with "league" and
+// "standings_tab". The Playoffs view shows them as a single entry per
+// league, with one pill per leg.
+function isLegBracket(bracket) {
+  return !!(bracket && bracket.league && bracket.standings_tab);
+}
+
+function bracketHasMatches(bracket) {
+  return (bracket.rounds || []).some(r => (r.matches || []).length);
+}
+
+// The legs of a league that have brackets, in calendar order: taken from
+// the standings groups' "order" (the leg tabs, "<Leg> · Pool A"), falling
+// back to the order the brackets come in.
+function legBracketLegs(leagueKey) {
+  const legs = [];
+  const groups = standings[leagueKey] || {};
+  const labels = Object.keys(groups).sort((a, b) => {
+    const oa = groups[a] && groups[a].order, ob = groups[b] && groups[b].order;
+    return (oa === undefined || ob === undefined) ? 0 : oa - ob;
+  });
+  for (const label of labels) {
+    const { roundPath } = splitBreadcrumb(label);
+    if (roundPath && !legs.includes(roundPath)) legs.push(roundPath);
+  }
+  const withBrackets = new Set();
+  for (const b of Object.values(playoffs)) {
+    if (isLegBracket(b) && b.league === leagueKey && bracketHasMatches(b)) withBrackets.add(b.standings_tab);
+  }
+  const ordered = legs.filter(l => withBrackets.has(l));
+  for (const l of withBrackets) if (!ordered.includes(l)) ordered.push(l);
+  return ordered;
+}
+
+function legBrackets(leagueKey, leg) {
+  // Cup first, then 5th place.
+  const rank = b => (/cup/i.test(b.title || '') ? 0 : 1);
+  return Object.values(playoffs)
+    .filter(b => isLegBracket(b) && b.league === leagueKey && b.standings_tab === leg && bracketHasMatches(b))
+    .sort((a, b) => rank(a) - rank(b));
+}
+
 function renderPlayoffs() {
   playoffsView.innerHTML = '';
 
   // A league qualifies for the Playoffs dropdown if it has at least one
   // round with at least one match on record - same "don't show an empty
-  // tab" rule as Standings/Attendance.
-  const leagueKeys = Object.keys(playoffs).filter(
-    key => (playoffs[key].rounds || []).some(r => (r.matches || []).length)
-  );
+  // tab" rule as Standings/Attendance. Per-leg brackets collapse into
+  // their league's key.
+  const leagueKeys = [];
+  const legLeagues = new Set();
+  for (const [key, bracket] of Object.entries(playoffs)) {
+    if (!bracketHasMatches(bracket)) continue;
+    const entryKey = isLegBracket(bracket) ? bracket.league : key;
+    if (isLegBracket(bracket)) legLeagues.add(entryKey);
+    if (!leagueKeys.includes(entryKey)) leagueKeys.push(entryKey);
+  }
 
   if (leagueKeys.length === 0) {
     playoffsView.innerHTML = '<div class="empty-state">No playoff brackets available yet.</div>';
@@ -2157,6 +2207,10 @@ function renderPlayoffs() {
     playoffsLeagueKey = preferred || leagueKeys[0];
   }
 
+  const entryName = key => legLeagues.has(key)
+    ? ((leagues[key] && leagues[key].name) || key)
+    : ((playoffs[key] && playoffs[key].name) || (leagues[key] && leagues[key].name) || key);
+
   // Simple dropdown, same look as the Standings/Attendance league picker,
   // but sourced from playoffs[key].name rather than `leagues` - kept
   // separate from renderLeagueSelector() since there's no
@@ -2169,7 +2223,7 @@ function renderPlayoffs() {
   for (const key of leagueKeys) {
     const opt = document.createElement('option');
     opt.value = key;
-    opt.textContent = (playoffs[key] && playoffs[key].name) || (leagues[key] && leagues[key].name) || key;
+    opt.textContent = entryName(key);
     select.appendChild(opt);
   }
   select.value = playoffsLeagueKey;
@@ -2180,13 +2234,47 @@ function renderPlayoffs() {
   row.appendChild(select);
   playoffsView.appendChild(row);
 
+  if (legLeagues.has(playoffsLeagueKey)) {
+    const leagueKey = playoffsLeagueKey;
+    const legs = legBracketLegs(leagueKey);
+    if (!legs.includes(playoffsLegKey[leagueKey])) {
+      // Open on the latest leg that has a team in its bracket (pools are
+      // drawn up to two weeks ahead, so a later leg may be seeds only).
+      const named = legs.filter(leg => legBrackets(leagueKey, leg).some(b =>
+        (b.rounds || []).some(r => (r.matches || []).some(m => m.team1 || m.team2))));
+      playoffsLegKey[leagueKey] = named.length ? named[named.length - 1] : legs[0];
+    }
+    if (legs.length > 1) {
+      const picker = document.createElement('div');
+      picker.className = 'round-picker';
+      for (const leg of legs) {
+        const btn = document.createElement('button');
+        btn.className = 'round-pill' + (leg === playoffsLegKey[leagueKey] ? ' active' : '');
+        btn.textContent = leg;
+        btn.addEventListener('click', () => {
+          playoffsLegKey[leagueKey] = leg;
+          renderPlayoffs();
+        });
+        picker.appendChild(btn);
+      }
+      playoffsView.appendChild(picker);
+    }
+    const leg = playoffsLegKey[leagueKey];
+    for (const bracket of legBrackets(leagueKey, leg)) {
+      const wrap = document.createElement('div');
+      wrap.className = 'standings-group';
+      wrap.innerHTML = `<h3>${escapeHtml(entryName(leagueKey))} · ${escapeHtml(leg)} · ${escapeHtml(bracket.title || 'Knockout')}</h3>`;
+      wrap.appendChild(renderBracket(bracket, leagueKey));
+      playoffsView.appendChild(wrap);
+    }
+    return;
+  }
+
   const bracket = playoffs[playoffsLeagueKey] || { rounds: [] };
 
   const wrap = document.createElement('div');
   wrap.className = 'standings-group';
-  wrap.innerHTML = `<h3>${escapeHtml(bracket.name || (leagues[playoffsLeagueKey] && leagues[playoffsLeagueKey].name) || playoffsLeagueKey)}</h3>`;
-  // A bracket stored under its own key (SVNS legs: "<league>|<leg>|cup")
-  // names the league it belongs to, for team flags/names.
+  wrap.innerHTML = `<h3>${escapeHtml(entryName(playoffsLeagueKey))}</h3>`;
   wrap.appendChild(renderBracket(bracket, bracket.league || playoffsLeagueKey));
   playoffsView.appendChild(wrap);
 }
