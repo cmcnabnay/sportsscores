@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-30T07:07:30+00:00",
+  "updated": "2026-11-30T15:04:27+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3707,13 +3707,13 @@
         "rows": [
           {
             "team": "Metallurg Magnitogorsk",
-            "played": 31,
+            "played": 32,
             "win": 21,
             "draw": null,
-            "loss": 6,
-            "for": 114,
-            "against": 79,
-            "diff": 35,
+            "loss": 7,
+            "for": 116,
+            "against": 84,
+            "diff": 32,
             "points": 46,
             "highlight": "#D6F9FF"
           },
@@ -3802,6 +3802,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Sibir Novosibirsk",
+            "played": 33,
+            "win": 13,
+            "draw": null,
+            "loss": 16,
+            "for": 75,
+            "against": 90,
+            "diff": -15,
+            "points": 30,
+            "highlight": null
+          },
+          {
             "team": "AK Bars",
             "played": 33,
             "win": 13,
@@ -3811,18 +3823,6 @@
             "against": 79,
             "diff": -5,
             "points": 29,
-            "highlight": null
-          },
-          {
-            "team": "Sibir Novosibirsk",
-            "played": 32,
-            "win": 12,
-            "draw": null,
-            "loss": 16,
-            "for": 70,
-            "against": 88,
-            "diff": -18,
-            "points": 28,
             "highlight": null
           },
           {
@@ -12708,7 +12708,7 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-11-29T13:19:33.587657+00:00",
+    "velez": "2026-11-30T15:03:41.933229+00:00",
     "torpedo": "2026-11-30T00:09:54.932433+00:00",
     "velez:playoffs": "2026-11-30T02:09:14.806511+00:00"
   },
@@ -53194,7 +53194,7 @@
       "league": "khl-2026-27",
       "home": "Sibir Novosibirsk",
       "away": "Metallurg Magnitogorsk",
-      "score": null,
+      "score": "5-2",
       "date": "2026-11-30",
       "time": "12:30",
       "utc": "2026-11-30T12:30:00+00:00",
@@ -53552,6 +53552,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:17390361"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Metallurg Magnitogorsk",
+      "away": "SKA St. Petersburg",
+      "score": null,
+      "date": "2026-12-03",
+      "time": "14:00",
+      "utc": "2026-12-03T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4903254"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Avtomobilist Yekaterinburg",
+      "away": "Traktor Chelyabinsk",
+      "score": null,
+      "date": "2026-12-03",
+      "time": "14:00",
+      "utc": "2026-12-03T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4903255"
     },
     {
       "league": "liiga-2026-27",
