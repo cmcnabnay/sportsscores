@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-30T02:20:00+00:00",
+  "updated": "2026-11-30T02:30:59+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -9538,6 +9538,20 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Uruguay",
+            "played": 10,
+            "win": 8,
+            "draw": null,
+            "loss": 2,
+            "for": 846,
+            "against": 747,
+            "diff": 99,
+            "points": 18,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Canada",
             "played": 10,
             "win": 8,
@@ -9547,20 +9561,6 @@
             "against": 818,
             "diff": 135,
             "points": 18,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Uruguay",
-            "played": 9,
-            "win": 7,
-            "draw": null,
-            "loss": 2,
-            "for": 759,
-            "against": 665,
-            "diff": 94,
-            "points": 16,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
@@ -9581,14 +9581,14 @@
           },
           {
             "team": "Puerto Rico",
-            "played": 9,
+            "played": 10,
             "win": 3,
             "draw": null,
-            "loss": 6,
-            "for": 786,
-            "against": 798,
-            "diff": -12,
-            "points": 12,
+            "loss": 7,
+            "for": 868,
+            "against": 885,
+            "diff": -17,
+            "points": 13,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -53172,7 +53172,7 @@
       "league": "fiba-wcq-americas-2027",
       "home": "Puerto Rico",
       "away": "Uruguay",
-      "score": null,
+      "score": "82-87",
       "date": "2026-11-29",
       "time": "20:10",
       "utc": "2026-11-30T00:10:00+00:00",
