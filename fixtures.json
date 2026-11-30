@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-30T00:52:59+00:00",
+  "updated": "2026-11-30T01:03:59+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -9567,14 +9567,14 @@
           },
           {
             "team": "Bahamas",
-            "played": 9,
-            "win": 4,
+            "played": 10,
+            "win": 5,
             "draw": null,
             "loss": 5,
-            "for": 811,
-            "against": 839,
-            "diff": -28,
-            "points": 13,
+            "for": 893,
+            "against": 910,
+            "diff": -17,
+            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3FF"
@@ -9595,14 +9595,14 @@
           },
           {
             "team": "Panama",
-            "played": 9,
+            "played": 10,
             "win": 2,
             "draw": null,
-            "loss": 7,
-            "for": 679,
-            "against": 810,
-            "diff": -131,
-            "points": 11,
+            "loss": 8,
+            "for": 750,
+            "against": 892,
+            "diff": -142,
+            "points": 12,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -9613,6 +9613,20 @@
       "Qualifiers · Second Round · Best fourth placed team": {
         "rows": [
           {
+            "team": "Bahamas",
+            "played": 10,
+            "win": 5,
+            "draw": null,
+            "loss": 5,
+            "for": 893,
+            "against": 910,
+            "diff": -17,
+            "points": 15,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Mexico",
             "played": 9,
             "win": 5,
@@ -9622,20 +9636,6 @@
             "against": 774,
             "diff": 33,
             "points": 14,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Bahamas",
-            "played": 9,
-            "win": 4,
-            "draw": null,
-            "loss": 5,
-            "for": 811,
-            "against": 839,
-            "diff": -28,
-            "points": 13,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -12710,7 +12710,7 @@
   "matrix_last_fetch": {
     "velez": "2026-11-29T13:19:33.587657+00:00",
     "torpedo": "2026-11-30T00:09:54.932433+00:00",
-    "velez:playoffs": "2026-11-30T00:52:54.965187+00:00"
+    "velez:playoffs": "2026-11-30T01:03:54.936311+00:00"
   },
   "matches": [
     {
@@ -53072,7 +53072,7 @@
       "league": "fiba-wcq-americas-2027",
       "home": "Panama",
       "away": "Bahamas",
-      "score": null,
+      "score": "71-82",
       "date": "2026-11-29",
       "time": "18:10",
       "utc": "2026-11-29T23:10:00+00:00",
