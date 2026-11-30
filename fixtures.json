@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-11-29T18:53:27+00:00",
+  "updated": "2026-11-30T00:10:18+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -915,12 +915,13 @@
             {
               "seed1": null,
               "team1": "Rosario Central",
-              "score1": null,
+              "score1": "2 (3)",
               "seed2": null,
               "team2": "Barracas Central",
-              "score2": null,
+              "score2": "2 (2)",
               "date": "2026-11-29",
-              "venue": "Estadio Gigante de Arroyito"
+              "venue": "Estadio Gigante de Arroyito",
+              "winner": 1
             },
             {
               "seed1": null,
@@ -944,12 +945,12 @@
               "seed2": null,
               "team2": "Independiente",
               "score2": null,
-              "date": null,
-              "venue": null
+              "date": "2026-12-06",
+              "venue": "Estadio Monumental"
             },
             {
               "seed1": null,
-              "team1": null,
+              "team1": "Rosario Central",
               "score1": null,
               "seed2": null,
               "team2": null,
@@ -2526,6 +2527,18 @@
       "Top 14 26/27": {
         "rows": [
           {
+            "team": "Pau",
+            "played": 10,
+            "win": 7,
+            "draw": null,
+            "loss": 3,
+            "for": 383,
+            "against": 291,
+            "diff": 92,
+            "points": 32,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Stade Toulousain",
             "played": 10,
             "win": 7,
@@ -2546,19 +2559,7 @@
             "for": 313,
             "against": 217,
             "diff": 96,
-            "points": 31,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Pau",
-            "played": 10,
-            "win": 7,
-            "draw": null,
-            "loss": 3,
-            "for": 383,
-            "against": 291,
-            "diff": 92,
-            "points": 31,
+            "points": 32,
             "highlight": "#CCF9CC"
           },
           {
@@ -2599,13 +2600,13 @@
           },
           {
             "team": "Toulon",
-            "played": 9,
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 239,
-            "against": 197,
-            "diff": 42,
+            "loss": 5,
+            "for": 253,
+            "against": 237,
+            "diff": 16,
             "points": 26,
             "highlight": "#BBF3FF"
           },
@@ -2618,7 +2619,7 @@
             "for": 290,
             "against": 298,
             "diff": -8,
-            "points": 24,
+            "points": 25,
             "highlight": "#BBF3FF"
           },
           {
@@ -2634,6 +2635,18 @@
             "highlight": "#F8F9FA"
           },
           {
+            "team": "Clermont Auvergne",
+            "played": 10,
+            "win": 4,
+            "draw": null,
+            "loss": 6,
+            "for": 261,
+            "against": 268,
+            "diff": -7,
+            "points": 20,
+            "highlight": "#F8F9FA"
+          },
+          {
             "team": "Racing 92",
             "played": 10,
             "win": 4,
@@ -2643,18 +2656,6 @@
             "against": 308,
             "diff": -59,
             "points": 19,
-            "highlight": "#F8F9FA"
-          },
-          {
-            "team": "Clermont Auvergne",
-            "played": 9,
-            "win": 3,
-            "draw": null,
-            "loss": 6,
-            "for": 221,
-            "against": 254,
-            "diff": -33,
-            "points": 16,
             "highlight": "#F8F9FA"
           },
           {
@@ -3410,13 +3411,13 @@
           },
           {
             "team": "Nürnberg Ice Tigers",
-            "played": 21,
+            "played": 22,
             "win": 13,
             "draw": null,
-            "loss": 8,
-            "for": 75,
-            "against": 50,
-            "diff": 25,
+            "loss": 9,
+            "for": 76,
+            "against": 52,
+            "diff": 24,
             "points": 41,
             "highlight": "#BBF3BB"
           },
@@ -3469,6 +3470,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Schwenningen Wild Wings",
+            "played": 23,
+            "win": 11,
+            "draw": null,
+            "loss": 12,
+            "for": 61,
+            "against": 74,
+            "diff": -13,
+            "points": 31,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Augsburger Panther",
             "played": 21,
             "win": 11,
@@ -3493,63 +3506,51 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Schwenningen Wild Wings",
-            "played": 22,
-            "win": 10,
-            "draw": null,
-            "loss": 12,
-            "for": 57,
-            "against": 74,
-            "diff": -17,
-            "points": 28,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Grizzlys Wolfsburg",
-            "played": 21,
+            "played": 22,
             "win": 9,
             "draw": null,
-            "loss": 12,
+            "loss": 13,
             "for": 55,
-            "against": 68,
-            "diff": -13,
+            "against": 72,
+            "diff": -17,
+            "points": 25,
+            "highlight": null
+          },
+          {
+            "team": "Iserlohn Roosters",
+            "played": 21,
+            "win": 8,
+            "draw": null,
+            "loss": 13,
+            "for": 53,
+            "against": 76,
+            "diff": -23,
             "points": 25,
             "highlight": null
           },
           {
             "team": "Krefeld Pinguine",
-            "played": 21,
+            "played": 22,
             "win": 7,
             "draw": null,
-            "loss": 14,
-            "for": 51,
-            "against": 64,
-            "diff": -13,
+            "loss": 15,
+            "for": 53,
+            "against": 67,
+            "diff": -14,
             "points": 23,
             "highlight": null
           },
           {
-            "team": "Iserlohn Roosters",
-            "played": 20,
-            "win": 7,
-            "draw": null,
-            "loss": 13,
-            "for": 50,
-            "against": 74,
-            "diff": -24,
-            "points": 22,
-            "highlight": null
-          },
-          {
             "team": "Löwen Frankfurt",
-            "played": 20,
-            "win": 5,
+            "played": 21,
+            "win": 6,
             "draw": null,
             "loss": 15,
-            "for": 41,
-            "against": 60,
-            "diff": -19,
-            "points": 17,
+            "for": 43,
+            "against": 61,
+            "diff": -18,
+            "points": 20,
             "highlight": "#FFBBBB"
           }
         ],
@@ -7205,14 +7206,14 @@
           },
           {
             "team": "Lebanon",
-            "played": 9,
-            "win": 6,
+            "played": 10,
+            "win": 7,
             "draw": null,
             "loss": 3,
-            "for": 799,
-            "against": 683,
-            "diff": 116,
-            "points": 15,
+            "for": 900,
+            "against": 783,
+            "diff": 117,
+            "points": 17,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
@@ -7247,14 +7248,14 @@
           },
           {
             "team": "China",
-            "played": 9,
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 756,
-            "against": 735,
-            "diff": 21,
-            "points": 14,
+            "loss": 5,
+            "for": 856,
+            "against": 836,
+            "diff": 20,
+            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -8649,6 +8650,20 @@
       "Qualifiers · Second Round · Group I": {
         "rows": [
           {
+            "team": "Spain",
+            "played": 10,
+            "win": 7,
+            "draw": null,
+            "loss": 3,
+            "for": 897,
+            "against": 766,
+            "diff": 131,
+            "points": 17,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Georgia",
             "played": 10,
             "win": 7,
@@ -8672,20 +8687,6 @@
             "against": 796,
             "diff": 49,
             "points": 16,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Spain",
-            "played": 9,
-            "win": 6,
-            "draw": null,
-            "loss": 3,
-            "for": 814,
-            "against": 692,
-            "diff": 122,
-            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
@@ -8720,14 +8721,14 @@
           },
           {
             "team": "Greece",
-            "played": 9,
+            "played": 10,
             "win": 4,
             "draw": null,
-            "loss": 5,
-            "for": 705,
-            "against": 688,
-            "diff": 17,
-            "points": 13,
+            "loss": 6,
+            "for": 779,
+            "against": 771,
+            "diff": 8,
+            "points": 14,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -8753,42 +8754,42 @@
           },
           {
             "team": "Serbia",
-            "played": 9,
-            "win": 6,
+            "played": 10,
+            "win": 7,
             "draw": null,
             "loss": 3,
-            "for": 775,
-            "against": 722,
-            "diff": 53,
-            "points": 15,
+            "for": 877,
+            "against": 798,
+            "diff": 79,
+            "points": 17,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Italy",
-            "played": 9,
+            "played": 10,
             "win": 6,
             "draw": null,
-            "loss": 3,
-            "for": 750,
-            "against": 687,
-            "diff": 63,
-            "points": 15,
+            "loss": 4,
+            "for": 826,
+            "against": 789,
+            "diff": 37,
+            "points": 16,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Lithuania",
-            "played": 9,
-            "win": 5,
+            "played": 10,
+            "win": 6,
             "draw": null,
             "loss": 4,
-            "for": 784,
-            "against": 755,
-            "diff": 29,
-            "points": 14,
+            "for": 869,
+            "against": 828,
+            "diff": 41,
+            "points": 16,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -8809,14 +8810,14 @@
           },
           {
             "team": "Bosnia and Herzegovina",
-            "played": 9,
+            "played": 10,
             "win": 3,
             "draw": null,
-            "loss": 6,
-            "for": 726,
-            "against": 730,
-            "diff": -4,
-            "points": 12,
+            "loss": 7,
+            "for": 799,
+            "against": 815,
+            "diff": -16,
+            "points": 13,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -9523,15 +9524,29 @@
       "Qualifiers · Second Round · Group F": {
         "rows": [
           {
-            "team": "Canada",
-            "played": 9,
+            "team": "Argentina",
+            "played": 10,
             "win": 8,
             "draw": null,
-            "loss": 1,
+            "loss": 2,
             "for": 885,
-            "against": 733,
-            "diff": 152,
-            "points": 17,
+            "against": 705,
+            "diff": 180,
+            "points": 18,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Canada",
+            "played": 10,
+            "win": 8,
+            "draw": null,
+            "loss": 2,
+            "for": 953,
+            "against": 818,
+            "diff": 135,
+            "points": 18,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
@@ -9545,20 +9560,6 @@
             "for": 759,
             "against": 665,
             "diff": 94,
-            "points": 16,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Argentina",
-            "played": 9,
-            "win": 7,
-            "draw": null,
-            "loss": 2,
-            "for": 800,
-            "against": 637,
-            "diff": 163,
             "points": 16,
             "try_bonus": null,
             "losing_bonus": null,
@@ -10661,14 +10662,14 @@
         "rows": [
           {
             "team": "Nizhny Novgorod",
-            "played": 19,
+            "played": 20,
             "win": 16,
-            "draw": 1,
+            "draw": 2,
             "loss": 2,
             "for": 56,
             "against": 17,
             "diff": 39,
-            "points": 49,
+            "points": 50,
             "highlight": "#BBF3BB"
           },
           {
@@ -10696,6 +10697,18 @@
             "highlight": "#CCF9CC"
           },
           {
+            "team": "Veles Moscow",
+            "played": 21,
+            "win": 10,
+            "draw": 5,
+            "loss": 6,
+            "for": 31,
+            "against": 28,
+            "diff": 3,
+            "points": 35,
+            "highlight": "#CCF9CC"
+          },
+          {
             "team": "Sochi",
             "played": 19,
             "win": 10,
@@ -10705,29 +10718,29 @@
             "against": 22,
             "diff": 6,
             "points": 34,
-            "highlight": "#CCF9CC"
+            "highlight": "transparent"
           },
           {
-            "team": "Veles Moscow",
+            "team": "Chelyabinsk",
             "played": 20,
             "win": 9,
-            "draw": 5,
-            "loss": 6,
-            "for": 27,
-            "against": 27,
-            "diff": 0,
-            "points": 32,
+            "draw": 3,
+            "loss": 8,
+            "for": 31,
+            "against": 29,
+            "diff": 2,
+            "points": 30,
             "highlight": "transparent"
           },
           {
             "team": "Spartak Kostroma",
-            "played": 19,
+            "played": 20,
             "win": 8,
             "draw": 5,
-            "loss": 6,
+            "loss": 7,
             "for": 26,
-            "against": 26,
-            "diff": 0,
+            "against": 28,
+            "diff": -2,
             "points": 29,
             "highlight": "transparent"
           },
@@ -10744,51 +10757,39 @@
             "highlight": "transparent"
           },
           {
-            "team": "Chelyabinsk",
-            "played": 19,
+            "team": "Volga Ulyanovsk",
+            "played": 21,
             "win": 8,
-            "draw": 3,
-            "loss": 8,
-            "for": 29,
+            "draw": 4,
+            "loss": 9,
+            "for": 27,
             "against": 29,
-            "diff": 0,
-            "points": 27,
+            "diff": -2,
+            "points": 28,
             "highlight": "transparent"
           },
           {
-            "team": "Volga Ulyanovsk",
+            "team": "Rotor Volgograd",
             "played": 20,
-            "win": 7,
-            "draw": 4,
-            "loss": 9,
-            "for": 24,
-            "against": 27,
-            "diff": -3,
+            "win": 6,
+            "draw": 7,
+            "loss": 7,
+            "for": 27,
+            "against": 22,
+            "diff": 5,
             "points": 25,
             "highlight": "transparent"
           },
           {
             "team": "Ufa",
-            "played": 19,
+            "played": 20,
             "win": 5,
             "draw": 8,
-            "loss": 6,
-            "for": 22,
-            "against": 22,
-            "diff": 0,
-            "points": 23,
-            "highlight": "transparent"
-          },
-          {
-            "team": "Rotor Volgograd",
-            "played": 19,
-            "win": 5,
-            "draw": 7,
             "loss": 7,
-            "for": 26,
-            "against": 22,
-            "diff": 4,
-            "points": 22,
+            "for": 23,
+            "against": 26,
+            "diff": -3,
+            "points": 23,
             "highlight": "transparent"
           },
           {
@@ -10816,26 +10817,26 @@
             "highlight": "transparent"
           },
           {
-            "team": "KAMAZ Naberezhnye Chelny",
-            "played": 19,
-            "win": 4,
-            "draw": 6,
-            "loss": 9,
-            "for": 26,
-            "against": 33,
-            "diff": -7,
+            "team": "Neftekhimik Nizhnekamsk",
+            "played": 20,
+            "win": 5,
+            "draw": 3,
+            "loss": 12,
+            "for": 14,
+            "against": 27,
+            "diff": -13,
             "points": 18,
             "highlight": "transparent"
           },
           {
-            "team": "Leningradets Leningrad Oblast",
-            "played": 19,
+            "team": "KAMAZ Naberezhnye Chelny",
+            "played": 20,
             "win": 4,
             "draw": 6,
-            "loss": 9,
-            "for": 16,
-            "against": 30,
-            "diff": -14,
+            "loss": 10,
+            "for": 26,
+            "against": 34,
+            "diff": -8,
             "points": 18,
             "highlight": "transparent"
           },
@@ -10852,15 +10853,15 @@
             "highlight": "#FFBBBB"
           },
           {
-            "team": "Neftekhimik Nizhnekamsk",
-            "played": 19,
-            "win": 5,
-            "draw": 2,
-            "loss": 12,
-            "for": 14,
-            "against": 27,
-            "diff": -13,
-            "points": 17,
+            "team": "Leningradets Leningrad Oblast",
+            "played": 20,
+            "win": 4,
+            "draw": 6,
+            "loss": 10,
+            "for": 18,
+            "against": 33,
+            "diff": -15,
+            "points": 18,
             "highlight": "#FFBBBB"
           },
           {
@@ -12708,8 +12709,8 @@
   },
   "matrix_last_fetch": {
     "velez": "2026-11-29T13:19:33.587657+00:00",
-    "torpedo": "2026-11-28T22:28:44.289576+00:00",
-    "velez:playoffs": "2026-11-29T03:18:20.315865+00:00"
+    "torpedo": "2026-11-30T00:09:54.932433+00:00",
+    "velez:playoffs": "2026-11-30T00:09:54.932433+00:00"
   },
   "matches": [
     {
@@ -51974,7 +51975,7 @@
       "time": "16:40",
       "utc": "2026-11-27T16:40:00+00:00",
       "venue": "Twickenham Stadium, London",
-      "attendance": "32000"
+      "attendance": "32158"
     },
     {
       "league": "fiba-wcq-asia-2027",
@@ -52255,7 +52256,7 @@
       "time": "20:10",
       "utc": "2026-11-27T20:10:00+00:00",
       "venue": "Twickenham Stadium, London",
-      "attendance": "32000"
+      "attendance": "32158"
     },
     {
       "league": "fiba-wcq-americas-2027",
@@ -52903,7 +52904,7 @@
       "time": "13:10",
       "utc": "2026-11-29T13:10:00+00:00",
       "venue": "Twickenham Stadium, London",
-      "attendance": null
+      "attendance": "64017"
     },
     {
       "league": "fiba-wcq-asia-2027",
@@ -53015,12 +53016,12 @@
       "league": "nations-championship-2026",
       "home": "South Africa",
       "away": "France",
-      "score": null,
+      "score": "34-40",
       "date": "2026-11-29",
       "time": "16:40",
       "utc": "2026-11-29T16:40:00+00:00",
       "venue": "Twickenham Stadium, London",
-      "attendance": null
+      "attendance": "64017"
     },
     {
       "league": "fiba-wcq-asia-2027",
@@ -53037,29 +53038,29 @@
       "league": "fiba-wcq-europe-2027",
       "home": "Spain",
       "away": "Greece",
-      "score": null,
+      "score": "83-74",
       "date": "2026-11-29",
       "time": "18:00",
       "utc": "2026-11-29T17:00:00+00:00",
       "venue": "Pavillón Multiusos Fontes do Sar, Santiago de Compostela",
-      "attendance": null
+      "attendance": "5475"
     },
     {
       "league": "fiba-wcq-europe-2027",
       "home": "Bosnia and Herzegovina",
       "away": "Lithuania",
-      "score": null,
+      "score": "73-85",
       "date": "2026-11-29",
       "time": "18:00",
       "utc": "2026-11-29T17:00:00+00:00",
       "venue": "Juan Antonio Samaranch Olympic Hall, Sarajevo",
-      "attendance": null
+      "attendance": "4100"
     },
     {
       "league": "del-2026-27",
       "home": "Schwenningen Wild Wings",
       "away": "Grizzlys Wolfsburg",
-      "score": null,
+      "score": "4-0",
       "date": "2026-11-29",
       "time": "18:00",
       "utc": "2026-11-29T18:00:00+00:00",
@@ -53082,7 +53083,7 @@
       "league": "fiba-wcq-americas-2027",
       "home": "Argentina",
       "away": "Canada",
-      "score": null,
+      "score": "85-68",
       "date": "2026-11-29",
       "time": "18:10",
       "utc": "2026-11-29T21:10:00+00:00",
@@ -53126,12 +53127,12 @@
       "league": "fiba-wcq-europe-2027",
       "home": "Serbia",
       "away": "Italy",
-      "score": null,
+      "score": "102-76",
       "date": "2026-11-29",
       "time": "19:00",
       "utc": "2026-11-29T18:00:00+00:00",
       "venue": "Aleksandar Nikolić Hall, Belgrade",
-      "attendance": null
+      "attendance": "6473"
     },
     {
       "league": "fiba-wcq-europe-2027",
@@ -53159,7 +53160,7 @@
       "league": "top14-2026",
       "home": "Clermont Auvergne",
       "away": "Toulon",
-      "score": null,
+      "score": "40-14",
       "date": "2026-11-29",
       "time": "20:05",
       "utc": "2026-11-29T20:05:00+00:00",
@@ -53182,12 +53183,12 @@
       "league": "fiba-wcq-asia-2027",
       "home": "Lebanon",
       "away": "China",
-      "score": null,
+      "score": "101-100",
       "date": "2026-11-29",
       "time": "21:00",
       "utc": "2026-11-29T19:00:00+00:00",
       "venue": "Nouhad Nawfal Sports Complex, Zouk Mikael",
-      "attendance": null
+      "attendance": "5935"
     },
     {
       "league": "khl-2026-27",
@@ -69969,30 +69970,6 @@
       "source_id": "sofascore:16337654"
     },
     {
-      "league": "del-2026-27",
-      "home": "Straubing Tigers",
-      "away": "Kölner Haie",
-      "score": null,
-      "date": "2027-02-03",
-      "time": "18:30",
-      "utc": "2027-02-03T18:30:00+00:00",
-      "venue": "Eisstadion am Pulverturm",
-      "attendance": null,
-      "source_id": "sofascore:16422767"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "Eisbären Berlin",
-      "away": "Grizzlys Wolfsburg",
-      "score": null,
-      "date": "2027-02-03",
-      "time": "18:30",
-      "utc": "2027-02-03T18:30:00+00:00",
-      "venue": "Uber Arena",
-      "attendance": null,
-      "source_id": "sofascore:16422766"
-    },
-    {
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "Olympiacos BC",
@@ -70161,18 +70138,6 @@
       "source_id": "sofascore:16230967"
     },
     {
-      "league": "del-2026-27",
-      "home": "EHC Red Bull München",
-      "away": "Nürnberg Ice Tigers",
-      "score": null,
-      "date": "2027-02-04",
-      "time": "18:30",
-      "utc": "2027-02-04T18:30:00+00:00",
-      "venue": "SAP Garden",
-      "attendance": null,
-      "source_id": "sofascore:16422768"
-    },
-    {
       "league": "euroleague-2026-27",
       "home": "Real Madrid",
       "away": "Paris Basketball",
@@ -70270,30 +70235,6 @@
     },
     {
       "league": "del-2026-27",
-      "home": "Löwen Frankfurt",
-      "away": "Adler Mannheim",
-      "score": null,
-      "date": "2027-02-05",
-      "time": "18:30",
-      "utc": "2027-02-05T18:30:00+00:00",
-      "venue": "Eissporthalle Frankfurt",
-      "attendance": null,
-      "source_id": "sofascore:16422770"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "Krefeld Pinguine",
-      "away": "Iserlohn Roosters",
-      "score": null,
-      "date": "2027-02-05",
-      "time": "18:30",
-      "utc": "2027-02-05T18:30:00+00:00",
-      "venue": "Yayla-Arena",
-      "attendance": null,
-      "source_id": "sofascore:16422769"
-    },
-    {
-      "league": "del-2026-27",
       "home": "Grizzlys Wolfsburg",
       "away": "Straubing Tigers",
       "score": null,
@@ -70303,30 +70244,6 @@
       "venue": "EisArena Wolfsburg",
       "attendance": null,
       "source_id": "sofascore:16422774"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "Pinguins Bremerhaven",
-      "away": "Kölner Haie",
-      "score": null,
-      "date": "2027-02-05",
-      "time": "18:30",
-      "utc": "2027-02-05T18:30:00+00:00",
-      "venue": "Eisarena Bremerhaven",
-      "attendance": null,
-      "source_id": "sofascore:16422771"
-    },
-    {
-      "league": "del-2026-27",
-      "home": "ERC Ingolstadt",
-      "away": "Eisbären Berlin",
-      "score": null,
-      "date": "2027-02-05",
-      "time": "18:30",
-      "utc": "2027-02-05T18:30:00+00:00",
-      "venue": "Saturn-Arena",
-      "attendance": null,
-      "source_id": "sofascore:16422772"
     },
     {
       "league": "bbl-2026-27",
@@ -72873,6 +72790,54 @@
       "source_id": "sofascore:16422795"
     },
     {
+      "league": "del-2026-27",
+      "home": "Pinguins Bremerhaven",
+      "away": "Löwen Frankfurt",
+      "score": null,
+      "date": "2027-02-21",
+      "time": "13:00",
+      "utc": "2027-02-21T13:00:00+00:00",
+      "venue": "Eisarena Bremerhaven",
+      "attendance": null,
+      "source_id": "sofascore:16422796"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Iserlohn Roosters",
+      "away": "Straubing Tigers",
+      "score": null,
+      "date": "2027-02-21",
+      "time": "13:00",
+      "utc": "2027-02-21T13:00:00+00:00",
+      "venue": "Eissporthalle Iserlohn",
+      "attendance": null,
+      "source_id": "sofascore:16422797"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Nürnberg Ice Tigers",
+      "away": "Schwenningen Wild Wings",
+      "score": null,
+      "date": "2027-02-21",
+      "time": "15:30",
+      "utc": "2027-02-21T15:30:00+00:00",
+      "venue": "Arena Nuernberger Versicherung",
+      "attendance": null,
+      "source_id": "sofascore:16422798"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Grizzlys Wolfsburg",
+      "away": "Augsburger Panther",
+      "score": null,
+      "date": "2027-02-21",
+      "time": "15:30",
+      "utc": "2027-02-21T15:30:00+00:00",
+      "venue": "EisArena Wolfsburg",
+      "attendance": null,
+      "source_id": "sofascore:16422799"
+    },
+    {
       "league": "championship-2026",
       "home": "Caldy RFC",
       "away": "Rotherham Titans",
@@ -72883,6 +72848,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16662893"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Adler Mannheim",
+      "away": "Eisbären Berlin",
+      "score": null,
+      "date": "2027-02-21",
+      "time": "18:00",
+      "utc": "2027-02-21T18:00:00+00:00",
+      "venue": "SAP Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422800"
     },
     {
       "league": "liiga-2026-27",
@@ -72979,6 +72956,18 @@
       "venue": "Kalevankankaan jäähalli",
       "attendance": null,
       "source_id": "sofascore:16337696"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "EHC Red Bull München",
+      "away": "ERC Ingolstadt",
+      "score": null,
+      "date": "2027-02-24",
+      "time": "18:30",
+      "utc": "2027-02-24T18:30:00+00:00",
+      "venue": "SAP Garden",
+      "attendance": null,
+      "source_id": "sofascore:16422801"
     },
     {
       "league": "prod2-2026",
@@ -82045,6 +82034,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16529062"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Bayonne",
+      "away": "Pau",
+      "score": null,
+      "date": "2027-04-24",
+      "time": "15:00",
+      "utc": "2027-04-24T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16529064"
     },
     {
       "league": "liga-acb-2026-27",
