@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-01T00:44:56+00:00",
+  "updated": "2026-12-01T00:55:02+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -9436,14 +9436,14 @@
         "rows": [
           {
             "team": "Dominican Republic",
-            "played": 9,
-            "win": 7,
+            "played": 10,
+            "win": 8,
             "draw": null,
             "loss": 2,
-            "for": 838,
-            "against": 696,
-            "diff": 142,
-            "points": 16,
+            "for": 918,
+            "against": 773,
+            "diff": 145,
+            "points": 18,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
@@ -9491,6 +9491,20 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Chile",
+            "played": 10,
+            "win": 3,
+            "draw": null,
+            "loss": 7,
+            "for": 713,
+            "against": 797,
+            "diff": -84,
+            "points": 13,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "transparent"
+          },
+          {
             "team": "Colombia",
             "played": 9,
             "win": 3,
@@ -9499,20 +9513,6 @@
             "for": 733,
             "against": 854,
             "diff": -121,
-            "points": 12,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "transparent"
-          },
-          {
-            "team": "Chile",
-            "played": 9,
-            "win": 3,
-            "draw": null,
-            "loss": 6,
-            "for": 636,
-            "against": 717,
-            "diff": -81,
             "points": 12,
             "try_bonus": null,
             "losing_bonus": null,
@@ -53286,7 +53286,7 @@
       "league": "fiba-wcq-americas-2027",
       "home": "Chile",
       "away": "Dominican Republic",
-      "score": null,
+      "score": "77-80",
       "date": "2026-11-30",
       "time": "19:40",
       "utc": "2026-11-30T22:40:00+00:00",
