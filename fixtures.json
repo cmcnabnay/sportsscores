@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-01T00:01:02+00:00",
+  "updated": "2026-12-01T00:12:03+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -10673,6 +10673,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Ural Yekaterinburg",
+            "played": 20,
+            "win": 12,
+            "draw": 5,
+            "loss": 3,
+            "for": 34,
+            "against": 12,
+            "diff": 22,
+            "points": 41,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Torpedo Moscow",
             "played": 20,
             "win": 11,
@@ -10682,18 +10694,18 @@
             "against": 16,
             "diff": 16,
             "points": 38,
-            "highlight": "#BBF3BB"
+            "highlight": "#CCF9CC"
           },
           {
-            "team": "Ural Yekaterinburg",
-            "played": 19,
-            "win": 11,
+            "team": "Sochi",
+            "played": 20,
+            "win": 10,
             "draw": 5,
-            "loss": 3,
-            "for": 32,
-            "against": 12,
-            "diff": 20,
-            "points": 38,
+            "loss": 5,
+            "for": 28,
+            "against": 22,
+            "diff": 6,
+            "points": 35,
             "highlight": "#CCF9CC"
           },
           {
@@ -10706,18 +10718,6 @@
             "against": 28,
             "diff": 3,
             "points": 35,
-            "highlight": "#CCF9CC"
-          },
-          {
-            "team": "Sochi",
-            "played": 19,
-            "win": 10,
-            "draw": 4,
-            "loss": 5,
-            "for": 28,
-            "against": 22,
-            "diff": 6,
-            "points": 34,
             "highlight": "transparent"
           },
           {
@@ -10746,13 +10746,13 @@
           },
           {
             "team": "Shinnik Yaroslavl",
-            "played": 19,
+            "played": 20,
             "win": 6,
             "draw": 10,
-            "loss": 3,
+            "loss": 4,
             "for": 23,
-            "against": 19,
-            "diff": 4,
+            "against": 21,
+            "diff": 2,
             "points": 28,
             "highlight": "transparent"
           },
@@ -10794,14 +10794,14 @@
           },
           {
             "team": "Arsenal Tula",
-            "played": 19,
+            "played": 20,
             "win": 5,
-            "draw": 6,
+            "draw": 7,
             "loss": 8,
             "for": 23,
             "against": 38,
             "diff": -15,
-            "points": 21,
+            "points": 22,
             "highlight": "transparent"
           },
           {
@@ -10841,13 +10841,13 @@
             "highlight": "transparent"
           },
           {
-            "team": "Yenisey Krasnoyarsk",
-            "played": 19,
+            "team": "Tekstilshchik Ivanovo",
+            "played": 20,
             "win": 4,
             "draw": 6,
-            "loss": 9,
-            "for": 22,
-            "against": 37,
+            "loss": 10,
+            "for": 18,
+            "against": 33,
             "diff": -15,
             "points": 18,
             "highlight": "#FFBBBB"
@@ -10865,15 +10865,15 @@
             "highlight": "#FFBBBB"
           },
           {
-            "team": "Tekstilshchik Ivanovo",
-            "played": 19,
-            "win": 3,
+            "team": "Yenisey Krasnoyarsk",
+            "played": 20,
+            "win": 4,
             "draw": 6,
             "loss": 10,
-            "for": 16,
-            "against": 32,
+            "for": 23,
+            "against": 39,
             "diff": -16,
-            "points": 15,
+            "points": 18,
             "highlight": "#FFBBBB"
           }
         ],
@@ -12709,7 +12709,7 @@
   },
   "matrix_last_fetch": {
     "velez": "2026-11-30T15:03:41.933229+00:00",
-    "torpedo": "2026-11-30T00:09:54.932433+00:00",
+    "torpedo": "2026-12-01T00:11:58.935562+00:00",
     "velez:playoffs": "2026-11-30T02:09:14.806511+00:00"
   },
   "matches": [
