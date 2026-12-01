@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-01T11:13:20+00:00",
+  "updated": "2026-12-01T11:24:02+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1099,6 +1099,134 @@
               "score2": 7,
               "date": "2026-11-29",
               "venue": "The Sevens Stadium, Dubai"
+            }
+          ],
+          "standalone": true
+        }
+      ]
+    },
+    "svns-2027|Cape Town|cup": {
+      "name": "SVNS 2026-27 · Cape Town · Cup",
+      "league": "svns-2027",
+      "standings_tab": "Cape Town",
+      "title": "Cup",
+      "rounds": [
+        {
+          "label": "Semi-finals",
+          "matches": [
+            {
+              "seed1": "A1",
+              "team1": null,
+              "score1": null,
+              "seed2": "B2",
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "DHL Stadium, Cape Town"
+            },
+            {
+              "seed1": "B1",
+              "team1": null,
+              "score1": null,
+              "seed2": "A2",
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "DHL Stadium, Cape Town"
+            }
+          ]
+        },
+        {
+          "label": "Final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "DHL Stadium, Cape Town"
+            }
+          ]
+        },
+        {
+          "label": "Bronze final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "DHL Stadium, Cape Town"
+            }
+          ],
+          "standalone": true
+        }
+      ]
+    },
+    "svns-2027|Cape Town|5th": {
+      "name": "SVNS 2026-27 · Cape Town · 5th place",
+      "league": "svns-2027",
+      "standings_tab": "Cape Town",
+      "title": "5th place",
+      "rounds": [
+        {
+          "label": "5th place semi-finals",
+          "matches": [
+            {
+              "seed1": "A3",
+              "team1": null,
+              "score1": null,
+              "seed2": "B4",
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "DHL Stadium, Cape Town"
+            },
+            {
+              "seed1": "B3",
+              "team1": null,
+              "score1": null,
+              "seed2": "A4",
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "DHL Stadium, Cape Town"
+            }
+          ]
+        },
+        {
+          "label": "5th place final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "DHL Stadium, Cape Town"
+            }
+          ]
+        },
+        {
+          "label": "7th place final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": null,
+              "venue": "DHL Stadium, Cape Town"
             }
           ],
           "standalone": true
@@ -12598,6 +12726,128 @@
           "white": "5th place semi-finals"
         },
         "order": 2
+      },
+      "Cape Town · Pool A": {
+        "rows": [
+          {
+            "team": "[[national rugby sevens team|]]",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "bonus": 0,
+            "points": 0,
+            "diff": 0,
+            "highlight": null
+          },
+          {
+            "team": "[[national rugby sevens team|]]",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "bonus": 0,
+            "points": 0,
+            "diff": 0,
+            "highlight": null
+          },
+          {
+            "team": "[[national rugby sevens team|]]",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "bonus": 0,
+            "points": 0,
+            "diff": 0,
+            "highlight": null
+          },
+          {
+            "team": "[[national rugby sevens team|]]",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "bonus": 0,
+            "points": 0,
+            "diff": 0,
+            "highlight": null
+          }
+        ],
+        "legend": {
+          "#BBF3BB": "Cup semi-finals",
+          "white": "5th place semi-finals"
+        },
+        "order": 3
+      },
+      "Cape Town · Pool B": {
+        "rows": [
+          {
+            "team": "[[national rugby sevens team|]]",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "bonus": 0,
+            "points": 0,
+            "diff": 0,
+            "highlight": null
+          },
+          {
+            "team": "[[national rugby sevens team|]]",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "bonus": 0,
+            "points": 0,
+            "diff": 0,
+            "highlight": null
+          },
+          {
+            "team": "[[national rugby sevens team|]]",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "bonus": 0,
+            "points": 0,
+            "diff": 0,
+            "highlight": null
+          },
+          {
+            "team": "[[national rugby sevens team|]]",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "bonus": 0,
+            "points": 0,
+            "diff": 0,
+            "highlight": null
+          }
+        ],
+        "legend": {
+          "#BBF3BB": "Cup semi-finals",
+          "white": "5th place semi-finals"
+        },
+        "order": 4
       }
     }
   },
