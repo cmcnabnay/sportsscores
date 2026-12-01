@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-01T02:44:02+00:00",
+  "updated": "2026-12-01T02:54:58+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -9449,6 +9449,20 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "United States",
+            "played": 10,
+            "win": 8,
+            "draw": null,
+            "loss": 2,
+            "for": 1001,
+            "against": 821,
+            "diff": 180,
+            "points": 18,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Brazil",
             "played": 10,
             "win": 8,
@@ -9458,20 +9472,6 @@
             "against": 784,
             "diff": 119,
             "points": 18,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "United States",
-            "played": 9,
-            "win": 7,
-            "draw": null,
-            "loss": 2,
-            "for": 884,
-            "against": 752,
-            "diff": 132,
-            "points": 16,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3BB"
@@ -9491,6 +9491,20 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Colombia",
+            "played": 10,
+            "win": 3,
+            "draw": null,
+            "loss": 7,
+            "for": 802,
+            "against": 971,
+            "diff": -169,
+            "points": 13,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "transparent"
+          },
+          {
             "team": "Chile",
             "played": 10,
             "win": 3,
@@ -9500,20 +9514,6 @@
             "against": 797,
             "diff": -84,
             "points": 13,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "transparent"
-          },
-          {
-            "team": "Colombia",
-            "played": 9,
-            "win": 3,
-            "draw": null,
-            "loss": 6,
-            "for": 733,
-            "against": 854,
-            "diff": -121,
-            "points": 12,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "transparent"
@@ -53308,12 +53308,12 @@
       "league": "fiba-wcq-americas-2027",
       "home": "Colombia",
       "away": "United States",
-      "score": null,
+      "score": "69-117",
       "date": "2026-11-30",
       "time": "20:10",
       "utc": "2026-12-01T01:10:00+00:00",
       "venue": "Coliseo Evangelista Mora, Cali",
-      "attendance": null
+      "attendance": "1030"
     },
     {
       "league": "fiba-wcq-americas-2027",
