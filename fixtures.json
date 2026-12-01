@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-01T18:56:01+00:00",
+  "updated": "2026-12-01T19:07:11+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4407,6 +4407,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Mikkelin Jukurit",
+            "played": 29,
+            "win": 17,
+            "draw": null,
+            "loss": 12,
+            "for": 71,
+            "against": 62,
+            "diff": 9,
+            "points": 48,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "SaiPa Lappeenranta",
             "played": 24,
             "win": 16,
@@ -4415,18 +4427,6 @@
             "for": 77,
             "against": 54,
             "diff": 23,
-            "points": 45,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Mikkelin Jukurit",
-            "played": 28,
-            "win": 16,
-            "draw": null,
-            "loss": 12,
-            "for": 67,
-            "against": 60,
-            "diff": 7,
             "points": 45,
             "highlight": "#BBF3FF"
           },
@@ -4504,13 +4504,13 @@
           },
           {
             "team": "HPK Hämeenlinna",
-            "played": 25,
+            "played": 26,
             "win": 12,
             "draw": null,
-            "loss": 13,
-            "for": 56,
-            "against": 66,
-            "diff": -10,
+            "loss": 14,
+            "for": 58,
+            "against": 70,
+            "diff": -12,
             "points": 33,
             "highlight": "#BBF3FF"
           },
@@ -53628,7 +53628,7 @@
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "HPK Hämeenlinna",
-      "score": null,
+      "score": "4-2",
       "date": "2026-12-01",
       "time": "16:30",
       "utc": "2026-12-01T16:30:00+00:00",
@@ -67377,6 +67377,18 @@
       "source_id": "sofascore:16337618"
     },
     {
+      "league": "liiga-2026-27",
+      "home": "KalPa Kuopio",
+      "away": "KooKoo Kouvola",
+      "score": null,
+      "date": "2027-01-22",
+      "time": "16:30",
+      "utc": "2027-01-22T16:30:00+00:00",
+      "venue": "Olvi Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337617"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Gladiators Trier",
       "away": "Wurzburg Baskets",
@@ -77533,6 +77545,18 @@
       "venue": "Kalevankankaan jäähalli",
       "attendance": null,
       "source_id": "sofascore:16337764"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Porin Ässät",
+      "away": "HPK Hämeenlinna",
+      "score": null,
+      "date": "2027-03-16",
+      "time": "16:30",
+      "utc": "2027-03-16T16:30:00+00:00",
+      "venue": "Isomäki Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337762"
     },
     {
       "league": "shl-2026-27",
