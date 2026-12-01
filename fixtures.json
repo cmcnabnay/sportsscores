@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-01T00:55:02+00:00",
+  "updated": "2026-12-01T01:06:02+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -9449,6 +9449,20 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Brazil",
+            "played": 10,
+            "win": 8,
+            "draw": null,
+            "loss": 2,
+            "for": 903,
+            "against": 784,
+            "diff": 119,
+            "points": 18,
+            "try_bonus": null,
+            "losing_bonus": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "United States",
             "played": 9,
             "win": 7,
@@ -9463,29 +9477,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Brazil",
-            "played": 9,
-            "win": 7,
-            "draw": null,
-            "loss": 2,
-            "for": 818,
-            "against": 713,
-            "diff": 105,
-            "points": 16,
-            "try_bonus": null,
-            "losing_bonus": null,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Mexico",
-            "played": 9,
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 807,
-            "against": 774,
-            "diff": 33,
-            "points": 14,
+            "loss": 5,
+            "for": 878,
+            "against": 859,
+            "diff": 19,
+            "points": 15,
             "try_bonus": null,
             "losing_bonus": null,
             "highlight": "#BBF3FF"
