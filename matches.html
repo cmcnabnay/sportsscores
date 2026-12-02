@@ -225,6 +225,7 @@
     margin-right: 5px;
     vertical-align: -1px;
   }
+  .status-marker { font-weight: 700; margin-left: 4px; }
   /* Standings/Attendance league picker - a dropdown (instead of the
      horizontal pill-scroller used elsewhere) plus an "Archived" toggle
      that swaps the dropdown's contents over to completed leagues. */
@@ -1409,10 +1410,31 @@ function renderStandingsTable(rows, leagueKey) {
     }).join('');
     const rowStyle = r.highlight ? ` style="background:${r.highlight}"` : '';
     const team = displayTeamName(leagueKey, r.team);
-    return `<tr${rowStyle}><td class="pos-col">${i + 1}</td><td class="team-col">${teamBadges(leagueKey, team)}${escapeHtml(team)}</td>${cells}</tr>`;
+    const marker = showsStatusMarkers(leagueKey) && r.status
+      ? `<span class="status-marker">(${escapeHtml(r.status)})</span>` : '';
+    return `<tr${rowStyle}><td class="pos-col">${i + 1}</td><td class="team-col">${teamBadges(leagueKey, team)}${escapeHtml(team)}${marker}</td>${cells}</tr>`;
   }).join('');
 
   return `<table class="standings-table"><thead><tr>${headerCells}</tr></thead><tbody>${bodyRows}</tbody></table>`;
+}
+
+// Wikipedia's bold "(Q)" qualified / "(E)" eliminated markers after a team
+// name (stored per row as r.status by parse_standings_table()). Shown only
+// for the FIBA World Cup qualifiers for now.
+const STATUS_MARKER_LABELS = { Q: 'Qualified for the phase indicated', E: 'Eliminated' };
+function showsStatusMarkers(leagueKey) {
+  return /^fiba-wcq-/.test(leagueKey || '');
+}
+function renderStatusMarkerKey(rows, leagueKey) {
+  if (!showsStatusMarkers(leagueKey)) return '';
+  const used = new Set();
+  for (const r of rows) {
+    for (const l of String(r.status || '').split(/\s*,\s*/)) if (STATUS_MARKER_LABELS[l]) used.add(l);
+  }
+  if (!used.size) return '';
+  const items = ['Q', 'E'].filter(l => used.has(l))
+    .map(l => `<span><span class="status-marker">(${l})</span> ${STATUS_MARKER_LABELS[l]}</span>`).join('');
+  return `<div class="standings-legend">${items}</div>`;
 }
 
 // A standings group is stored as {rows, legend} now, but tolerate a plain
@@ -1603,6 +1625,7 @@ function renderStandings() {
       <h3>${leagueName}${showGroupLabel ? ' · ' + groupOnly : ''}</h3>
       ${table}
       ${renderLegend(groupLegend(groupData))}
+      ${Array.isArray(groupData.columns) ? '' : renderStatusMarkerKey(rows, standingsLeagueKey)}
     `;
     standingsView.appendChild(wrap);
   }

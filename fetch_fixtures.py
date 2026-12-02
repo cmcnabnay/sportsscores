@@ -4392,6 +4392,20 @@ def parse_standings_table(table):
         if roles["team"] >= len(row):
             continue
         team = strip_citations(re.sub(r"\s+", " ", row[roles["team"]]).strip())
+        # Module:Sports table's bold status marker after the team name,
+        # e.g. "Croatia (Q)" / "Iceland (E)" / "Philippines (H, Q)" - keep
+        # the (Q)ualified / (E)liminated letters as their own field before
+        # the name gets cleaned below, so the app can show them.
+        status = None
+        status_m = re.search(r"\s*\(([A-Z](?:\s*,\s*[A-Z])*)\)\s*$", team)
+        if status_m:
+            letters = [l.strip() for l in status_m.group(1).split(",")]
+            kept = [l for l in letters if l in ("Q", "E")]
+            status = ", ".join(kept) or None
+            if len(letters) > 1:
+                # A combined marker like "(H, Q)" isn't one of the single
+                # markers strip_team_note_markers() knows - drop it here.
+                team = team[:status_m.start()].strip()
         # See strip_team_note_markers() - a leading clinched-status marker
         # or trailing footnote reference would otherwise read as a second,
         # different-looking team for a club that already has its own row.
@@ -4423,6 +4437,7 @@ def parse_standings_table(table):
                 "try_bonus": get_num(row, "try_bonus"),
                 "losing_bonus": get_num(row, "losing_bonus"),
                 "highlight": highlight,
+                "status": status,
             }
         )
     return rows_out
