@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-02T00:53:33+00:00",
+  "updated": "2026-12-02T01:01:01+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -52238,6 +52238,17 @@
       "source_id": "sofascore:16230832"
     },
     {
+      "league": "fiba-wcq-europe-2027",
+      "home": "Lithuania",
+      "away": "Serbia",
+      "score": "97-78",
+      "date": "2026-11-26",
+      "time": "18:30",
+      "utc": "2026-11-26T16:30:00+00:00",
+      "venue": "Švyturio Arena, Klaipėda",
+      "attendance": "5004"
+    },
+    {
       "league": "del-2026-27",
       "home": "Löwen Frankfurt",
       "away": "Adler Mannheim",
@@ -52248,17 +52259,6 @@
       "venue": "Eissporthalle Frankfurt",
       "attendance": null,
       "source_id": "sofascore:16422564"
-    },
-    {
-      "league": "fiba-wcq-europe-2027",
-      "home": "Lithuania",
-      "away": "Serbia",
-      "score": "97-78",
-      "date": "2026-11-26",
-      "time": "18:30",
-      "utc": "2026-11-26T16:30:00+00:00",
-      "venue": "Švyturio Arena, Klaipėda",
-      "attendance": "5004"
     },
     {
       "league": "fiba-wcq-asia-2027",
@@ -53418,6 +53418,17 @@
       "attendance": "64017"
     },
     {
+      "league": "fiba-wcq-asia-2027",
+      "home": "Syria",
+      "away": "New Zealand",
+      "score": "83-116",
+      "date": "2026-11-29",
+      "time": "14:00",
+      "utc": "2026-11-29T06:00:00+00:00",
+      "venue": "Karisma Arena, Seremban, Malaysia",
+      "attendance": "162"
+    },
+    {
       "league": "khl-2026-27",
       "home": "Severstal Cherepovets",
       "away": "Lokomotiv Yaroslavl",
@@ -53428,17 +53439,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4901065"
-    },
-    {
-      "league": "fiba-wcq-asia-2027",
-      "home": "Syria",
-      "away": "New Zealand",
-      "score": "83-116",
-      "date": "2026-11-29",
-      "time": "14:00",
-      "utc": "2026-11-29T06:00:00+00:00",
-      "venue": "Karisma Arena, Seremban, Malaysia",
-      "attendance": "162"
     },
     {
       "league": "liiga-2026-27",
@@ -53546,18 +53546,6 @@
       "attendance": "852"
     },
     {
-      "league": "del-2026-27",
-      "home": "Schwenningen Wild Wings",
-      "away": "Grizzlys Wolfsburg",
-      "score": "4-0",
-      "date": "2026-11-29",
-      "time": "18:00",
-      "utc": "2026-11-29T18:00:00+00:00",
-      "venue": "Helios Arena",
-      "attendance": null,
-      "source_id": "sofascore:16422577"
-    },
-    {
       "league": "fiba-wcq-europe-2027",
       "home": "Spain",
       "away": "Greece",
@@ -53578,6 +53566,18 @@
       "utc": "2026-11-29T17:00:00+00:00",
       "venue": "Juan Antonio Samaranch Olympic Hall, Sarajevo",
       "attendance": "4100"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Schwenningen Wild Wings",
+      "away": "Grizzlys Wolfsburg",
+      "score": "4-0",
+      "date": "2026-11-29",
+      "time": "18:00",
+      "utc": "2026-11-29T18:00:00+00:00",
+      "venue": "Helios Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422577"
     },
     {
       "league": "fiba-wcq-americas-2027",
