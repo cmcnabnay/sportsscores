@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-02T18:25:01+00:00",
+  "updated": "2026-12-02T18:36:54+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3694,12 +3694,12 @@
         "rows": [
           {
             "team": "CSKA Moscow",
-            "played": 31,
+            "played": 32,
             "win": 21,
             "draw": null,
             "loss": 6,
-            "for": 100,
-            "against": 58,
+            "for": 101,
+            "against": 59,
             "diff": 42,
             "points": 46,
             "highlight": "#D6F9FF"
@@ -3710,34 +3710,34 @@
             "win": 22,
             "draw": null,
             "loss": 8,
-            "for": 84,
-            "against": 49,
+            "for": 86,
+            "against": 51,
             "diff": 35,
             "points": 45,
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Severstal Cherepovets",
+            "team": "Torpedo Nizhny Novgorod",
             "played": 32,
-            "win": 19,
+            "win": 18,
             "draw": null,
-            "loss": 11,
-            "for": 75,
-            "against": 71,
-            "diff": 4,
+            "loss": 10,
+            "for": 81,
+            "against": 68,
+            "diff": 13,
             "points": 40,
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Torpedo Nizhny Novgorod",
-            "played": 31,
-            "win": 17,
+            "team": "Severstal Cherepovets",
+            "played": 33,
+            "win": 19,
             "draw": null,
-            "loss": 10,
+            "loss": 11,
             "for": 76,
-            "against": 68,
-            "diff": 8,
-            "points": 38,
+            "against": 72,
+            "diff": 4,
+            "points": 40,
             "highlight": "#BBF3FF"
           },
           {
@@ -3758,22 +3758,22 @@
             "win": 16,
             "draw": null,
             "loss": 11,
-            "for": 70,
-            "against": 73,
+            "for": 72,
+            "against": 75,
             "diff": -3,
             "points": 37,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Dinamo Minsk",
-            "played": 31,
-            "win": 13,
+            "played": 32,
+            "win": 14,
             "draw": null,
             "loss": 11,
-            "for": 75,
+            "for": 82,
             "against": 83,
-            "diff": -8,
-            "points": 33,
+            "diff": -1,
+            "points": 35,
             "highlight": "#BBF3BB"
           },
           {
@@ -3802,13 +3802,13 @@
           },
           {
             "team": "HC Sochi",
-            "played": 32,
+            "played": 33,
             "win": 9,
             "draw": null,
-            "loss": 21,
+            "loss": 22,
             "for": 57,
-            "against": 110,
-            "diff": -53,
+            "against": 115,
+            "diff": -58,
             "points": 20,
             "highlight": null
           },
@@ -3846,6 +3846,18 @@
             "highlight": "#D6F9FF"
           },
           {
+            "team": "Neftekhimik Nizhnekamsk",
+            "played": 34,
+            "win": 18,
+            "draw": null,
+            "loss": 11,
+            "for": 94,
+            "against": 94,
+            "diff": 0,
+            "points": 41,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Avangard Omsk",
             "played": 31,
             "win": 19,
@@ -3855,18 +3867,6 @@
             "against": 71,
             "diff": 0,
             "points": 40,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Neftekhimik Nizhnekamsk",
-            "played": 34,
-            "win": 17,
-            "draw": null,
-            "loss": 11,
-            "for": 90,
-            "against": 92,
-            "diff": -2,
-            "points": 39,
             "highlight": "#BBF3FF"
           },
           {
@@ -3898,10 +3898,10 @@
             "played": 31,
             "win": 16,
             "draw": null,
-            "loss": 12,
-            "for": 62,
-            "against": 54,
-            "diff": 8,
+            "loss": 13,
+            "for": 64,
+            "against": 58,
+            "diff": 6,
             "points": 34,
             "highlight": "#BBF3BB"
           },
@@ -3955,13 +3955,13 @@
           },
           {
             "team": "Admiral Vladivostok",
-            "played": 30,
+            "played": 31,
             "win": 12,
             "draw": null,
-            "loss": 14,
+            "loss": 15,
             "for": 78,
-            "against": 88,
-            "diff": -10,
+            "against": 95,
+            "diff": -17,
             "points": 28,
             "highlight": null
           }
