@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-02T18:36:54+00:00",
+  "updated": "2026-12-02T18:48:39+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3695,13 +3695,13 @@
           {
             "team": "CSKA Moscow",
             "played": 32,
-            "win": 21,
+            "win": 22,
             "draw": null,
             "loss": 6,
-            "for": 101,
+            "for": 102,
             "against": 59,
-            "diff": 42,
-            "points": 46,
+            "diff": 43,
+            "points": 48,
             "highlight": "#D6F9FF"
           },
           {
@@ -3713,7 +3713,7 @@
             "for": 86,
             "against": 51,
             "diff": 35,
-            "points": 45,
+            "points": 46,
             "highlight": "#BBF3FF"
           },
           {
@@ -3733,12 +3733,24 @@
             "played": 33,
             "win": 19,
             "draw": null,
-            "loss": 11,
+            "loss": 12,
             "for": 76,
-            "against": 72,
-            "diff": 4,
+            "against": 73,
+            "diff": 3,
             "points": 40,
             "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Dynamo Moscow",
+            "played": 33,
+            "win": 17,
+            "draw": null,
+            "loss": 11,
+            "for": 72,
+            "against": 75,
+            "diff": -3,
+            "points": 39,
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Spartak Moscow",
@@ -3749,18 +3761,6 @@
             "for": 84,
             "against": 74,
             "diff": 10,
-            "points": 37,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Dynamo Moscow",
-            "played": 33,
-            "win": 16,
-            "draw": null,
-            "loss": 11,
-            "for": 72,
-            "against": 75,
-            "diff": -3,
             "points": 37,
             "highlight": "#BBF3BB"
           },
