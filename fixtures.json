@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-02T15:54:01+00:00",
+  "updated": "2026-12-02T16:05:55+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3706,7 +3706,7 @@
           },
           {
             "team": "Lokomotiv Yaroslavl",
-            "played": 31,
+            "played": 32,
             "win": 22,
             "draw": null,
             "loss": 8,
@@ -3741,8 +3741,20 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Spartak Moscow",
+            "played": 33,
+            "win": 16,
+            "draw": null,
+            "loss": 12,
+            "for": 84,
+            "against": 74,
+            "diff": 10,
+            "points": 37,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Dynamo Moscow",
-            "played": 32,
+            "played": 33,
             "win": 16,
             "draw": null,
             "loss": 11,
@@ -3750,18 +3762,6 @@
             "against": 73,
             "diff": -3,
             "points": 37,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Spartak Moscow",
-            "played": 32,
-            "win": 15,
-            "draw": null,
-            "loss": 12,
-            "for": 80,
-            "against": 72,
-            "diff": 8,
-            "points": 35,
             "highlight": "#BBF3BB"
           },
           {
@@ -3847,19 +3847,19 @@
           },
           {
             "team": "Avangard Omsk",
-            "played": 30,
+            "played": 31,
             "win": 19,
             "draw": null,
-            "loss": 9,
-            "for": 69,
-            "against": 67,
-            "diff": 2,
+            "loss": 10,
+            "for": 71,
+            "against": 71,
+            "diff": 0,
             "points": 40,
             "highlight": "#BBF3FF"
           },
           {
             "team": "Neftekhimik Nizhnekamsk",
-            "played": 33,
+            "played": 34,
             "win": 17,
             "draw": null,
             "loss": 11,
@@ -3895,7 +3895,7 @@
           },
           {
             "team": "Amur Khabarovsk",
-            "played": 30,
+            "played": 31,
             "win": 16,
             "draw": null,
             "loss": 12,
@@ -53901,7 +53901,7 @@
       "league": "khl-2026-27",
       "home": "Avangard Omsk",
       "away": "Spartak Moscow",
-      "score": null,
+      "score": "2-4",
       "date": "2026-12-02",
       "time": "13:30",
       "utc": "2026-12-02T13:30:00+00:00",
@@ -54700,6 +54700,30 @@
       "venue": "Emirates Airline Park",
       "attendance": null,
       "source_id": "sofascore:16527493"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Metallurg Magnitogorsk",
+      "away": "Traktor Chelyabinsk",
+      "score": null,
+      "date": "2026-12-05",
+      "time": "11:30",
+      "utc": "2026-12-05T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4904526"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Avtomobilist Yekaterinburg",
+      "away": "SKA St. Petersburg",
+      "score": null,
+      "date": "2026-12-05",
+      "time": "12:00",
+      "utc": "2026-12-05T12:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4904527"
     },
     {
       "league": "top14-2026",
