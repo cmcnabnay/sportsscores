@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-03T14:15:20+00:00",
+  "updated": "2026-12-03T19:06:14+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3778,13 +3778,13 @@
           },
           {
             "team": "SKA St. Petersburg",
-            "played": 31,
+            "played": 32,
             "win": 15,
             "draw": null,
-            "loss": 14,
-            "for": 95,
-            "against": 94,
-            "diff": 1,
+            "loss": 15,
+            "for": 97,
+            "against": 97,
+            "diff": 0,
             "points": 32,
             "highlight": "#BBF3BB"
           },
@@ -3835,14 +3835,14 @@
         "rows": [
           {
             "team": "Metallurg Magnitogorsk",
-            "played": 32,
-            "win": 21,
+            "played": 33,
+            "win": 22,
             "draw": null,
             "loss": 7,
-            "for": 116,
-            "against": 84,
-            "diff": 32,
-            "points": 46,
+            "for": 119,
+            "against": 86,
+            "diff": 33,
+            "points": 48,
             "highlight": "#D6F9FF"
           },
           {
@@ -3871,15 +3871,27 @@
           },
           {
             "team": "Traktor Chelyabinsk",
-            "played": 33,
+            "played": 34,
             "win": 16,
             "draw": null,
-            "loss": 11,
-            "for": 85,
-            "against": 80,
-            "diff": 5,
+            "loss": 12,
+            "for": 86,
+            "against": 82,
+            "diff": 4,
             "points": 38,
             "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Avtomobilist Yekaterinburg",
+            "played": 32,
+            "win": 16,
+            "draw": null,
+            "loss": 12,
+            "for": 81,
+            "against": 75,
+            "diff": 6,
+            "points": 36,
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Barys Astana",
@@ -3902,18 +3914,6 @@
             "for": 64,
             "against": 58,
             "diff": 6,
-            "points": 34,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Avtomobilist Yekaterinburg",
-            "played": 31,
-            "win": 15,
-            "draw": null,
-            "loss": 12,
-            "for": 79,
-            "against": 74,
-            "diff": 5,
             "points": 34,
             "highlight": "#BBF3BB"
           },
@@ -4396,13 +4396,13 @@
           },
           {
             "team": "JYP Jyväskylä",
-            "played": 25,
+            "played": 26,
             "win": 18,
             "draw": null,
-            "loss": 7,
-            "for": 84,
-            "against": 62,
-            "diff": 22,
+            "loss": 8,
+            "for": 85,
+            "against": 65,
+            "diff": 20,
             "points": 53,
             "highlight": "#BBF3BB"
           },
@@ -4491,6 +4491,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Tappara Tampere",
+            "played": 26,
+            "win": 11,
+            "draw": null,
+            "loss": 15,
+            "for": 63,
+            "against": 66,
+            "diff": -3,
+            "points": 36,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Lahti Pelicans",
             "played": 26,
             "win": 11,
@@ -4512,7 +4524,7 @@
             "against": 71,
             "diff": -7,
             "points": 33,
-            "highlight": "#BBF3FF"
+            "highlight": null
           },
           {
             "team": "HPK Hämeenlinna",
@@ -4523,18 +4535,6 @@
             "for": 62,
             "against": 75,
             "diff": -13,
-            "points": 33,
-            "highlight": null
-          },
-          {
-            "team": "Tappara Tampere",
-            "played": 25,
-            "win": 10,
-            "draw": null,
-            "loss": 15,
-            "for": 60,
-            "against": 65,
-            "diff": -5,
             "points": 33,
             "highlight": null
           },
@@ -53919,6 +53919,7 @@
       "utc": "2026-12-02T16:00:00+00:00",
       "venue": null,
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4902874"
     },
     {
@@ -54070,7 +54071,7 @@
       "league": "khl-2026-27",
       "home": "Metallurg Magnitogorsk",
       "away": "SKA St. Petersburg",
-      "score": null,
+      "score": "3-2",
       "date": "2026-12-03",
       "time": "14:00",
       "utc": "2026-12-03T14:00:00+00:00",
@@ -54082,7 +54083,7 @@
       "league": "khl-2026-27",
       "home": "Avtomobilist Yekaterinburg",
       "away": "Traktor Chelyabinsk",
-      "score": null,
+      "score": "2-1",
       "date": "2026-12-03",
       "time": "14:00",
       "utc": "2026-12-03T14:00:00+00:00",
@@ -54094,7 +54095,7 @@
       "league": "liiga-2026-27",
       "home": "Tappara Tampere",
       "away": "JYP Jyväskylä",
-      "score": null,
+      "score": "3-1",
       "date": "2026-12-03",
       "time": "16:30",
       "utc": "2026-12-03T16:30:00+00:00",
@@ -55291,6 +55292,18 @@
       "source_id": "365scores:4819955"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Avangard Omsk",
+      "away": "Amur Khabarovsk",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "11:00",
+      "utc": "2026-12-06T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905323"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Basquet Girona",
       "away": "Barcelona",
@@ -55327,6 +55340,30 @@
       "source_id": "365scores:4810451"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Salavat Yulayev Ufa",
+      "away": "Severstal Cherepovets",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "11:30",
+      "utc": "2026-12-06T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905324"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Barys Astana",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "11:30",
+      "utc": "2026-12-06T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905327"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Real Madrid",
       "away": "MoraBanc Andorra",
@@ -55337,6 +55374,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4819957"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Lada Togliatti",
+      "away": "CSKA Moscow",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "13:00",
+      "utc": "2026-12-06T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905326"
     },
     {
       "league": "del-2026-27",
@@ -55397,6 +55446,42 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809084"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "AK Bars",
+      "away": "Dynamo Moscow",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "14:00",
+      "utc": "2026-12-06T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905322"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Admiral Vladivostok",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "14:00",
+      "utc": "2026-12-06T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905325"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dinamo Minsk",
+      "away": "HC Sochi",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "14:10",
+      "utc": "2026-12-06T14:10:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905321"
     },
     {
       "league": "premiership-2026",
