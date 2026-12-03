@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-03T22:29:44+00:00",
+  "updated": "2026-12-03T22:40:48+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -12143,19 +12143,19 @@
             "for": 442,
             "against": 251,
             "diff": 191,
-            "points": 46,
+            "points": 47,
             "highlight": "#D9FFEB"
           },
           {
             "team": "Provence Rugby",
-            "played": 12,
+            "played": 13,
             "win": 10,
             "draw": 1,
-            "loss": 1,
-            "for": 402,
-            "against": 259,
-            "diff": 143,
-            "points": 45,
+            "loss": 2,
+            "for": 415,
+            "against": 295,
+            "diff": 120,
+            "points": 46,
             "highlight": "#D9FFEB"
           },
           {
@@ -12167,7 +12167,7 @@
             "for": 370,
             "against": 296,
             "diff": 74,
-            "points": 38,
+            "points": 39,
             "highlight": "#CCCCFF"
           },
           {
@@ -12183,6 +12183,18 @@
             "highlight": "#CCCCFF"
           },
           {
+            "team": "Biarritz Olympique",
+            "played": 13,
+            "win": 7,
+            "draw": 1,
+            "loss": 5,
+            "for": 367,
+            "against": 404,
+            "diff": -37,
+            "points": 32,
+            "highlight": "#CCCCFF"
+          },
+          {
             "team": "Valence Romans Drôme",
             "played": 12,
             "win": 6,
@@ -12191,7 +12203,7 @@
             "for": 397,
             "against": 320,
             "diff": 77,
-            "points": 31,
+            "points": 32,
             "highlight": "#CCCCFF"
           },
           {
@@ -12204,7 +12216,7 @@
             "against": 390,
             "diff": 40,
             "points": 31,
-            "highlight": "#CCCCFF"
+            "highlight": null
           },
           {
             "team": "SA XV Charente",
@@ -12219,6 +12231,18 @@
             "highlight": null
           },
           {
+            "team": "SU Agen",
+            "played": 12,
+            "win": 6,
+            "draw": null,
+            "loss": 6,
+            "for": 358,
+            "against": 318,
+            "diff": 40,
+            "points": 30,
+            "highlight": null
+          },
+          {
             "team": "US Montauban",
             "played": 12,
             "win": 7,
@@ -12228,30 +12252,6 @@
             "against": 388,
             "diff": -107,
             "points": 29,
-            "highlight": null
-          },
-          {
-            "team": "SU Agen",
-            "played": 12,
-            "win": 6,
-            "draw": null,
-            "loss": 6,
-            "for": 358,
-            "against": 318,
-            "diff": 40,
-            "points": 29,
-            "highlight": null
-          },
-          {
-            "team": "Biarritz Olympique",
-            "played": 12,
-            "win": 6,
-            "draw": 1,
-            "loss": 5,
-            "for": 331,
-            "against": 391,
-            "diff": -60,
-            "points": 28,
             "highlight": null
           },
           {
@@ -54278,7 +54278,7 @@
       "league": "prod2-2026",
       "home": "Biarritz Olympique",
       "away": "Provence Rugby",
-      "score": null,
+      "score": "36-13",
       "date": "2026-12-03",
       "time": "20:00",
       "utc": "2026-12-03T20:00:00+00:00",
@@ -75797,6 +75797,66 @@
       "source_id": "sofascore:16529562"
     },
     {
+      "league": "prod2-2026",
+      "home": "SU Agen",
+      "away": "Colomiers Rugby",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "16:00",
+      "utc": "2027-03-04T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16529558"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "USON Nevers",
+      "away": "US Oyonnax",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "16:00",
+      "utc": "2027-03-04T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16529563"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "AS Béziers Hérault",
+      "away": "Nissa Rugby",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "16:00",
+      "utc": "2027-03-04T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16529554"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "US Dax",
+      "away": "Stade Aurillacois",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "16:00",
+      "utc": "2027-03-04T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16529564"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "SA XV Charente",
+      "away": "RC Narbonne",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "16:00",
+      "utc": "2027-03-04T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16529551"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Lahti Pelicans",
       "away": "SaiPa Lappeenranta",
@@ -79503,6 +79563,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16529567"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "FC Grenoble Rugby",
+      "away": "RC Narbonne",
+      "score": null,
+      "date": "2027-03-25",
+      "time": "16:00",
+      "utc": "2027-03-25T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16529573"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "CA Brive",
+      "away": "USON Nevers",
+      "score": null,
+      "date": "2027-03-25",
+      "time": "16:00",
+      "utc": "2027-03-25T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16529568"
     },
     {
       "league": "euroleague-2026-27",
