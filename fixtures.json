@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-03T20:52:50+00:00",
+  "updated": "2026-12-03T21:03:56+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3562,6 +3562,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Augsburger Panther",
+            "played": 22,
+            "win": 12,
+            "draw": null,
+            "loss": 10,
+            "for": 73,
+            "against": 69,
+            "diff": 4,
+            "points": 33,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Pinguins Bremerhaven",
             "played": 21,
             "win": 10,
@@ -3575,15 +3587,15 @@
           },
           {
             "team": "Straubing Tigers",
-            "played": 21,
+            "played": 22,
             "win": 11,
             "draw": null,
-            "loss": 10,
-            "for": 69,
-            "against": 64,
-            "diff": 5,
+            "loss": 11,
+            "for": 70,
+            "against": 68,
+            "diff": 2,
             "points": 32,
-            "highlight": "#BBF3BB"
+            "highlight": "#BBF3FF"
           },
           {
             "team": "ERC Ingolstadt",
@@ -3607,18 +3619,6 @@
             "against": 74,
             "diff": -13,
             "points": 31,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Augsburger Panther",
-            "played": 21,
-            "win": 11,
-            "draw": null,
-            "loss": 10,
-            "for": 69,
-            "against": 68,
-            "diff": 1,
-            "points": 30,
             "highlight": "#BBF3FF"
           },
           {
@@ -54229,7 +54229,7 @@
       "league": "del-2026-27",
       "home": "Straubing Tigers",
       "away": "Augsburger Panther",
-      "score": null,
+      "score": "1-4",
       "date": "2026-12-03",
       "time": "18:30",
       "utc": "2026-12-03T18:30:00+00:00",
@@ -70762,6 +70762,30 @@
       "source_id": "sofascore:16337654"
     },
     {
+      "league": "del-2026-27",
+      "home": "Eisbären Berlin",
+      "away": "Grizzlys Wolfsburg",
+      "score": null,
+      "date": "2027-02-03",
+      "time": "18:30",
+      "utc": "2027-02-03T18:30:00+00:00",
+      "venue": "Uber Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422766"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Straubing Tigers",
+      "away": "Kölner Haie",
+      "score": null,
+      "date": "2027-02-03",
+      "time": "18:30",
+      "utc": "2027-02-03T18:30:00+00:00",
+      "venue": "Eisstadion am Pulverturm",
+      "attendance": null,
+      "source_id": "sofascore:16422767"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "Olympiacos BC",
@@ -70930,6 +70954,18 @@
       "source_id": "sofascore:16230967"
     },
     {
+      "league": "del-2026-27",
+      "home": "EHC Red Bull München",
+      "away": "Nürnberg Ice Tigers",
+      "score": null,
+      "date": "2027-02-04",
+      "time": "18:30",
+      "utc": "2027-02-04T18:30:00+00:00",
+      "venue": "SAP Garden",
+      "attendance": null,
+      "source_id": "sofascore:16422768"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "Real Madrid",
       "away": "Paris Basketball",
@@ -71036,6 +71072,54 @@
       "venue": "EisArena Wolfsburg",
       "attendance": null,
       "source_id": "sofascore:16422774"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "ERC Ingolstadt",
+      "away": "Eisbären Berlin",
+      "score": null,
+      "date": "2027-02-05",
+      "time": "18:30",
+      "utc": "2027-02-05T18:30:00+00:00",
+      "venue": "Saturn-Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422772"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Pinguins Bremerhaven",
+      "away": "Kölner Haie",
+      "score": null,
+      "date": "2027-02-05",
+      "time": "18:30",
+      "utc": "2027-02-05T18:30:00+00:00",
+      "venue": "Eisarena Bremerhaven",
+      "attendance": null,
+      "source_id": "sofascore:16422771"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Löwen Frankfurt",
+      "away": "Adler Mannheim",
+      "score": null,
+      "date": "2027-02-05",
+      "time": "18:30",
+      "utc": "2027-02-05T18:30:00+00:00",
+      "venue": "Eissporthalle Frankfurt",
+      "attendance": null,
+      "source_id": "sofascore:16422770"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Krefeld Pinguine",
+      "away": "Iserlohn Roosters",
+      "score": null,
+      "date": "2027-02-05",
+      "time": "18:30",
+      "utc": "2027-02-05T18:30:00+00:00",
+      "venue": "Yayla-Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422769"
     },
     {
       "league": "bbl-2026-27",
