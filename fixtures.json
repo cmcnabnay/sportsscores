@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-03T20:31:49+00:00",
+  "updated": "2026-12-03T20:42:17+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4026,13 +4026,25 @@
           },
           {
             "team": "Malmö Redhawks",
-            "played": 20,
+            "played": 21,
             "win": 11,
             "draw": null,
-            "loss": 9,
-            "for": 57,
-            "against": 45,
-            "diff": 12,
+            "loss": 10,
+            "for": 58,
+            "against": 47,
+            "diff": 11,
+            "points": 33,
+            "highlight": "#CCF9CC"
+          },
+          {
+            "team": "Brynäs IF",
+            "played": 21,
+            "win": 11,
+            "draw": null,
+            "loss": 10,
+            "for": 67,
+            "against": 50,
+            "diff": 17,
             "points": 32,
             "highlight": "#CCF9CC"
           },
@@ -4046,18 +4058,6 @@
             "against": 55,
             "diff": -2,
             "points": 32,
-            "highlight": "#CCF9CC"
-          },
-          {
-            "team": "Brynäs IF",
-            "played": 20,
-            "win": 10,
-            "draw": null,
-            "loss": 10,
-            "for": 65,
-            "against": 49,
-            "diff": 16,
-            "points": 30,
             "highlight": "#BBF3FF"
           },
           {
@@ -54179,7 +54179,7 @@
       "league": "shl-2026-27",
       "home": "Malmö Redhawks",
       "away": "Brynäs IF",
-      "score": "1-1",
+      "score": "1-2",
       "date": "2026-12-03",
       "time": "18:00",
       "utc": "2026-12-03T18:00:00+00:00",
