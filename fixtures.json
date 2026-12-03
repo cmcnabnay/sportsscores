@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-03T21:14:52+00:00",
+  "updated": "2026-12-03T21:25:57+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6796,6 +6796,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Paris Basketball",
+            "played": 15,
+            "win": 9,
+            "draw": null,
+            "loss": 6,
+            "for": 1343,
+            "against": 1353,
+            "diff": -10,
+            "points": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Real Madrid",
             "played": 14,
             "win": 8,
@@ -6805,7 +6817,7 @@
             "against": 1245,
             "diff": 90,
             "points": null,
-            "highlight": "#BBF3BB"
+            "highlight": "#BBF3FF"
           },
           {
             "team": "Barcelona",
@@ -6844,18 +6856,6 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Paris Basketball",
-            "played": 14,
-            "win": 8,
-            "draw": null,
-            "loss": 6,
-            "for": 1256,
-            "against": 1276,
-            "diff": -20,
-            "points": null,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "KK Crvena zvezda",
             "played": 15,
             "win": 8,
@@ -6869,13 +6869,13 @@
           },
           {
             "team": "Hapoel Tel-Aviv",
-            "played": 14,
+            "played": 15,
             "win": 7,
             "draw": null,
-            "loss": 7,
-            "for": 1254,
-            "against": 1242,
-            "diff": 12,
+            "loss": 8,
+            "for": 1328,
+            "against": 1325,
+            "diff": 3,
             "points": null,
             "highlight": null
           },
@@ -6917,25 +6917,13 @@
           },
           {
             "team": "Olimpia Milano",
-            "played": 14,
-            "win": 4,
+            "played": 15,
+            "win": 5,
             "draw": null,
             "loss": 10,
-            "for": 1158,
-            "against": 1220,
-            "diff": -62,
-            "points": null,
-            "highlight": null
-          },
-          {
-            "team": "Bayern Munich",
-            "played": 14,
-            "win": 4,
-            "draw": null,
-            "loss": 10,
-            "for": 1235,
-            "against": 1316,
-            "diff": -81,
+            "for": 1241,
+            "against": 1294,
+            "diff": -53,
             "points": null,
             "highlight": null
           },
@@ -6960,6 +6948,18 @@
             "for": 1227,
             "against": 1342,
             "diff": -115,
+            "points": null,
+            "highlight": null
+          },
+          {
+            "team": "Bayern Munich",
+            "played": 15,
+            "win": 4,
+            "draw": null,
+            "loss": 11,
+            "for": 1312,
+            "against": 1403,
+            "diff": -91,
             "points": null,
             "highlight": null
           },
@@ -54241,7 +54241,7 @@
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "Olimpia Milano",
-      "score": null,
+      "score": "74-83",
       "date": "2026-12-03",
       "time": "18:45",
       "utc": "2026-12-03T18:45:00+00:00",
@@ -54253,7 +54253,7 @@
       "league": "euroleague-2026-27",
       "home": "Bayern Munich",
       "away": "Paris Basketball",
-      "score": null,
+      "score": "77-87",
       "date": "2026-12-03",
       "time": "19:00",
       "utc": "2026-12-03T19:00:00+00:00",
