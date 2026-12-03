@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-03T21:36:49+00:00",
+  "updated": "2026-12-03T21:47:18+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4098,14 +4098,14 @@
           },
           {
             "team": "Djurgårdens IF",
-            "played": 21,
+            "played": 22,
             "win": 8,
             "draw": null,
-            "loss": 13,
-            "for": 40,
-            "against": 61,
-            "diff": -21,
-            "points": 23,
+            "loss": 14,
+            "for": 43,
+            "against": 65,
+            "diff": -22,
+            "points": 24,
             "highlight": null
           },
           {
@@ -4134,14 +4134,14 @@
           },
           {
             "team": "IF Björklöven",
-            "played": 20,
-            "win": 7,
+            "played": 21,
+            "win": 8,
             "draw": null,
             "loss": 13,
-            "for": 37,
-            "against": 65,
-            "diff": -28,
-            "points": 19,
+            "for": 41,
+            "against": 68,
+            "diff": -27,
+            "points": 21,
             "highlight": "#FFBBBB"
           }
         ],
@@ -54143,12 +54143,13 @@
       "league": "shl-2026-27",
       "home": "IF Björklöven",
       "away": "Djurgårdens IF",
-      "score": null,
+      "score": "4-3",
       "date": "2026-12-03",
       "time": "18:00",
       "utc": "2026-12-03T18:00:00+00:00",
       "venue": "Winpos arena",
       "attendance": null,
+      "ot": true,
       "source_id": "sofascore:16230851"
     },
     {
