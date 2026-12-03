@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-03T22:07:44+00:00",
+  "updated": "2026-12-03T22:18:49+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6796,6 +6796,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Real Madrid",
+            "played": 15,
+            "win": 9,
+            "draw": null,
+            "loss": 6,
+            "for": 1424,
+            "against": 1322,
+            "diff": 102,
+            "points": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Paris Basketball",
             "played": 15,
             "win": 9,
@@ -6804,30 +6816,6 @@
             "for": 1343,
             "against": 1353,
             "diff": -10,
-            "points": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Real Madrid",
-            "played": 14,
-            "win": 8,
-            "draw": null,
-            "loss": 6,
-            "for": 1335,
-            "against": 1245,
-            "diff": 90,
-            "points": null,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Barcelona",
-            "played": 14,
-            "win": 8,
-            "draw": null,
-            "loss": 6,
-            "for": 1226,
-            "against": 1205,
-            "diff": 21,
             "points": null,
             "highlight": "#BBF3FF"
           },
@@ -6864,6 +6852,18 @@
             "for": 1240,
             "against": 1224,
             "diff": 16,
+            "points": null,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Barcelona",
+            "played": 15,
+            "win": 8,
+            "draw": null,
+            "loss": 7,
+            "for": 1303,
+            "against": 1294,
+            "diff": 9,
             "points": null,
             "highlight": null
           },
@@ -6928,18 +6928,6 @@
             "highlight": null
           },
           {
-            "team": "Maccabi Tel Aviv",
-            "played": 14,
-            "win": 4,
-            "draw": null,
-            "loss": 10,
-            "for": 1170,
-            "against": 1254,
-            "diff": -84,
-            "points": null,
-            "highlight": null
-          },
-          {
             "team": "ASVEL Villeurbanne",
             "played": 14,
             "win": 4,
@@ -6964,14 +6952,26 @@
             "highlight": null
           },
           {
+            "team": "Maccabi Tel Aviv",
+            "played": 15,
+            "win": 4,
+            "draw": null,
+            "loss": 11,
+            "for": 1234,
+            "against": 1343,
+            "diff": -109,
+            "points": null,
+            "highlight": null
+          },
+          {
             "team": "Baskonia Vitoria",
-            "played": 14,
-            "win": 2,
+            "played": 15,
+            "win": 3,
             "draw": null,
             "loss": 12,
-            "for": 1128,
-            "against": 1277,
-            "diff": -149,
+            "for": 1217,
+            "against": 1341,
+            "diff": -124,
             "points": null,
             "highlight": null
           }
@@ -54266,7 +54266,7 @@
       "league": "euroleague-2026-27",
       "home": "Real Madrid",
       "away": "Barcelona",
-      "score": null,
+      "score": "89-77",
       "date": "2026-12-03",
       "time": "19:45",
       "utc": "2026-12-03T19:45:00+00:00",
@@ -54290,7 +54290,7 @@
       "league": "euroleague-2026-27",
       "home": "Virtus Bologna",
       "away": "KK Partizan Mozzart Bet",
-      "score": null,
+      "score": "83-89",
       "date": "2026-12-03",
       "time": "20:00",
       "utc": "2026-12-03T20:00:00+00:00",
@@ -54302,7 +54302,7 @@
       "league": "euroleague-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Maccabi Tel Aviv",
-      "score": null,
+      "score": "89-64",
       "date": "2026-12-03",
       "time": "20:00",
       "utc": "2026-12-03T20:00:00+00:00",
