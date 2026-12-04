@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T14:58:44+00:00",
+  "updated": "2026-12-04T15:09:43+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3741,6 +3741,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Spartak Moscow",
+            "played": 34,
+            "win": 17,
+            "draw": null,
+            "loss": 12,
+            "for": 87,
+            "against": 75,
+            "diff": 12,
+            "points": 39,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Dynamo Moscow",
             "played": 33,
             "win": 17,
@@ -3750,18 +3762,6 @@
             "against": 75,
             "diff": -3,
             "points": 39,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Spartak Moscow",
-            "played": 33,
-            "win": 16,
-            "draw": null,
-            "loss": 12,
-            "for": 84,
-            "against": 74,
-            "diff": 10,
-            "points": 37,
             "highlight": "#BBF3BB"
           },
           {
@@ -3802,25 +3802,25 @@
           },
           {
             "team": "HC Sochi",
-            "played": 33,
-            "win": 9,
+            "played": 34,
+            "win": 10,
             "draw": null,
             "loss": 22,
-            "for": 57,
+            "for": 58,
             "against": 116,
-            "diff": -59,
-            "points": 20,
+            "diff": -58,
+            "points": 22,
             "highlight": null
           },
           {
             "team": "Lada Togliatti",
-            "played": 32,
+            "played": 33,
             "win": 7,
             "draw": null,
-            "loss": 20,
+            "loss": 21,
             "for": 49,
-            "against": 104,
-            "diff": -55,
+            "against": 105,
+            "diff": -56,
             "points": 19,
             "highlight": null
           }
@@ -3882,6 +3882,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Amur Khabarovsk",
+            "played": 32,
+            "win": 17,
+            "draw": null,
+            "loss": 13,
+            "for": 66,
+            "against": 59,
+            "diff": 7,
+            "points": 36,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Avtomobilist Yekaterinburg",
             "played": 32,
             "win": 16,
@@ -3906,38 +3918,26 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Amur Khabarovsk",
-            "played": 31,
-            "win": 16,
-            "draw": null,
-            "loss": 13,
-            "for": 64,
-            "against": 58,
-            "diff": 6,
-            "points": 34,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Salavat Yulayev Ufa",
-            "played": 32,
+            "played": 33,
             "win": 16,
             "draw": null,
-            "loss": 13,
-            "for": 94,
-            "against": 97,
-            "diff": -3,
+            "loss": 14,
+            "for": 95,
+            "against": 99,
+            "diff": -4,
             "points": 34,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Sibir Novosibirsk",
-            "played": 33,
+            "played": 34,
             "win": 13,
             "draw": null,
-            "loss": 16,
-            "for": 75,
-            "against": 90,
-            "diff": -15,
+            "loss": 17,
+            "for": 76,
+            "against": 93,
+            "diff": -17,
             "points": 30,
             "highlight": null
           },
@@ -54314,7 +54314,7 @@
       "league": "khl-2026-27",
       "home": "Sibir Novosibirsk",
       "away": "Spartak Moscow",
-      "score": null,
+      "score": "1-3",
       "date": "2026-12-04",
       "time": "12:30",
       "utc": "2026-12-04T12:30:00+00:00",
@@ -57813,6 +57813,90 @@
       "venue": "Barona Areena",
       "attendance": null,
       "source_id": "sofascore:16337509"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Admiral Vladivostok",
+      "away": "Amur Khabarovsk",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "09:30",
+      "utc": "2026-12-15T09:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905661"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Sibir Novosibirsk",
+      "away": "SKA St. Petersburg",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "12:30",
+      "utc": "2026-12-15T12:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905663"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Avangard Omsk",
+      "away": "Barys Astana",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "13:30",
+      "utc": "2026-12-15T13:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905664"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Lokomotiv Yaroslavl",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "16:30",
+      "utc": "2026-12-15T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905660"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dynamo Moscow",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "16:30",
+      "utc": "2026-12-15T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905662"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "HC Sochi",
+      "away": "Metallurg Magnitogorsk",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "16:30",
+      "utc": "2026-12-15T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905665"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Torpedo Nizhny Novgorod",
+      "away": "Lada Togliatti",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "16:30",
+      "utc": "2026-12-15T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905666"
     },
     {
       "league": "liiga-2026-27",
