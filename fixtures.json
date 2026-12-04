@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T19:50:44+00:00",
+  "updated": "2026-12-04T20:01:51+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4372,14 +4372,14 @@
         "rows": [
           {
             "team": "Rauman Lukko",
-            "played": 27,
-            "win": 21,
+            "played": 28,
+            "win": 22,
             "draw": null,
             "loss": 6,
-            "for": 86,
+            "for": 92,
             "against": 55,
-            "diff": 31,
-            "points": 61,
+            "diff": 37,
+            "points": 64,
             "highlight": "#BBF3BB"
           },
           {
@@ -4455,6 +4455,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "HIFK Helsinki",
+            "played": 27,
+            "win": 14,
+            "draw": null,
+            "loss": 13,
+            "for": 76,
+            "against": 73,
+            "diff": 3,
+            "points": 43,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Kiekko-Espoo",
             "played": 28,
             "win": 13,
@@ -4467,26 +4479,14 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "HIFK Helsinki",
-            "played": 26,
-            "win": 13,
-            "draw": null,
-            "loss": 13,
-            "for": 72,
-            "against": 73,
-            "diff": -1,
-            "points": 40,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Oulun Kärpät",
-            "played": 28,
+            "played": 29,
             "win": 13,
             "draw": null,
-            "loss": 15,
+            "loss": 16,
             "for": 76,
-            "against": 85,
-            "diff": -9,
+            "against": 91,
+            "diff": -15,
             "points": 40,
             "highlight": "#BBF3FF"
           },
@@ -4564,13 +4564,13 @@
           },
           {
             "team": "KooKoo Kouvola",
-            "played": 27,
+            "played": 28,
             "win": 5,
             "draw": null,
-            "loss": 22,
+            "loss": 23,
             "for": 61,
-            "against": 111,
-            "diff": -50,
+            "against": 115,
+            "diff": -54,
             "points": 15,
             "highlight": "#FFBBBB"
           }
@@ -54449,7 +54449,7 @@
       "league": "liiga-2026-27",
       "home": "Rauman Lukko",
       "away": "Oulun Kärpät",
-      "score": null,
+      "score": "6-0",
       "date": "2026-12-04",
       "time": "17:30",
       "utc": "2026-12-04T17:30:00+00:00",
@@ -54461,7 +54461,7 @@
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "KooKoo Kouvola",
-      "score": null,
+      "score": "4-0",
       "date": "2026-12-04",
       "time": "17:30",
       "utc": "2026-12-04T17:30:00+00:00",
