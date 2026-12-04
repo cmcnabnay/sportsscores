@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T16:23:39+00:00",
+  "updated": "2026-12-04T16:35:24+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3694,49 +3694,49 @@
         "rows": [
           {
             "team": "CSKA Moscow",
-            "played": 32,
+            "played": 33,
             "win": 22,
             "draw": null,
             "loss": 6,
-            "for": 102,
-            "against": 59,
+            "for": 103,
+            "against": 60,
             "diff": 43,
             "points": 48,
             "highlight": "#D6F9FF"
           },
           {
             "team": "Lokomotiv Yaroslavl",
-            "played": 32,
+            "played": 33,
             "win": 22,
             "draw": null,
-            "loss": 8,
-            "for": 86,
-            "against": 51,
-            "diff": 35,
+            "loss": 9,
+            "for": 87,
+            "against": 54,
+            "diff": 33,
             "points": 46,
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Severstal Cherepovets",
+            "played": 34,
+            "win": 20,
+            "draw": null,
+            "loss": 12,
+            "for": 79,
+            "against": 74,
+            "diff": 5,
+            "points": 42,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Torpedo Nizhny Novgorod",
-            "played": 32,
+            "played": 33,
             "win": 18,
             "draw": null,
             "loss": 10,
             "for": 82,
             "against": 68,
             "diff": 14,
-            "points": 40,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Severstal Cherepovets",
-            "played": 33,
-            "win": 19,
-            "draw": null,
-            "loss": 12,
-            "for": 76,
-            "against": 73,
-            "diff": 3,
             "points": 40,
             "highlight": "#BBF3FF"
           },
@@ -3754,7 +3754,7 @@
           },
           {
             "team": "Dynamo Moscow",
-            "played": 33,
+            "played": 34,
             "win": 17,
             "draw": null,
             "loss": 11,
@@ -3766,7 +3766,7 @@
           },
           {
             "team": "Dinamo Minsk",
-            "played": 32,
+            "played": 33,
             "win": 14,
             "draw": null,
             "loss": 11,
@@ -3847,12 +3847,12 @@
           },
           {
             "team": "Neftekhimik Nizhnekamsk",
-            "played": 34,
+            "played": 35,
             "win": 18,
             "draw": null,
             "loss": 11,
-            "for": 94,
-            "against": 94,
+            "for": 95,
+            "against": 95,
             "diff": 0,
             "points": 41,
             "highlight": "#BBF3FF"
@@ -3882,18 +3882,6 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Amur Khabarovsk",
-            "played": 32,
-            "win": 17,
-            "draw": null,
-            "loss": 13,
-            "for": 66,
-            "against": 59,
-            "diff": 7,
-            "points": 36,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Avtomobilist Yekaterinburg",
             "played": 32,
             "win": 16,
@@ -3902,6 +3890,18 @@
             "for": 81,
             "against": 75,
             "diff": 6,
+            "points": 36,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Salavat Yulayev Ufa",
+            "played": 33,
+            "win": 17,
+            "draw": null,
+            "loss": 13,
+            "for": 96,
+            "against": 99,
+            "diff": -3,
             "points": 36,
             "highlight": "#BBF3BB"
           },
@@ -3918,15 +3918,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Salavat Yulayev Ufa",
-            "played": 33,
+            "team": "Amur Khabarovsk",
+            "played": 32,
             "win": 16,
             "draw": null,
-            "loss": 14,
-            "for": 95,
-            "against": 99,
-            "diff": -4,
-            "points": 34,
+            "loss": 13,
+            "for": 66,
+            "against": 60,
+            "diff": 6,
+            "points": 35,
             "highlight": "#BBF3BB"
           },
           {
@@ -3955,7 +3955,7 @@
           },
           {
             "team": "Admiral Vladivostok",
-            "played": 31,
+            "played": 32,
             "win": 12,
             "draw": null,
             "loss": 15,
@@ -54326,12 +54326,13 @@
       "league": "khl-2026-27",
       "home": "Salavat Yulayev Ufa",
       "away": "Amur Khabarovsk",
-      "score": null,
+      "score": "3-2",
       "date": "2026-12-04",
       "time": "14:00",
       "utc": "2026-12-04T14:00:00+00:00",
       "venue": null,
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4903720"
     },
     {
