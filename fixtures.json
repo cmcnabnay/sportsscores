@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T22:12:44+00:00",
+  "updated": "2026-12-04T22:23:53+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1824,6 +1824,36 @@
       "League table · Table": {
         "rows": [
           {
+            "team": "Edinburgh",
+            "played": 6,
+            "win": 5,
+            "draw": 0,
+            "loss": 1,
+            "for": 149,
+            "against": 116,
+            "diff": 33,
+            "points": 24,
+            "try_bonus": 4,
+            "losing_bonus": 0,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Leinster",
+            "played": 6,
+            "win": 4,
+            "draw": 0,
+            "loss": 2,
+            "for": 194,
+            "against": 88,
+            "diff": 106,
+            "points": 23,
+            "try_bonus": 5,
+            "losing_bonus": 2,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
             "team": "Glasgow Warriors",
             "played": 5,
             "win": 4,
@@ -1835,91 +1865,113 @@
             "points": 23,
             "try_bonus": 5,
             "losing_bonus": 0,
-            "highlight": "#BBF3BB"
+            "highlight": "#BBF3BB",
+            "status": null
           },
           {
-            "team": "Edinburgh",
-            "played": 4,
+            "team": "Bulls",
+            "played": 5,
             "win": 4,
             "draw": 0,
-            "loss": 0,
-            "for": 111,
-            "against": 64,
-            "diff": 47,
+            "loss": 1,
+            "for": 214,
+            "against": 106,
+            "diff": 108,
+            "points": 21,
+            "try_bonus": 4,
+            "losing_bonus": 1,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Stormers",
+            "played": 5,
+            "win": 4,
+            "draw": 0,
+            "loss": 1,
+            "for": 166,
+            "against": 101,
+            "diff": 65,
+            "points": 21,
+            "try_bonus": 4,
+            "losing_bonus": 1,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Sharks",
+            "played": 5,
+            "win": 4,
+            "draw": 0,
+            "loss": 1,
+            "for": 140,
+            "against": 107,
+            "diff": 33,
             "points": 19,
             "try_bonus": 3,
             "losing_bonus": 0,
-            "highlight": "#BBF3BB"
+            "highlight": "#BBF3BB",
+            "status": null
           },
           {
-            "team": "Leinster",
+            "team": "Dragons",
+            "played": 6,
+            "win": 2,
+            "draw": 1,
+            "loss": 3,
+            "for": 158,
+            "against": 154,
+            "diff": 4,
+            "points": 15,
+            "try_bonus": 3,
+            "losing_bonus": 2,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Cardiff Rugby",
             "played": 5,
             "win": 3,
             "draw": 0,
             "loss": 2,
-            "for": 149,
-            "against": 81,
-            "diff": 68,
-            "points": 18,
-            "try_bonus": 4,
-            "losing_bonus": 2,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Bulls",
-            "played": 4,
-            "win": 3,
-            "draw": 0,
-            "loss": 1,
-            "for": 160,
-            "against": 90,
-            "diff": 70,
-            "points": 16,
-            "try_bonus": 3,
-            "losing_bonus": 1,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Stormers",
-            "played": 4,
-            "win": 3,
-            "draw": 0,
-            "loss": 1,
-            "for": 133,
-            "against": 94,
-            "diff": 39,
-            "points": 16,
-            "try_bonus": 3,
-            "losing_bonus": 1,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Sharks",
-            "played": 4,
-            "win": 3,
-            "draw": 0,
-            "loss": 1,
-            "for": 125,
-            "against": 104,
-            "diff": 21,
-            "points": 15,
-            "try_bonus": 3,
+            "for": 113,
+            "against": 107,
+            "diff": 6,
+            "points": 14,
+            "try_bonus": 2,
             "losing_bonus": 0,
-            "highlight": "#BBF3BB"
+            "highlight": "#BBF3BB",
+            "status": null
           },
           {
             "team": "Ospreys",
-            "played": 4,
+            "played": 6,
             "win": 2,
             "draw": 0,
-            "loss": 2,
-            "for": 112,
-            "against": 121,
-            "diff": -9,
+            "loss": 4,
+            "for": 157,
+            "against": 154,
+            "diff": 3,
             "points": 11,
             "try_bonus": 3,
             "losing_bonus": 0,
-            "highlight": "#BBF3BB"
+            "highlight": "white",
+            "status": null
+          },
+          {
+            "team": "Benetton Treviso",
+            "played": 5,
+            "win": 1,
+            "draw": 1,
+            "loss": 3,
+            "for": 115,
+            "against": 104,
+            "diff": 11,
+            "points": 11,
+            "try_bonus": 2,
+            "losing_bonus": 3,
+            "highlight": "white",
+            "status": null
           },
           {
             "team": "Connacht",
@@ -1933,35 +1985,23 @@
             "points": 10,
             "try_bonus": 2,
             "losing_bonus": 0,
-            "highlight": "#BBF3BB"
+            "highlight": "white",
+            "status": null
           },
           {
             "team": "Munster",
-            "played": 4,
+            "played": 5,
             "win": 1,
             "draw": 1,
-            "loss": 2,
-            "for": 90,
-            "against": 98,
-            "diff": -8,
+            "loss": 3,
+            "for": 93,
+            "against": 113,
+            "diff": -20,
             "points": 10,
             "try_bonus": 2,
             "losing_bonus": 2,
-            "highlight": "white"
-          },
-          {
-            "team": "Cardiff Rugby",
-            "played": 4,
-            "win": 2,
-            "draw": 0,
-            "loss": 2,
-            "for": 87,
-            "against": 107,
-            "diff": -20,
-            "points": 9,
-            "try_bonus": 1,
-            "losing_bonus": 0,
-            "highlight": "white"
+            "highlight": "white",
+            "status": null
           },
           {
             "team": "Lions",
@@ -1975,77 +2015,53 @@
             "points": 9,
             "try_bonus": 1,
             "losing_bonus": 0,
-            "highlight": "white"
-          },
-          {
-            "team": "Ulster",
-            "played": 4,
-            "win": 0,
-            "draw": 2,
-            "loss": 2,
-            "for": 114,
-            "against": 127,
-            "diff": -13,
-            "points": 9,
-            "try_bonus": 4,
-            "losing_bonus": 1,
-            "highlight": "white"
-          },
-          {
-            "team": "Dragons",
-            "played": 4,
-            "win": 1,
-            "draw": 1,
-            "loss": 2,
-            "for": 102,
-            "against": 114,
-            "diff": -12,
-            "points": 9,
-            "try_bonus": 2,
-            "losing_bonus": 1,
-            "highlight": "white"
+            "highlight": "white",
+            "status": null
           },
           {
             "team": "Scarlets",
-            "played": 4,
+            "played": 5,
             "win": 1,
             "draw": 0,
-            "loss": 3,
-            "for": 108,
-            "against": 137,
-            "diff": -29,
-            "points": 8,
-            "try_bonus": 3,
+            "loss": 4,
+            "for": 134,
+            "against": 191,
+            "diff": -57,
+            "points": 9,
+            "try_bonus": 4,
             "losing_bonus": 1,
-            "highlight": "white"
+            "highlight": "white",
+            "status": null
           },
           {
-            "team": "Benetton Treviso",
-            "played": 4,
+            "team": "Ulster",
+            "played": 5,
             "win": 0,
-            "draw": 1,
+            "draw": 2,
             "loss": 3,
-            "for": 84,
-            "against": 92,
-            "diff": -8,
-            "points": 6,
-            "try_bonus": 1,
-            "losing_bonus": 3,
-            "highlight": "white"
+            "for": 121,
+            "against": 160,
+            "diff": -39,
+            "points": 9,
+            "try_bonus": 4,
+            "losing_bonus": 1,
+            "highlight": "white",
+            "status": null
           },
           {
             "team": "Zebre",
-            "played": 4,
+            "played": 5,
             "win": 0,
             "draw": 0,
-            "loss": 4,
-            "for": 79,
-            "against": 164,
-            "diff": -85,
+            "loss": 5,
+            "for": 93,
+            "against": 199,
+            "diff": -106,
             "points": 2,
             "try_bonus": 2,
             "losing_bonus": 0,
-            "highlight": "white"
+            "highlight": "white",
+            "status": null
           }
         ],
         "legend": {
@@ -2119,44 +2135,44 @@
       "Regional shields · Italian x Scottish Shield": {
         "rows": [
           {
-            "team": "Edinburgh",
+            "team": "Benetton Treviso",
+            "played": 2,
+            "win": 1,
+            "draw": 0,
+            "loss": 1,
+            "for": 51,
+            "against": 36,
+            "diff": 15,
+            "points": 6,
+            "try_bonus": 1,
+            "losing_bonus": 1,
+            "highlight": "#d8ffeb"
+          },
+          {
+            "team": "Glasgow Warriors",
             "played": 1,
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "for": 29,
-            "against": 12,
-            "diff": 17,
-            "points": 6,
+            "for": 24,
+            "against": 20,
+            "diff": 4,
+            "points": 5,
             "try_bonus": 1,
-            "losing_bonus": 0,
-            "highlight": "#d8ffeb"
-          },
-          {
-            "team": "Benetton Treviso",
-            "played": 0,
-            "win": 0,
-            "draw": 0,
-            "loss": 0,
-            "for": 0,
-            "against": 0,
-            "diff": 0,
-            "points": 0,
-            "try_bonus": 0,
             "losing_bonus": 0,
             "highlight": null
           },
           {
-            "team": "Glasgow Warriors",
-            "played": 0,
-            "win": 0,
+            "team": "Edinburgh",
+            "played": 2,
+            "win": 1,
             "draw": 0,
-            "loss": 0,
-            "for": 0,
-            "against": 0,
-            "diff": 0,
-            "points": 0,
-            "try_bonus": 0,
+            "loss": 1,
+            "for": 41,
+            "against": 43,
+            "diff": -2,
+            "points": 5,
+            "try_bonus": 1,
             "losing_bonus": 0,
             "highlight": null
           },
@@ -2245,45 +2261,45 @@
       "Regional shields · Welsh Shield": {
         "rows": [
           {
-            "team": "Dragons",
-            "played": 2,
-            "win": 1,
+            "team": "Ospreys",
+            "played": 3,
+            "win": 2,
             "draw": 0,
             "loss": 1,
             "for": 69,
-            "against": 64,
-            "diff": 5,
-            "points": 7,
+            "against": 71,
+            "diff": -2,
+            "points": 10,
             "try_bonus": 2,
-            "losing_bonus": 1,
+            "losing_bonus": 0,
             "highlight": "#d8ffeb"
           },
           {
-            "team": "Ospreys",
-            "played": 1,
-            "win": 1,
+            "team": "Cardiff Rugby",
+            "played": 2,
+            "win": 2,
             "draw": 0,
             "loss": 0,
-            "for": 38,
-            "against": 31,
-            "diff": 7,
-            "points": 5,
+            "for": 47,
+            "against": 15,
+            "diff": 32,
+            "points": 9,
             "try_bonus": 1,
             "losing_bonus": 0,
             "highlight": null
           },
           {
-            "team": "Cardiff Rugby",
-            "played": 1,
+            "team": "Dragons",
+            "played": 3,
             "win": 1,
             "draw": 0,
-            "loss": 0,
-            "for": 21,
-            "against": 15,
-            "diff": 6,
-            "points": 4,
-            "try_bonus": 0,
-            "losing_bonus": 0,
+            "loss": 2,
+            "for": 83,
+            "against": 95,
+            "diff": -12,
+            "points": 7,
+            "try_bonus": 2,
+            "losing_bonus": 1,
             "highlight": null
           },
           {
@@ -5699,6 +5715,18 @@
             "highlight": null
           },
           {
+            "team": "Bristol Bears",
+            "played": 6,
+            "win": 4,
+            "draw": null,
+            "loss": 2,
+            "for": 156,
+            "against": 135,
+            "diff": 21,
+            "points": 19,
+            "highlight": null
+          },
+          {
             "team": "Gloucester Rugby",
             "played": 5,
             "win": 3,
@@ -5719,7 +5747,7 @@
             "for": 191,
             "against": 157,
             "diff": 34,
-            "points": 15,
+            "points": 16,
             "highlight": null
           },
           {
@@ -5731,31 +5759,19 @@
             "for": 141,
             "against": 130,
             "diff": 11,
-            "points": 15,
-            "highlight": null
-          },
-          {
-            "team": "Bristol Bears",
-            "played": 5,
-            "win": 3,
-            "draw": null,
-            "loss": 2,
-            "for": 118,
-            "against": 109,
-            "diff": 9,
-            "points": 15,
+            "points": 16,
             "highlight": null
           },
           {
             "team": "Bath Rugby",
-            "played": 5,
+            "played": 6,
             "win": 3,
             "draw": null,
-            "loss": 2,
-            "for": 162,
-            "against": 173,
-            "diff": -11,
-            "points": 15,
+            "loss": 3,
+            "for": 188,
+            "against": 211,
+            "diff": -23,
+            "points": 16,
             "highlight": null
           },
           {
@@ -5767,7 +5783,7 @@
             "for": 105,
             "against": 152,
             "diff": -47,
-            "points": 11,
+            "points": 12,
             "highlight": null
           },
           {
@@ -5779,7 +5795,7 @@
             "for": 104,
             "against": 128,
             "diff": -24,
-            "points": 9,
+            "points": 10,
             "highlight": null
           },
           {
@@ -5791,7 +5807,7 @@
             "for": 127,
             "against": 164,
             "diff": -37,
-            "points": 8,
+            "points": 10,
             "highlight": null
           },
           {
@@ -5803,7 +5819,7 @@
             "for": 121,
             "against": 159,
             "diff": -38,
-            "points": 8,
+            "points": 9,
             "highlight": null
           }
         ],
@@ -12383,7 +12399,7 @@
             "for": 335,
             "against": 263,
             "diff": 72,
-            "points": 30,
+            "points": 31,
             "highlight": "#DDFCDD"
           },
           {
@@ -12399,18 +12415,6 @@
             "highlight": "#DDFCDD"
           },
           {
-            "team": "Chinnor",
-            "played": 9,
-            "win": 6,
-            "draw": null,
-            "loss": 3,
-            "for": 282,
-            "against": 271,
-            "diff": 11,
-            "points": 26,
-            "highlight": "#DDFCDD"
-          },
-          {
             "team": "Rotherham Titans",
             "played": 9,
             "win": 6,
@@ -12419,6 +12423,18 @@
             "for": 269,
             "against": 301,
             "diff": -32,
+            "points": 27,
+            "highlight": "#DDFCDD"
+          },
+          {
+            "team": "Chinnor",
+            "played": 9,
+            "win": 6,
+            "draw": null,
+            "loss": 3,
+            "for": 282,
+            "against": 271,
+            "diff": 11,
             "points": 26,
             "highlight": null
           },
@@ -12431,7 +12447,7 @@
             "for": 285,
             "against": 284,
             "diff": 1,
-            "points": 19,
+            "points": 20,
             "highlight": null
           },
           {
@@ -12447,6 +12463,18 @@
             "highlight": null
           },
           {
+            "team": "Hartpury College",
+            "played": 9,
+            "win": 3,
+            "draw": null,
+            "loss": 6,
+            "for": 229,
+            "against": 335,
+            "diff": -106,
+            "points": 14,
+            "highlight": null
+          },
+          {
             "team": "Richmond",
             "played": 9,
             "win": 3,
@@ -12459,38 +12487,26 @@
             "highlight": null
           },
           {
-            "team": "Hartpury College",
-            "played": 9,
-            "win": 3,
-            "draw": null,
-            "loss": 6,
-            "for": 229,
-            "against": 335,
-            "diff": -106,
-            "points": 13,
-            "highlight": null
-          },
-          {
             "team": "Nottingham",
-            "played": 9,
-            "win": 1,
+            "played": 10,
+            "win": 2,
             "draw": null,
             "loss": 8,
-            "for": 222,
-            "against": 314,
-            "diff": -92,
-            "points": 8,
+            "for": 258,
+            "against": 335,
+            "diff": -77,
+            "points": 13,
             "highlight": "#FFDDDD"
           },
           {
             "team": "Caldy RFC",
-            "played": 9,
+            "played": 10,
             "win": 1,
             "draw": null,
-            "loss": 8,
-            "for": 259,
-            "against": 379,
-            "diff": -120,
+            "loss": 9,
+            "for": 280,
+            "against": 415,
+            "diff": -135,
             "points": 8,
             "highlight": "#FFDDDD"
           },
@@ -43812,7 +43828,7 @@
       "time": "12:45",
       "utc": "2026-10-31T12:45:00+00:00",
       "venue": "DHL Stadium",
-      "attendance": null,
+      "attendance": "18600",
       "source_id": "sofascore:16527483"
     },
     {
@@ -44002,7 +44018,7 @@
       "time": "15:00",
       "utc": "2026-10-31T15:00:00+00:00",
       "venue": "Stadio Comunale di Monigo",
-      "attendance": null,
+      "attendance": "4521",
       "source_id": "sofascore:16527487"
     },
     {
@@ -44014,7 +44030,7 @@
       "time": "15:00",
       "utc": "2026-10-31T15:00:00+00:00",
       "venue": "Loftus Versfeld Stadium",
-      "attendance": null,
+      "attendance": "9026",
       "source_id": "sofascore:16527485"
     },
     {
@@ -44247,7 +44263,7 @@
       "time": "17:30",
       "utc": "2026-10-31T17:30:00+00:00",
       "venue": "Thomond Park",
-      "attendance": null,
+      "attendance": "10403",
       "source_id": "sofascore:16527486"
     },
     {
@@ -44259,7 +44275,7 @@
       "time": "17:30",
       "utc": "2026-10-31T17:30:00+00:00",
       "venue": "Rodney Parade",
-      "attendance": null,
+      "attendance": "4358",
       "source_id": "sofascore:16527489"
     },
     {
@@ -44404,7 +44420,7 @@
       "time": "19:45",
       "utc": "2026-10-31T19:45:00+00:00",
       "venue": "Swansea.com Stadium",
-      "attendance": null,
+      "attendance": "5592",
       "source_id": "sofascore:16527490"
     },
     {
@@ -54631,7 +54647,7 @@
       "league": "premiership-2026",
       "home": "Bath Rugby",
       "away": "Bristol Bears",
-      "score": null,
+      "score": "26-38",
       "date": "2026-12-04",
       "time": "19:45",
       "utc": "2026-12-04T19:45:00+00:00",
@@ -54643,7 +54659,7 @@
       "league": "championship-2026",
       "home": "Nottingham",
       "away": "Caldy RFC",
-      "score": null,
+      "score": "36-21",
       "date": "2026-12-04",
       "time": "19:45",
       "utc": "2026-12-04T19:45:00+00:00",
@@ -54655,7 +54671,7 @@
       "league": "urc-2026",
       "home": "Edinburgh",
       "away": "Dragons",
-      "score": null,
+      "score": "26-21",
       "date": "2026-12-04",
       "time": "19:45",
       "utc": "2026-12-04T19:45:00+00:00",
@@ -54667,12 +54683,12 @@
       "league": "urc-2026",
       "home": "Ospreys",
       "away": "Leinster",
-      "score": null,
+      "score": "7-45",
       "date": "2026-12-04",
       "time": "19:45",
       "utc": "2026-12-04T19:45:00+00:00",
       "venue": "Swansea.com Stadium",
-      "attendance": null,
+      "attendance": "5459",
       "source_id": "sofascore:16527492"
     },
     {
@@ -54700,18 +54716,6 @@
       "source_id": "sofascore:16535142"
     },
     {
-      "league": "urc-2026",
-      "home": "Lions",
-      "away": "Bulls",
-      "score": null,
-      "date": "2026-12-05",
-      "time": "11:30",
-      "utc": "2026-12-05T11:30:00+00:00",
-      "venue": "Emirates Airline Park",
-      "attendance": null,
-      "source_id": "sofascore:16527493"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Metallurg Magnitogorsk",
       "away": "Traktor Chelyabinsk",
@@ -54736,6 +54740,18 @@
       "source_id": "365scores:4904527"
     },
     {
+      "league": "urc-2026",
+      "home": "Lions",
+      "away": "Bulls",
+      "score": null,
+      "date": "2026-12-05",
+      "time": "12:30",
+      "utc": "2026-12-05T12:30:00+00:00",
+      "venue": "Emirates Airline Park",
+      "attendance": null,
+      "source_id": "sofascore:16527493"
+    },
+    {
       "league": "top14-2026",
       "home": "Stade Toulousain",
       "away": "Racing 92",
@@ -54746,18 +54762,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16534995"
-    },
-    {
-      "league": "urc-2026",
-      "home": "Sharks",
-      "away": "Stormers",
-      "score": null,
-      "date": "2026-12-05",
-      "time": "14:00",
-      "utc": "2026-12-05T14:00:00+00:00",
-      "venue": "Kings Park Stadium",
-      "attendance": null,
-      "source_id": "sofascore:16527499"
     },
     {
       "league": "shl-2026-27",
@@ -54878,6 +54882,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16662827"
+    },
+    {
+      "league": "urc-2026",
+      "home": "Sharks",
+      "away": "Stormers",
+      "score": null,
+      "date": "2026-12-05",
+      "time": "15:00",
+      "utc": "2026-12-05T15:00:00+00:00",
+      "venue": "Kings Park Stadium",
+      "attendance": null,
+      "source_id": "sofascore:16527499"
     },
     {
       "league": "urc-2026",
@@ -68044,6 +68060,18 @@
       "source_id": "sofascore:16670709"
     },
     {
+      "league": "premiership-2026",
+      "home": "Harlequins",
+      "away": "Gloucester Rugby",
+      "score": null,
+      "date": "2027-01-22",
+      "time": "19:45",
+      "utc": "2027-01-22T19:45:00+00:00",
+      "venue": "London",
+      "attendance": null,
+      "source_id": "sofascore:16662755"
+    },
+    {
       "league": "championship-2026",
       "home": "Blackheath Rugby",
       "away": "Richmond",
@@ -68116,6 +68144,18 @@
       "source_id": "sofascore:16662871"
     },
     {
+      "league": "premiership-2026",
+      "home": "Bath Rugby",
+      "away": "Northampton Saints",
+      "score": null,
+      "date": "2027-01-23",
+      "time": "14:00",
+      "utc": "2027-01-23T14:00:00+00:00",
+      "venue": "Recreation Ground",
+      "attendance": null,
+      "source_id": "sofascore:16662748"
+    },
+    {
       "league": "shl-2026-27",
       "home": "Timrå IK",
       "away": "HV71",
@@ -68174,54 +68214,6 @@
       "venue": "Sandy Park",
       "attendance": null,
       "source_id": "sofascore:16662752"
-    },
-    {
-      "league": "premiership-2026",
-      "home": "Harlequins",
-      "away": "Gloucester Rugby",
-      "score": null,
-      "date": "2027-01-23",
-      "time": "15:00",
-      "utc": "2027-01-23T15:00:00+00:00",
-      "venue": "London",
-      "attendance": null,
-      "source_id": "sofascore:16662755"
-    },
-    {
-      "league": "premiership-2026",
-      "home": "Bath Rugby",
-      "away": "Northampton Saints",
-      "score": null,
-      "date": "2027-01-23",
-      "time": "15:00",
-      "utc": "2027-01-23T15:00:00+00:00",
-      "venue": "Recreation Ground",
-      "attendance": null,
-      "source_id": "sofascore:16662748"
-    },
-    {
-      "league": "premiership-2026",
-      "home": "Sale Sharks",
-      "away": "Leicester Tigers",
-      "score": null,
-      "date": "2027-01-23",
-      "time": "15:00",
-      "utc": "2027-01-23T15:00:00+00:00",
-      "venue": "Salford Community Stadium",
-      "attendance": null,
-      "source_id": "sofascore:16662750"
-    },
-    {
-      "league": "premiership-2026",
-      "home": "Newcastle Red Bulls",
-      "away": "Saracens",
-      "score": null,
-      "date": "2027-01-23",
-      "time": "15:00",
-      "utc": "2027-01-23T15:00:00+00:00",
-      "venue": "Kingston Park",
-      "attendance": null,
-      "source_id": "sofascore:16662751"
     },
     {
       "league": "championship-2026",
@@ -68464,6 +68456,18 @@
       "source_id": "sofascore:16535019"
     },
     {
+      "league": "premiership-2026",
+      "home": "Sale Sharks",
+      "away": "Leicester Tigers",
+      "score": null,
+      "date": "2027-01-23",
+      "time": "16:15",
+      "utc": "2027-01-23T16:15:00+00:00",
+      "venue": "Salford Community Stadium",
+      "attendance": null,
+      "source_id": "sofascore:16662750"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Forca Lleida",
       "away": "UCAM Murcia",
@@ -68510,6 +68514,18 @@
       "venue": "Behrn Arena (ice hockey)",
       "attendance": null,
       "source_id": "sofascore:16230942"
+    },
+    {
+      "league": "premiership-2026",
+      "home": "Newcastle Red Bulls",
+      "away": "Saracens",
+      "score": null,
+      "date": "2027-01-23",
+      "time": "17:30",
+      "utc": "2027-01-23T17:30:00+00:00",
+      "venue": "Kingston Park",
+      "attendance": null,
+      "source_id": "sofascore:16662751"
     },
     {
       "league": "urc-2026",
