@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T21:39:44+00:00",
+  "updated": "2026-12-04T21:50:48+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6737,13 +6737,13 @@
         "rows": [
           {
             "team": "Olympiacos BC",
-            "played": 14,
-            "win": 11,
+            "played": 15,
+            "win": 12,
             "draw": null,
             "loss": 3,
-            "for": 1226,
-            "against": 1110,
-            "diff": 116,
+            "for": 1323,
+            "against": 1191,
+            "diff": 132,
             "points": null,
             "highlight": "#BBF3BB"
           },
@@ -6928,18 +6928,6 @@
             "highlight": null
           },
           {
-            "team": "ASVEL Villeurbanne",
-            "played": 14,
-            "win": 4,
-            "draw": null,
-            "loss": 10,
-            "for": 1227,
-            "against": 1342,
-            "diff": -115,
-            "points": null,
-            "highlight": null
-          },
-          {
             "team": "Bayern Munich",
             "played": 15,
             "win": 4,
@@ -6960,6 +6948,18 @@
             "for": 1234,
             "against": 1343,
             "diff": -109,
+            "points": null,
+            "highlight": null
+          },
+          {
+            "team": "ASVEL Villeurbanne",
+            "played": 15,
+            "win": 4,
+            "draw": null,
+            "loss": 11,
+            "for": 1308,
+            "against": 1439,
+            "diff": -131,
             "points": null,
             "highlight": null
           },
@@ -54619,7 +54619,7 @@
       "league": "euroleague-2026-27",
       "home": "Olympiacos BC",
       "away": "ASVEL Villeurbanne",
-      "score": null,
+      "score": "97-81",
       "date": "2026-12-04",
       "time": "19:15",
       "utc": "2026-12-04T19:15:00+00:00",
