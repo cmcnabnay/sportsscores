@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T19:29:00+00:00",
+  "updated": "2026-12-04T19:39:50+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6748,6 +6748,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Panathinaikos BC",
+            "played": 15,
+            "win": 11,
+            "draw": null,
+            "loss": 4,
+            "for": 1272,
+            "against": 1163,
+            "diff": 109,
+            "points": null,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Valencia Basket",
             "played": 15,
             "win": 11,
@@ -6756,18 +6768,6 @@
             "for": 1383,
             "against": 1281,
             "diff": 102,
-            "points": null,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Panathinaikos BC",
-            "played": 14,
-            "win": 10,
-            "draw": null,
-            "loss": 4,
-            "for": 1188,
-            "against": 1091,
-            "diff": 97,
             "points": null,
             "highlight": "#BBF3BB"
           },
@@ -6808,6 +6808,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "KK Partizan Mozzart Bet",
+            "played": 15,
+            "win": 9,
+            "draw": null,
+            "loss": 6,
+            "for": 1178,
+            "against": 1155,
+            "diff": 23,
+            "points": null,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Paris Basketball",
             "played": 15,
             "win": 9,
@@ -6816,18 +6828,6 @@
             "for": 1343,
             "against": 1353,
             "diff": -10,
-            "points": null,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "KK Partizan Mozzart Bet",
-            "played": 14,
-            "win": 8,
-            "draw": null,
-            "loss": 6,
-            "for": 1089,
-            "against": 1072,
-            "diff": 17,
             "points": null,
             "highlight": "#BBF3FF"
           },
@@ -6880,30 +6880,6 @@
             "highlight": null
           },
           {
-            "team": "Virtus Bologna",
-            "played": 14,
-            "win": 6,
-            "draw": null,
-            "loss": 8,
-            "for": 1226,
-            "against": 1253,
-            "diff": -27,
-            "points": null,
-            "highlight": null
-          },
-          {
-            "team": "Beşiktaş JK",
-            "played": 14,
-            "win": 6,
-            "draw": null,
-            "loss": 8,
-            "for": 1208,
-            "against": 1244,
-            "diff": -36,
-            "points": null,
-            "highlight": null
-          },
-          {
             "team": "Anadolu Efes",
             "played": 15,
             "win": 6,
@@ -6912,6 +6888,30 @@
             "for": 1286,
             "against": 1288,
             "diff": -2,
+            "points": null,
+            "highlight": null
+          },
+          {
+            "team": "Virtus Bologna",
+            "played": 15,
+            "win": 6,
+            "draw": null,
+            "loss": 9,
+            "for": 1309,
+            "against": 1342,
+            "diff": -33,
+            "points": null,
+            "highlight": null
+          },
+          {
+            "team": "Beşiktaş JK",
+            "played": 15,
+            "win": 6,
+            "draw": null,
+            "loss": 9,
+            "for": 1280,
+            "against": 1328,
+            "diff": -48,
             "points": null,
             "highlight": null
           },
@@ -54437,7 +54437,7 @@
       "league": "euroleague-2026-27",
       "home": "Beşiktaş JK",
       "away": "Panathinaikos BC",
-      "score": null,
+      "score": "72-84",
       "date": "2026-12-04",
       "time": "17:00",
       "utc": "2026-12-04T17:00:00+00:00",
@@ -56637,7 +56637,7 @@
       "date": "2026-12-10",
       "time": "18:45",
       "utc": "2026-12-10T18:45:00+00:00",
-      "venue": "Shlomo Group Arena",
+      "venue": "Arena Botevgrad",
       "attendance": null,
       "source_id": "sofascore:16670625"
     },
@@ -56985,7 +56985,7 @@
       "date": "2026-12-11",
       "time": "19:45",
       "utc": "2026-12-11T19:45:00+00:00",
-      "venue": "Belgrade Arena",
+      "venue": "Aleksandar Nikolic Hall",
       "attendance": null,
       "source_id": "sofascore:16670783"
     },
@@ -64435,8 +64435,8 @@
       "away": "Panathinaikos BC",
       "score": null,
       "date": "2027-01-07",
-      "time": "17:00",
-      "utc": "2027-01-07T17:00:00+00:00",
+      "time": "17:20",
+      "utc": "2027-01-07T17:20:00+00:00",
       "venue": "Menora Mivtachim Arena",
       "attendance": null,
       "source_id": "sofascore:16670673"
@@ -65835,6 +65835,18 @@
     },
     {
       "league": "euroleague-2026-27",
+      "home": "Maccabi Tel Aviv",
+      "away": "Bayern Munich",
+      "score": null,
+      "date": "2027-01-12",
+      "time": "19:05",
+      "utc": "2027-01-12T19:05:00+00:00",
+      "venue": "Menora Mivtachim Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670684"
+    },
+    {
+      "league": "euroleague-2026-27",
       "home": "Panathinaikos BC",
       "away": "Valencia Basket",
       "score": null,
@@ -65844,18 +65856,6 @@
       "venue": "Telekom Center Athens",
       "attendance": null,
       "source_id": "sofascore:16670685"
-    },
-    {
-      "league": "euroleague-2026-27",
-      "home": "Maccabi Tel Aviv",
-      "away": "Bayern Munich",
-      "score": null,
-      "date": "2027-01-12",
-      "time": "19:30",
-      "utc": "2027-01-12T19:30:00+00:00",
-      "venue": "Menora Mivtachim Arena",
-      "attendance": null,
-      "source_id": "sofascore:16670684"
     },
     {
       "league": "euroleague-2026-27",
@@ -78596,6 +78596,18 @@
       "source_id": "sofascore:16670787"
     },
     {
+      "league": "euroleague-2026-27",
+      "home": "Barcelona",
+      "away": "Hapoel Tel-Aviv",
+      "score": null,
+      "date": "2027-03-19",
+      "time": "19:30",
+      "utc": "2027-03-19T19:30:00+00:00",
+      "venue": "Palau Blaugrana",
+      "attendance": null,
+      "source_id": "sofascore:16670790"
+    },
+    {
       "league": "championship-2026",
       "home": "Cornish Pirates",
       "away": "Nottingham",
@@ -79412,6 +79424,18 @@
       "source_id": "365scores:4809209"
     },
     {
+      "league": "euroleague-2026-27",
+      "home": "BC Dubai",
+      "away": "Baskonia Vitoria",
+      "score": null,
+      "date": "2027-03-23",
+      "time": "16:00",
+      "utc": "2027-03-23T16:00:00+00:00",
+      "venue": "Coca-Cola Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670789"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "KooKoo Kouvola",
@@ -79506,6 +79530,42 @@
       "venue": "Gatorade Center",
       "attendance": null,
       "source_id": "sofascore:16337789"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Anadolu Efes",
+      "away": "KK Crvena zvezda",
+      "score": null,
+      "date": "2027-03-23",
+      "time": "17:30",
+      "utc": "2027-03-23T17:30:00+00:00",
+      "venue": "Basketball Development Centre",
+      "attendance": null,
+      "source_id": "sofascore:16670793"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Hapoel Tel-Aviv",
+      "away": "Fenerbahçe Tarfin",
+      "score": null,
+      "date": "2027-03-23",
+      "time": "18:45",
+      "utc": "2027-03-23T18:45:00+00:00",
+      "venue": "Shlomo Group Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670791"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "ASVEL Villeurbanne",
+      "away": "Panathinaikos BC",
+      "score": null,
+      "date": "2027-03-23",
+      "time": "19:00",
+      "utc": "2027-03-23T19:00:00+00:00",
+      "venue": "LDLC Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670792"
     },
     {
       "league": "euroleague-2026-27",
@@ -81261,30 +81321,6 @@
     },
     {
       "league": "euroleague-2026-27",
-      "home": "Virtus Bologna",
-      "away": "Valencia Basket",
-      "score": null,
-      "date": "2027-04-06",
-      "time": "18:30",
-      "utc": "2027-04-06T18:30:00+00:00",
-      "venue": "Virtus Arena",
-      "attendance": null,
-      "source_id": "sofascore:16670825"
-    },
-    {
-      "league": "euroleague-2026-27",
-      "home": "Baskonia Vitoria",
-      "away": "ASVEL Villeurbanne",
-      "score": null,
-      "date": "2027-04-06",
-      "time": "18:30",
-      "utc": "2027-04-06T18:30:00+00:00",
-      "venue": "Fernando Buesa Arena",
-      "attendance": null,
-      "source_id": "sofascore:16670823"
-    },
-    {
-      "league": "euroleague-2026-27",
       "home": "KK Crvena zvezda",
       "away": "Panathinaikos BC",
       "score": null,
@@ -81294,30 +81330,6 @@
       "venue": "Belgrade Arena",
       "attendance": null,
       "source_id": "sofascore:16670821"
-    },
-    {
-      "league": "euroleague-2026-27",
-      "home": "Barcelona",
-      "away": "Bayern Munich",
-      "score": null,
-      "date": "2027-04-06",
-      "time": "18:45",
-      "utc": "2027-04-06T18:45:00+00:00",
-      "venue": "Palau Blaugrana",
-      "attendance": null,
-      "source_id": "sofascore:16670824"
-    },
-    {
-      "league": "euroleague-2026-27",
-      "home": "Real Madrid",
-      "away": "Olimpia Milano",
-      "score": null,
-      "date": "2027-04-06",
-      "time": "18:45",
-      "utc": "2027-04-06T18:45:00+00:00",
-      "venue": "Movistar Arena",
-      "attendance": null,
-      "source_id": "sofascore:16665292"
     },
     {
       "league": "euroleague-2026-27",
