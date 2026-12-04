@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T17:28:39+00:00",
+  "updated": "2026-12-04T17:40:21+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3710,10 +3710,22 @@
             "win": 22,
             "draw": null,
             "loss": 9,
-            "for": 87,
-            "against": 54,
-            "diff": 33,
+            "for": 89,
+            "against": 55,
+            "diff": 34,
             "points": 46,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Torpedo Nizhny Novgorod",
+            "played": 33,
+            "win": 19,
+            "draw": null,
+            "loss": 10,
+            "for": 83,
+            "against": 68,
+            "diff": 15,
+            "points": 42,
             "highlight": "#BBF3FF"
           },
           {
@@ -3722,23 +3734,23 @@
             "win": 20,
             "draw": null,
             "loss": 12,
-            "for": 79,
-            "against": 74,
-            "diff": 5,
+            "for": 80,
+            "against": 76,
+            "diff": 4,
             "points": 42,
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Torpedo Nizhny Novgorod",
-            "played": 33,
+            "team": "Dynamo Moscow",
+            "played": 34,
             "win": 18,
             "draw": null,
-            "loss": 10,
-            "for": 82,
-            "against": 68,
-            "diff": 14,
-            "points": 40,
-            "highlight": "#BBF3FF"
+            "loss": 11,
+            "for": 74,
+            "against": 75,
+            "diff": -1,
+            "points": 41,
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Spartak Moscow",
@@ -3753,26 +3765,14 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Dynamo Moscow",
-            "played": 34,
-            "win": 17,
-            "draw": null,
-            "loss": 11,
-            "for": 72,
-            "against": 75,
-            "diff": -3,
-            "points": 39,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Dinamo Minsk",
             "played": 33,
             "win": 14,
             "draw": null,
-            "loss": 11,
+            "loss": 12,
             "for": 82,
-            "against": 83,
-            "diff": -1,
+            "against": 85,
+            "diff": -3,
             "points": 35,
             "highlight": "#BBF3BB"
           },
@@ -3806,9 +3806,9 @@
             "win": 10,
             "draw": null,
             "loss": 22,
-            "for": 58,
-            "against": 116,
-            "diff": -58,
+            "for": 60,
+            "against": 117,
+            "diff": -57,
             "points": 22,
             "highlight": null
           },
@@ -3818,9 +3818,9 @@
             "win": 7,
             "draw": null,
             "loss": 21,
-            "for": 49,
-            "against": 105,
-            "diff": -56,
+            "for": 50,
+            "against": 107,
+            "diff": -57,
             "points": 19,
             "highlight": null
           }
@@ -3958,10 +3958,10 @@
             "played": 32,
             "win": 12,
             "draw": null,
-            "loss": 15,
+            "loss": 16,
             "for": 78,
-            "against": 95,
-            "diff": -17,
+            "against": 96,
+            "diff": -18,
             "points": 28,
             "highlight": null
           }
@@ -54339,7 +54339,7 @@
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "HC Sochi",
-      "score": null,
+      "score": "1-3",
       "date": "2026-12-04",
       "time": "15:00",
       "utc": "2026-12-04T15:00:00+00:00",
