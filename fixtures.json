@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T22:23:53+00:00",
+  "updated": "2026-12-04T22:34:47+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -12152,14 +12152,14 @@
         "rows": [
           {
             "team": "US Oyonnax",
-            "played": 12,
-            "win": 10,
+            "played": 13,
+            "win": 11,
             "draw": null,
             "loss": 2,
-            "for": 442,
-            "against": 251,
-            "diff": 191,
-            "points": 47,
+            "for": 503,
+            "against": 256,
+            "diff": 247,
+            "points": 51,
             "highlight": "#D9FFEB"
           },
           {
@@ -12188,13 +12188,13 @@
           },
           {
             "team": "FC Grenoble Rugby",
-            "played": 12,
+            "played": 13,
             "win": 9,
             "draw": null,
-            "loss": 3,
-            "for": 370,
-            "against": 296,
-            "diff": 74,
+            "loss": 4,
+            "for": 375,
+            "against": 357,
+            "diff": 18,
             "points": 39,
             "highlight": "#CCCCFF"
           },
@@ -12211,6 +12211,18 @@
             "highlight": "#CCCCFF"
           },
           {
+            "team": "SU Agen",
+            "played": 13,
+            "win": 7,
+            "draw": null,
+            "loss": 6,
+            "for": 404,
+            "against": 339,
+            "diff": 65,
+            "points": 34,
+            "highlight": "#CCCCFF"
+          },
+          {
             "team": "Biarritz Olympique",
             "played": 13,
             "win": 7,
@@ -12220,7 +12232,7 @@
             "against": 404,
             "diff": -37,
             "points": 33,
-            "highlight": "#CCCCFF"
+            "highlight": null
           },
           {
             "team": "US Montauban",
@@ -12259,26 +12271,14 @@
             "highlight": null
           },
           {
-            "team": "SU Agen",
-            "played": 12,
-            "win": 6,
-            "draw": null,
-            "loss": 6,
-            "for": 358,
-            "against": 318,
-            "diff": 40,
-            "points": 30,
-            "highlight": null
-          },
-          {
             "team": "Colomiers Rugby",
-            "played": 12,
+            "played": 13,
             "win": 5,
             "draw": null,
-            "loss": 7,
-            "for": 394,
-            "against": 347,
-            "diff": 47,
+            "loss": 8,
+            "for": 428,
+            "against": 386,
+            "diff": 42,
             "points": 27,
             "highlight": null
           },
@@ -12296,25 +12296,25 @@
           },
           {
             "team": "Nissa Rugby",
-            "played": 12,
-            "win": 4,
+            "played": 13,
+            "win": 5,
             "draw": null,
             "loss": 8,
-            "for": 309,
-            "against": 360,
-            "diff": -51,
-            "points": 21,
+            "for": 348,
+            "against": 394,
+            "diff": -46,
+            "points": 25,
             "highlight": null
           },
           {
             "team": "RC Narbonne",
-            "played": 12,
+            "played": 13,
             "win": 3,
             "draw": null,
-            "loss": 9,
-            "for": 329,
-            "against": 456,
-            "diff": -127,
+            "loss": 10,
+            "for": 350,
+            "against": 502,
+            "diff": -152,
             "points": 16,
             "highlight": null
           },
@@ -54695,7 +54695,7 @@
       "league": "prod2-2026",
       "home": "US Oyonnax",
       "away": "FC Grenoble Rugby",
-      "score": null,
+      "score": "61-5",
       "date": "2026-12-04",
       "time": "20:00",
       "utc": "2026-12-04T20:00:00+00:00",
@@ -54707,7 +54707,7 @@
       "league": "prod2-2026",
       "home": "RC Narbonne",
       "away": "SU Agen",
-      "score": null,
+      "score": "21-46",
       "date": "2026-12-04",
       "time": "20:00",
       "utc": "2026-12-04T20:00:00+00:00",
