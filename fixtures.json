@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-04T19:08:37+00:00",
+  "updated": "2026-12-04T19:18:48+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4515,15 +4515,27 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "KalPa Kuopio",
-            "played": 26,
-            "win": 10,
+            "team": "Vaasan Sport",
+            "played": 28,
+            "win": 12,
             "draw": null,
             "loss": 16,
-            "for": 64,
-            "against": 71,
-            "diff": -7,
-            "points": 33,
+            "for": 58,
+            "against": 78,
+            "diff": -20,
+            "points": 35,
+            "highlight": null
+          },
+          {
+            "team": "KalPa Kuopio",
+            "played": 27,
+            "win": 10,
+            "draw": null,
+            "loss": 17,
+            "for": 66,
+            "against": 74,
+            "diff": -8,
+            "points": 34,
             "highlight": null
           },
           {
@@ -4535,18 +4547,6 @@
             "for": 62,
             "against": 75,
             "diff": -13,
-            "points": 33,
-            "highlight": null
-          },
-          {
-            "team": "Vaasan Sport",
-            "played": 27,
-            "win": 11,
-            "draw": null,
-            "loss": 16,
-            "for": 55,
-            "against": 76,
-            "diff": -21,
             "points": 33,
             "highlight": "#FFBBBB"
           },
@@ -54412,7 +54412,7 @@
       "league": "liiga-2026-27",
       "home": "Vaasan Sport",
       "away": "KalPa Kuopio",
-      "score": "2-2",
+      "score": "3-2",
       "date": "2026-12-04",
       "time": "16:30",
       "utc": "2026-12-04T16:30:00+00:00",
