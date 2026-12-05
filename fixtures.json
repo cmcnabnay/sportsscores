@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T01:07:44+00:00",
+  "updated": "2026-12-05T01:18:51+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -843,7 +843,7 @@
               "team2": "Belgrano",
               "score2": "2 (1)",
               "date": "2026-11-20",
-              "venue": null,
+              "venue": "Jose Amalfitani",
               "winner": 1
             },
             {
@@ -11053,6 +11053,19 @@
             "status": null
           },
           {
+            "team": "Spartak Kostroma",
+            "played": 21,
+            "win": 9,
+            "draw": 5,
+            "loss": 7,
+            "for": 28,
+            "against": 28,
+            "diff": 0,
+            "points": 32,
+            "highlight": "transparent",
+            "status": null
+          },
+          {
             "team": "Chelyabinsk",
             "played": 20,
             "win": 9,
@@ -11062,19 +11075,6 @@
             "against": 29,
             "diff": 2,
             "points": 30,
-            "highlight": "transparent",
-            "status": null
-          },
-          {
-            "team": "Spartak Kostroma",
-            "played": 20,
-            "win": 8,
-            "draw": 5,
-            "loss": 7,
-            "for": 26,
-            "against": 28,
-            "diff": -2,
-            "points": 29,
             "highlight": "transparent",
             "status": null
           },
@@ -11145,13 +11145,13 @@
           },
           {
             "team": "SKA-Khabarovsk",
-            "played": 20,
+            "played": 21,
             "win": 5,
             "draw": 5,
-            "loss": 10,
+            "loss": 11,
             "for": 25,
-            "against": 31,
-            "diff": -6,
+            "against": 33,
+            "diff": -8,
             "points": 20,
             "highlight": "transparent",
             "status": null
@@ -13235,9 +13235,9 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-12-04T01:08:41.794378+00:00",
-    "torpedo": "2026-12-04T01:08:41.794378+00:00",
-    "velez:playoffs": "2026-12-04T01:08:41.794378+00:00"
+    "velez": "2026-12-05T01:18:41.990423+00:00",
+    "torpedo": "2026-12-05T01:18:41.990423+00:00",
+    "velez:playoffs": "2026-12-05T01:18:41.990423+00:00"
   },
   "matches": [
     {
