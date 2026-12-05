@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T18:54:13+00:00",
+  "updated": "2026-12-05T19:04:51+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4400,27 +4400,51 @@
           },
           {
             "team": "Tampereen Ilves",
-            "played": 29,
+            "played": 30,
             "win": 21,
             "draw": null,
-            "loss": 8,
-            "for": 86,
-            "against": 55,
-            "diff": 31,
-            "points": 60,
+            "loss": 9,
+            "for": 88,
+            "against": 58,
+            "diff": 30,
+            "points": 61,
             "highlight": "#BBF3BB"
           },
           {
             "team": "JYP Jyväskylä",
-            "played": 26,
-            "win": 18,
+            "played": 27,
+            "win": 19,
             "draw": null,
             "loss": 8,
-            "for": 85,
-            "against": 65,
-            "diff": 20,
-            "points": 53,
+            "for": 88,
+            "against": 67,
+            "diff": 21,
+            "points": 55,
             "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Mikkelin Jukurit",
+            "played": 31,
+            "win": 18,
+            "draw": null,
+            "loss": 13,
+            "for": 76,
+            "against": 69,
+            "diff": 7,
+            "points": 50,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "SaiPa Lappeenranta",
+            "played": 27,
+            "win": 17,
+            "draw": null,
+            "loss": 10,
+            "for": 86,
+            "against": 62,
+            "diff": 24,
+            "points": 49,
+            "highlight": "#BBF3FF"
           },
           {
             "team": "TPS Turku",
@@ -4432,30 +4456,6 @@
             "against": 77,
             "diff": 5,
             "points": 49,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "SaiPa Lappeenranta",
-            "played": 26,
-            "win": 17,
-            "draw": null,
-            "loss": 9,
-            "for": 84,
-            "against": 59,
-            "diff": 25,
-            "points": 48,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Mikkelin Jukurit",
-            "played": 30,
-            "win": 17,
-            "draw": null,
-            "loss": 13,
-            "for": 73,
-            "against": 67,
-            "diff": 6,
-            "points": 48,
             "highlight": "#BBF3FF"
           },
           {
@@ -4472,13 +4472,13 @@
           },
           {
             "team": "Porin Ässät",
-            "played": 29,
+            "played": 30,
             "win": 14,
             "draw": null,
-            "loss": 15,
-            "for": 64,
-            "against": 74,
-            "diff": -10,
+            "loss": 16,
+            "for": 67,
+            "against": 78,
+            "diff": -11,
             "points": 43,
             "highlight": "#BBF3FF"
           },
@@ -4507,6 +4507,30 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Lahti Pelicans",
+            "played": 27,
+            "win": 12,
+            "draw": null,
+            "loss": 15,
+            "for": 72,
+            "against": 66,
+            "diff": 6,
+            "points": 38,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "KalPa Kuopio",
+            "played": 28,
+            "win": 11,
+            "draw": null,
+            "loss": 17,
+            "for": 70,
+            "against": 77,
+            "diff": -7,
+            "points": 37,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "HPK Hämeenlinna",
             "played": 28,
             "win": 13,
@@ -4516,7 +4540,7 @@
             "against": 76,
             "diff": -11,
             "points": 36,
-            "highlight": "#BBF3FF"
+            "highlight": null
           },
           {
             "team": "Tappara Tampere",
@@ -4528,18 +4552,6 @@
             "against": 69,
             "diff": -5,
             "points": 36,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Lahti Pelicans",
-            "played": 26,
-            "win": 11,
-            "draw": null,
-            "loss": 15,
-            "for": 67,
-            "against": 64,
-            "diff": 3,
-            "points": 35,
             "highlight": null
           },
           {
@@ -4552,29 +4564,17 @@
             "against": 78,
             "diff": -20,
             "points": 35,
-            "highlight": null
-          },
-          {
-            "team": "KalPa Kuopio",
-            "played": 27,
-            "win": 10,
-            "draw": null,
-            "loss": 17,
-            "for": 66,
-            "against": 74,
-            "diff": -8,
-            "points": 34,
             "highlight": "#FFBBBB"
           },
           {
             "team": "Jokerit Helsinki",
-            "played": 27,
+            "played": 28,
             "win": 8,
             "draw": null,
-            "loss": 19,
-            "for": 68,
-            "against": 87,
-            "diff": -19,
+            "loss": 20,
+            "for": 70,
+            "against": 92,
+            "diff": -22,
             "points": 27,
             "highlight": "#FFBBBB"
           },
@@ -55155,7 +55155,7 @@
       "league": "liiga-2026-27",
       "home": "Porin Ässät",
       "away": "KalPa Kuopio",
-      "score": null,
+      "score": "3-4",
       "date": "2026-12-05",
       "time": "16:30",
       "utc": "2026-12-05T16:30:00+00:00",
@@ -55167,7 +55167,7 @@
       "league": "liiga-2026-27",
       "home": "Lahti Pelicans",
       "away": "Jokerit Helsinki",
-      "score": null,
+      "score": "5-2",
       "date": "2026-12-05",
       "time": "16:30",
       "utc": "2026-12-05T16:30:00+00:00",
