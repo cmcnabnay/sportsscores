@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T22:07:31+00:00",
+  "updated": "2026-12-05T22:18:19+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1824,6 +1824,21 @@
       "League table · Table": {
         "rows": [
           {
+            "team": "Glasgow Warriors",
+            "played": 6,
+            "win": 4,
+            "draw": 2,
+            "loss": 0,
+            "for": 158,
+            "against": 122,
+            "diff": 36,
+            "points": 25,
+            "try_bonus": 5,
+            "losing_bonus": 0,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
             "team": "Sharks",
             "played": 6,
             "win": 5,
@@ -1865,21 +1880,6 @@
             "points": 23,
             "try_bonus": 5,
             "losing_bonus": 2,
-            "highlight": "#BBF3BB",
-            "status": null
-          },
-          {
-            "team": "Glasgow Warriors",
-            "played": 5,
-            "win": 4,
-            "draw": 1,
-            "loss": 0,
-            "for": 148,
-            "against": 112,
-            "diff": 36,
-            "points": 23,
-            "try_bonus": 5,
-            "losing_bonus": 0,
             "highlight": "#BBF3BB",
             "status": null
           },
@@ -1974,6 +1974,21 @@
             "status": null
           },
           {
+            "team": "Munster",
+            "played": 6,
+            "win": 2,
+            "draw": 1,
+            "loss": 3,
+            "for": 119,
+            "against": 118,
+            "diff": 1,
+            "points": 14,
+            "try_bonus": 2,
+            "losing_bonus": 2,
+            "highlight": "white",
+            "status": null
+          },
+          {
             "team": "Ulster",
             "played": 6,
             "win": 1,
@@ -1989,6 +2004,21 @@
             "status": null
           },
           {
+            "team": "Benetton Treviso",
+            "played": 6,
+            "win": 1,
+            "draw": 2,
+            "loss": 3,
+            "for": 125,
+            "against": 114,
+            "diff": 11,
+            "points": 13,
+            "try_bonus": 2,
+            "losing_bonus": 3,
+            "highlight": "white",
+            "status": null
+          },
+          {
             "team": "Ospreys",
             "played": 6,
             "win": 2,
@@ -2000,36 +2030,6 @@
             "points": 11,
             "try_bonus": 3,
             "losing_bonus": 0,
-            "highlight": "white",
-            "status": null
-          },
-          {
-            "team": "Benetton Treviso",
-            "played": 5,
-            "win": 1,
-            "draw": 1,
-            "loss": 3,
-            "for": 115,
-            "against": 104,
-            "diff": 11,
-            "points": 11,
-            "try_bonus": 2,
-            "losing_bonus": 3,
-            "highlight": "white",
-            "status": null
-          },
-          {
-            "team": "Munster",
-            "played": 5,
-            "win": 1,
-            "draw": 1,
-            "loss": 3,
-            "for": 93,
-            "against": 113,
-            "diff": -20,
-            "points": 10,
-            "try_bonus": 2,
-            "losing_bonus": 2,
             "highlight": "white",
             "status": null
           },
@@ -2050,13 +2050,13 @@
           },
           {
             "team": "Zebre",
-            "played": 5,
+            "played": 6,
             "win": 0,
             "draw": 0,
-            "loss": 5,
-            "for": 93,
-            "against": 199,
-            "diff": -106,
+            "loss": 6,
+            "for": 98,
+            "against": 225,
+            "diff": -127,
             "points": 2,
             "try_bonus": 2,
             "losing_bonus": 0,
@@ -54676,7 +54676,7 @@
       "time": "19:45",
       "utc": "2026-12-04T19:45:00+00:00",
       "venue": "Murrayfield",
-      "attendance": null,
+      "attendance": "6090",
       "source_id": "sofascore:16527491"
     },
     {
@@ -54990,7 +54990,7 @@
       "time": "15:00",
       "utc": "2026-12-05T15:00:00+00:00",
       "venue": "Kings Park Stadium",
-      "attendance": null,
+      "attendance": "33316",
       "source_id": "sofascore:16527499"
     },
     {
@@ -55257,7 +55257,7 @@
       "time": "17:15",
       "utc": "2026-12-05T17:15:00+00:00",
       "venue": "Parc y Scarlets",
-      "attendance": null,
+      "attendance": "6019",
       "source_id": "sofascore:16527495"
     },
     {
@@ -55420,7 +55420,7 @@
       "league": "urc-2026",
       "home": "Glasgow Warriors",
       "away": "Benetton Treviso",
-      "score": null,
+      "score": "10-10",
       "date": "2026-12-05",
       "time": "19:45",
       "utc": "2026-12-05T19:45:00+00:00",
@@ -55432,7 +55432,7 @@
       "league": "urc-2026",
       "home": "Zebre",
       "away": "Munster",
-      "score": null,
+      "score": "5-26",
       "date": "2026-12-05",
       "time": "19:45",
       "utc": "2026-12-05T19:45:00+00:00",
