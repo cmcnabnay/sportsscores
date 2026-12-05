@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T15:52:13+00:00",
+  "updated": "2026-12-05T16:03:19+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -2671,27 +2671,15 @@
       "Top 14 26/27": {
         "rows": [
           {
-            "team": "Pau",
-            "played": 10,
-            "win": 7,
-            "draw": null,
-            "loss": 3,
-            "for": 383,
-            "against": 291,
-            "diff": 92,
-            "points": 32,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Stade Toulousain",
-            "played": 10,
-            "win": 7,
+            "played": 11,
+            "win": 8,
             "draw": null,
             "loss": 3,
-            "for": 299,
-            "against": 244,
-            "diff": 55,
-            "points": 32,
+            "for": 328,
+            "against": 256,
+            "diff": 72,
+            "points": 36,
             "highlight": "#BBF3BB"
           },
           {
@@ -2703,6 +2691,18 @@
             "for": 313,
             "against": 217,
             "diff": 96,
+            "points": 32,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Pau",
+            "played": 10,
+            "win": 7,
+            "draw": null,
+            "loss": 3,
+            "for": 383,
+            "against": 291,
+            "diff": 92,
             "points": 32,
             "highlight": "#CCF9CC"
           },
@@ -2792,13 +2792,13 @@
           },
           {
             "team": "Racing 92",
-            "played": 10,
+            "played": 11,
             "win": 4,
             "draw": null,
-            "loss": 6,
-            "for": 249,
-            "against": 308,
-            "diff": -59,
+            "loss": 7,
+            "for": 261,
+            "against": 337,
+            "diff": -76,
             "points": 19,
             "highlight": "#F8F9FA"
           },
@@ -54755,7 +54755,7 @@
       "league": "top14-2026",
       "home": "Stade Toulousain",
       "away": "Racing 92",
-      "score": null,
+      "score": "29-12",
       "date": "2026-12-05",
       "time": "13:30",
       "utc": "2026-12-05T13:30:00+00:00",
@@ -61352,90 +61352,6 @@
       "source_id": "365scores:4809099"
     },
     {
-      "league": "top14-2026",
-      "home": "Montpellier Herault",
-      "away": "Bayonne",
-      "score": null,
-      "date": "2026-12-26",
-      "time": "16:00",
-      "utc": "2026-12-26T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535000"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Stade Toulousain",
-      "away": "Toulon",
-      "score": null,
-      "date": "2026-12-26",
-      "time": "16:00",
-      "utc": "2026-12-26T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535005"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Vannes",
-      "away": "La Rochelle",
-      "score": null,
-      "date": "2026-12-26",
-      "time": "16:00",
-      "utc": "2026-12-26T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535010"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Perpignan",
-      "away": "Lyon",
-      "score": null,
-      "date": "2026-12-26",
-      "time": "16:00",
-      "utc": "2026-12-26T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535006"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Pau",
-      "away": "Clermont Auvergne",
-      "score": null,
-      "date": "2026-12-26",
-      "time": "16:00",
-      "utc": "2026-12-26T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535001"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Racing 92",
-      "away": "Stade Francais Paris",
-      "score": null,
-      "date": "2026-12-26",
-      "time": "16:00",
-      "utc": "2026-12-26T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535012"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Castres Olympique",
-      "away": "Bordeaux Begles",
-      "score": null,
-      "date": "2026-12-26",
-      "time": "16:00",
-      "utc": "2026-12-26T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535003"
-    },
-    {
       "league": "shl-2026-27",
       "home": "Örebro HK",
       "away": "Växjö Lakers HC",
@@ -61616,6 +61532,18 @@
       "source_id": "365scores:4819995"
     },
     {
+      "league": "top14-2026",
+      "home": "Pau",
+      "away": "Clermont Auvergne",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "13:00",
+      "utc": "2026-12-27T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535001"
+    },
+    {
       "league": "del-2026-27",
       "home": "Grizzlys Wolfsburg",
       "away": "Eisbären Berlin",
@@ -61686,6 +61614,54 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809103"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Castres Olympique",
+      "away": "Bordeaux Begles",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "15:00",
+      "utc": "2026-12-27T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535003"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Vannes",
+      "away": "La Rochelle",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "15:00",
+      "utc": "2026-12-27T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535010"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Perpignan",
+      "away": "Lyon",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "15:00",
+      "utc": "2026-12-27T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535006"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Montpellier Herault",
+      "away": "Bayonne",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "15:00",
+      "utc": "2026-12-27T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535000"
     },
     {
       "league": "urc-2026",
@@ -61842,6 +61818,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809105"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Racing 92",
+      "away": "Stade Francais Paris",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "17:05",
+      "utc": "2026-12-27T17:05:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535012"
     },
     {
       "league": "premiership-2026",
@@ -62034,6 +62022,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4819999"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Stade Toulousain",
+      "away": "Toulon",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "20:05",
+      "utc": "2026-12-27T20:05:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535005"
     },
     {
       "league": "liiga-2026-27",
