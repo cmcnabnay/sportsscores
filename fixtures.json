@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T22:29:13+00:00",
+  "updated": "2026-12-05T22:40:16+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -2671,6 +2671,18 @@
       "Top 14 26/27": {
         "rows": [
           {
+            "team": "Pau",
+            "played": 11,
+            "win": 8,
+            "draw": null,
+            "loss": 3,
+            "for": 428,
+            "against": 300,
+            "diff": 128,
+            "points": 36,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Stade Toulousain",
             "played": 11,
             "win": 8,
@@ -2692,7 +2704,7 @@
             "against": 217,
             "diff": 96,
             "points": 32,
-            "highlight": "#BBF3BB"
+            "highlight": "#CCF9CC"
           },
           {
             "team": "Lyon",
@@ -2703,18 +2715,6 @@
             "for": 346,
             "against": 315,
             "diff": 31,
-            "points": 32,
-            "highlight": "#CCF9CC"
-          },
-          {
-            "team": "Pau",
-            "played": 10,
-            "win": 7,
-            "draw": null,
-            "loss": 3,
-            "for": 383,
-            "against": 291,
-            "diff": 92,
             "points": 32,
             "highlight": "#CCF9CC"
           },
@@ -2780,13 +2780,13 @@
           },
           {
             "team": "Stade Francais Paris",
-            "played": 10,
+            "played": 11,
             "win": 4,
             "draw": 1,
-            "loss": 5,
-            "for": 249,
-            "against": 269,
-            "diff": -20,
+            "loss": 6,
+            "for": 258,
+            "against": 314,
+            "diff": -56,
             "points": 21,
             "highlight": "#F8F9FA"
           },
@@ -5373,11 +5373,23 @@
             "played": 10,
             "win": 6,
             "draw": null,
-            "loss": 3,
-            "for": 865,
-            "against": 834,
-            "diff": 31,
+            "loss": 4,
+            "for": 910,
+            "against": 885,
+            "diff": 25,
             "points": 13,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Breogán",
+            "played": 10,
+            "win": 6,
+            "draw": null,
+            "loss": 4,
+            "for": 1049,
+            "against": 1024,
+            "diff": 25,
+            "points": 12,
             "highlight": "#FFFFBB"
           },
           {
@@ -5414,18 +5426,6 @@
             "against": 744,
             "diff": 53,
             "points": 10,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Breogán",
-            "played": 10,
-            "win": 5,
-            "draw": null,
-            "loss": 4,
-            "for": 998,
-            "against": 979,
-            "diff": 19,
-            "points": 11,
             "highlight": null
           },
           {
@@ -55372,7 +55372,7 @@
       "league": "liga-acb-2026-27",
       "home": "Monbus Obradoiro",
       "away": "Bilbao Basket",
-      "score": "102-118",
+      "score": "102-116",
       "date": "2026-12-05",
       "time": "18:30",
       "utc": "2026-12-05T18:30:00+00:00",
@@ -55444,7 +55444,7 @@
       "league": "top14-2026",
       "home": "Pau",
       "away": "Stade Francais Paris",
-      "score": null,
+      "score": "45-9",
       "date": "2026-12-05",
       "time": "20:00",
       "utc": "2026-12-05T20:00:00+00:00",
@@ -55456,7 +55456,7 @@
       "league": "liga-acb-2026-27",
       "home": "Casademont Zaragoza",
       "away": "Breogán",
-      "score": null,
+      "score": "94-100",
       "date": "2026-12-05",
       "time": "20:00",
       "utc": "2026-12-05T20:00:00+00:00",
