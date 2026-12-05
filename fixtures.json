@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T07:44:01+00:00",
+  "updated": "2026-12-05T15:42:09+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1870,15 +1870,15 @@
           },
           {
             "team": "Bulls",
-            "played": 5,
+            "played": 6,
             "win": 4,
             "draw": 0,
-            "loss": 1,
-            "for": 214,
-            "against": 106,
-            "diff": 108,
-            "points": 21,
-            "try_bonus": 4,
+            "loss": 2,
+            "for": 244,
+            "against": 145,
+            "diff": 99,
+            "points": 22,
+            "try_bonus": 5,
             "losing_bonus": 1,
             "highlight": "#BBF3BB",
             "status": null
@@ -1944,14 +1944,29 @@
             "status": null
           },
           {
+            "team": "Lions",
+            "played": 6,
+            "win": 3,
+            "draw": 0,
+            "loss": 3,
+            "for": 146,
+            "against": 192,
+            "diff": -46,
+            "points": 14,
+            "try_bonus": 2,
+            "losing_bonus": 0,
+            "highlight": "white",
+            "status": null
+          },
+          {
             "team": "Ospreys",
             "played": 6,
             "win": 2,
             "draw": 0,
             "loss": 4,
-            "for": 157,
-            "against": 154,
-            "diff": 3,
+            "for": 119,
+            "against": 192,
+            "diff": -73,
             "points": 11,
             "try_bonus": 3,
             "losing_bonus": 0,
@@ -2000,21 +2015,6 @@
             "points": 10,
             "try_bonus": 2,
             "losing_bonus": 2,
-            "highlight": "white",
-            "status": null
-          },
-          {
-            "team": "Lions",
-            "played": 5,
-            "win": 2,
-            "draw": 0,
-            "loss": 3,
-            "for": 107,
-            "against": 162,
-            "diff": -55,
-            "points": 9,
-            "try_bonus": 1,
-            "losing_bonus": 0,
             "highlight": "white",
             "status": null
           },
@@ -3794,13 +3794,13 @@
           },
           {
             "team": "SKA St. Petersburg",
-            "played": 32,
+            "played": 33,
             "win": 15,
             "draw": null,
-            "loss": 15,
-            "for": 97,
-            "against": 97,
-            "diff": 0,
+            "loss": 16,
+            "for": 100,
+            "against": 101,
+            "diff": -1,
             "points": 32,
             "highlight": "#BBF3BB"
           },
@@ -3851,13 +3851,13 @@
         "rows": [
           {
             "team": "Metallurg Magnitogorsk",
-            "played": 33,
+            "played": 34,
             "win": 22,
             "draw": null,
-            "loss": 7,
+            "loss": 8,
             "for": 119,
-            "against": 86,
-            "diff": 33,
+            "against": 89,
+            "diff": 30,
             "points": 48,
             "highlight": "#D6F9FF"
           },
@@ -3874,6 +3874,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Traktor Chelyabinsk",
+            "played": 35,
+            "win": 17,
+            "draw": null,
+            "loss": 12,
+            "for": 89,
+            "against": 82,
+            "diff": 7,
+            "points": 40,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Avangard Omsk",
             "played": 31,
             "win": 19,
@@ -3886,27 +3898,15 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Traktor Chelyabinsk",
-            "played": 34,
-            "win": 16,
-            "draw": null,
-            "loss": 12,
-            "for": 86,
-            "against": 82,
-            "diff": 4,
-            "points": 38,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Avtomobilist Yekaterinburg",
-            "played": 32,
-            "win": 16,
+            "played": 33,
+            "win": 17,
             "draw": null,
             "loss": 12,
-            "for": 81,
-            "against": 75,
-            "diff": 6,
-            "points": 36,
+            "for": 85,
+            "against": 78,
+            "diff": 7,
+            "points": 38,
             "highlight": "#BBF3BB"
           },
           {
@@ -13236,7 +13236,7 @@
   },
   "matrix_last_fetch": {
     "velez": "2026-12-05T01:18:41.990423+00:00",
-    "torpedo": "2026-12-05T01:18:41.990423+00:00",
+    "torpedo": "2026-12-05T15:41:10.976046+00:00",
     "velez:playoffs": "2026-12-05T01:18:41.990423+00:00"
   },
   "matches": [
@@ -54719,7 +54719,7 @@
       "league": "khl-2026-27",
       "home": "Metallurg Magnitogorsk",
       "away": "Traktor Chelyabinsk",
-      "score": null,
+      "score": "0-3",
       "date": "2026-12-05",
       "time": "11:30",
       "utc": "2026-12-05T11:30:00+00:00",
@@ -54731,7 +54731,7 @@
       "league": "khl-2026-27",
       "home": "Avtomobilist Yekaterinburg",
       "away": "SKA St. Petersburg",
-      "score": null,
+      "score": "4-3",
       "date": "2026-12-05",
       "time": "12:00",
       "utc": "2026-12-05T12:00:00+00:00",
@@ -54743,7 +54743,7 @@
       "league": "urc-2026",
       "home": "Lions",
       "away": "Bulls",
-      "score": null,
+      "score": "39-30",
       "date": "2026-12-05",
       "time": "12:30",
       "utc": "2026-12-05T12:30:00+00:00",
@@ -55043,7 +55043,7 @@
       "league": "russian-first-league-2026-27",
       "home": "Torpedo Moscow",
       "away": "Chelyabinsk",
-      "score": "-",
+      "score": "1-0",
       "date": "2026-12-05",
       "time": "16:00",
       "utc": "2026-12-05T13:00:00+00:00",
@@ -84326,18 +84326,6 @@
       "source_id": "sofascore:16534915"
     },
     {
-      "league": "urc-2026",
-      "home": "Sharks",
-      "away": "Connacht",
-      "score": null,
-      "date": "2027-05-08",
-      "time": "11:30",
-      "utc": "2027-05-08T11:30:00+00:00",
-      "venue": "Kings Park Stadium",
-      "attendance": null,
-      "source_id": "sofascore:16534930"
-    },
-    {
       "league": "premiership-2026",
       "home": "Bristol Bears",
       "away": "Saracens",
@@ -84396,18 +84384,6 @@
       "venue": "London",
       "attendance": null,
       "source_id": "sofascore:16662777"
-    },
-    {
-      "league": "urc-2026",
-      "home": "Bulls",
-      "away": "Glasgow Warriors",
-      "score": null,
-      "date": "2027-05-08",
-      "time": "14:00",
-      "utc": "2027-05-08T14:00:00+00:00",
-      "venue": "Loftus Versfeld Stadium",
-      "attendance": null,
-      "source_id": "sofascore:16534908"
     },
     {
       "league": "top14-2026",
