@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T16:13:50+00:00",
+  "updated": "2026-12-05T16:15:21+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -12691,53 +12691,9 @@
       "Series · Men's series": {
         "rows": [
           {
-            "team": "Argentina",
-            "legs": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "leg_highlights": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "points": null,
-            "diff": null,
-            "highlight": null
-          },
-          {
-            "team": "Australia",
-            "legs": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "leg_highlights": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "points": null,
-            "diff": null,
-            "highlight": null
-          },
-          {
             "team": "Fiji",
             "legs": [
-              null,
+              "20",
               null,
               null,
               null,
@@ -12745,21 +12701,21 @@
               null
             ],
             "leg_highlights": [
-              null,
+              "gold",
               null,
               null,
               null,
               null,
               null
             ],
-            "points": null,
-            "diff": null,
+            "points": 20,
+            "diff": 68,
             "highlight": null
           },
           {
-            "team": "France",
+            "team": "Argentina",
             "legs": [
-              null,
+              "18",
               null,
               null,
               null,
@@ -12767,43 +12723,43 @@
               null
             ],
             "leg_highlights": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "points": null,
-            "diff": null,
-            "highlight": null
-          },
-          {
-            "team": "New Zealand",
-            "legs": [
-              null,
+              "silver",
               null,
               null,
               null,
               null,
               null
             ],
-            "leg_highlights": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "points": null,
-            "diff": null,
+            "points": 18,
+            "diff": 30,
             "highlight": null
           },
           {
             "team": "South Africa",
             "legs": [
+              "16",
               null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              "#CD7F32",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": 16,
+            "diff": 19,
+            "highlight": null
+          },
+          {
+            "team": "France",
+            "legs": [
+              "14",
               null,
               null,
               null,
@@ -12818,14 +12774,36 @@
               null,
               null
             ],
-            "points": null,
-            "diff": null,
+            "points": 14,
+            "diff": -14,
+            "highlight": null
+          },
+          {
+            "team": "New Zealand",
+            "legs": [
+              "12",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": 12,
+            "diff": 12,
             "highlight": null
           },
           {
             "team": "Spain",
             "legs": [
-              null,
+              "10",
               null,
               null,
               null,
@@ -12840,14 +12818,36 @@
               null,
               null
             ],
-            "points": null,
-            "diff": null,
+            "points": 10,
+            "diff": -27,
+            "highlight": null
+          },
+          {
+            "team": "Australia",
+            "legs": [
+              "8",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": 8,
+            "diff": -51,
             "highlight": null
           },
           {
             "team": "United States",
             "legs": [
-              null,
+              "6",
               null,
               null,
               null,
@@ -12862,8 +12862,8 @@
               null,
               null
             ],
-            "points": null,
-            "diff": null,
+            "points": 6,
+            "diff": -37,
             "highlight": null
           }
         ],
@@ -13235,9 +13235,9 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-12-05T01:18:41.990423+00:00",
-    "torpedo": "2026-12-05T15:41:10.976046+00:00",
-    "velez:playoffs": "2026-12-05T01:18:41.990423+00:00"
+    "velez": "2026-12-05T16:15:04.168816+00:00",
+    "torpedo": "2026-12-05T16:15:04.168816+00:00",
+    "velez:playoffs": "2026-12-05T16:15:04.168816+00:00"
   },
   "matches": [
     {
@@ -54716,6 +54716,54 @@
       "source_id": "sofascore:16535142"
     },
     {
+      "league": "svns-2027",
+      "home": "France",
+      "away": "United States",
+      "score": "17-22",
+      "date": "2026-12-05",
+      "time": "10:08",
+      "utc": "2026-12-05T10:08:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677323"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Fiji",
+      "away": "New Zealand",
+      "score": "12-7",
+      "date": "2026-12-05",
+      "time": "10:30",
+      "utc": "2026-12-05T10:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677333"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Argentina",
+      "away": "Spain",
+      "score": "26-0",
+      "date": "2026-12-05",
+      "time": "10:52",
+      "utc": "2026-12-05T10:52:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677326"
+    },
+    {
+      "league": "svns-2027",
+      "home": "South Africa",
+      "away": "Australia",
+      "score": "19-12",
+      "date": "2026-12-05",
+      "time": "11:14",
+      "utc": "2026-12-05T11:14:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677328"
+    },
+    {
       "league": "khl-2026-27",
       "home": "Metallurg Magnitogorsk",
       "away": "Traktor Chelyabinsk",
@@ -54752,6 +54800,18 @@
       "source_id": "sofascore:16527493"
     },
     {
+      "league": "svns-2027",
+      "home": "New Zealand",
+      "away": "United States",
+      "score": "38-12",
+      "date": "2026-12-05",
+      "time": "13:29",
+      "utc": "2026-12-05T13:29:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677325"
+    },
+    {
       "league": "top14-2026",
       "home": "Stade Toulousain",
       "away": "Racing 92",
@@ -54762,6 +54822,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16534995"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Fiji",
+      "away": "France",
+      "score": "19-26",
+      "date": "2026-12-05",
+      "time": "13:51",
+      "utc": "2026-12-05T13:51:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677324"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Spain",
+      "away": "Australia",
+      "score": "0-12",
+      "date": "2026-12-05",
+      "time": "14:13",
+      "utc": "2026-12-05T14:13:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677327"
     },
     {
       "league": "shl-2026-27",
@@ -54810,6 +54894,18 @@
       "venue": "Winpos arena",
       "attendance": null,
       "source_id": "sofascore:16230870"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Argentina",
+      "away": "South Africa",
+      "score": "7-33",
+      "date": "2026-12-05",
+      "time": "14:35",
+      "utc": "2026-12-05T14:35:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677334"
     },
     {
       "league": "premiership-2026",
@@ -55148,6 +55244,18 @@
       "source_id": "sofascore:16230855"
     },
     {
+      "league": "svns-2027",
+      "home": "Fiji",
+      "away": "United States",
+      "score": null,
+      "date": "2026-12-05",
+      "time": "17:10",
+      "utc": "2026-12-05T17:10:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677331"
+    },
+    {
       "league": "urc-2026",
       "home": "Scarlets",
       "away": "Connacht",
@@ -55208,6 +55316,30 @@
       "source_id": "365scores:4846958"
     },
     {
+      "league": "svns-2027",
+      "home": "France",
+      "away": "New Zealand",
+      "score": null,
+      "date": "2026-12-05",
+      "time": "17:32",
+      "utc": "2026-12-05T17:32:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677329"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Argentina",
+      "away": "Australia",
+      "score": null,
+      "date": "2026-12-05",
+      "time": "17:54",
+      "utc": "2026-12-05T17:54:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677332"
+    },
+    {
       "league": "lnb-elite-2026-27",
       "home": "Limoges",
       "away": "Cholet",
@@ -55218,6 +55350,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4846962"
+    },
+    {
+      "league": "svns-2027",
+      "home": "South Africa",
+      "away": "Spain",
+      "score": null,
+      "date": "2026-12-05",
+      "time": "18:21",
+      "utc": "2026-12-05T18:21:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17677330"
     },
     {
       "league": "liga-acb-2026-27",
