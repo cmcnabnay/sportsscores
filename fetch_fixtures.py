@@ -470,7 +470,11 @@ LEAGUES = {
                      "Pool B": ["Fiji", "France", "Spain", "New Zealand"],
                  }},
                 {"label": "Cape Town", "page": "2026_South_Africa_Sevens",
-                 "start": "2026-12-05", "end": "2026-12-06", "venue": "DHL Stadium, Cape Town"},
+                 "start": "2026-12-05", "end": "2026-12-06", "venue": "DHL Stadium, Cape Town",
+                 "pools": {
+                     "Pool A": ["New Zealand", "France", "Fiji", "United States"],
+                     "Pool B": ["South Africa", "Australia", "Argentina", "Spain"],
+                 }},
                 {"label": "Singapore", "page": "2027_Singapore_Sevens",
                  "start": "2027-01-30", "end": "2027-01-31", "venue": "National Stadium, Singapore"},
                 {"label": "Perth", "page": "2027_Australia_Sevens",
@@ -5918,6 +5922,14 @@ def update_svns_standings(data, key, cfg, now, fetch_series=True):
 
     today = now.date()
     for leg in svns["legs"]:
+        # SofaScore sends no venue for sevens games, and every game of a
+        # leg is played in the one stadium - so stamp the leg's venue on
+        # each of its games (stored ones too, so old rows pick it up).
+        if leg.get("venue"):
+            for m in _svns_leg_matches(data["matches"], key, leg):
+                if not m.get("venue"):
+                    m["venue"] = leg["venue"]
+
         pools = leg.get("pools")
         if not pools:  # a previous run's draw, read back off the stored tables
             prefix = f"{leg['label']} · "
