@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T20:29:46+00:00",
+  "updated": "2026-12-05T20:40:36+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5871,9 +5871,9 @@
             "win": 7,
             "draw": null,
             "loss": 3,
-            "for": 845,
-            "against": 761,
-            "diff": 84,
+            "for": 883,
+            "against": 800,
+            "diff": 83,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -5931,9 +5931,9 @@
             "win": 5,
             "draw": null,
             "loss": 6,
-            "for": 876,
-            "against": 921,
-            "diff": -45,
+            "for": 893,
+            "against": 949,
+            "diff": -56,
             "points": 1,
             "highlight": "#FFFFBB"
           },
@@ -5955,9 +5955,9 @@
             "win": 4,
             "draw": null,
             "loss": 6,
-            "for": 809,
-            "against": 837,
-            "diff": -28,
+            "for": 848,
+            "against": 875,
+            "diff": -27,
             "points": 2,
             "highlight": null
           },
@@ -5979,9 +5979,9 @@
             "win": 3,
             "draw": null,
             "loss": 7,
-            "for": 835,
-            "against": 866,
-            "diff": -31,
+            "for": 863,
+            "against": 883,
+            "diff": -20,
             "points": 2,
             "highlight": null
           },
@@ -55336,13 +55336,25 @@
       "league": "lnb-elite-2026-27",
       "home": "Limoges",
       "away": "Cholet",
-      "score": null,
+      "score": "94-78",
       "date": "2026-12-05",
       "time": "18:00",
       "utc": "2026-12-05T18:00:00+00:00",
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4846962"
+    },
+    {
+      "league": "lnb-elite-2026-27",
+      "home": "Gravelines",
+      "away": "Chalon-sur-Saône",
+      "score": "83-79",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "utc": "2026-12-05T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4846960"
     },
     {
       "league": "svns-2027",
