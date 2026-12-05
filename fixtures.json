@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T20:51:15+00:00",
+  "updated": "2026-12-05T21:03:08+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4674,6 +4674,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Reyer Venezia",
+            "played": 10,
+            "win": 6,
+            "draw": null,
+            "loss": 4,
+            "for": 866,
+            "against": 870,
+            "diff": -4,
+            "points": 12,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Scaligera Basket Verona",
             "played": 9,
             "win": 5,
@@ -4682,18 +4694,6 @@
             "for": 805,
             "against": 815,
             "diff": -10,
-            "points": 10,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Reyer Venezia",
-            "played": 9,
-            "win": 5,
-            "draw": null,
-            "loss": 4,
-            "for": 774,
-            "against": 797,
-            "diff": -23,
             "points": 10,
             "highlight": "#BBF3BB"
           },
@@ -4735,13 +4735,13 @@
           },
           {
             "team": "Derthona Basket Tortona",
-            "played": 9,
+            "played": 10,
             "win": 4,
             "draw": null,
-            "loss": 5,
-            "for": 775,
-            "against": 809,
-            "diff": -34,
+            "loss": 6,
+            "for": 848,
+            "against": 901,
+            "diff": -53,
             "points": 8,
             "highlight": null
           },
@@ -5370,14 +5370,14 @@
           },
           {
             "team": "Casademont Zaragoza",
-            "played": 9,
+            "played": 10,
             "win": 6,
             "draw": null,
             "loss": 3,
-            "for": 816,
-            "against": 785,
+            "for": 865,
+            "against": 834,
             "diff": 31,
-            "points": 12,
+            "points": 13,
             "highlight": "#FFFFBB"
           },
           {
@@ -5386,9 +5386,9 @@
             "win": 6,
             "draw": null,
             "loss": 4,
-            "for": 856,
-            "against": 863,
-            "diff": -7,
+            "for": 922,
+            "against": 914,
+            "diff": 8,
             "points": 12,
             "highlight": "#FFFFBB"
           },
@@ -5418,14 +5418,14 @@
           },
           {
             "team": "Breogán",
-            "played": 9,
+            "played": 10,
             "win": 5,
             "draw": null,
             "loss": 4,
-            "for": 949,
-            "against": 930,
+            "for": 998,
+            "against": 979,
             "diff": 19,
-            "points": 10,
+            "points": 11,
             "highlight": null
           },
           {
@@ -5470,9 +5470,9 @@
             "win": 4,
             "draw": null,
             "loss": 6,
-            "for": 857,
-            "against": 917,
-            "diff": -60,
+            "for": 908,
+            "against": 983,
+            "diff": -75,
             "points": 9,
             "highlight": null
           },
@@ -55372,7 +55372,7 @@
       "league": "liga-acb-2026-27",
       "home": "Monbus Obradoiro",
       "away": "Bilbao Basket",
-      "score": null,
+      "score": "102-118",
       "date": "2026-12-05",
       "time": "18:30",
       "utc": "2026-12-05T18:30:00+00:00",
@@ -55384,7 +55384,7 @@
       "league": "lega-a-2026-27",
       "home": "Reyer Venezia",
       "away": "Derthona Basket Tortona",
-      "score": null,
+      "score": "92-73",
       "date": "2026-12-05",
       "time": "18:30",
       "utc": "2026-12-05T18:30:00+00:00",
@@ -60013,6 +60013,18 @@
       "source_id": "365scores:4819988"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Maxima Roma",
+      "away": "Pallacanestro Trieste",
+      "score": null,
+      "date": "2026-12-20",
+      "time": "11:00",
+      "utc": "2026-12-20T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810634"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Valencia Basket",
       "away": "La Laguna Tenerife",
@@ -60227,18 +60239,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4819990"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Maxima Roma",
-      "away": "Pallacanestro Trieste",
-      "score": null,
-      "date": "2026-12-20",
-      "time": "16:00",
-      "utc": "2026-12-20T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810634"
     },
     {
       "league": "bbl-2026-27",
