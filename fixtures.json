@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-05T19:57:14+00:00",
+  "updated": "2026-12-05T20:08:44+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -2894,9 +2894,9 @@
             "win": 7,
             "draw": null,
             "loss": 4,
-            "for": 879,
-            "against": 861,
-            "diff": 18,
+            "for": 959,
+            "against": 935,
+            "diff": 24,
             "points": 14,
             "highlight": "#BBF3BB"
           },
@@ -2961,6 +2961,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Hamburg Towers",
+            "played": 11,
+            "win": 5,
+            "draw": null,
+            "loss": 6,
+            "for": 906,
+            "against": 967,
+            "diff": -61,
+            "points": 10,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Bv Chemnitz 99",
             "played": 11,
             "win": 4,
@@ -2969,18 +2981,6 @@
             "for": 988,
             "against": 967,
             "diff": 21,
-            "points": 8,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Wurzburg Baskets",
-            "played": 11,
-            "win": 4,
-            "draw": null,
-            "loss": 7,
-            "for": 836,
-            "against": 861,
-            "diff": -25,
             "points": 8,
             "highlight": null
           },
@@ -2997,26 +2997,26 @@
             "highlight": null
           },
           {
-            "team": "SC Rasta Vechta",
-            "played": 10,
+            "team": "Wurzburg Baskets",
+            "played": 11,
             "win": 4,
             "draw": null,
-            "loss": 6,
-            "for": 862,
-            "against": 903,
-            "diff": -41,
+            "loss": 7,
+            "for": 910,
+            "against": 941,
+            "diff": -31,
             "points": 8,
             "highlight": null
           },
           {
-            "team": "Hamburg Towers",
-            "played": 10,
+            "team": "SC Rasta Vechta",
+            "played": 11,
             "win": 4,
             "draw": null,
-            "loss": 6,
-            "for": 847,
-            "against": 911,
-            "diff": -64,
+            "loss": 7,
+            "for": 918,
+            "against": 962,
+            "diff": -44,
             "points": 8,
             "highlight": null
           },
@@ -5739,6 +5739,18 @@
             "highlight": null
           },
           {
+            "team": "Saracens",
+            "played": 6,
+            "win": 4,
+            "draw": null,
+            "loss": 2,
+            "for": 172,
+            "against": 158,
+            "diff": 14,
+            "points": 20,
+            "highlight": null
+          },
+          {
             "team": "Bath Rugby",
             "played": 6,
             "win": 3,
@@ -5752,25 +5764,13 @@
           },
           {
             "team": "Northampton Saints",
-            "played": 5,
+            "played": 6,
             "win": 3,
             "draw": null,
-            "loss": 2,
-            "for": 191,
-            "against": 157,
-            "diff": 34,
-            "points": 16,
-            "highlight": null
-          },
-          {
-            "team": "Saracens",
-            "played": 5,
-            "win": 3,
-            "draw": null,
-            "loss": 2,
-            "for": 141,
-            "against": 130,
-            "diff": 11,
+            "loss": 3,
+            "for": 219,
+            "against": 188,
+            "diff": 31,
             "points": 16,
             "highlight": null
           },
@@ -55264,7 +55264,7 @@
       "league": "premiership-2026",
       "home": "Saracens",
       "away": "Northampton Saints",
-      "score": null,
+      "score": "31-28",
       "date": "2026-12-05",
       "time": "17:30",
       "utc": "2026-12-05T17:30:00+00:00",
@@ -55276,7 +55276,7 @@
       "league": "bbl-2026-27",
       "home": "N.R. Ludwigsburg",
       "away": "Wurzburg Baskets",
-      "score": null,
+      "score": "88-81",
       "date": "2026-12-05",
       "time": "17:30",
       "utc": "2026-12-05T17:30:00+00:00",
