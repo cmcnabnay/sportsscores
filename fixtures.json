@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-06T11:40:01+00:00",
+  "updated": "2026-12-06T11:51:15+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1117,21 +1117,21 @@
             {
               "seed1": "A1",
               "team1": "France",
-              "score1": null,
+              "score1": 19,
               "seed2": "B2",
               "team2": "Argentina",
-              "score2": null,
-              "date": null,
+              "score2": 21,
+              "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             },
             {
               "seed1": "B1",
               "team1": "South Africa",
-              "score1": null,
+              "score1": 21,
               "seed2": "A2",
               "team2": "Fiji",
-              "score2": null,
-              "date": null,
+              "score2": 17,
+              "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             }
           ]
@@ -1141,10 +1141,10 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
+              "team1": "Argentina",
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "South Africa",
               "score2": null,
               "date": null,
               "venue": "DHL Stadium, Cape Town"
@@ -1156,10 +1156,10 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
+              "team1": "France",
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "Fiji",
               "score2": null,
               "date": null,
               "venue": "DHL Stadium, Cape Town"
@@ -1181,20 +1181,20 @@
             {
               "seed1": "A3",
               "team1": "New Zealand",
-              "score1": null,
+              "score1": 31,
               "seed2": "B4",
               "team2": "Spain",
-              "score2": null,
+              "score2": 7,
               "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             },
             {
               "seed1": "B3",
               "team1": "Australia",
-              "score1": null,
+              "score1": 31,
               "seed2": "A4",
               "team2": "United States",
-              "score2": null,
+              "score2": 21,
               "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             }
@@ -1205,12 +1205,12 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
+              "team1": "New Zealand",
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "Australia",
               "score2": null,
-              "date": null,
+              "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             }
           ]
@@ -1220,10 +1220,10 @@
           "matches": [
             {
               "seed1": null,
-              "team1": null,
+              "team1": "Spain",
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "United States",
               "score2": null,
               "date": null,
               "venue": "DHL Stadium, Cape Town"
@@ -55468,7 +55468,7 @@
       "league": "svns-2027",
       "home": "New Zealand",
       "away": "Spain",
-      "score": null,
+      "score": "31-7",
       "date": "2026-12-06",
       "time": "09:14",
       "utc": "2026-12-06T09:14:00+00:00",
@@ -55480,13 +55480,25 @@
       "league": "svns-2027",
       "home": "Australia",
       "away": "United States",
-      "score": null,
+      "score": "31-21",
       "date": "2026-12-06",
       "time": "09:36",
       "utc": "2026-12-06T09:36:00+00:00",
       "venue": "DHL Stadium, Cape Town",
       "attendance": null,
       "source_id": "sofascore:17705427"
+    },
+    {
+      "league": "svns-2027",
+      "home": "France",
+      "away": "Argentina",
+      "score": "19-21",
+      "date": "2026-12-06",
+      "time": "10:52",
+      "utc": "2026-12-06T10:52:00+00:00",
+      "venue": "DHL Stadium, Cape Town",
+      "attendance": null,
+      "source_id": "sofascore:17707128"
     },
     {
       "league": "khl-2026-27",
@@ -55535,6 +55547,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810451"
+    },
+    {
+      "league": "svns-2027",
+      "home": "South Africa",
+      "away": "Fiji",
+      "score": "21-17",
+      "date": "2026-12-06",
+      "time": "11:14",
+      "utc": "2026-12-06T11:14:00+00:00",
+      "venue": "DHL Stadium, Cape Town",
+      "attendance": null,
+      "source_id": "sofascore:17707129"
     },
     {
       "league": "khl-2026-27",
@@ -55607,6 +55631,18 @@
       "venue": "Curt-Frenzel-Stadion",
       "attendance": null,
       "source_id": "sofascore:16422585"
+    },
+    {
+      "league": "svns-2027",
+      "home": "New Zealand",
+      "away": "Australia",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "13:04",
+      "utc": "2026-12-06T13:04:00+00:00",
+      "venue": "DHL Stadium, Cape Town",
+      "attendance": null,
+      "source_id": "sofascore:17707468"
     },
     {
       "league": "bbl-2026-27",
