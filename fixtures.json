@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-06T15:29:13+00:00",
+  "updated": "2026-12-06T15:41:01+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1146,7 +1146,7 @@
               "seed2": null,
               "team2": "South Africa",
               "score2": null,
-              "date": null,
+              "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             }
           ]
@@ -1157,11 +1157,11 @@
             {
               "seed1": null,
               "team1": "France",
-              "score1": null,
+              "score1": 38,
               "seed2": null,
               "team2": "Fiji",
-              "score2": null,
-              "date": null,
+              "score2": 17,
+              "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             }
           ],
@@ -1206,10 +1206,10 @@
             {
               "seed1": null,
               "team1": "New Zealand",
-              "score1": null,
+              "score1": 17,
               "seed2": null,
               "team2": "Australia",
-              "score2": null,
+              "score2": 12,
               "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             }
@@ -1221,11 +1221,11 @@
             {
               "seed1": null,
               "team1": "Spain",
-              "score1": null,
+              "score1": 5,
               "seed2": null,
               "team2": "United States",
-              "score2": null,
-              "date": null,
+              "score2": 7,
+              "date": "2026-12-06",
               "venue": "DHL Stadium, Cape Town"
             }
           ],
@@ -3555,13 +3555,13 @@
           },
           {
             "team": "Nürnberg Ice Tigers",
-            "played": 23,
+            "played": 24,
             "win": 14,
             "draw": null,
-            "loss": 9,
-            "for": 79,
-            "against": 54,
-            "diff": 25,
+            "loss": 10,
+            "for": 82,
+            "against": 58,
+            "diff": 24,
             "points": 44,
             "highlight": "#BBF3BB"
           },
@@ -3578,6 +3578,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Augsburger Panther",
+            "played": 23,
+            "win": 13,
+            "draw": null,
+            "loss": 10,
+            "for": 75,
+            "against": 70,
+            "diff": 5,
+            "points": 36,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Pinguins Bremerhaven",
             "played": 22,
             "win": 11,
@@ -3590,16 +3602,16 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Augsburger Panther",
-            "played": 22,
+            "team": "Schwenningen Wild Wings",
+            "played": 25,
             "win": 12,
             "draw": null,
-            "loss": 10,
-            "for": 73,
-            "against": 69,
-            "diff": 4,
-            "points": 33,
-            "highlight": "#BBF3BB"
+            "loss": 13,
+            "for": 67,
+            "against": 80,
+            "diff": -13,
+            "points": 34,
+            "highlight": "#BBF3FF"
           },
           {
             "team": "Kölner Haie",
@@ -3627,26 +3639,14 @@
           },
           {
             "team": "ERC Ingolstadt",
-            "played": 23,
-            "win": 11,
-            "draw": null,
-            "loss": 12,
-            "for": 73,
-            "against": 81,
-            "diff": -8,
-            "points": 32,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Schwenningen Wild Wings",
             "played": 24,
             "win": 11,
             "draw": null,
             "loss": 13,
-            "for": 63,
-            "against": 77,
-            "diff": -14,
-            "points": 31,
+            "for": 74,
+            "against": 83,
+            "diff": -9,
+            "points": 32,
             "highlight": "#BBF3FF"
           },
           {
@@ -3711,13 +3711,13 @@
           {
             "team": "CSKA Moscow",
             "played": 34,
-            "win": 23,
+            "win": 24,
             "draw": null,
             "loss": 6,
-            "for": 104,
-            "against": 61,
-            "diff": 43,
-            "points": 50,
+            "for": 106,
+            "against": 62,
+            "diff": 44,
+            "points": 52,
             "highlight": "#D6F9FF"
           },
           {
@@ -3782,14 +3782,14 @@
           },
           {
             "team": "Dinamo Minsk",
-            "played": 33,
-            "win": 14,
+            "played": 34,
+            "win": 15,
             "draw": null,
             "loss": 12,
-            "for": 82,
+            "for": 83,
             "against": 86,
-            "diff": -4,
-            "points": 35,
+            "diff": -3,
+            "points": 37,
             "highlight": "#BBF3BB"
           },
           {
@@ -3809,22 +3809,22 @@
             "played": 31,
             "win": 15,
             "draw": null,
-            "loss": 12,
-            "for": 80,
-            "against": 84,
-            "diff": -4,
+            "loss": 13,
+            "for": 82,
+            "against": 88,
+            "diff": -6,
             "points": 32,
             "highlight": null
           },
           {
             "team": "HC Sochi",
-            "played": 34,
+            "played": 35,
             "win": 10,
             "draw": null,
-            "loss": 22,
+            "loss": 23,
             "for": 60,
-            "against": 117,
-            "diff": -57,
+            "against": 118,
+            "diff": -58,
             "points": 22,
             "highlight": null
           },
@@ -3833,10 +3833,10 @@
             "played": 34,
             "win": 7,
             "draw": null,
-            "loss": 21,
-            "for": 51,
-            "against": 108,
-            "diff": -57,
+            "loss": 22,
+            "for": 52,
+            "against": 110,
+            "diff": -58,
             "points": 19,
             "highlight": null
           }
@@ -3946,6 +3946,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Admiral Vladivostok",
+            "played": 33,
+            "win": 13,
+            "draw": null,
+            "loss": 16,
+            "for": 83,
+            "against": 99,
+            "diff": -16,
+            "points": 30,
+            "highlight": null
+          },
+          {
             "team": "Sibir Novosibirsk",
             "played": 34,
             "win": 13,
@@ -3967,18 +3979,6 @@
             "against": 81,
             "diff": -7,
             "points": 29,
-            "highlight": null
-          },
-          {
-            "team": "Admiral Vladivostok",
-            "played": 33,
-            "win": 12,
-            "draw": null,
-            "loss": 16,
-            "for": 79,
-            "against": 97,
-            "diff": -18,
-            "points": 28,
             "highlight": null
           }
         ],
@@ -55598,10 +55598,22 @@
       "source_id": "365scores:4819957"
     },
     {
+      "league": "svns-2027",
+      "home": "Spain",
+      "away": "United States",
+      "score": "5-7",
+      "date": "2026-12-06",
+      "time": "12:20",
+      "utc": "2026-12-06T12:20:00+00:00",
+      "venue": "DHL Stadium, Cape Town",
+      "attendance": null,
+      "source_id": "sofascore:17708127"
+    },
+    {
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "CSKA Moscow",
-      "score": null,
+      "score": "2-3",
       "date": "2026-12-06",
       "time": "13:00",
       "utc": "2026-12-06T13:00:00+00:00",
@@ -55613,7 +55625,7 @@
       "league": "del-2026-27",
       "home": "Schwenningen Wild Wings",
       "away": "Nürnberg Ice Tigers",
-      "score": null,
+      "score": "4-3",
       "date": "2026-12-06",
       "time": "13:00",
       "utc": "2026-12-06T13:00:00+00:00",
@@ -55625,7 +55637,7 @@
       "league": "del-2026-27",
       "home": "Augsburger Panther",
       "away": "ERC Ingolstadt",
-      "score": null,
+      "score": "2-1",
       "date": "2026-12-06",
       "time": "13:00",
       "utc": "2026-12-06T13:00:00+00:00",
@@ -55637,7 +55649,7 @@
       "league": "svns-2027",
       "home": "New Zealand",
       "away": "Australia",
-      "score": null,
+      "score": "17-12",
       "date": "2026-12-06",
       "time": "13:04",
       "utc": "2026-12-06T13:04:00+00:00",
@@ -55718,6 +55730,18 @@
       "source_id": "365scores:4905321"
     },
     {
+      "league": "svns-2027",
+      "home": "France",
+      "away": "Fiji",
+      "score": "38-17",
+      "date": "2026-12-06",
+      "time": "14:12",
+      "utc": "2026-12-06T14:12:00+00:00",
+      "venue": "DHL Stadium, Cape Town",
+      "attendance": null,
+      "source_id": "sofascore:17707988"
+    },
+    {
       "league": "premiership-2026",
       "home": "Sale Sharks",
       "away": "Exeter Chiefs",
@@ -55740,6 +55764,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810453"
+    },
+    {
+      "league": "svns-2027",
+      "home": "Argentina",
+      "away": "South Africa",
+      "score": null,
+      "date": "2026-12-06",
+      "time": "15:13",
+      "utc": "2026-12-06T15:13:00+00:00",
+      "venue": "DHL Stadium, Cape Town",
+      "attendance": null,
+      "source_id": "sofascore:17707989"
     },
     {
       "league": "bbl-2026-27",
