@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-06T13:51:12+00:00",
+  "updated": "2026-12-06T14:02:54+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3711,13 +3711,13 @@
           {
             "team": "CSKA Moscow",
             "played": 34,
-            "win": 24,
+            "win": 23,
             "draw": null,
             "loss": 6,
             "for": 104,
-            "against": 60,
-            "diff": 44,
-            "points": 52,
+            "against": 61,
+            "diff": 43,
+            "points": 50,
             "highlight": "#D6F9FF"
           },
           {
@@ -3749,10 +3749,10 @@
             "played": 35,
             "win": 20,
             "draw": null,
-            "loss": 12,
+            "loss": 13,
             "for": 83,
-            "against": 78,
-            "diff": 5,
+            "against": 79,
+            "diff": 4,
             "points": 42,
             "highlight": "#BBF3FF"
           },
@@ -3762,15 +3762,15 @@
             "win": 18,
             "draw": null,
             "loss": 12,
-            "for": 90,
-            "against": 76,
-            "diff": 14,
+            "for": 92,
+            "against": 77,
+            "diff": 15,
             "points": 41,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Dynamo Moscow",
-            "played": 34,
+            "played": 35,
             "win": 18,
             "draw": null,
             "loss": 11,
@@ -3806,7 +3806,7 @@
           },
           {
             "team": "Shanghai Dragons",
-            "played": 30,
+            "played": 31,
             "win": 15,
             "draw": null,
             "loss": 12,
@@ -3833,10 +3833,10 @@
             "played": 34,
             "win": 7,
             "draw": null,
-            "loss": 22,
-            "for": 50,
+            "loss": 21,
+            "for": 51,
             "against": 108,
-            "diff": -58,
+            "diff": -57,
             "points": 19,
             "highlight": null
           }
@@ -3910,6 +3910,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Salavat Yulayev Ufa",
+            "played": 34,
+            "win": 18,
+            "draw": null,
+            "loss": 13,
+            "for": 99,
+            "against": 101,
+            "diff": -2,
+            "points": 38,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Amur Khabarovsk",
             "played": 33,
             "win": 16,
@@ -3922,26 +3934,14 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Salavat Yulayev Ufa",
-            "played": 34,
-            "win": 17,
-            "draw": null,
-            "loss": 13,
-            "for": 98,
-            "against": 101,
-            "diff": -3,
-            "points": 36,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Barys Astana",
             "played": 34,
             "win": 17,
             "draw": null,
             "loss": 16,
-            "for": 103,
-            "against": 95,
-            "diff": 8,
+            "for": 104,
+            "against": 97,
+            "diff": 7,
             "points": 35,
             "highlight": "#BBF3BB"
           },
@@ -3959,7 +3959,7 @@
           },
           {
             "team": "AK Bars",
-            "played": 34,
+            "played": 35,
             "win": 13,
             "draw": null,
             "loss": 16,
@@ -3971,7 +3971,7 @@
           },
           {
             "team": "Admiral Vladivostok",
-            "played": 32,
+            "played": 33,
             "win": 12,
             "draw": null,
             "loss": 16,
@@ -55510,6 +55510,7 @@
       "utc": "2026-12-06T11:00:00+00:00",
       "venue": null,
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4905323"
     },
     {
@@ -55564,7 +55565,7 @@
       "league": "khl-2026-27",
       "home": "Salavat Yulayev Ufa",
       "away": "Severstal Cherepovets",
-      "score": null,
+      "score": "3-2",
       "date": "2026-12-06",
       "time": "11:30",
       "utc": "2026-12-06T11:30:00+00:00",
@@ -55576,7 +55577,7 @@
       "league": "khl-2026-27",
       "home": "Barys Astana",
       "away": "Spartak Moscow",
-      "score": null,
+      "score": "2-5",
       "date": "2026-12-06",
       "time": "11:30",
       "utc": "2026-12-06T11:30:00+00:00",
