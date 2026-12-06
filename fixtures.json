@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-06T13:29:13+00:00",
+  "updated": "2026-12-06T13:41:33+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3710,14 +3710,14 @@
         "rows": [
           {
             "team": "CSKA Moscow",
-            "played": 33,
-            "win": 23,
+            "played": 34,
+            "win": 24,
             "draw": null,
             "loss": 6,
-            "for": 103,
+            "for": 104,
             "against": 60,
-            "diff": 43,
-            "points": 50,
+            "diff": 44,
+            "points": 52,
             "highlight": "#D6F9FF"
           },
           {
@@ -3746,15 +3746,27 @@
           },
           {
             "team": "Severstal Cherepovets",
-            "played": 34,
+            "played": 35,
             "win": 20,
             "draw": null,
             "loss": 12,
-            "for": 81,
-            "against": 76,
+            "for": 83,
+            "against": 78,
             "diff": 5,
             "points": 42,
             "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Spartak Moscow",
+            "played": 35,
+            "win": 18,
+            "draw": null,
+            "loss": 12,
+            "for": 90,
+            "against": 76,
+            "diff": 14,
+            "points": 41,
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Dynamo Moscow",
@@ -3766,18 +3778,6 @@
             "against": 75,
             "diff": 0,
             "points": 41,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Spartak Moscow",
-            "played": 34,
-            "win": 17,
-            "draw": null,
-            "loss": 12,
-            "for": 87,
-            "against": 75,
-            "diff": 12,
-            "points": 39,
             "highlight": "#BBF3BB"
           },
           {
@@ -3830,13 +3830,13 @@
           },
           {
             "team": "Lada Togliatti",
-            "played": 33,
+            "played": 34,
             "win": 7,
             "draw": null,
-            "loss": 21,
+            "loss": 22,
             "for": 50,
-            "against": 107,
-            "diff": -57,
+            "against": 108,
+            "diff": -58,
             "points": 19,
             "highlight": null
           }
@@ -3874,6 +3874,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Avangard Omsk",
+            "played": 32,
+            "win": 20,
+            "draw": null,
+            "loss": 10,
+            "for": 73,
+            "against": 73,
+            "diff": 0,
+            "points": 42,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Traktor Chelyabinsk",
             "played": 35,
             "win": 17,
@@ -3882,18 +3894,6 @@
             "for": 89,
             "against": 82,
             "diff": 7,
-            "points": 40,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Avangard Omsk",
-            "played": 31,
-            "win": 19,
-            "draw": null,
-            "loss": 10,
-            "for": 71,
-            "against": 71,
-            "diff": 0,
             "points": 40,
             "highlight": "#BBF3FF"
           },
@@ -3910,38 +3910,38 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Salavat Yulayev Ufa",
+            "team": "Amur Khabarovsk",
             "played": 33,
+            "win": 16,
+            "draw": null,
+            "loss": 13,
+            "for": 68,
+            "against": 62,
+            "diff": 6,
+            "points": 36,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Salavat Yulayev Ufa",
+            "played": 34,
             "win": 17,
             "draw": null,
             "loss": 13,
-            "for": 96,
-            "against": 99,
+            "for": 98,
+            "against": 101,
             "diff": -3,
             "points": 36,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Barys Astana",
-            "played": 33,
+            "played": 34,
             "win": 17,
             "draw": null,
-            "loss": 15,
-            "for": 102,
-            "against": 92,
-            "diff": 10,
-            "points": 35,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Amur Khabarovsk",
-            "played": 32,
-            "win": 16,
-            "draw": null,
-            "loss": 13,
-            "for": 66,
-            "against": 60,
-            "diff": 6,
+            "loss": 16,
+            "for": 103,
+            "against": 95,
+            "diff": 8,
             "points": 35,
             "highlight": "#BBF3BB"
           },
@@ -4615,14 +4615,14 @@
           },
           {
             "team": "Napoli Basket",
-            "played": 9,
-            "win": 7,
+            "played": 10,
+            "win": 8,
             "draw": null,
             "loss": 2,
-            "for": 832,
-            "against": 795,
-            "diff": 37,
-            "points": 14,
+            "for": 925,
+            "against": 885,
+            "diff": 40,
+            "points": 16,
             "highlight": "#BBF3BB"
           },
           {
@@ -4687,13 +4687,13 @@
           },
           {
             "team": "Scaligera Basket Verona",
-            "played": 9,
+            "played": 10,
             "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 805,
-            "against": 815,
-            "diff": -10,
+            "loss": 5,
+            "for": 895,
+            "against": 908,
+            "diff": -13,
             "points": 10,
             "highlight": "#BBF3BB"
           },
@@ -5322,14 +5322,14 @@
         "rows": [
           {
             "team": "Real Madrid",
-            "played": 9,
-            "win": 9,
+            "played": 10,
+            "win": 10,
             "draw": null,
             "loss": 0,
-            "for": 933,
-            "against": 769,
-            "diff": 164,
-            "points": 18,
+            "for": 1049,
+            "against": 847,
+            "diff": 202,
+            "points": 20,
             "highlight": "#FFFFBB"
           },
           {
@@ -5358,14 +5358,14 @@
           },
           {
             "team": "Barcelona",
-            "played": 9,
+            "played": 10,
             "win": 6,
             "draw": null,
-            "loss": 3,
-            "for": 871,
-            "against": 838,
-            "diff": 33,
-            "points": 12,
+            "loss": 4,
+            "for": 955,
+            "against": 929,
+            "diff": 26,
+            "points": 13,
             "highlight": "#FFFFBB"
           },
           {
@@ -5377,7 +5377,7 @@
             "for": 910,
             "against": 885,
             "diff": 25,
-            "points": 13,
+            "points": 12,
             "highlight": "#FFFFBB"
           },
           {
@@ -5398,9 +5398,9 @@
             "win": 6,
             "draw": null,
             "loss": 4,
-            "for": 922,
+            "for": 920,
             "against": 914,
-            "diff": 8,
+            "diff": 6,
             "points": 12,
             "highlight": "#FFFFBB"
           },
@@ -5430,14 +5430,14 @@
           },
           {
             "team": "Basquet Girona",
-            "played": 9,
-            "win": 4,
+            "played": 10,
+            "win": 5,
             "draw": null,
             "loss": 5,
-            "for": 786,
-            "against": 854,
-            "diff": -68,
-            "points": 8,
+            "for": 877,
+            "against": 938,
+            "diff": -61,
+            "points": 10,
             "highlight": null
           },
           {
@@ -5453,27 +5453,39 @@
             "highlight": null
           },
           {
-            "team": "Leyma Coruña",
-            "played": 9,
-            "win": 4,
-            "draw": null,
-            "loss": 5,
-            "for": 853,
-            "against": 910,
-            "diff": -57,
-            "points": 8,
-            "highlight": null
-          },
-          {
             "team": "Monbus Obradoiro",
             "played": 10,
             "win": 4,
             "draw": null,
             "loss": 6,
             "for": 908,
-            "against": 983,
-            "diff": -75,
+            "against": 981,
+            "diff": -73,
+            "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "Leyma Coruña",
+            "played": 10,
+            "win": 4,
+            "draw": null,
+            "loss": 6,
+            "for": 936,
+            "against": 1014,
+            "diff": -78,
             "points": 9,
+            "highlight": null
+          },
+          {
+            "team": "Baxi Manresa",
+            "played": 10,
+            "win": 4,
+            "draw": null,
+            "loss": 6,
+            "for": 898,
+            "against": 977,
+            "diff": -79,
+            "points": 8,
             "highlight": null
           },
           {
@@ -5485,18 +5497,6 @@
             "for": 812,
             "against": 814,
             "diff": -2,
-            "points": 6,
-            "highlight": null
-          },
-          {
-            "team": "Baxi Manresa",
-            "played": 9,
-            "win": 3,
-            "draw": null,
-            "loss": 6,
-            "for": 794,
-            "against": 894,
-            "diff": -100,
             "points": 6,
             "highlight": null
           },
@@ -5513,18 +5513,6 @@
             "highlight": null
           },
           {
-            "team": "MoraBanc Andorra",
-            "played": 9,
-            "win": 1,
-            "draw": null,
-            "loss": 8,
-            "for": 777,
-            "against": 862,
-            "diff": -85,
-            "points": 2,
-            "highlight": "#FFBBBB"
-          },
-          {
             "team": "Forca Lleida",
             "played": 10,
             "win": 1,
@@ -5533,6 +5521,18 @@
             "for": 920,
             "against": 1042,
             "diff": -122,
+            "points": 2,
+            "highlight": "#FFBBBB"
+          },
+          {
+            "team": "MoraBanc Andorra",
+            "played": 10,
+            "win": 1,
+            "draw": null,
+            "loss": 9,
+            "for": 855,
+            "against": 978,
+            "diff": -123,
             "points": 3,
             "highlight": "#FFBBBB"
           }
@@ -55504,7 +55504,7 @@
       "league": "khl-2026-27",
       "home": "Avangard Omsk",
       "away": "Amur Khabarovsk",
-      "score": null,
+      "score": "3-2",
       "date": "2026-12-06",
       "time": "11:00",
       "utc": "2026-12-06T11:00:00+00:00",
@@ -55516,7 +55516,7 @@
       "league": "liga-acb-2026-27",
       "home": "Basquet Girona",
       "away": "Barcelona",
-      "score": null,
+      "score": "91-84",
       "date": "2026-12-06",
       "time": "11:00",
       "utc": "2026-12-06T11:00:00+00:00",
@@ -55528,7 +55528,7 @@
       "league": "liga-acb-2026-27",
       "home": "Baxi Manresa",
       "away": "Leyma Coruña",
-      "score": null,
+      "score": "104-83",
       "date": "2026-12-06",
       "time": "11:00",
       "utc": "2026-12-06T11:00:00+00:00",
@@ -55540,7 +55540,7 @@
       "league": "lega-a-2026-27",
       "home": "Napoli Basket",
       "away": "Scaligera Basket Verona",
-      "score": null,
+      "score": "93-90",
       "date": "2026-12-06",
       "time": "11:00",
       "utc": "2026-12-06T11:00:00+00:00",
@@ -55588,7 +55588,7 @@
       "league": "liga-acb-2026-27",
       "home": "Real Madrid",
       "away": "MoraBanc Andorra",
-      "score": null,
+      "score": "116-78",
       "date": "2026-12-06",
       "time": "11:30",
       "utc": "2026-12-06T11:30:00+00:00",
