@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-06T22:29:13+00:00",
+  "updated": "2026-12-06T22:40:16+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -2679,7 +2679,7 @@
             "for": 428,
             "against": 300,
             "diff": 128,
-            "points": 36,
+            "points": 37,
             "highlight": "#BBF3BB"
           },
           {
@@ -2691,18 +2691,30 @@
             "for": 328,
             "against": 256,
             "diff": 72,
-            "points": 36,
+            "points": 37,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Bordeaux Begles",
-            "played": 10,
+            "played": 11,
             "win": 7,
             "draw": null,
-            "loss": 3,
-            "for": 313,
-            "against": 217,
-            "diff": 96,
+            "loss": 4,
+            "for": 319,
+            "against": 237,
+            "diff": 82,
+            "points": 32,
+            "highlight": "#CCF9CC"
+          },
+          {
+            "team": "Montpellier Herault",
+            "played": 11,
+            "win": 7,
+            "draw": null,
+            "loss": 4,
+            "for": 328,
+            "against": 233,
+            "diff": 95,
             "points": 32,
             "highlight": "#CCF9CC"
           },
@@ -2719,15 +2731,15 @@
             "highlight": "#CCF9CC"
           },
           {
-            "team": "Montpellier Herault",
+            "team": "Toulon",
             "played": 11,
-            "win": 7,
+            "win": 6,
             "draw": null,
-            "loss": 4,
-            "for": 328,
-            "against": 233,
-            "diff": 95,
-            "points": 31,
+            "loss": 5,
+            "for": 273,
+            "against": 243,
+            "diff": 30,
+            "points": 30,
             "highlight": "#CCF9CC"
           },
           {
@@ -2739,18 +2751,6 @@
             "for": 268,
             "against": 289,
             "diff": -21,
-            "points": 26,
-            "highlight": "#CCF9CC"
-          },
-          {
-            "team": "Toulon",
-            "played": 10,
-            "win": 5,
-            "draw": null,
-            "loss": 5,
-            "for": 253,
-            "against": 237,
-            "diff": 16,
             "points": 26,
             "highlight": "#BBF3FF"
           },
@@ -2811,7 +2811,7 @@
             "for": 288,
             "against": 376,
             "diff": -88,
-            "points": 15,
+            "points": 16,
             "highlight": "#F8F9FA"
           },
           {
@@ -2823,7 +2823,7 @@
             "for": 258,
             "against": 314,
             "diff": -56,
-            "points": 15,
+            "points": 16,
             "highlight": "#FFCCCC"
           },
           {
@@ -2835,7 +2835,7 @@
             "for": 210,
             "against": 321,
             "diff": -111,
-            "points": 14,
+            "points": 15,
             "highlight": "#FFBBBB"
           }
         ],
@@ -55988,7 +55988,7 @@
       "league": "top14-2026",
       "home": "Toulon",
       "away": "Bordeaux Begles",
-      "score": null,
+      "score": "20-6",
       "date": "2026-12-06",
       "time": "20:05",
       "utc": "2026-12-06T20:05:00+00:00",
