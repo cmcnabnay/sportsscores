@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-07T07:15:13+00:00",
+  "updated": "2026-12-07T20:08:57+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -11001,6 +11001,19 @@
             "status": null
           },
           {
+            "team": "Ural Yekaterinburg",
+            "played": 21,
+            "win": 12,
+            "draw": 6,
+            "loss": 3,
+            "for": 34,
+            "against": 12,
+            "diff": 22,
+            "points": 42,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
             "team": "Torpedo Moscow",
             "played": 21,
             "win": 12,
@@ -11009,19 +11022,6 @@
             "for": 33,
             "against": 16,
             "diff": 17,
-            "points": 41,
-            "highlight": "#BBF3BB",
-            "status": null
-          },
-          {
-            "team": "Ural Yekaterinburg",
-            "played": 20,
-            "win": 12,
-            "draw": 5,
-            "loss": 3,
-            "for": 34,
-            "against": 12,
-            "diff": 22,
             "points": 41,
             "highlight": "#CCF9CC",
             "status": null
@@ -11080,14 +11080,14 @@
           },
           {
             "team": "Shinnik Yaroslavl",
-            "played": 20,
+            "played": 21,
             "win": 6,
-            "draw": 10,
+            "draw": 11,
             "loss": 4,
             "for": 23,
             "against": 21,
             "diff": 2,
-            "points": 28,
+            "points": 29,
             "highlight": "transparent",
             "status": null
           },
@@ -11106,14 +11106,14 @@
           },
           {
             "team": "Rotor Volgograd",
-            "played": 20,
+            "played": 21,
             "win": 6,
-            "draw": 7,
+            "draw": 8,
             "loss": 7,
             "for": 27,
             "against": 22,
             "diff": 5,
-            "points": 25,
+            "points": 26,
             "highlight": "transparent",
             "status": null
           },
@@ -11158,15 +11158,41 @@
           },
           {
             "team": "Neftekhimik Nizhnekamsk",
-            "played": 20,
+            "played": 21,
             "win": 5,
-            "draw": 3,
+            "draw": 4,
             "loss": 12,
-            "for": 14,
-            "against": 27,
+            "for": 16,
+            "against": 29,
             "diff": -13,
-            "points": 18,
+            "points": 19,
             "highlight": "transparent",
+            "status": null
+          },
+          {
+            "team": "Tekstilshchik Ivanovo",
+            "played": 21,
+            "win": 4,
+            "draw": 7,
+            "loss": 10,
+            "for": 20,
+            "against": 35,
+            "diff": -15,
+            "points": 19,
+            "highlight": "transparent",
+            "status": null
+          },
+          {
+            "team": "Yenisey Krasnoyarsk",
+            "played": 21,
+            "win": 4,
+            "draw": 7,
+            "loss": 10,
+            "for": 23,
+            "against": 39,
+            "diff": -16,
+            "points": 19,
+            "highlight": "#FFBBBB",
             "status": null
           },
           {
@@ -11178,32 +11204,6 @@
             "for": 26,
             "against": 39,
             "diff": -13,
-            "points": 18,
-            "highlight": "transparent",
-            "status": null
-          },
-          {
-            "team": "Tekstilshchik Ivanovo",
-            "played": 20,
-            "win": 4,
-            "draw": 6,
-            "loss": 10,
-            "for": 18,
-            "against": 33,
-            "diff": -15,
-            "points": 18,
-            "highlight": "#FFBBBB",
-            "status": null
-          },
-          {
-            "team": "Yenisey Krasnoyarsk",
-            "played": 20,
-            "win": 4,
-            "draw": 6,
-            "loss": 10,
-            "for": 23,
-            "against": 39,
-            "diff": -16,
             "points": 18,
             "highlight": "#FFBBBB",
             "status": null
@@ -13235,8 +13235,8 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-12-06T16:23:10.740270+00:00",
-    "torpedo": "2026-12-06T16:23:10.740270+00:00",
+    "velez": "2026-12-07T20:08:45.180196+00:00",
+    "torpedo": "2026-12-07T20:08:45.180196+00:00",
     "velez:playoffs": "2026-12-07T03:10:10.681282+00:00"
   },
   "matches": [
