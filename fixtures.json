@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-07T21:22:54+00:00",
+  "updated": "2026-12-07T21:34:33+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -2925,14 +2925,14 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Alba Berlin",
+            "team": "Brose Bamberg",
             "played": 11,
             "win": 6,
             "draw": null,
             "loss": 5,
-            "for": 943,
-            "against": 940,
-            "diff": 3,
+            "for": 953,
+            "against": 930,
+            "diff": 23,
             "points": 12,
             "highlight": "#BBF3FF"
           },
@@ -2949,15 +2949,15 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Brose Bamberg",
-            "played": 10,
-            "win": 5,
+            "team": "Alba Berlin",
+            "played": 11,
+            "win": 6,
             "draw": null,
             "loss": 5,
-            "for": 848,
-            "against": 846,
-            "diff": 2,
-            "points": 10,
+            "for": 943,
+            "against": 940,
+            "diff": 3,
+            "points": 12,
             "highlight": "#BBF3FF"
           },
           {
@@ -2985,18 +2985,6 @@
             "highlight": null
           },
           {
-            "team": "Ratiopharm Ulm",
-            "played": 10,
-            "win": 4,
-            "draw": null,
-            "loss": 6,
-            "for": 829,
-            "against": 858,
-            "diff": -29,
-            "points": 8,
-            "highlight": null
-          },
-          {
             "team": "Wurzburg Baskets",
             "played": 11,
             "win": 4,
@@ -3005,6 +2993,18 @@
             "for": 910,
             "against": 941,
             "diff": -31,
+            "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "Ratiopharm Ulm",
+            "played": 11,
+            "win": 4,
+            "draw": null,
+            "loss": 7,
+            "for": 913,
+            "against": 963,
+            "diff": -50,
             "points": 8,
             "highlight": null
           },
@@ -4603,14 +4603,14 @@
         "rows": [
           {
             "team": "Virtus Bologna",
-            "played": 9,
-            "win": 8,
+            "played": 10,
+            "win": 9,
             "draw": null,
             "loss": 1,
-            "for": 880,
-            "against": 787,
-            "diff": 93,
-            "points": 16,
+            "for": 980,
+            "against": 867,
+            "diff": 113,
+            "points": 18,
             "highlight": "#BBF3BB"
           },
           {
@@ -4663,13 +4663,13 @@
           },
           {
             "team": "Treviso Basket",
-            "played": 9,
+            "played": 10,
             "win": 6,
             "draw": null,
-            "loss": 3,
-            "for": 817,
-            "against": 809,
-            "diff": 8,
+            "loss": 4,
+            "for": 897,
+            "against": 909,
+            "diff": -12,
             "points": 12,
             "highlight": "#BBF3BB"
           },
@@ -56000,7 +56000,7 @@
       "league": "bbl-2026-27",
       "home": "Ratiopharm Ulm",
       "away": "Brose Bamberg",
-      "score": null,
+      "score": "84-105",
       "date": "2026-12-07",
       "time": "19:00",
       "utc": "2026-12-07T19:00:00+00:00",
@@ -56012,7 +56012,7 @@
       "league": "lega-a-2026-27",
       "home": "Treviso Basket",
       "away": "Virtus Bologna",
-      "score": null,
+      "score": "80-100",
       "date": "2026-12-07",
       "time": "19:00",
       "utc": "2026-12-07T19:00:00+00:00",
