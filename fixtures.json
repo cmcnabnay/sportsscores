@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-08T07:44:55+00:00",
+  "updated": "2026-12-08T16:28:58+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5322,14 +5322,14 @@
         "rows": [
           {
             "team": "Real Madrid",
-            "played": 10,
-            "win": 10,
+            "played": 11,
+            "win": 11,
             "draw": null,
             "loss": 0,
-            "for": 1049,
-            "against": 847,
-            "diff": 202,
-            "points": 20,
+            "for": 1083,
+            "against": 876,
+            "diff": 207,
+            "points": 22,
             "highlight": "#FFFFBB"
           },
           {
@@ -5358,26 +5358,26 @@
           },
           {
             "team": "Baskonia Vitoria",
-            "played": 10,
-            "win": 6,
+            "played": 11,
+            "win": 7,
             "draw": null,
             "loss": 4,
-            "for": 928,
-            "against": 869,
-            "diff": 59,
-            "points": 12,
+            "for": 1014,
+            "against": 946,
+            "diff": 68,
+            "points": 14,
             "highlight": "#FFFFBB"
           },
           {
             "team": "Barcelona",
-            "played": 10,
-            "win": 6,
+            "played": 11,
+            "win": 7,
             "draw": null,
             "loss": 4,
-            "for": 955,
-            "against": 929,
-            "diff": 26,
-            "points": 12,
+            "for": 1060,
+            "against": 1004,
+            "diff": 56,
+            "points": 14,
             "highlight": "#FFFFBB"
           },
           {
@@ -5425,7 +5425,7 @@
             "for": 884,
             "against": 845,
             "diff": 39,
-            "points": 11,
+            "points": 10,
             "highlight": null
           },
           {
@@ -5449,30 +5449,6 @@
             "for": 884,
             "against": 902,
             "diff": -18,
-            "points": 9,
-            "highlight": null
-          },
-          {
-            "team": "Monbus Obradoiro",
-            "played": 10,
-            "win": 4,
-            "draw": null,
-            "loss": 6,
-            "for": 908,
-            "against": 981,
-            "diff": -73,
-            "points": 8,
-            "highlight": null
-          },
-          {
-            "team": "Leyma Coruña",
-            "played": 10,
-            "win": 4,
-            "draw": null,
-            "loss": 6,
-            "for": 936,
-            "against": 1014,
-            "diff": -78,
             "points": 8,
             "highlight": null
           },
@@ -5486,6 +5462,30 @@
             "against": 977,
             "diff": -79,
             "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "Monbus Obradoiro",
+            "played": 11,
+            "win": 4,
+            "draw": null,
+            "loss": 7,
+            "for": 985,
+            "against": 1067,
+            "diff": -82,
+            "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "Leyma Coruña",
+            "played": 11,
+            "win": 4,
+            "draw": null,
+            "loss": 7,
+            "for": 965,
+            "against": 1048,
+            "diff": -83,
+            "points": 9,
             "highlight": null
           },
           {
@@ -5509,20 +5509,8 @@
             "for": 890,
             "against": 900,
             "diff": -10,
-            "points": 7,
+            "points": 6,
             "highlight": null
-          },
-          {
-            "team": "Forca Lleida",
-            "played": 10,
-            "win": 1,
-            "draw": null,
-            "loss": 9,
-            "for": 920,
-            "against": 1042,
-            "diff": -122,
-            "points": 2,
-            "highlight": "#FFBBBB"
           },
           {
             "team": "MoraBanc Andorra",
@@ -5533,6 +5521,18 @@
             "for": 855,
             "against": 978,
             "diff": -123,
+            "points": 2,
+            "highlight": "#FFBBBB"
+          },
+          {
+            "team": "Forca Lleida",
+            "played": 11,
+            "win": 1,
+            "draw": null,
+            "loss": 10,
+            "for": 995,
+            "against": 1147,
+            "diff": -152,
             "points": 2,
             "highlight": "#FFBBBB"
           }
@@ -56024,7 +56024,7 @@
       "league": "liga-acb-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Monbus Obradoiro",
-      "score": null,
+      "score": "86-77",
       "date": "2026-12-08",
       "time": "11:00",
       "utc": "2026-12-08T11:00:00+00:00",
@@ -56036,7 +56036,7 @@
       "league": "liga-acb-2026-27",
       "home": "Barcelona",
       "away": "Forca Lleida",
-      "score": null,
+      "score": "105-75",
       "date": "2026-12-08",
       "time": "11:00",
       "utc": "2026-12-08T11:00:00+00:00",
