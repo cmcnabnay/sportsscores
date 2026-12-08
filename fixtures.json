@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-08T18:27:52+00:00",
+  "updated": "2026-12-08T18:39:52+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5058,6 +5058,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Skyliners Frankfurt",
+            "played": 9,
+            "win": 4,
+            "draw": null,
+            "loss": 5,
+            "for": 795,
+            "against": 855,
+            "diff": -60,
+            "points": 13,
+            "highlight": null
+          },
+          {
             "team": "Turk Telekom",
             "played": 8,
             "win": 3,
@@ -5066,18 +5078,6 @@
             "for": 653,
             "against": 657,
             "diff": -4,
-            "points": 11,
-            "highlight": null
-          },
-          {
-            "team": "Skyliners Frankfurt",
-            "played": 8,
-            "win": 3,
-            "draw": null,
-            "loss": 5,
-            "for": 703,
-            "against": 770,
-            "diff": -67,
             "points": 11,
             "highlight": null
           },
@@ -5095,14 +5095,14 @@
           },
           {
             "team": "Siauliai",
-            "played": 8,
+            "played": 9,
             "win": 3,
             "draw": null,
-            "loss": 5,
-            "for": 615,
-            "against": 672,
-            "diff": -57,
-            "points": 11,
+            "loss": 6,
+            "for": 700,
+            "against": 764,
+            "diff": -64,
+            "points": 12,
             "highlight": null
           }
         ],
@@ -5150,14 +5150,14 @@
           },
           {
             "team": "Bv Chemnitz 99",
-            "played": 8,
-            "win": 4,
+            "played": 9,
+            "win": 5,
             "draw": null,
             "loss": 4,
-            "for": 700,
-            "against": 692,
-            "diff": 8,
-            "points": 12,
+            "for": 764,
+            "against": 752,
+            "diff": 12,
+            "points": 14,
             "highlight": "#BBF3BB"
           },
           {
@@ -5186,14 +5186,14 @@
           },
           {
             "team": "Neptūnas",
-            "played": 8,
+            "played": 9,
             "win": 2,
             "draw": null,
-            "loss": 6,
-            "for": 676,
-            "against": 728,
-            "diff": -52,
-            "points": 10,
+            "loss": 7,
+            "for": 736,
+            "against": 792,
+            "diff": -56,
+            "points": 11,
             "highlight": null
           },
           {
@@ -5217,26 +5217,26 @@
         "rows": [
           {
             "team": "Bahçeşehir Koleji",
-            "played": 8,
-            "win": 7,
+            "played": 9,
+            "win": 8,
             "draw": null,
             "loss": 1,
-            "for": 740,
-            "against": 606,
-            "diff": 134,
-            "points": 15,
+            "for": 848,
+            "against": 674,
+            "diff": 174,
+            "points": 17,
             "highlight": "#BBF3BB"
           },
           {
             "team": "PAOK",
-            "played": 8,
-            "win": 6,
+            "played": 9,
+            "win": 7,
             "draw": null,
             "loss": 2,
-            "for": 702,
-            "against": 654,
-            "diff": 48,
-            "points": 14,
+            "for": 747,
+            "against": 687,
+            "diff": 60,
+            "points": 16,
             "highlight": "#BBF3BB"
           },
           {
@@ -5252,18 +5252,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Ratiopharm Ulm",
-            "played": 8,
-            "win": 3,
-            "draw": null,
-            "loss": 5,
-            "for": 691,
-            "against": 698,
-            "diff": -7,
-            "points": 11,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "BC Roma SPQR",
             "played": 8,
             "win": 3,
@@ -5273,16 +5261,16 @@
             "against": 726,
             "diff": -47,
             "points": 11,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
-            "team": "KK Bosna",
+            "team": "Ratiopharm Ulm",
             "played": 8,
             "win": 3,
             "draw": null,
             "loss": 5,
-            "for": 650,
-            "against": 657,
+            "for": 691,
+            "against": 698,
             "diff": -7,
             "points": 11,
             "highlight": null
@@ -5300,15 +5288,27 @@
             "highlight": null
           },
           {
-            "team": "BC Balkan Botevgrad",
-            "played": 8,
-            "win": 2,
+            "team": "KK Bosna",
+            "played": 9,
+            "win": 3,
             "draw": null,
             "loss": 6,
-            "for": 558,
-            "against": 642,
-            "diff": -84,
-            "points": 10,
+            "for": 683,
+            "against": 702,
+            "diff": -19,
+            "points": 12,
+            "highlight": null
+          },
+          {
+            "team": "BC Balkan Botevgrad",
+            "played": 9,
+            "win": 2,
+            "draw": null,
+            "loss": 7,
+            "for": 626,
+            "against": 750,
+            "diff": -124,
+            "points": 11,
             "highlight": null
           }
         ],
@@ -5326,22 +5326,10 @@
             "win": 11,
             "draw": null,
             "loss": 0,
-            "for": 1083,
-            "against": 876,
-            "diff": 207,
+            "for": 1153,
+            "against": 930,
+            "diff": 223,
             "points": 22,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Valencia Basket",
-            "played": 10,
-            "win": 8,
-            "draw": null,
-            "loss": 2,
-            "for": 1035,
-            "against": 911,
-            "diff": 124,
-            "points": 16,
             "highlight": "#FFFFBB"
           },
           {
@@ -5354,6 +5342,18 @@
             "against": 797,
             "diff": 86,
             "points": 16,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Valencia Basket",
+            "played": 11,
+            "win": 8,
+            "draw": null,
+            "loss": 3,
+            "for": 1056,
+            "against": 948,
+            "diff": 108,
+            "points": 17,
             "highlight": "#FFFFBB"
           },
           {
@@ -5465,6 +5465,18 @@
             "highlight": null
           },
           {
+            "team": "Joventut de Badalona",
+            "played": 11,
+            "win": 4,
+            "draw": null,
+            "loss": 7,
+            "for": 927,
+            "against": 921,
+            "diff": 6,
+            "points": 8,
+            "highlight": null
+          },
+          {
             "team": "Monbus Obradoiro",
             "played": 11,
             "win": 4,
@@ -5482,9 +5494,9 @@
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 965,
-            "against": 1048,
-            "diff": -83,
+            "for": 1019,
+            "against": 1118,
+            "diff": -99,
             "points": 9,
             "highlight": null
           },
@@ -5497,18 +5509,6 @@
             "for": 888,
             "against": 916,
             "diff": -28,
-            "points": 6,
-            "highlight": null
-          },
-          {
-            "team": "Joventut de Badalona",
-            "played": 10,
-            "win": 3,
-            "draw": null,
-            "loss": 7,
-            "for": 890,
-            "against": 900,
-            "diff": -10,
             "points": 6,
             "highlight": null
           },
@@ -56048,7 +56048,7 @@
       "league": "eurocup-2026-27",
       "home": "Bahçeşehir Koleji",
       "away": "BC Balkan Botevgrad",
-      "score": null,
+      "score": "108-68",
       "date": "2026-12-08",
       "time": "16:00",
       "utc": "2026-12-08T16:00:00+00:00",
@@ -56060,7 +56060,7 @@
       "league": "liga-acb-2026-27",
       "home": "Leyma Coruña",
       "away": "Real Madrid",
-      "score": null,
+      "score": "83-104",
       "date": "2026-12-08",
       "time": "16:00",
       "utc": "2026-12-08T16:00:00+00:00",
@@ -56072,7 +56072,7 @@
       "league": "eurocup-2026-27",
       "home": "Siauliai",
       "away": "Skyliners Frankfurt",
-      "score": null,
+      "score": "85-92",
       "date": "2026-12-08",
       "time": "16:30",
       "utc": "2026-12-08T16:30:00+00:00",
@@ -56198,7 +56198,7 @@
       "utc": "2026-12-08T18:00:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4771482"
+      "source_id": "365scores:4903619"
     },
     {
       "league": "fiba-europe-cup-2026-27",
