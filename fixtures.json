@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-08T19:22:02+00:00",
+  "updated": "2026-12-08T19:33:13+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3417,14 +3417,14 @@
         "rows": [
           {
             "team": "Bilbao Basket",
-            "played": 4,
-            "win": 3,
+            "played": 5,
+            "win": 4,
             "draw": null,
             "loss": 1,
-            "for": 372,
-            "against": 343,
-            "diff": 29,
-            "points": 7,
+            "for": 456,
+            "against": 420,
+            "diff": 36,
+            "points": 9,
             "highlight": "#BBF3BB"
           },
           {
@@ -3453,14 +3453,14 @@
           },
           {
             "team": "SK Slavia Praha",
-            "played": 4,
+            "played": 5,
             "win": 0,
             "draw": null,
-            "loss": 4,
-            "for": 325,
-            "against": 373,
-            "diff": -48,
-            "points": 4,
+            "loss": 5,
+            "for": 402,
+            "against": 457,
+            "diff": -55,
+            "points": 5,
             "highlight": null
           }
         ],
@@ -4931,18 +4931,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Le Mans",
-            "played": 8,
-            "win": 4,
-            "draw": null,
-            "loss": 4,
-            "for": 651,
-            "against": 643,
-            "diff": 8,
-            "points": 12,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Rīgas Zelli",
             "played": 8,
             "win": 4,
@@ -4955,6 +4943,30 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Derthona Basket Tortona",
+            "played": 9,
+            "win": 4,
+            "draw": null,
+            "loss": 5,
+            "for": 689,
+            "against": 709,
+            "diff": -20,
+            "points": 13,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Le Mans",
+            "played": 9,
+            "win": 4,
+            "draw": null,
+            "loss": 5,
+            "for": 681,
+            "against": 676,
+            "diff": 5,
+            "points": 13,
+            "highlight": null
+          },
+          {
             "team": "KK Cedevita Olimpija",
             "played": 8,
             "win": 3,
@@ -4963,18 +4975,6 @@
             "for": 600,
             "against": 615,
             "diff": -15,
-            "points": 11,
-            "highlight": null
-          },
-          {
-            "team": "Derthona Basket Tortona",
-            "played": 8,
-            "win": 3,
-            "draw": null,
-            "loss": 5,
-            "for": 656,
-            "against": 679,
-            "diff": -23,
             "points": 11,
             "highlight": null
           },
@@ -5154,8 +5154,8 @@
             "win": 5,
             "draw": null,
             "loss": 4,
-            "for": 764,
-            "against": 752,
+            "for": 782,
+            "against": 770,
             "diff": 12,
             "points": 14,
             "highlight": "#BBF3BB"
@@ -5190,8 +5190,8 @@
             "win": 2,
             "draw": null,
             "loss": 7,
-            "for": 736,
-            "against": 792,
+            "for": 754,
+            "against": 810,
             "diff": -56,
             "points": 11,
             "highlight": null
@@ -5233,9 +5233,9 @@
             "win": 7,
             "draw": null,
             "loss": 2,
-            "for": 747,
-            "against": 687,
-            "diff": 60,
+            "for": 777,
+            "against": 710,
+            "diff": 67,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -5293,9 +5293,9 @@
             "win": 3,
             "draw": null,
             "loss": 6,
-            "for": 683,
-            "against": 702,
-            "diff": -19,
+            "for": 706,
+            "against": 732,
+            "diff": -26,
             "points": 12,
             "highlight": null
           },
@@ -10054,6 +10054,18 @@
       "Group B": {
         "rows": [
           {
+            "team": "BC Oostende",
+            "played": 8,
+            "win": 6,
+            "draw": null,
+            "loss": 2,
+            "for": 644,
+            "against": 632,
+            "diff": 12,
+            "points": 14,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Basquet Girona",
             "played": 7,
             "win": 5,
@@ -10062,18 +10074,6 @@
             "for": 628,
             "against": 538,
             "diff": 90,
-            "points": 12,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "BC Oostende",
-            "played": 7,
-            "win": 5,
-            "draw": null,
-            "loss": 2,
-            "for": 558,
-            "against": 547,
-            "diff": 11,
             "points": 12,
             "highlight": "#BBF3BB"
           },
@@ -10115,14 +10115,14 @@
           },
           {
             "team": "CS Dinamo București",
-            "played": 7,
+            "played": 8,
             "win": 1,
             "draw": null,
-            "loss": 6,
-            "for": 574,
-            "against": 616,
-            "diff": -42,
-            "points": 8,
+            "loss": 7,
+            "for": 659,
+            "against": 702,
+            "diff": -43,
+            "points": 9,
             "highlight": null
           }
         ],
@@ -56132,11 +56132,11 @@
       "league": "bcl-2026-27",
       "home": "SK Slavia Praha",
       "away": "Bilbao Basket",
-      "score": null,
+      "score": "77-84",
       "date": "2026-12-08",
       "time": "17:00",
       "utc": "2026-12-08T17:00:00+00:00",
-      "venue": "Sportovni hala Slavia - EDEN",
+      "venue": "Enteria Arena",
       "attendance": null,
       "source_id": "sofascore:16611485"
     },
@@ -56144,7 +56144,7 @@
       "league": "eurocup-2026-27",
       "home": "Neptūnas",
       "away": "Bv Chemnitz 99",
-      "score": null,
+      "score": "78-82",
       "date": "2026-12-08",
       "time": "17:00",
       "utc": "2026-12-08T17:00:00+00:00",
@@ -56156,7 +56156,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "CS Dinamo București",
       "away": "BC Oostende",
-      "score": null,
+      "score": "85-86",
       "date": "2026-12-08",
       "time": "17:00",
       "utc": "2026-12-08T17:00:00+00:00",
@@ -56168,7 +56168,7 @@
       "league": "bcl-2026-27",
       "home": "Peristeri BC",
       "away": "UCAM Murcia",
-      "score": null,
+      "score": "84-81",
       "date": "2026-12-08",
       "time": "17:30",
       "utc": "2026-12-08T17:30:00+00:00",
@@ -56604,7 +56604,7 @@
       "date": "2026-12-09",
       "time": "17:30",
       "utc": "2026-12-09T17:30:00+00:00",
-      "venue": "Holon Toto Hall",
+      "venue": "Arena Samokov",
       "attendance": null,
       "source_id": "sofascore:16611477"
     },
@@ -58560,7 +58560,7 @@
       "date": "2026-12-16",
       "time": "17:00",
       "utc": "2026-12-16T17:00:00+00:00",
-      "venue": "Sports Hall Dasicka",
+      "venue": "Enteria Arena",
       "attendance": null,
       "source_id": "sofascore:16611476"
     },
@@ -60480,7 +60480,7 @@
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
-      "venue": "Sarhadchi Sport Olympic Center",
+      "venue": "National Gymnastics Arena",
       "attendance": null,
       "source_id": "sofascore:16611462"
     },
