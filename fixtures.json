@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-09T05:06:02+00:00",
+  "updated": "2026-12-09T05:10:04+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -12691,10 +12691,54 @@
       "Series · Men's series": {
         "rows": [
           {
+            "team": "Argentina",
+            "legs": [
+              "18",
+              "20",
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              "silver",
+              "gold",
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": 38,
+            "diff": 67,
+            "highlight": null
+          },
+          {
+            "team": "South Africa",
+            "legs": [
+              "16",
+              "18",
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              "#CD7F32",
+              "silver",
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": 34,
+            "diff": 71,
+            "highlight": null
+          },
+          {
             "team": "Fiji",
             "legs": [
               "20",
-              null,
+              "14",
               null,
               null,
               null,
@@ -12708,22 +12752,66 @@
               null,
               null
             ],
-            "points": 20,
-            "diff": 68,
+            "points": 34,
+            "diff": 50,
             "highlight": null
           },
           {
-            "team": "Argentina",
+            "team": "France",
             "legs": [
-              "18",
-              null,
+              "14",
+              "16",
               null,
               null,
               null,
               null
             ],
             "leg_highlights": [
-              "silver",
+              null,
+              "#CD7F32",
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": 30,
+            "diff": 22,
+            "highlight": null
+          },
+          {
+            "team": "New Zealand",
+            "legs": [
+              "12",
+              "12",
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "points": 24,
+            "diff": 57,
+            "highlight": null
+          },
+          {
+            "team": "Australia",
+            "legs": [
+              "8",
+              "10",
+              null,
+              null,
+              null,
+              null
+            ],
+            "leg_highlights": [
+              null,
               null,
               null,
               null,
@@ -12731,21 +12819,21 @@
               null
             ],
             "points": 18,
-            "diff": 30,
+            "diff": -69,
             "highlight": null
           },
           {
-            "team": "South Africa",
+            "team": "Spain",
             "legs": [
-              "16",
-              null,
+              "10",
+              "6",
               null,
               null,
               null,
               null
             ],
             "leg_highlights": [
-              "#CD7F32",
+              null,
               null,
               null,
               null,
@@ -12753,14 +12841,14 @@
               null
             ],
             "points": 16,
-            "diff": 19,
+            "diff": -113,
             "highlight": null
           },
           {
-            "team": "France",
+            "team": "United States",
             "legs": [
-              "14",
-              null,
+              "6",
+              "8",
               null,
               null,
               null,
@@ -12775,95 +12863,7 @@
               null
             ],
             "points": 14,
-            "diff": -14,
-            "highlight": null
-          },
-          {
-            "team": "New Zealand",
-            "legs": [
-              "12",
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "leg_highlights": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "points": 12,
-            "diff": 12,
-            "highlight": null
-          },
-          {
-            "team": "Spain",
-            "legs": [
-              "10",
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "leg_highlights": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "points": 10,
-            "diff": -27,
-            "highlight": null
-          },
-          {
-            "team": "Australia",
-            "legs": [
-              "8",
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "leg_highlights": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "points": 8,
-            "diff": -51,
-            "highlight": null
-          },
-          {
-            "team": "United States",
-            "legs": [
-              "6",
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "leg_highlights": [
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            ],
-            "points": 6,
-            "diff": -37,
+            "diff": -85,
             "highlight": null
           }
         ],

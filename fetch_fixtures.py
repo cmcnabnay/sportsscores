@@ -5892,6 +5892,56 @@ def build_svns_brackets(key, league_name, leg, pool_rows, pool_complete, leg_gam
     return {f"{key}|{leg['label']}|cup": cup, f"{key}|{leg['label']}|5th": fifth}
 
 
+# How long after a leg ends to keep re-reading the series page for that
+# leg's points column - Wikipedia usually fills it in within hours, but
+# give up eventually rather than request it every run all season.
+SVNS_SERIES_REFRESH_DAYS = 7
+
+
+def svns_leg_in_progress(cfg, now):
+    """True while one of this league's legs is being played (a day of
+    slack each side, for UTC vs local dates). SVNS is a tournament:
+    SofaScore only adds each round's games once its draw is set, so
+    there's often no stored game "finished but scoreless" to trip
+    league_needs_fetch() even though new games (the knockouts) are
+    about to appear - so fetch every run during a leg."""
+    svns = cfg.get("svns")
+    if not svns:
+        return False
+    today = now.date()
+    for leg in svns["legs"]:
+        start = datetime.strptime(leg["start"], "%Y-%m-%d").date()
+        end = datetime.strptime(leg["end"], "%Y-%m-%d").date()
+        if start - timedelta(days=1) <= today <= end + timedelta(days=1):
+            return True
+    return False
+
+
+def svns_series_stale(data, key, cfg, now):
+    """True if a leg that ended within SVNS_SERIES_REFRESH_DAYS still has
+    an empty points column in the stored series table - i.e. the last
+    fetch ran before Wikipedia added that leg's points, and the league
+    has since been skipped (every game scored) so nothing re-read it."""
+    svns = cfg.get("svns")
+    if not svns:
+        return False
+    series = (data["standings"].get(key) or {}).get("Series · Men's series")
+    if not series or not series.get("rows"):
+        return True
+    columns = series.get("columns") or []
+    today = now.date()
+    for leg in svns["legs"]:
+        end = datetime.strptime(leg["end"], "%Y-%m-%d").date()
+        if not (end < today <= end + timedelta(days=SVNS_SERIES_REFRESH_DAYS)):
+            continue
+        if leg["label"] not in columns:
+            return True
+        i = columns.index(leg["label"])
+        if all(not ((r.get("legs") or [])[i:i + 1] or [None])[0] for r in series["rows"]):
+            return True
+    return False
+
+
 def update_svns_standings(data, key, cfg, now, fetch_series=True):
     """Rebuild data["standings"][key] (series table + every leg's pools)
     and the legs' brackets in data["playoffs"]. Pools and brackets come
@@ -7527,7 +7577,8 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
         # full run to catch a newly-published fixture or postponement
         # this check can't see (it only knows about matches already on
         # record).
-        if not force and cached and not league_needs_fetch_for(key, cached, now):
+        if (not force and cached and not league_needs_fetch_for(key, cached, now)
+                and not svns_leg_in_progress(cfg, now)):
             # Nothing finished since the last fetch, so the standings,
             # attendance table and bracket can't have changed either - skip
             # them too and make no requests at all. The one exception is a
@@ -7551,9 +7602,12 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
                     print(f"  !! standings failed: {e}", file=sys.stderr)
             if cfg.get("svns"):
                 # Built from stored matches - re-run so a rules/config
-                # change lands without waiting for a new result.
+                # change lands without waiting for a new result. The
+                # series table (Wikipedia) is re-read only while a
+                # finished leg's points column is still blank.
                 try:
-                    update_svns_standings(data, key, cfg, now, fetch_series=False)
+                    update_svns_standings(data, key, cfg, now,
+                                          fetch_series=svns_series_stale(data, key, cfg, now))
                 except Exception as e:
                     print(f"  !! SVNS standings failed: {e}", file=sys.stderr)
             continue
