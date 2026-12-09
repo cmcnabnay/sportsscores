@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-09T21:23:02+00:00",
+  "updated": "2026-12-09T21:34:16+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3092,6 +3092,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "BC Sabah",
+            "played": 5,
+            "win": 2,
+            "draw": null,
+            "loss": 3,
+            "for": 415,
+            "against": 418,
+            "diff": -3,
+            "points": 7,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Trabzonspor",
             "played": 5,
             "win": 2,
@@ -3104,27 +3116,15 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "BC Sabah",
-            "played": 4,
+            "team": "Nanterre",
+            "played": 5,
             "win": 2,
             "draw": null,
-            "loss": 2,
-            "for": 334,
-            "against": 334,
-            "diff": 0,
-            "points": 6,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Nanterre",
-            "played": 4,
-            "win": 1,
-            "draw": null,
             "loss": 3,
-            "for": 338,
-            "against": 347,
-            "diff": -9,
-            "points": 5,
+            "for": 422,
+            "against": 428,
+            "diff": -6,
+            "points": 7,
             "highlight": null
           }
         ],
@@ -3273,26 +3273,26 @@
           },
           {
             "team": "Pallacanestro Varese",
-            "played": 4,
-            "win": 1,
+            "played": 5,
+            "win": 2,
             "draw": null,
             "loss": 3,
-            "for": 331,
-            "against": 332,
-            "diff": -1,
-            "points": 5,
+            "for": 410,
+            "against": 402,
+            "diff": 8,
+            "points": 7,
             "highlight": "#BBF3FF"
           },
           {
             "team": "Brose Bamberg",
-            "played": 4,
+            "played": 5,
             "win": 0,
             "draw": null,
-            "loss": 4,
-            "for": 281,
-            "against": 372,
-            "diff": -91,
-            "points": 4,
+            "loss": 5,
+            "for": 351,
+            "against": 451,
+            "diff": -100,
+            "points": 5,
             "highlight": null
           }
         ],
@@ -4908,14 +4908,14 @@
         "rows": [
           {
             "team": "Hapoel Jerusalem",
-            "played": 10,
-            "win": 10,
+            "played": 9,
+            "win": 9,
             "draw": null,
             "loss": 0,
-            "for": 821,
-            "against": 685,
-            "diff": 136,
-            "points": 20,
+            "for": 759,
+            "against": 634,
+            "diff": 125,
+            "points": 18,
             "highlight": "#BBF3BB"
           },
           {
@@ -4924,9 +4924,9 @@
             "win": 7,
             "draw": null,
             "loss": 2,
-            "for": 763,
-            "against": 681,
-            "diff": 82,
+            "for": 803,
+            "against": 725,
+            "diff": 78,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -4967,6 +4967,18 @@
             "highlight": null
           },
           {
+            "team": "KK Cedevita Olimpija",
+            "played": 9,
+            "win": 3,
+            "draw": null,
+            "loss": 6,
+            "for": 636,
+            "against": 664,
+            "diff": -28,
+            "points": 12,
+            "highlight": null
+          },
+          {
             "team": "Rostock Seawolves",
             "played": 9,
             "win": 3,
@@ -4979,26 +4991,14 @@
             "highlight": null
           },
           {
-            "team": "KK Cedevita Olimpija",
-            "played": 10,
-            "win": 3,
-            "draw": null,
-            "loss": 7,
-            "for": 687,
-            "against": 726,
-            "diff": -39,
-            "points": 13,
-            "highlight": null
-          },
-          {
             "team": "San Pablo Burgos",
             "played": 9,
             "win": 2,
             "draw": null,
             "loss": 7,
-            "for": 656,
-            "against": 710,
-            "diff": -54,
+            "for": 700,
+            "against": 750,
+            "diff": -50,
             "points": 11,
             "highlight": null
           }
@@ -5027,9 +5027,9 @@
             "win": 5,
             "draw": null,
             "loss": 4,
-            "for": 765,
-            "against": 724,
-            "diff": 41,
+            "for": 795,
+            "against": 755,
+            "diff": 40,
             "points": 14,
             "highlight": "#BBF3BB"
           },
@@ -5051,9 +5051,9 @@
             "win": 5,
             "draw": null,
             "loss": 4,
-            "for": 792,
-            "against": 722,
-            "diff": 70,
+            "for": 811,
+            "against": 735,
+            "diff": 76,
             "points": 14,
             "highlight": "#BBF3BB"
           },
@@ -5075,9 +5075,9 @@
             "win": 3,
             "draw": null,
             "loss": 6,
-            "for": 717,
-            "against": 820,
-            "diff": -103,
+            "for": 730,
+            "against": 839,
+            "diff": -109,
             "points": 12,
             "highlight": null
           },
@@ -5087,9 +5087,9 @@
             "win": 3,
             "draw": null,
             "loss": 6,
-            "for": 697,
-            "against": 724,
-            "diff": -27,
+            "for": 728,
+            "against": 754,
+            "diff": -26,
             "points": 12,
             "highlight": null
           },
@@ -5118,9 +5118,9 @@
             "win": 8,
             "draw": null,
             "loss": 1,
-            "for": 816,
-            "against": 741,
-            "diff": 75,
+            "for": 846,
+            "against": 764,
+            "diff": 82,
             "points": 17,
             "highlight": "#BBF3BB"
           },
@@ -5142,9 +5142,9 @@
             "win": 5,
             "draw": null,
             "loss": 4,
-            "for": 775,
-            "against": 752,
-            "diff": 23,
+            "for": 798,
+            "against": 782,
+            "diff": 16,
             "points": 14,
             "highlight": "#BBF3BB"
           },
@@ -5353,7 +5353,7 @@
             "for": 1119,
             "against": 1003,
             "diff": 116,
-            "points": 17,
+            "points": 16,
             "highlight": "#FFFFBB"
           },
           {
@@ -5382,14 +5382,14 @@
           },
           {
             "team": "Casademont Zaragoza",
-            "played": 10,
-            "win": 6,
+            "played": 11,
+            "win": 7,
             "draw": null,
             "loss": 4,
-            "for": 910,
-            "against": 885,
-            "diff": 25,
-            "points": 12,
+            "for": 1024,
+            "against": 991,
+            "diff": 33,
+            "points": 14,
             "highlight": "#FFFFBB"
           },
           {
@@ -5497,7 +5497,7 @@
             "for": 1019,
             "against": 1118,
             "diff": -99,
-            "points": 9,
+            "points": 8,
             "highlight": null
           },
           {
@@ -5514,14 +5514,14 @@
           },
           {
             "team": "MoraBanc Andorra",
-            "played": 10,
+            "played": 11,
             "win": 1,
             "draw": null,
-            "loss": 9,
-            "for": 855,
-            "against": 978,
-            "diff": -123,
-            "points": 2,
+            "loss": 10,
+            "for": 961,
+            "against": 1092,
+            "diff": -131,
+            "points": 3,
             "highlight": "#FFBBBB"
           },
           {
@@ -9976,14 +9976,14 @@
         "rows": [
           {
             "team": "Gladiators Trier",
-            "played": 7,
-            "win": 7,
+            "played": 8,
+            "win": 8,
             "draw": null,
             "loss": 0,
-            "for": 702,
-            "against": 507,
-            "diff": 195,
-            "points": 14,
+            "for": 804,
+            "against": 601,
+            "diff": 203,
+            "points": 16,
             "highlight": "#BBF3BB"
           },
           {
@@ -10012,14 +10012,14 @@
           },
           {
             "team": "KK Split",
-            "played": 7,
+            "played": 8,
             "win": 4,
             "draw": null,
-            "loss": 3,
-            "for": 577,
-            "against": 576,
-            "diff": 1,
-            "points": 11,
+            "loss": 4,
+            "for": 671,
+            "against": 678,
+            "diff": -7,
+            "points": 12,
             "highlight": null
           },
           {
@@ -10370,6 +10370,18 @@
       "Group F": {
         "rows": [
           {
+            "team": "Biotekno Körfez Basket",
+            "played": 8,
+            "win": 6,
+            "draw": null,
+            "loss": 2,
+            "for": 694,
+            "against": 644,
+            "diff": 50,
+            "points": 14,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Chalon-sur-Saône",
             "played": 8,
             "win": 5,
@@ -10382,30 +10394,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "BC Kalev/Cramo",
-            "played": 8,
-            "win": 4,
-            "draw": null,
-            "loss": 4,
-            "for": 674,
-            "against": 699,
-            "diff": -25,
-            "points": 12,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Biotekno Körfez Basket",
-            "played": 7,
-            "win": 5,
-            "draw": null,
-            "loss": 2,
-            "for": 589,
-            "against": 540,
-            "diff": 49,
-            "points": 12,
-            "highlight": null
-          },
-          {
             "team": "Valmiera Glass VIA",
             "played": 8,
             "win": 4,
@@ -10414,6 +10402,18 @@
             "for": 667,
             "against": 664,
             "diff": 3,
+            "points": 12,
+            "highlight": null
+          },
+          {
+            "team": "BC Kalev/Cramo",
+            "played": 8,
+            "win": 4,
+            "draw": null,
+            "loss": 4,
+            "for": 674,
+            "against": 699,
+            "diff": -25,
             "points": 12,
             "highlight": null
           },
@@ -10431,14 +10431,14 @@
           },
           {
             "team": "Manchester Basketball",
-            "played": 7,
+            "played": 8,
             "win": 2,
             "draw": null,
-            "loss": 5,
-            "for": 557,
-            "against": 631,
-            "diff": -74,
-            "points": 9,
+            "loss": 6,
+            "for": 661,
+            "against": 736,
+            "diff": -75,
+            "points": 10,
             "highlight": null
           }
         ],
@@ -56736,7 +56736,7 @@
       "league": "bcl-2026-27",
       "home": "Nanterre",
       "away": "BC Sabah",
-      "score": null,
+      "score": "84-81",
       "date": "2026-12-09",
       "time": "19:00",
       "utc": "2026-12-09T19:00:00+00:00",
@@ -56748,7 +56748,7 @@
       "league": "bcl-2026-27",
       "home": "Pallacanestro Varese",
       "away": "Brose Bamberg",
-      "score": null,
+      "score": "79-70",
       "date": "2026-12-09",
       "time": "19:00",
       "utc": "2026-12-09T19:00:00+00:00",
@@ -56760,7 +56760,7 @@
       "league": "eurocup-2026-27",
       "home": "Napoli Basket",
       "away": "KK Budućnost",
-      "score": null,
+      "score": "103-85",
       "date": "2026-12-09",
       "time": "19:00",
       "utc": "2026-12-09T19:00:00+00:00",
@@ -56772,7 +56772,7 @@
       "league": "eurocup-2026-27",
       "home": "Hapoel Jerusalem",
       "away": "KK Cedevita Olimpija",
-      "score": null,
+      "score": "85-59",
       "date": "2026-12-09",
       "time": "19:00",
       "utc": "2026-12-09T19:00:00+00:00",
@@ -56784,7 +56784,7 @@
       "league": "eurocup-2026-27",
       "home": "Reyer Venezia",
       "away": "Cluj Napoca",
-      "score": null,
+      "score": "100-74",
       "date": "2026-12-09",
       "time": "19:00",
       "utc": "2026-12-09T19:00:00+00:00",
@@ -56796,7 +56796,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "KK Split",
       "away": "Gladiators Trier",
-      "score": null,
+      "score": "94-102",
       "date": "2026-12-09",
       "time": "19:00",
       "utc": "2026-12-09T19:00:00+00:00",
@@ -56808,7 +56808,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "Manchester Basketball",
       "away": "Biotekno Körfez Basket",
-      "score": null,
+      "score": "104-105",
       "date": "2026-12-09",
       "time": "19:00",
       "utc": "2026-12-09T19:00:00+00:00",
@@ -56820,19 +56820,20 @@
       "league": "liga-acb-2026-27",
       "home": "MoraBanc Andorra",
       "away": "Casademont Zaragoza",
-      "score": null,
+      "score": "106-114",
       "date": "2026-12-09",
       "time": "19:00",
       "utc": "2026-12-09T19:00:00+00:00",
       "venue": null,
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4819963"
     },
     {
       "league": "eurocup-2026-27",
       "home": "San Pablo Burgos",
       "away": "Aris Bsa",
-      "score": null,
+      "score": "100-73",
       "date": "2026-12-09",
       "time": "19:30",
       "utc": "2026-12-09T19:30:00+00:00",
@@ -56844,7 +56845,7 @@
       "league": "eurocup-2026-27",
       "home": "Maxima Roma",
       "away": "Turk Telekom",
-      "score": null,
+      "score": "97-75",
       "date": "2026-12-09",
       "time": "19:30",
       "utc": "2026-12-09T19:30:00+00:00",
