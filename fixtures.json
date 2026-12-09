@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-09T20:50:29+00:00",
+  "updated": "2026-12-09T21:01:34+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3531,26 +3531,26 @@
         "rows": [
           {
             "team": "EHC Red Bull München",
-            "played": 23,
-            "win": 17,
+            "played": 24,
+            "win": 18,
             "draw": null,
             "loss": 6,
-            "for": 79,
-            "against": 61,
-            "diff": 18,
-            "points": 51,
+            "for": 83,
+            "against": 64,
+            "diff": 19,
+            "points": 54,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Eisbären Berlin",
-            "played": 23,
-            "win": 16,
+            "played": 24,
+            "win": 17,
             "draw": null,
             "loss": 7,
-            "for": 84,
-            "against": 50,
-            "diff": 34,
-            "points": 47,
+            "for": 87,
+            "against": 52,
+            "diff": 35,
+            "points": 49,
             "highlight": "#BBF3BB"
           },
           {
@@ -3567,13 +3567,13 @@
           },
           {
             "team": "Adler Mannheim",
-            "played": 24,
+            "played": 25,
             "win": 14,
             "draw": null,
-            "loss": 10,
-            "for": 80,
-            "against": 67,
-            "diff": 13,
+            "loss": 11,
+            "for": 83,
+            "against": 71,
+            "diff": 12,
             "points": 44,
             "highlight": "#BBF3BB"
           },
@@ -3651,14 +3651,14 @@
           },
           {
             "team": "Iserlohn Roosters",
-            "played": 23,
+            "played": 24,
             "win": 10,
             "draw": null,
-            "loss": 13,
-            "for": 58,
-            "against": 78,
-            "diff": -20,
-            "points": 30,
+            "loss": 14,
+            "for": 60,
+            "against": 81,
+            "diff": -21,
+            "points": 31,
             "highlight": null
           },
           {
@@ -56698,12 +56698,13 @@
       "league": "del-2026-27",
       "home": "Eisbären Berlin",
       "away": "Iserlohn Roosters",
-      "score": null,
+      "score": "3-2",
       "date": "2026-12-09",
       "time": "18:30",
       "utc": "2026-12-09T18:30:00+00:00",
       "venue": "Uber Arena",
       "attendance": null,
+      "ot": true,
       "source_id": "sofascore:16422610"
     },
     {
@@ -56722,7 +56723,7 @@
       "league": "del-2026-27",
       "home": "Adler Mannheim",
       "away": "EHC Red Bull München",
-      "score": null,
+      "score": "3-4",
       "date": "2026-12-09",
       "time": "18:30",
       "utc": "2026-12-09T18:30:00+00:00",
