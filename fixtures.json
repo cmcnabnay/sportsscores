@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-09T08:04:36+00:00",
+  "updated": "2026-12-09T16:01:31+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -10449,6 +10449,18 @@
       "Group G": {
         "rows": [
           {
+            "team": "Bakken Bears",
+            "played": 8,
+            "win": 6,
+            "draw": null,
+            "loss": 2,
+            "for": 663,
+            "against": 659,
+            "diff": 4,
+            "points": 14,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "SL Benfica",
             "played": 8,
             "win": 5,
@@ -10458,18 +10470,6 @@
             "against": 673,
             "diff": 45,
             "points": 13,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Bakken Bears",
-            "played": 7,
-            "win": 5,
-            "draw": null,
-            "loss": 2,
-            "for": 569,
-            "against": 569,
-            "diff": 0,
-            "points": 12,
             "highlight": "#BBF3BB"
           },
           {
@@ -10510,14 +10510,14 @@
           },
           {
             "team": "Landau Lions",
-            "played": 7,
+            "played": 8,
             "win": 1,
             "draw": null,
-            "loss": 6,
-            "for": 595,
-            "against": 669,
-            "diff": -74,
-            "points": 8,
+            "loss": 7,
+            "for": 685,
+            "against": 763,
+            "diff": -78,
+            "points": 9,
             "highlight": null
           }
         ],
@@ -56325,7 +56325,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "Landau Lions",
       "away": "Bakken Bears",
-      "score": null,
+      "score": "90-94",
       "date": "2026-12-09",
       "time": "13:00",
       "utc": "2026-12-09T13:00:00+00:00",
