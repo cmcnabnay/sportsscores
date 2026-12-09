@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-09T18:20:26+00:00",
+  "updated": "2026-12-09T18:31:30+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -9987,6 +9987,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Promitheas Patras BC Vikos Cola",
+            "played": 8,
+            "win": 5,
+            "draw": null,
+            "loss": 3,
+            "for": 720,
+            "against": 668,
+            "diff": 52,
+            "points": 13,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "KB Trepça",
             "played": 7,
             "win": 4,
@@ -9995,18 +10007,6 @@
             "for": 559,
             "against": 575,
             "diff": -16,
-            "points": 11,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Promitheas Patras BC Vikos Cola",
-            "played": 7,
-            "win": 4,
-            "draw": null,
-            "loss": 3,
-            "for": 629,
-            "against": 593,
-            "diff": 36,
             "points": 11,
             "highlight": null
           },
@@ -10036,14 +10036,14 @@
           },
           {
             "team": "BC Batumi 2010",
-            "played": 7,
+            "played": 8,
             "win": 0,
             "draw": null,
-            "loss": 7,
-            "for": 463,
-            "against": 699,
-            "diff": -236,
-            "points": 7,
+            "loss": 8,
+            "for": 538,
+            "against": 790,
+            "diff": -252,
+            "points": 8,
             "highlight": null
           }
         ],
@@ -10146,26 +10146,26 @@
           },
           {
             "team": "Kolossos Rodou",
-            "played": 7,
-            "win": 5,
+            "played": 8,
+            "win": 6,
             "draw": null,
             "loss": 2,
-            "for": 570,
-            "against": 499,
-            "diff": 71,
-            "points": 12,
+            "for": 669,
+            "against": 570,
+            "diff": 99,
+            "points": 14,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Sporting CP",
-            "played": 7,
+            "played": 8,
             "win": 3,
             "draw": null,
-            "loss": 4,
-            "for": 549,
-            "against": 577,
-            "diff": -28,
-            "points": 10,
+            "loss": 5,
+            "for": 620,
+            "against": 676,
+            "diff": -56,
+            "points": 11,
             "highlight": null
           },
           {
@@ -10564,6 +10564,18 @@
             "highlight": null
           },
           {
+            "team": "Fribourg Olympic Basket",
+            "played": 8,
+            "win": 3,
+            "draw": null,
+            "loss": 5,
+            "for": 599,
+            "against": 659,
+            "diff": -60,
+            "points": 11,
+            "highlight": null
+          },
+          {
             "team": "Lokomotiv Plovdiv 1926",
             "played": 7,
             "win": 3,
@@ -10576,27 +10588,15 @@
             "highlight": null
           },
           {
-            "team": "Fribourg Olympic Basket",
-            "played": 7,
-            "win": 2,
-            "draw": null,
-            "loss": 5,
-            "for": 509,
-            "against": 590,
-            "diff": -81,
-            "points": 9,
-            "highlight": null
-          },
-          {
             "team": "Neftchi BC",
-            "played": 7,
+            "played": 8,
             "win": 1,
             "draw": null,
-            "loss": 6,
-            "for": 519,
-            "against": 617,
-            "diff": -98,
-            "points": 8,
+            "loss": 7,
+            "for": 588,
+            "against": 707,
+            "diff": -119,
+            "points": 9,
             "highlight": null
           }
         ],
@@ -56337,7 +56337,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "Kolossos Rodou",
       "away": "Sporting CP",
-      "score": null,
+      "score": "99-71",
       "date": "2026-12-09",
       "time": "16:00",
       "utc": "2026-12-09T16:00:00+00:00",
@@ -56349,7 +56349,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "BC Batumi 2010",
       "away": "Promitheas Patras BC Vikos Cola",
-      "score": null,
+      "score": "75-91",
       "date": "2026-12-09",
       "time": "16:00",
       "utc": "2026-12-09T16:00:00+00:00",
@@ -56361,7 +56361,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "Neftchi BC",
       "away": "Fribourg Olympic Basket",
-      "score": null,
+      "score": "69-90",
       "date": "2026-12-09",
       "time": "16:30",
       "utc": "2026-12-09T16:30:00+00:00",
