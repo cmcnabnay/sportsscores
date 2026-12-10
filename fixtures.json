@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-10T22:26:48+00:00",
+  "updated": "2026-12-10T22:37:54+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5429,14 +5429,26 @@
             "highlight": null
           },
           {
+            "team": "UCAM Murcia",
+            "played": 11,
+            "win": 5,
+            "draw": null,
+            "loss": 6,
+            "for": 969,
+            "against": 979,
+            "diff": -10,
+            "points": 10,
+            "highlight": null
+          },
+          {
             "team": "Unicaja Málaga",
             "played": 11,
             "win": 5,
             "draw": null,
-            "loss": 5,
-            "for": 955,
-            "against": 916,
-            "diff": 39,
+            "loss": 6,
+            "for": 961,
+            "against": 930,
+            "diff": 31,
             "points": 11,
             "highlight": null
           },
@@ -5462,18 +5474,6 @@
             "against": 984,
             "diff": -2,
             "points": 8,
-            "highlight": null
-          },
-          {
-            "team": "UCAM Murcia",
-            "played": 11,
-            "win": 4,
-            "draw": null,
-            "loss": 6,
-            "for": 955,
-            "against": 973,
-            "diff": -18,
-            "points": 9,
             "highlight": null
           },
           {
@@ -12159,30 +12159,30 @@
             "for": 503,
             "against": 256,
             "diff": 247,
-            "points": 51,
+            "points": 52,
             "highlight": "#D9FFEB"
           },
           {
             "team": "Provence Rugby",
-            "played": 13,
-            "win": 10,
+            "played": 14,
+            "win": 11,
             "draw": 1,
             "loss": 2,
-            "for": 415,
-            "against": 295,
-            "diff": 120,
-            "points": 46,
+            "for": 463,
+            "against": 315,
+            "diff": 148,
+            "points": 50,
             "highlight": "#D9FFEB"
           },
           {
             "team": "CA Brive",
-            "played": 13,
+            "played": 14,
             "win": 9,
             "draw": null,
-            "loss": 4,
-            "for": 439,
-            "against": 304,
-            "diff": 135,
+            "loss": 5,
+            "for": 459,
+            "against": 352,
+            "diff": 107,
             "points": 40,
             "highlight": "#CCCCFF"
           },
@@ -12207,7 +12207,7 @@
             "for": 481,
             "against": 407,
             "diff": 74,
-            "points": 35,
+            "points": 36,
             "highlight": "#CCCCFF"
           },
           {
@@ -12219,7 +12219,7 @@
             "for": 404,
             "against": 339,
             "diff": 65,
-            "points": 34,
+            "points": 35,
             "highlight": "#CCCCFF"
           },
           {
@@ -12279,7 +12279,7 @@
             "for": 428,
             "against": 386,
             "diff": 42,
-            "points": 27,
+            "points": 28,
             "highlight": null
           },
           {
@@ -12327,7 +12327,7 @@
             "for": 304,
             "against": 426,
             "diff": -122,
-            "points": 13,
+            "points": 14,
             "highlight": "#FFCCCC"
           },
           {
@@ -56965,7 +56965,7 @@
       "league": "prod2-2026",
       "home": "Provence Rugby",
       "away": "CA Brive",
-      "score": null,
+      "score": "48-20",
       "date": "2026-12-10",
       "time": "20:00",
       "utc": "2026-12-10T20:00:00+00:00",
@@ -56977,7 +56977,7 @@
       "league": "liga-acb-2026-27",
       "home": "UCAM Murcia",
       "away": "Unicaja Málaga",
-      "score": null,
+      "score": "85-77",
       "date": "2026-12-10",
       "time": "20:00",
       "utc": "2026-12-10T20:00:00+00:00",
@@ -64594,102 +64594,6 @@
       "source_id": "sofascore:16670670"
     },
     {
-      "league": "prod2-2026",
-      "home": "FC Grenoble Rugby",
-      "away": "AS Béziers Hérault",
-      "score": null,
-      "date": "2027-01-07",
-      "time": "16:00",
-      "utc": "2027-01-07T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535163"
-    },
-    {
-      "league": "prod2-2026",
-      "home": "Colomiers Rugby",
-      "away": "CA Brive",
-      "score": null,
-      "date": "2027-01-07",
-      "time": "16:00",
-      "utc": "2027-01-07T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535165"
-    },
-    {
-      "league": "prod2-2026",
-      "home": "Provence Rugby",
-      "away": "Valence Romans Drôme",
-      "score": null,
-      "date": "2027-01-07",
-      "time": "16:00",
-      "utc": "2027-01-07T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535170"
-    },
-    {
-      "league": "prod2-2026",
-      "home": "Biarritz Olympique",
-      "away": "Stade Aurillacois",
-      "score": null,
-      "date": "2027-01-07",
-      "time": "16:00",
-      "utc": "2027-01-07T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535164"
-    },
-    {
-      "league": "prod2-2026",
-      "home": "SU Agen",
-      "away": "USON Nevers",
-      "score": null,
-      "date": "2027-01-07",
-      "time": "16:00",
-      "utc": "2027-01-07T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535161"
-    },
-    {
-      "league": "prod2-2026",
-      "home": "SA XV Charente",
-      "away": "US Oyonnax",
-      "score": null,
-      "date": "2027-01-07",
-      "time": "16:00",
-      "utc": "2027-01-07T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535162"
-    },
-    {
-      "league": "prod2-2026",
-      "home": "RC Narbonne",
-      "away": "US Montauban",
-      "score": null,
-      "date": "2027-01-07",
-      "time": "16:00",
-      "utc": "2027-01-07T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535169"
-    },
-    {
-      "league": "prod2-2026",
-      "home": "Nissa Rugby",
-      "away": "US Dax",
-      "score": null,
-      "date": "2027-01-07",
-      "time": "16:00",
-      "utc": "2027-01-07T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16535168"
-    },
-    {
       "league": "liiga-2026-27",
       "home": "Kiekko-Espoo",
       "away": "KalPa Kuopio",
@@ -64870,6 +64774,18 @@
       "source_id": "sofascore:16670679"
     },
     {
+      "league": "prod2-2026",
+      "home": "SA XV Charente",
+      "away": "US Oyonnax",
+      "score": null,
+      "date": "2027-01-07",
+      "time": "20:00",
+      "utc": "2027-01-07T20:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535162"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "Bayern Munich",
@@ -64952,6 +64868,66 @@
       "venue": "Oulun Energia Areena",
       "attendance": null,
       "source_id": "sofascore:16337575"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "Colomiers Rugby",
+      "away": "CA Brive",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "18:00",
+      "utc": "2027-01-08T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535165"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "FC Grenoble Rugby",
+      "away": "AS Béziers Hérault",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "18:30",
+      "utc": "2027-01-08T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535163"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "SU Agen",
+      "away": "USON Nevers",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "18:30",
+      "utc": "2027-01-08T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535161"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "RC Narbonne",
+      "away": "US Montauban",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "18:30",
+      "utc": "2027-01-08T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535169"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "Nissa Rugby",
+      "away": "US Dax",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "18:30",
+      "utc": "2027-01-08T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535168"
     },
     {
       "league": "del-2026-27",
@@ -65072,6 +65048,30 @@
       "venue": "Fernando Buesa Arena",
       "attendance": null,
       "source_id": "sofascore:16670678"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "Provence Rugby",
+      "away": "Valence Romans Drôme",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "20:00",
+      "utc": "2027-01-08T20:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535170"
+    },
+    {
+      "league": "prod2-2026",
+      "home": "Biarritz Olympique",
+      "away": "Stade Aurillacois",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "20:00",
+      "utc": "2027-01-08T20:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16535164"
     },
     {
       "league": "champions-cup-2026",
