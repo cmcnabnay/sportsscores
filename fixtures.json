@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-10T20:05:29+00:00",
+  "updated": "2026-12-10T20:16:34+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6789,13 +6789,13 @@
           },
           {
             "team": "Fenerbahçe Tarfin",
-            "played": 15,
-            "win": 10,
+            "played": 16,
+            "win": 11,
             "draw": null,
             "loss": 5,
-            "for": 1258,
-            "against": 1167,
-            "diff": 91,
+            "for": 1344,
+            "against": 1246,
+            "diff": 98,
             "points": null,
             "highlight": "#BBF3BB"
           },
@@ -6873,13 +6873,13 @@
           },
           {
             "team": "Kauno Žalgiris",
-            "played": 15,
+            "played": 16,
             "win": 8,
             "draw": null,
-            "loss": 7,
-            "for": 1298,
-            "against": 1311,
-            "diff": -13,
+            "loss": 8,
+            "for": 1391,
+            "against": 1418,
+            "diff": -27,
             "points": null,
             "highlight": null
           },
@@ -6892,18 +6892,6 @@
             "for": 1328,
             "against": 1325,
             "diff": 3,
-            "points": null,
-            "highlight": null
-          },
-          {
-            "team": "Anadolu Efes",
-            "played": 15,
-            "win": 6,
-            "draw": null,
-            "loss": 9,
-            "for": 1286,
-            "against": 1288,
-            "diff": -2,
             "points": null,
             "highlight": null
           },
@@ -6928,6 +6916,18 @@
             "for": 1280,
             "against": 1328,
             "diff": -48,
+            "points": null,
+            "highlight": null
+          },
+          {
+            "team": "Anadolu Efes",
+            "played": 16,
+            "win": 6,
+            "draw": null,
+            "loss": 10,
+            "for": 1365,
+            "against": 1374,
+            "diff": -9,
             "points": null,
             "highlight": null
           },
@@ -6981,13 +6981,13 @@
           },
           {
             "team": "Baskonia Vitoria",
-            "played": 15,
-            "win": 3,
+            "played": 16,
+            "win": 4,
             "draw": null,
             "loss": 12,
-            "for": 1217,
-            "against": 1341,
-            "diff": -124,
+            "for": 1324,
+            "against": 1434,
+            "diff": -110,
             "points": null,
             "highlight": null
           }
@@ -56869,7 +56869,7 @@
       "league": "euroleague-2026-27",
       "home": "Fenerbahçe Tarfin",
       "away": "Anadolu Efes",
-      "score": null,
+      "score": "86-79",
       "date": "2026-12-10",
       "time": "17:45",
       "utc": "2026-12-10T17:45:00+00:00",
@@ -56881,7 +56881,7 @@
       "league": "euroleague-2026-27",
       "home": "Kauno Žalgiris",
       "away": "Baskonia Vitoria",
-      "score": null,
+      "score": "93-107",
       "date": "2026-12-10",
       "time": "18:00",
       "utc": "2026-12-10T18:00:00+00:00",
@@ -66111,8 +66111,8 @@
       "away": "Bayern Munich",
       "score": null,
       "date": "2027-01-12",
-      "time": "19:05",
-      "utc": "2027-01-12T19:05:00+00:00",
+      "time": "19:15",
+      "utc": "2027-01-12T19:15:00+00:00",
       "venue": "Menora Mivtachim Arena",
       "attendance": null,
       "source_id": "sofascore:16670684"
@@ -79826,6 +79826,42 @@
       "venue": "Porte de La Chapelle Arena",
       "attendance": null,
       "source_id": "sofascore:16670794"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Kauno Žalgiris",
+      "away": "Maccabi Tel Aviv",
+      "score": null,
+      "date": "2027-03-24",
+      "time": "18:00",
+      "utc": "2027-03-24T18:00:00+00:00",
+      "venue": "Žalgirio Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670796"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Bayern Munich",
+      "away": "Real Madrid",
+      "score": null,
+      "date": "2027-03-24",
+      "time": "19:00",
+      "utc": "2027-03-24T19:00:00+00:00",
+      "venue": "BMW Park",
+      "attendance": null,
+      "source_id": "sofascore:16670798"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Olympiacos BC",
+      "away": "Barcelona",
+      "score": null,
+      "date": "2027-03-24",
+      "time": "19:15",
+      "utc": "2027-03-24T19:15:00+00:00",
+      "venue": "Peace And Friendship Stadium",
+      "attendance": null,
+      "source_id": "sofascore:16670799"
     },
     {
       "league": "euroleague-2026-27",
