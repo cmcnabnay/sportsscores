@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-10T21:22:37+00:00",
+  "updated": "2026-12-10T21:33:50+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5393,40 +5393,28 @@
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Breogán",
-            "played": 10,
-            "win": 6,
-            "draw": null,
-            "loss": 4,
-            "for": 1049,
-            "against": 1024,
-            "diff": 25,
-            "points": 12,
-            "highlight": "#FFFFBB"
-          },
-          {
             "team": "Bilbao Basket",
-            "played": 10,
-            "win": 6,
+            "played": 11,
+            "win": 7,
             "draw": null,
             "loss": 4,
-            "for": 920,
-            "against": 914,
-            "diff": 6,
-            "points": 12,
+            "for": 1020,
+            "against": 1009,
+            "diff": 11,
+            "points": 14,
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Unicaja Málaga",
-            "played": 10,
-            "win": 5,
+            "team": "Breogán",
+            "played": 11,
+            "win": 6,
             "draw": null,
             "loss": 5,
-            "for": 884,
-            "against": 845,
-            "diff": 39,
-            "points": 10,
-            "highlight": null
+            "for": 1144,
+            "against": 1124,
+            "diff": 20,
+            "points": 13,
+            "highlight": "#FFFFBB"
           },
           {
             "team": "Basquet Girona",
@@ -5441,15 +5429,15 @@
             "highlight": null
           },
           {
-            "team": "UCAM Murcia",
-            "played": 10,
-            "win": 4,
+            "team": "Unicaja Málaga",
+            "played": 11,
+            "win": 5,
             "draw": null,
-            "loss": 6,
-            "for": 884,
-            "against": 902,
-            "diff": -18,
-            "points": 8,
+            "loss": 5,
+            "for": 955,
+            "against": 916,
+            "diff": 39,
+            "points": 11,
             "highlight": null
           },
           {
@@ -5474,6 +5462,18 @@
             "against": 984,
             "diff": -2,
             "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "UCAM Murcia",
+            "played": 11,
+            "win": 4,
+            "draw": null,
+            "loss": 6,
+            "for": 955,
+            "against": 973,
+            "diff": -18,
+            "points": 9,
             "highlight": null
           },
           {
@@ -5521,7 +5521,7 @@
             "for": 961,
             "against": 1092,
             "diff": -131,
-            "points": 3,
+            "points": 2,
             "highlight": "#FFBBBB"
           },
           {
@@ -56917,7 +56917,7 @@
       "league": "liga-acb-2026-27",
       "home": "Breogán",
       "away": "Bilbao Basket",
-      "score": null,
+      "score": "95-100",
       "date": "2026-12-10",
       "time": "19:00",
       "utc": "2026-12-10T19:00:00+00:00",
@@ -60118,6 +60118,18 @@
       "source_id": "365scores:4819989"
     },
     {
+      "league": "liga-acb-2026-27",
+      "home": "Baskonia Vitoria",
+      "away": "MoraBanc Andorra",
+      "score": null,
+      "date": "2026-12-20",
+      "time": "11:30",
+      "utc": "2026-12-20T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4819991"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "SaiPa Lappeenranta",
@@ -60332,18 +60344,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809097"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "Baskonia Vitoria",
-      "away": "MoraBanc Andorra",
-      "score": null,
-      "date": "2026-12-20",
-      "time": "17:00",
-      "utc": "2026-12-20T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4819991"
     },
     {
       "league": "lega-a-2026-27",
