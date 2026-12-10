@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-10T21:54:50+00:00",
+  "updated": "2026-12-10T22:05:34+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6776,18 +6776,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Valencia Basket",
-            "played": 15,
-            "win": 11,
-            "draw": null,
-            "loss": 4,
-            "for": 1383,
-            "against": 1281,
-            "diff": 102,
-            "points": null,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Fenerbahçe Tarfin",
             "played": 16,
             "win": 11,
@@ -6796,6 +6784,18 @@
             "for": 1344,
             "against": 1246,
             "diff": 98,
+            "points": null,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Valencia Basket",
+            "played": 16,
+            "win": 11,
+            "draw": null,
+            "loss": 5,
+            "for": 1487,
+            "against": 1398,
+            "diff": 89,
             "points": null,
             "highlight": "#BBF3BB"
           },
@@ -6849,13 +6849,13 @@
           },
           {
             "team": "KK Crvena zvezda",
-            "played": 15,
-            "win": 8,
+            "played": 16,
+            "win": 9,
             "draw": null,
             "loss": 7,
-            "for": 1240,
-            "against": 1224,
-            "diff": 16,
+            "for": 1357,
+            "against": 1328,
+            "diff": 29,
             "points": null,
             "highlight": "#BBF3FF"
           },
@@ -6933,25 +6933,13 @@
           },
           {
             "team": "Olimpia Milano",
-            "played": 15,
-            "win": 5,
+            "played": 16,
+            "win": 6,
             "draw": null,
             "loss": 10,
-            "for": 1241,
-            "against": 1294,
-            "diff": -53,
-            "points": null,
-            "highlight": null
-          },
-          {
-            "team": "Bayern Munich",
-            "played": 15,
-            "win": 4,
-            "draw": null,
-            "loss": 11,
-            "for": 1312,
-            "against": 1403,
-            "diff": -91,
+            "for": 1322,
+            "against": 1360,
+            "diff": -38,
             "points": null,
             "highlight": null
           },
@@ -6964,6 +6952,18 @@
             "for": 1234,
             "against": 1343,
             "diff": -109,
+            "points": null,
+            "highlight": null
+          },
+          {
+            "team": "Bayern Munich",
+            "played": 16,
+            "win": 4,
+            "draw": null,
+            "loss": 12,
+            "for": 1378,
+            "against": 1484,
+            "diff": -106,
             "points": null,
             "highlight": null
           },
@@ -56941,7 +56941,7 @@
       "league": "euroleague-2026-27",
       "home": "Valencia Basket",
       "away": "KK Crvena zvezda",
-      "score": null,
+      "score": "104-117",
       "date": "2026-12-10",
       "time": "19:30",
       "utc": "2026-12-10T19:30:00+00:00",
@@ -56953,7 +56953,7 @@
       "league": "euroleague-2026-27",
       "home": "Paris Basketball",
       "away": "Real Madrid",
-      "score": null,
+      "score": "80-75",
       "date": "2026-12-10",
       "time": "19:45",
       "utc": "2026-12-10T19:45:00+00:00",
