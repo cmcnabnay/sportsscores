@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-10T21:11:29+00:00",
+  "updated": "2026-12-10T21:22:37+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6872,6 +6872,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Hapoel Tel-Aviv",
+            "played": 16,
+            "win": 8,
+            "draw": null,
+            "loss": 8,
+            "for": 1438,
+            "against": 1406,
+            "diff": 32,
+            "points": null,
+            "highlight": null
+          },
+          {
             "team": "Kauno Žalgiris",
             "played": 16,
             "win": 8,
@@ -6880,18 +6892,6 @@
             "for": 1391,
             "against": 1418,
             "diff": -27,
-            "points": null,
-            "highlight": null
-          },
-          {
-            "team": "Hapoel Tel-Aviv",
-            "played": 15,
-            "win": 7,
-            "draw": null,
-            "loss": 8,
-            "for": 1328,
-            "against": 1325,
-            "diff": 3,
             "points": null,
             "highlight": null
           },
@@ -6968,18 +6968,6 @@
             "highlight": null
           },
           {
-            "team": "ASVEL Villeurbanne",
-            "played": 15,
-            "win": 4,
-            "draw": null,
-            "loss": 11,
-            "for": 1308,
-            "against": 1439,
-            "diff": -131,
-            "points": null,
-            "highlight": null
-          },
-          {
             "team": "Baskonia Vitoria",
             "played": 16,
             "win": 4,
@@ -6988,6 +6976,18 @@
             "for": 1324,
             "against": 1434,
             "diff": -110,
+            "points": null,
+            "highlight": null
+          },
+          {
+            "team": "ASVEL Villeurbanne",
+            "played": 16,
+            "win": 4,
+            "draw": null,
+            "loss": 12,
+            "for": 1389,
+            "against": 1549,
+            "diff": -160,
             "points": null,
             "highlight": null
           }
@@ -56905,7 +56905,7 @@
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "ASVEL Villeurbanne",
-      "score": null,
+      "score": "110-81",
       "date": "2026-12-10",
       "time": "18:45",
       "utc": "2026-12-10T18:45:00+00:00",
@@ -56929,7 +56929,7 @@
       "league": "euroleague-2026-27",
       "home": "Olimpia Milano",
       "away": "Bayern Munich",
-      "score": null,
+      "score": "81-66",
       "date": "2026-12-10",
       "time": "19:30",
       "utc": "2026-12-10T19:30:00+00:00",
