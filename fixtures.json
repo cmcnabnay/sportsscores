@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-11T18:20:49+00:00",
+  "updated": "2026-12-11T18:31:15+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6801,25 +6801,25 @@
           },
           {
             "team": "BC Dubai",
-            "played": 15,
-            "win": 10,
+            "played": 16,
+            "win": 11,
             "draw": null,
             "loss": 5,
-            "for": 1292,
-            "against": 1265,
-            "diff": 27,
+            "for": 1395,
+            "against": 1347,
+            "diff": 48,
             "points": null,
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Real Madrid",
-            "played": 15,
-            "win": 9,
+            "team": "Paris Basketball",
+            "played": 16,
+            "win": 10,
             "draw": null,
             "loss": 6,
-            "for": 1424,
-            "against": 1322,
-            "diff": 102,
+            "for": 1423,
+            "against": 1428,
+            "diff": -5,
             "points": null,
             "highlight": "#BBF3BB"
           },
@@ -6836,14 +6836,14 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Paris Basketball",
-            "played": 15,
+            "team": "Real Madrid",
+            "played": 16,
             "win": 9,
             "draw": null,
-            "loss": 6,
-            "for": 1343,
-            "against": 1353,
-            "diff": -10,
+            "loss": 7,
+            "for": 1499,
+            "against": 1402,
+            "diff": 97,
             "points": null,
             "highlight": "#BBF3FF"
           },
@@ -6908,18 +6908,6 @@
             "highlight": null
           },
           {
-            "team": "Beşiktaş JK",
-            "played": 15,
-            "win": 6,
-            "draw": null,
-            "loss": 9,
-            "for": 1280,
-            "against": 1328,
-            "diff": -48,
-            "points": null,
-            "highlight": null
-          },
-          {
             "team": "Anadolu Efes",
             "played": 16,
             "win": 6,
@@ -6940,6 +6928,18 @@
             "for": 1322,
             "against": 1360,
             "diff": -38,
+            "points": null,
+            "highlight": null
+          },
+          {
+            "team": "Beşiktaş JK",
+            "played": 16,
+            "win": 6,
+            "draw": null,
+            "loss": 10,
+            "for": 1362,
+            "against": 1431,
+            "diff": -69,
             "points": null,
             "highlight": null
           },
@@ -56989,7 +56989,7 @@
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "Beşiktaş JK",
-      "score": null,
+      "score": "103-82",
       "date": "2026-12-11",
       "time": "16:00",
       "utc": "2026-12-11T16:00:00+00:00",
@@ -80042,18 +80042,6 @@
       "venue": "Ulker Sports Arena",
       "attendance": null,
       "source_id": "sofascore:16670812"
-    },
-    {
-      "league": "euroleague-2026-27",
-      "home": "KK Crvena zvezda",
-      "away": "Valencia Basket",
-      "score": null,
-      "date": "2027-03-26",
-      "time": "19:00",
-      "utc": "2027-03-26T19:00:00+00:00",
-      "venue": "Belgrade Arena",
-      "attendance": null,
-      "source_id": "sofascore:16670804"
     },
     {
       "league": "euroleague-2026-27",
