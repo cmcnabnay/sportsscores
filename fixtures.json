@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-11T21:00:57+00:00",
+  "updated": "2026-12-11T21:11:56+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3567,14 +3567,14 @@
           },
           {
             "team": "Adler Mannheim",
-            "played": 25,
-            "win": 14,
+            "played": 26,
+            "win": 15,
             "draw": null,
             "loss": 11,
-            "for": 83,
-            "against": 71,
-            "diff": 12,
-            "points": 44,
+            "for": 88,
+            "against": 74,
+            "diff": 14,
+            "points": 47,
             "highlight": "#BBF3BB"
           },
           {
@@ -3615,14 +3615,14 @@
           },
           {
             "team": "Pinguins Bremerhaven",
-            "played": 24,
+            "played": 25,
             "win": 11,
             "draw": null,
-            "loss": 13,
-            "for": 60,
-            "against": 62,
-            "diff": -2,
-            "points": 36,
+            "loss": 14,
+            "for": 63,
+            "against": 66,
+            "diff": -3,
+            "points": 37,
             "highlight": "#BBF3FF"
           },
           {
@@ -3639,15 +3639,27 @@
           },
           {
             "team": "Schwenningen Wild Wings",
-            "played": 26,
+            "played": 27,
             "win": 12,
             "draw": null,
-            "loss": 14,
-            "for": 69,
-            "against": 85,
-            "diff": -16,
+            "loss": 15,
+            "for": 72,
+            "against": 90,
+            "diff": -18,
             "points": 34,
             "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Iserlohn Roosters",
+            "played": 25,
+            "win": 11,
+            "draw": null,
+            "loss": 14,
+            "for": 64,
+            "against": 84,
+            "diff": -20,
+            "points": 33,
+            "highlight": null
           },
           {
             "team": "Krefeld Pinguine",
@@ -3658,18 +3670,6 @@
             "for": 68,
             "against": 78,
             "diff": -10,
-            "points": 31,
-            "highlight": null
-          },
-          {
-            "team": "Iserlohn Roosters",
-            "played": 24,
-            "win": 10,
-            "draw": null,
-            "loss": 14,
-            "for": 60,
-            "against": 81,
-            "diff": -21,
             "points": 31,
             "highlight": null
           },
@@ -57134,12 +57134,13 @@
       "league": "del-2026-27",
       "home": "Iserlohn Roosters",
       "away": "Pinguins Bremerhaven",
-      "score": null,
+      "score": "4-3",
       "date": "2026-12-11",
       "time": "18:30",
       "utc": "2026-12-11T18:30:00+00:00",
       "venue": "Eissporthalle Iserlohn",
       "attendance": null,
+      "ot": true,
       "source_id": "sofascore:16422624"
     },
     {
