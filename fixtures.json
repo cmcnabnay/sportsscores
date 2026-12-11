@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-11T20:28:55+00:00",
+  "updated": "2026-12-11T20:39:12+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -12152,14 +12152,14 @@
         "rows": [
           {
             "team": "US Oyonnax",
-            "played": 13,
-            "win": 11,
+            "played": 14,
+            "win": 12,
             "draw": null,
             "loss": 2,
-            "for": 503,
-            "against": 256,
-            "diff": 247,
-            "points": 52,
+            "for": 546,
+            "against": 272,
+            "diff": 274,
+            "points": 56,
             "highlight": "#D9FFEB"
           },
           {
@@ -12171,8 +12171,20 @@
             "for": 463,
             "against": 315,
             "diff": 148,
-            "points": 50,
+            "points": 51,
             "highlight": "#D9FFEB"
+          },
+          {
+            "team": "FC Grenoble Rugby",
+            "played": 14,
+            "win": 10,
+            "draw": null,
+            "loss": 4,
+            "for": 411,
+            "against": 373,
+            "diff": 38,
+            "points": 43,
+            "highlight": "#CCCCFF"
           },
           {
             "team": "CA Brive",
@@ -12187,15 +12199,27 @@
             "highlight": "#CCCCFF"
           },
           {
-            "team": "FC Grenoble Rugby",
-            "played": 13,
+            "team": "US Montauban",
+            "played": 14,
             "win": 9,
             "draw": null,
-            "loss": 4,
-            "for": 375,
-            "against": 357,
-            "diff": 18,
-            "points": 39,
+            "loss": 5,
+            "for": 347,
+            "against": 442,
+            "diff": -95,
+            "points": 37,
+            "highlight": "#CCCCFF"
+          },
+          {
+            "team": "Valence Romans Drôme",
+            "played": 14,
+            "win": 7,
+            "draw": null,
+            "loss": 7,
+            "for": 476,
+            "against": 370,
+            "diff": 106,
+            "points": 36,
             "highlight": "#CCCCFF"
           },
           {
@@ -12208,7 +12232,7 @@
             "against": 407,
             "diff": 74,
             "points": 36,
-            "highlight": "#CCCCFF"
+            "highlight": null
           },
           {
             "team": "SU Agen",
@@ -12220,7 +12244,19 @@
             "against": 339,
             "diff": 65,
             "points": 35,
-            "highlight": "#CCCCFF"
+            "highlight": null
+          },
+          {
+            "team": "SA XV Charente",
+            "played": 14,
+            "win": 7,
+            "draw": 1,
+            "loss": 6,
+            "for": 428,
+            "against": 349,
+            "diff": 79,
+            "points": 34,
+            "highlight": null
           },
           {
             "team": "Biarritz Olympique",
@@ -12235,50 +12271,14 @@
             "highlight": null
           },
           {
-            "team": "US Montauban",
-            "played": 13,
-            "win": 8,
-            "draw": null,
-            "loss": 5,
-            "for": 321,
-            "against": 421,
-            "diff": -100,
-            "points": 33,
-            "highlight": null
-          },
-          {
-            "team": "Valence Romans Drôme",
-            "played": 13,
-            "win": 6,
-            "draw": null,
-            "loss": 7,
-            "for": 430,
-            "against": 360,
-            "diff": 70,
-            "points": 32,
-            "highlight": null
-          },
-          {
-            "team": "SA XV Charente",
-            "played": 13,
-            "win": 6,
-            "draw": 1,
-            "loss": 6,
-            "for": 383,
-            "against": 339,
-            "diff": 44,
-            "points": 30,
-            "highlight": null
-          },
-          {
             "team": "Colomiers Rugby",
-            "played": 13,
+            "played": 14,
             "win": 5,
             "draw": null,
-            "loss": 8,
-            "for": 428,
-            "against": 386,
-            "diff": 42,
+            "loss": 9,
+            "for": 449,
+            "against": 412,
+            "diff": 37,
             "points": 28,
             "highlight": null
           },
@@ -12296,49 +12296,49 @@
           },
           {
             "team": "Nissa Rugby",
-            "played": 13,
+            "played": 14,
             "win": 5,
             "draw": null,
-            "loss": 8,
-            "for": 348,
-            "against": 394,
-            "diff": -46,
+            "loss": 9,
+            "for": 364,
+            "against": 437,
+            "diff": -73,
             "points": 25,
             "highlight": null
           },
           {
             "team": "RC Narbonne",
-            "played": 13,
+            "played": 14,
             "win": 3,
             "draw": null,
-            "loss": 10,
-            "for": 350,
-            "against": 502,
-            "diff": -152,
+            "loss": 11,
+            "for": 360,
+            "against": 548,
+            "diff": -188,
             "points": 16,
             "highlight": null
           },
           {
             "team": "USON Nevers",
-            "played": 13,
+            "played": 14,
             "win": 2,
             "draw": null,
-            "loss": 11,
-            "for": 304,
-            "against": 426,
-            "diff": -122,
+            "loss": 12,
+            "for": 320,
+            "against": 462,
+            "diff": -142,
             "points": 14,
             "highlight": "#FFCCCC"
           },
           {
             "team": "AS Béziers Hérault",
-            "played": 13,
+            "played": 14,
             "win": 2,
             "draw": null,
-            "loss": 11,
-            "for": 232,
-            "against": 463,
-            "diff": -231,
+            "loss": 12,
+            "for": 242,
+            "against": 508,
+            "diff": -266,
             "points": 11,
             "highlight": "#FFBBBB"
           }
@@ -57074,7 +57074,7 @@
       "league": "prod2-2026",
       "home": "Colomiers Rugby",
       "away": "US Montauban",
-      "score": null,
+      "score": "21-26",
       "date": "2026-12-11",
       "time": "18:00",
       "utc": "2026-12-11T18:00:00+00:00",
@@ -57086,7 +57086,7 @@
       "league": "prod2-2026",
       "home": "FC Grenoble Rugby",
       "away": "USON Nevers",
-      "score": null,
+      "score": "36-16",
       "date": "2026-12-11",
       "time": "18:30",
       "utc": "2026-12-11T18:30:00+00:00",
@@ -57098,7 +57098,7 @@
       "league": "prod2-2026",
       "home": "SA XV Charente",
       "away": "AS Béziers Hérault",
-      "score": null,
+      "score": "45-10",
       "date": "2026-12-11",
       "time": "18:30",
       "utc": "2026-12-11T18:30:00+00:00",
@@ -57110,7 +57110,7 @@
       "league": "prod2-2026",
       "home": "Valence Romans Drôme",
       "away": "RC Narbonne",
-      "score": null,
+      "score": "46-10",
       "date": "2026-12-11",
       "time": "18:30",
       "utc": "2026-12-11T18:30:00+00:00",
@@ -57122,7 +57122,7 @@
       "league": "prod2-2026",
       "home": "Nissa Rugby",
       "away": "US Oyonnax",
-      "score": null,
+      "score": "16-43",
       "date": "2026-12-11",
       "time": "18:30",
       "utc": "2026-12-11T18:30:00+00:00",
