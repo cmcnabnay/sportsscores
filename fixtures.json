@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-11T21:22:50+00:00",
+  "updated": "2026-12-11T21:34:29+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5334,14 +5334,14 @@
           },
           {
             "team": "La Laguna Tenerife",
-            "played": 10,
-            "win": 8,
+            "played": 11,
+            "win": 9,
             "draw": null,
             "loss": 2,
-            "for": 883,
-            "against": 797,
-            "diff": 86,
-            "points": 16,
+            "for": 950,
+            "against": 859,
+            "diff": 91,
+            "points": 18,
             "highlight": "#FFFFBB"
           },
           {
@@ -5413,19 +5413,19 @@
             "for": 1144,
             "against": 1124,
             "diff": 20,
-            "points": 13,
+            "points": 12,
             "highlight": "#FFFFBB"
           },
           {
             "team": "Basquet Girona",
-            "played": 10,
-            "win": 5,
+            "played": 11,
+            "win": 6,
             "draw": null,
             "loss": 5,
-            "for": 877,
-            "against": 938,
-            "diff": -61,
-            "points": 10,
+            "for": 978,
+            "against": 1037,
+            "diff": -59,
+            "points": 12,
             "highlight": null
           },
           {
@@ -5449,19 +5449,7 @@
             "for": 961,
             "against": 930,
             "diff": 31,
-            "points": 11,
-            "highlight": null
-          },
-          {
-            "team": "Baxi Manresa",
-            "played": 10,
-            "win": 4,
-            "draw": null,
-            "loss": 6,
-            "for": 898,
-            "against": 977,
-            "diff": -79,
-            "points": 8,
+            "points": 10,
             "highlight": null
           },
           {
@@ -5489,6 +5477,18 @@
             "highlight": null
           },
           {
+            "team": "Baxi Manresa",
+            "played": 11,
+            "win": 4,
+            "draw": null,
+            "loss": 7,
+            "for": 960,
+            "against": 1044,
+            "diff": -84,
+            "points": 9,
+            "highlight": null
+          },
+          {
             "team": "Leyma Coruña",
             "played": 11,
             "win": 4,
@@ -5502,14 +5502,14 @@
           },
           {
             "team": "San Pablo Burgos",
-            "played": 10,
+            "played": 11,
             "win": 3,
             "draw": null,
-            "loss": 7,
-            "for": 888,
-            "against": 916,
-            "diff": -28,
-            "points": 6,
+            "loss": 8,
+            "for": 987,
+            "against": 1017,
+            "diff": -30,
+            "points": 7,
             "highlight": null
           },
           {
@@ -5832,13 +5832,13 @@
           {
             "team": "Paris Basketball",
             "played": 11,
-            "win": 9,
+            "win": 10,
             "draw": null,
-            "loss": 2,
-            "for": 1046,
-            "against": 921,
-            "diff": 125,
-            "points": 1,
+            "loss": 1,
+            "for": 1075,
+            "against": 942,
+            "diff": 133,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -5866,6 +5866,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "ASVEL Villeurbanne",
+            "played": 10,
+            "win": 7,
+            "draw": null,
+            "loss": 3,
+            "for": 912,
+            "against": 888,
+            "diff": 24,
+            "points": 0,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Dijon",
             "played": 10,
             "win": 7,
@@ -5878,14 +5890,14 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "ASVEL Villeurbanne",
-            "played": 10,
+            "team": "Chorale de Roanne",
+            "played": 11,
             "win": 7,
             "draw": null,
-            "loss": 3,
-            "for": 912,
-            "against": 888,
-            "diff": 24,
+            "loss": 4,
+            "for": 896,
+            "against": 878,
+            "diff": 18,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -5899,18 +5911,6 @@
             "against": 842,
             "diff": 90,
             "points": 0,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Chorale de Roanne",
-            "played": 10,
-            "win": 6,
-            "draw": null,
-            "loss": 4,
-            "for": 817,
-            "against": 822,
-            "diff": -5,
-            "points": 0,
             "highlight": "#FFFFBB"
           },
           {
@@ -5922,7 +5922,7 @@
             "for": 904,
             "against": 945,
             "diff": -41,
-            "points": 1,
+            "points": 0,
             "highlight": "#FFFFBB"
           },
           {
@@ -5986,18 +5986,6 @@
             "highlight": null
           },
           {
-            "team": "Pau-orthez",
-            "played": 10,
-            "win": 3,
-            "draw": null,
-            "loss": 7,
-            "for": 800,
-            "against": 865,
-            "diff": -65,
-            "points": 2,
-            "highlight": null
-          },
-          {
             "team": "Gravelines",
             "played": 10,
             "win": 2,
@@ -6007,6 +5995,18 @@
             "against": 908,
             "diff": -105,
             "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Pau-orthez",
+            "played": 11,
+            "win": 2,
+            "draw": null,
+            "loss": 9,
+            "for": 877,
+            "against": 973,
+            "diff": -96,
+            "points": 1,
             "highlight": "#FFCCCC"
           },
           {
@@ -57208,7 +57208,7 @@
       "league": "liga-acb-2026-27",
       "home": "Basquet Girona",
       "away": "San Pablo Burgos",
-      "score": null,
+      "score": "101-99",
       "date": "2026-12-11",
       "time": "19:00",
       "utc": "2026-12-11T19:00:00+00:00",
@@ -57220,7 +57220,7 @@
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Pau-orthez",
-      "score": null,
+      "score": "79-56",
       "date": "2026-12-11",
       "time": "19:00",
       "utc": "2026-12-11T19:00:00+00:00",
@@ -60121,18 +60121,6 @@
       "source_id": "365scores:4819989"
     },
     {
-      "league": "liga-acb-2026-27",
-      "home": "Baskonia Vitoria",
-      "away": "MoraBanc Andorra",
-      "score": null,
-      "date": "2026-12-20",
-      "time": "11:30",
-      "utc": "2026-12-20T11:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4819991"
-    },
-    {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "SaiPa Lappeenranta",
@@ -60347,6 +60335,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809097"
+    },
+    {
+      "league": "liga-acb-2026-27",
+      "home": "Baskonia Vitoria",
+      "away": "MoraBanc Andorra",
+      "score": null,
+      "date": "2026-12-20",
+      "time": "17:00",
+      "utc": "2026-12-20T17:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4819991"
     },
     {
       "league": "lega-a-2026-27",
