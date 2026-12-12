@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-12T18:23:46+00:00",
+  "updated": "2026-12-12T18:34:54+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4387,6 +4387,18 @@
       "Liiga 26/27": {
         "rows": [
           {
+            "team": "Rauman Lukko",
+            "played": 31,
+            "win": 23,
+            "draw": null,
+            "loss": 8,
+            "for": 99,
+            "against": 66,
+            "diff": 33,
+            "points": 66,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Tampereen Ilves",
             "played": 32,
             "win": 23,
@@ -4396,18 +4408,6 @@
             "against": 62,
             "diff": 33,
             "points": 66,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Rauman Lukko",
-            "played": 30,
-            "win": 22,
-            "draw": null,
-            "loss": 8,
-            "for": 95,
-            "against": 63,
-            "diff": 32,
-            "points": 64,
             "highlight": "#BBF3BB"
           },
           {
@@ -4471,6 +4471,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Kiekko-Espoo",
+            "played": 32,
+            "win": 14,
+            "draw": null,
+            "loss": 18,
+            "for": 94,
+            "against": 85,
+            "diff": 9,
+            "points": 46,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "HIFK Helsinki",
             "played": 29,
             "win": 15,
@@ -4480,18 +4492,6 @@
             "against": 77,
             "diff": 5,
             "points": 46,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Kiekko-Espoo",
-            "played": 31,
-            "win": 14,
-            "draw": null,
-            "loss": 17,
-            "for": 91,
-            "against": 81,
-            "diff": 10,
-            "points": 45,
             "highlight": "#BBF3FF"
           },
           {
