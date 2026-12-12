@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-12T17:41:17+00:00",
+  "updated": "2026-12-12T17:51:56+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4387,6 +4387,18 @@
       "Liiga 26/27": {
         "rows": [
           {
+            "team": "Tampereen Ilves",
+            "played": 32,
+            "win": 23,
+            "draw": null,
+            "loss": 9,
+            "for": 95,
+            "against": 62,
+            "diff": 33,
+            "points": 66,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Rauman Lukko",
             "played": 30,
             "win": 22,
@@ -4399,27 +4411,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Tampereen Ilves",
-            "played": 31,
-            "win": 22,
-            "draw": null,
-            "loss": 9,
-            "for": 90,
-            "against": 58,
-            "diff": 32,
-            "points": 64,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "JYP Jyväskylä",
-            "played": 29,
+            "played": 30,
             "win": 19,
             "draw": null,
-            "loss": 10,
-            "for": 92,
-            "against": 74,
-            "diff": 18,
-            "points": 56,
+            "loss": 11,
+            "for": 93,
+            "against": 76,
+            "diff": 17,
+            "points": 57,
             "highlight": "#BBF3BB"
           },
           {
@@ -4507,6 +4507,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "HPK Hämeenlinna",
+            "played": 31,
+            "win": 16,
+            "draw": null,
+            "loss": 15,
+            "for": 74,
+            "against": 78,
+            "diff": -4,
+            "points": 44,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Oulun Kärpät",
             "played": 31,
             "win": 14,
@@ -4519,27 +4531,15 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "HPK Hämeenlinna",
-            "played": 30,
-            "win": 15,
-            "draw": null,
-            "loss": 15,
-            "for": 72,
-            "against": 77,
-            "diff": -5,
-            "points": 42,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "KalPa Kuopio",
-            "played": 30,
-            "win": 12,
+            "played": 31,
+            "win": 13,
             "draw": null,
             "loss": 18,
-            "for": 77,
-            "against": 83,
-            "diff": -6,
-            "points": 40,
+            "for": 79,
+            "against": 84,
+            "diff": -5,
+            "points": 42,
             "highlight": null
           },
           {
@@ -4568,26 +4568,26 @@
           },
           {
             "team": "Jokerit Helsinki",
-            "played": 30,
+            "played": 31,
             "win": 10,
             "draw": null,
-            "loss": 20,
-            "for": 76,
-            "against": 96,
-            "diff": -20,
-            "points": 31,
+            "loss": 21,
+            "for": 77,
+            "against": 98,
+            "diff": -21,
+            "points": 32,
             "highlight": "#FFBBBB"
           },
           {
             "team": "KooKoo Kouvola",
-            "played": 30,
+            "played": 31,
             "win": 5,
             "draw": null,
-            "loss": 25,
-            "for": 64,
-            "against": 122,
-            "diff": -58,
-            "points": 15,
+            "loss": 26,
+            "for": 68,
+            "against": 127,
+            "diff": -59,
+            "points": 16,
             "highlight": "#FFBBBB"
           }
         ],
@@ -6478,6 +6478,18 @@
             "highlight": null
           },
           {
+            "team": "Leicester Tigers",
+            "played": 2,
+            "win": 1,
+            "draw": null,
+            "loss": 1,
+            "for": 45,
+            "against": 55,
+            "diff": -10,
+            "points": 4,
+            "highlight": null
+          },
+          {
             "team": "Sale Sharks",
             "played": 1,
             "win": 0,
@@ -6490,26 +6502,14 @@
             "highlight": null
           },
           {
-            "team": "Leicester Tigers",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 17,
-            "against": 41,
-            "diff": -24,
-            "points": 0,
-            "highlight": null
-          },
-          {
             "team": "Clermont Auvergne",
-            "played": 1,
+            "played": 2,
             "win": 0,
             "draw": null,
-            "loss": 1,
-            "for": 23,
-            "against": 48,
-            "diff": -25,
+            "loss": 2,
+            "for": 37,
+            "against": 76,
+            "diff": -39,
             "points": 0,
             "highlight": null
           }
@@ -6673,6 +6673,18 @@
       "Group 4": {
         "rows": [
           {
+            "team": "Bulls",
+            "played": 2,
+            "win": 2,
+            "draw": null,
+            "loss": 0,
+            "for": 85,
+            "against": 46,
+            "diff": 39,
+            "points": 9,
+            "highlight": null
+          },
+          {
             "team": "Northampton Saints",
             "played": 2,
             "win": 2,
@@ -6685,26 +6697,14 @@
             "highlight": null
           },
           {
-            "team": "Bulls",
-            "played": 1,
-            "win": 1,
-            "draw": null,
-            "loss": 0,
-            "for": 56,
-            "against": 20,
-            "diff": 36,
-            "points": 5,
-            "highlight": null
-          },
-          {
             "team": "Montpellier Herault",
-            "played": 1,
+            "played": 2,
             "win": 1,
             "draw": null,
-            "loss": 0,
-            "for": 32,
-            "against": 14,
-            "diff": 18,
+            "loss": 1,
+            "for": 58,
+            "against": 43,
+            "diff": 15,
             "points": 4,
             "highlight": null
           },
@@ -57438,12 +57438,13 @@
       "league": "liiga-2026-27",
       "home": "KalPa Kuopio",
       "away": "Jokerit Helsinki",
-      "score": null,
+      "score": "2-1",
       "date": "2026-12-12",
       "time": "15:00",
       "utc": "2026-12-12T15:00:00+00:00",
       "venue": "Olvi Areena",
       "attendance": null,
+      "ot": true,
       "source_id": "sofascore:16337505"
     },
     {
@@ -57487,7 +57488,7 @@
       "league": "champions-cup-2026",
       "home": "Montpellier Herault",
       "away": "Bulls",
-      "score": null,
+      "score": "26-29",
       "date": "2026-12-12",
       "time": "15:15",
       "utc": "2026-12-12T15:15:00+00:00",
@@ -57499,7 +57500,7 @@
       "league": "champions-cup-2026",
       "home": "Leicester Tigers",
       "away": "Clermont Auvergne",
-      "score": null,
+      "score": "28-14",
       "date": "2026-12-12",
       "time": "15:15",
       "utc": "2026-12-12T15:15:00+00:00",
