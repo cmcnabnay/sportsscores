@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-12T21:25:06+00:00",
+  "updated": "2026-12-12T21:36:08+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4615,14 +4615,14 @@
           },
           {
             "team": "Napoli Basket",
-            "played": 10,
-            "win": 8,
+            "played": 11,
+            "win": 9,
             "draw": null,
             "loss": 2,
-            "for": 925,
-            "against": 885,
-            "diff": 40,
-            "points": 16,
+            "for": 1004,
+            "against": 954,
+            "diff": 50,
+            "points": 18,
             "highlight": "#BBF3BB"
           },
           {
@@ -4662,6 +4662,30 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Reyer Venezia",
+            "played": 11,
+            "win": 6,
+            "draw": null,
+            "loss": 5,
+            "for": 960,
+            "against": 965,
+            "diff": -5,
+            "points": 12,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Scaligera Basket Verona",
+            "played": 11,
+            "win": 6,
+            "draw": null,
+            "loss": 5,
+            "for": 976,
+            "against": 984,
+            "diff": -8,
+            "points": 12,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Treviso Basket",
             "played": 10,
             "win": 6,
@@ -4674,28 +4698,16 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Reyer Venezia",
-            "played": 10,
-            "win": 6,
-            "draw": null,
-            "loss": 4,
-            "for": 866,
-            "against": 870,
-            "diff": -4,
-            "points": 12,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Scaligera Basket Verona",
-            "played": 10,
+            "team": "Dolomiti Energia Trento",
+            "played": 11,
             "win": 5,
             "draw": null,
-            "loss": 5,
-            "for": 895,
-            "against": 908,
-            "diff": -13,
+            "loss": 6,
+            "for": 929,
+            "against": 951,
+            "diff": -22,
             "points": 10,
-            "highlight": "#BBF3BB"
+            "highlight": null
           },
           {
             "team": "Amici Pallacanestro Udinese",
@@ -4722,38 +4734,26 @@
             "highlight": null
           },
           {
-            "team": "Dolomiti Energia Trento",
-            "played": 10,
-            "win": 4,
-            "draw": null,
-            "loss": 6,
-            "for": 840,
-            "against": 865,
-            "diff": -25,
-            "points": 8,
-            "highlight": null
-          },
-          {
             "team": "Derthona Basket Tortona",
-            "played": 10,
+            "played": 11,
             "win": 4,
             "draw": null,
-            "loss": 6,
-            "for": 848,
-            "against": 901,
-            "diff": -53,
+            "loss": 7,
+            "for": 934,
+            "against": 990,
+            "diff": -56,
             "points": 8,
             "highlight": null
           },
           {
             "team": "BC Roma SPQR",
-            "played": 10,
+            "played": 11,
             "win": 3,
             "draw": null,
-            "loss": 7,
-            "for": 1005,
-            "against": 1003,
-            "diff": 2,
+            "loss": 8,
+            "for": 1074,
+            "against": 1082,
+            "diff": -8,
             "points": 6,
             "highlight": null
           },
@@ -4771,25 +4771,25 @@
           },
           {
             "team": "Scafati",
-            "played": 10,
-            "win": 2,
+            "played": 11,
+            "win": 3,
             "draw": null,
             "loss": 8,
-            "for": 812,
-            "against": 897,
-            "diff": -85,
-            "points": 4,
+            "for": 907,
+            "against": 991,
+            "diff": -84,
+            "points": 6,
             "highlight": "#FFBBBB"
           },
           {
             "team": "Pallacanestro Cantù",
-            "played": 10,
+            "played": 11,
             "win": 0,
             "draw": null,
-            "loss": 10,
-            "for": 783,
-            "against": 916,
-            "diff": -133,
+            "loss": 11,
+            "for": 859,
+            "against": 997,
+            "diff": -138,
             "points": 0,
             "highlight": "#FFBBBB"
           }
@@ -57633,7 +57633,7 @@
       "league": "lega-a-2026-27",
       "home": "Dolomiti Energia Trento",
       "away": "Derthona Basket Tortona",
-      "score": null,
+      "score": "89-86",
       "date": "2026-12-12",
       "time": "19:00",
       "utc": "2026-12-12T19:00:00+00:00",
@@ -57645,7 +57645,7 @@
       "league": "lega-a-2026-27",
       "home": "BC Roma SPQR",
       "away": "Napoli Basket",
-      "score": null,
+      "score": "69-79",
       "date": "2026-12-12",
       "time": "19:30",
       "utc": "2026-12-12T19:30:00+00:00",
@@ -57657,7 +57657,7 @@
       "league": "lega-a-2026-27",
       "home": "Scaligera Basket Verona",
       "away": "Pallacanestro Cantù",
-      "score": null,
+      "score": "81-76",
       "date": "2026-12-12",
       "time": "19:30",
       "utc": "2026-12-12T19:30:00+00:00",
@@ -65454,6 +65454,30 @@
       "source_id": "365scores:4809123"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Dolomiti Energia Trento",
+      "away": "Reyer Venezia",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "19:00",
+      "utc": "2027-01-09T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810693"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Varese",
+      "away": "Derthona Basket Tortona",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "19:00",
+      "utc": "2027-01-09T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810695"
+    },
+    {
       "league": "lnb-elite-2026-27",
       "home": "Nancy",
       "away": "Le Mans",
@@ -65550,6 +65574,30 @@
       "source_id": "365scores:4847001"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Scaligera Basket Verona",
+      "away": "Maxima Roma",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "19:30",
+      "utc": "2027-01-09T19:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810692"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Amici Pallacanestro Udinese",
+      "away": "Pallacanestro Reggiana",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "19:30",
+      "utc": "2027-01-09T19:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810696"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Stade Francais Paris",
       "away": "Cardiff Rugby",
@@ -65608,6 +65656,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4820032"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "BC Roma SPQR",
+      "away": "Olimpia Milano",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "11:00",
+      "utc": "2027-01-10T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810691"
     },
     {
       "league": "liga-acb-2026-27",
@@ -65814,6 +65874,18 @@
       "source_id": "sofascore:16422712"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Treviso Basket",
+      "away": "Napoli Basket",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "16:00",
+      "utc": "2027-01-10T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810694"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Skyliners Frankfurt",
       "away": "Bayern Munich",
@@ -65839,30 +65911,6 @@
     },
     {
       "league": "lega-a-2026-27",
-      "home": "Treviso Basket",
-      "away": "Napoli Basket",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "17:00",
-      "utc": "2027-01-10T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810694"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Dolomiti Energia Trento",
-      "away": "Reyer Venezia",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "17:00",
-      "utc": "2027-01-10T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810693"
-    },
-    {
-      "league": "lega-a-2026-27",
       "home": "Pallacanestro Trieste",
       "away": "Scafati",
       "score": null,
@@ -65872,66 +65920,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4814670"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Scaligera Basket Verona",
-      "away": "Maxima Roma",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "17:00",
-      "utc": "2027-01-10T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810692"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Varese",
-      "away": "Derthona Basket Tortona",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "17:00",
-      "utc": "2027-01-10T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810695"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Amici Pallacanestro Udinese",
-      "away": "Pallacanestro Reggiana",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "17:00",
-      "utc": "2027-01-10T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810696"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "BC Roma SPQR",
-      "away": "Olimpia Milano",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "17:00",
-      "utc": "2027-01-10T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810691"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Virtus Bologna",
-      "away": "Pallacanestro Cantù",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "17:00",
-      "utc": "2027-01-10T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810690"
     },
     {
       "league": "champions-cup-2026",
@@ -65980,6 +65968,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4820035"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Virtus Bologna",
+      "away": "Pallacanestro Cantù",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "18:00",
+      "utc": "2027-01-10T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810690"
     },
     {
       "league": "del-2026-27",
@@ -67206,6 +67206,18 @@
       "source_id": "365scores:4809130"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Reggiana",
+      "away": "Treviso Basket",
+      "score": null,
+      "date": "2027-01-16",
+      "time": "19:00",
+      "utc": "2027-01-16T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810713"
+    },
+    {
       "league": "lnb-elite-2026-27",
       "home": "Pau-orthez",
       "away": "Nanterre",
@@ -67300,6 +67312,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4847010"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Varese",
+      "away": "Scaligera Basket Verona",
+      "score": null,
+      "date": "2027-01-16",
+      "time": "19:30",
+      "utc": "2027-01-16T19:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810714"
     },
     {
       "league": "champions-cup-2026",
@@ -67542,6 +67566,30 @@
       "source_id": "365scores:4820046"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Reyer Venezia",
+      "away": "BC Roma SPQR",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "16:15",
+      "utc": "2027-01-17T16:15:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810711"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Cantù",
+      "away": "Pallacanestro Trieste",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "16:30",
+      "utc": "2027-01-17T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810715"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Phoenix Hagen",
       "away": "Gladiators Trier",
@@ -67567,18 +67615,6 @@
     },
     {
       "league": "lega-a-2026-27",
-      "home": "Maxima Roma",
-      "away": "Dolomiti Energia Trento",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "17:00",
-      "utc": "2027-01-17T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810712"
-    },
-    {
-      "league": "lega-a-2026-27",
       "home": "Derthona Basket Tortona",
       "away": "Amici Pallacanestro Udinese",
       "score": null,
@@ -67588,78 +67624,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810710"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Olimpia Milano",
-      "away": "Napoli Basket",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "17:00",
-      "utc": "2027-01-17T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810709"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Reyer Venezia",
-      "away": "BC Roma SPQR",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "17:00",
-      "utc": "2027-01-17T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810711"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Varese",
-      "away": "Scaligera Basket Verona",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "17:00",
-      "utc": "2027-01-17T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810714"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Scafati",
-      "away": "Virtus Bologna",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "17:00",
-      "utc": "2027-01-17T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4814672"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Reggiana",
-      "away": "Treviso Basket",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "17:00",
-      "utc": "2027-01-17T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810713"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Cantù",
-      "away": "Pallacanestro Trieste",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "17:00",
-      "utc": "2027-01-17T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810715"
     },
     {
       "league": "champions-cup-2026",
@@ -67672,6 +67636,18 @@
       "venue": "Recreation Ground",
       "attendance": null,
       "source_id": "sofascore:16527961"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Maxima Roma",
+      "away": "Dolomiti Energia Trento",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "17:30",
+      "utc": "2027-01-17T17:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810712"
     },
     {
       "league": "liga-acb-2026-27",
@@ -67696,6 +67672,18 @@
       "venue": "Helios Arena",
       "attendance": null,
       "source_id": "sofascore:16422730"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Olimpia Milano",
+      "away": "Napoli Basket",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "18:30",
+      "utc": "2027-01-17T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810709"
     },
     {
       "league": "bbl-2026-27",
@@ -67732,6 +67720,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809136"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Scafati",
+      "away": "Virtus Bologna",
+      "score": null,
+      "date": "2027-01-18",
+      "time": "19:00",
+      "utc": "2027-01-18T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4814672"
     },
     {
       "league": "liiga-2026-27",
@@ -68826,6 +68826,18 @@
       "source_id": "365scores:4809142"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Trieste",
+      "away": "Pallacanestro Varese",
+      "score": null,
+      "date": "2027-01-23",
+      "time": "19:00",
+      "utc": "2027-01-23T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810740"
+    },
+    {
       "league": "lnb-elite-2026-27",
       "home": "JL Bourg",
       "away": "Cholet",
@@ -69042,6 +69054,18 @@
       "source_id": "365scores:4809144"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "BC Roma SPQR",
+      "away": "Maxima Roma",
+      "score": null,
+      "date": "2027-01-24",
+      "time": "15:00",
+      "utc": "2027-01-24T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810738"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Basketball Lowen Braunschweig",
       "away": "Bayern Munich",
@@ -69090,6 +69114,30 @@
       "source_id": "365scores:4820741"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Scaligera Basket Verona",
+      "away": "Scafati",
+      "score": null,
+      "date": "2027-01-24",
+      "time": "16:30",
+      "utc": "2027-01-24T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4814675"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Napoli Basket",
+      "away": "Derthona Basket Tortona",
+      "score": null,
+      "date": "2027-01-24",
+      "time": "16:30",
+      "utc": "2027-01-24T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810742"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Bv Chemnitz 99",
       "away": "Brose Bamberg",
@@ -69115,18 +69163,6 @@
     },
     {
       "league": "lega-a-2026-27",
-      "home": "Amici Pallacanestro Udinese",
-      "away": "Pallacanestro Cantù",
-      "score": null,
-      "date": "2027-01-24",
-      "time": "17:00",
-      "utc": "2027-01-24T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810743"
-    },
-    {
-      "league": "lega-a-2026-27",
       "home": "Dolomiti Energia Trento",
       "away": "Pallacanestro Reggiana",
       "score": null,
@@ -69136,54 +69172,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810739"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Scaligera Basket Verona",
-      "away": "Scafati",
-      "score": null,
-      "date": "2027-01-24",
-      "time": "17:00",
-      "utc": "2027-01-24T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4814675"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "BC Roma SPQR",
-      "away": "Maxima Roma",
-      "score": null,
-      "date": "2027-01-24",
-      "time": "17:00",
-      "utc": "2027-01-24T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810738"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Virtus Bologna",
-      "away": "Olimpia Milano",
-      "score": null,
-      "date": "2027-01-24",
-      "time": "17:00",
-      "utc": "2027-01-24T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810737"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Trieste",
-      "away": "Pallacanestro Varese",
-      "score": null,
-      "date": "2027-01-24",
-      "time": "17:00",
-      "utc": "2027-01-24T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810740"
     },
     {
       "league": "lega-a-2026-27",
@@ -69199,15 +69187,15 @@
     },
     {
       "league": "lega-a-2026-27",
-      "home": "Napoli Basket",
-      "away": "Derthona Basket Tortona",
+      "home": "Amici Pallacanestro Udinese",
+      "away": "Pallacanestro Cantù",
       "score": null,
       "date": "2027-01-24",
-      "time": "17:00",
-      "utc": "2027-01-24T17:00:00+00:00",
+      "time": "17:30",
+      "utc": "2027-01-24T17:30:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4810742"
+      "source_id": "365scores:4810743"
     },
     {
       "league": "liga-acb-2026-27",
@@ -69244,6 +69232,18 @@
       "venue": "SAP Arena",
       "attendance": null,
       "source_id": "sofascore:16422743"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Virtus Bologna",
+      "away": "Olimpia Milano",
+      "score": null,
+      "date": "2027-01-25",
+      "time": "19:00",
+      "utc": "2027-01-25T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810737"
     },
     {
       "league": "liiga-2026-27",
@@ -70350,6 +70350,42 @@
       "source_id": "365scores:4809154"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Derthona Basket Tortona",
+      "away": "BC Roma SPQR",
+      "score": null,
+      "date": "2027-01-30",
+      "time": "19:00",
+      "utc": "2027-01-30T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810759"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Reyer Venezia",
+      "away": "Pallacanestro Varese",
+      "score": null,
+      "date": "2027-01-30",
+      "time": "19:00",
+      "utc": "2027-01-30T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810761"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Reggiana",
+      "away": "Napoli Basket",
+      "score": null,
+      "date": "2027-01-30",
+      "time": "19:00",
+      "utc": "2027-01-30T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810764"
+    },
+    {
       "league": "lnb-elite-2026-27",
       "home": "Strasbourg",
       "away": "Saint Quentin",
@@ -70444,6 +70480,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4847028"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Treviso Basket",
+      "away": "Dolomiti Energia Trento",
+      "score": null,
+      "date": "2027-01-30",
+      "time": "19:30",
+      "utc": "2027-01-30T19:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810762"
     },
     {
       "league": "urc-2026",
@@ -70566,6 +70614,18 @@
       "source_id": "365scores:4809155"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Maxima Roma",
+      "away": "Virtus Bologna",
+      "score": null,
+      "date": "2027-01-31",
+      "time": "14:30",
+      "utc": "2027-01-31T14:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810763"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Phoenix Hagen",
       "away": "Brose Bamberg",
@@ -70614,6 +70674,30 @@
       "source_id": "365scores:4820069"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Scafati",
+      "away": "Olimpia Milano",
+      "score": null,
+      "date": "2027-01-31",
+      "time": "16:00",
+      "utc": "2027-01-31T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4814677"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Trieste",
+      "away": "Amici Pallacanestro Udinese",
+      "score": null,
+      "date": "2027-01-31",
+      "time": "16:00",
+      "utc": "2027-01-31T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810760"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Bayern Munich",
       "away": "Wurzburg Baskets",
@@ -70638,102 +70722,6 @@
       "source_id": "365scores:4820071"
     },
     {
-      "league": "lega-a-2026-27",
-      "home": "Scafati",
-      "away": "Olimpia Milano",
-      "score": null,
-      "date": "2027-01-31",
-      "time": "17:00",
-      "utc": "2027-01-31T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4814677"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Trieste",
-      "away": "Amici Pallacanestro Udinese",
-      "score": null,
-      "date": "2027-01-31",
-      "time": "17:00",
-      "utc": "2027-01-31T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810760"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Reggiana",
-      "away": "Napoli Basket",
-      "score": null,
-      "date": "2027-01-31",
-      "time": "17:00",
-      "utc": "2027-01-31T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810764"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Treviso Basket",
-      "away": "Dolomiti Energia Trento",
-      "score": null,
-      "date": "2027-01-31",
-      "time": "17:00",
-      "utc": "2027-01-31T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810762"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Derthona Basket Tortona",
-      "away": "BC Roma SPQR",
-      "score": null,
-      "date": "2027-01-31",
-      "time": "17:00",
-      "utc": "2027-01-31T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810759"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Cantù",
-      "away": "Scaligera Basket Verona",
-      "score": null,
-      "date": "2027-01-31",
-      "time": "17:00",
-      "utc": "2027-01-31T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810765"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Reyer Venezia",
-      "away": "Pallacanestro Varese",
-      "score": null,
-      "date": "2027-01-31",
-      "time": "17:00",
-      "utc": "2027-01-31T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810761"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Maxima Roma",
-      "away": "Virtus Bologna",
-      "score": null,
-      "date": "2027-01-31",
-      "time": "17:00",
-      "utc": "2027-01-31T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810763"
-    },
-    {
       "league": "liga-acb-2026-27",
       "home": "UCAM Murcia",
       "away": "Real Madrid",
@@ -70756,6 +70744,18 @@
       "venue": "Curt-Frenzel-Stadion",
       "attendance": null,
       "source_id": "sofascore:16422758"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Cantù",
+      "away": "Scaligera Basket Verona",
+      "score": null,
+      "date": "2027-01-31",
+      "time": "18:30",
+      "utc": "2027-01-31T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810765"
     },
     {
       "league": "liiga-2026-27",
