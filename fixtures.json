@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-12T22:29:05+00:00",
+  "updated": "2026-12-12T22:40:18+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5322,14 +5322,14 @@
         "rows": [
           {
             "team": "Real Madrid",
-            "played": 11,
-            "win": 11,
+            "played": 12,
+            "win": 12,
             "draw": null,
             "loss": 0,
-            "for": 1153,
-            "against": 930,
-            "diff": 223,
-            "points": 22,
+            "for": 1279,
+            "against": 1034,
+            "diff": 245,
+            "points": 24,
             "highlight": "#FFFFBB"
           },
           {
@@ -5353,7 +5353,7 @@
             "for": 974,
             "against": 894,
             "diff": 80,
-            "points": 17,
+            "points": 16,
             "highlight": "#FFFFBB"
           },
           {
@@ -5405,18 +5405,6 @@
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Breogán",
-            "played": 11,
-            "win": 6,
-            "draw": null,
-            "loss": 5,
-            "for": 1144,
-            "against": 1124,
-            "diff": 20,
-            "points": 12,
-            "highlight": "#FFFFBB"
-          },
-          {
             "team": "Basquet Girona",
             "played": 11,
             "win": 6,
@@ -5426,6 +5414,18 @@
             "against": 1037,
             "diff": -59,
             "points": 12,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Breogán",
+            "played": 12,
+            "win": 6,
+            "draw": null,
+            "loss": 6,
+            "for": 1248,
+            "against": 1250,
+            "diff": -2,
+            "points": 13,
             "highlight": null
           },
           {
@@ -5509,7 +5509,7 @@
             "for": 987,
             "against": 1017,
             "diff": -30,
-            "points": 7,
+            "points": 6,
             "highlight": null
           },
           {
@@ -6323,13 +6323,25 @@
           },
           {
             "team": "Castres Olympique",
-            "played": 1,
+            "played": 2,
             "win": 1,
             "draw": null,
-            "loss": 0,
-            "for": 18,
-            "against": 9,
-            "diff": 9,
+            "loss": 1,
+            "for": 56,
+            "against": 61,
+            "diff": -5,
+            "points": 4,
+            "highlight": null
+          },
+          {
+            "team": "Newcastle Red Bulls",
+            "played": 2,
+            "win": 1,
+            "draw": null,
+            "loss": 1,
+            "for": 66,
+            "against": 85,
+            "diff": -19,
             "points": 4,
             "highlight": null
           },
@@ -6343,18 +6355,6 @@
             "against": 83,
             "diff": -31,
             "points": 1,
-            "highlight": null
-          },
-          {
-            "team": "Newcastle Red Bulls",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 14,
-            "against": 47,
-            "diff": -33,
-            "points": 0,
             "highlight": null
           }
         ],
@@ -6375,6 +6375,18 @@
             "highlight": null
           },
           {
+            "team": "Toulon",
+            "played": 2,
+            "win": 2,
+            "draw": null,
+            "loss": 0,
+            "for": 60,
+            "against": 32,
+            "diff": 28,
+            "points": 8,
+            "highlight": null
+          },
+          {
             "team": "Harlequins",
             "played": 2,
             "win": 1,
@@ -6384,18 +6396,6 @@
             "against": 37,
             "diff": 37,
             "points": 5,
-            "highlight": null
-          },
-          {
-            "team": "Toulon",
-            "played": 1,
-            "win": 1,
-            "draw": null,
-            "loss": 0,
-            "for": 27,
-            "against": 17,
-            "diff": 10,
-            "points": 4,
             "highlight": null
           },
           {
@@ -6411,18 +6411,6 @@
             "highlight": null
           },
           {
-            "team": "Black Lion",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 14,
-            "against": 39,
-            "diff": -25,
-            "points": 0,
-            "highlight": null
-          },
-          {
             "team": "Vannes",
             "played": 1,
             "win": 0,
@@ -6431,6 +6419,18 @@
             "for": 19,
             "against": 57,
             "diff": -38,
+            "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Black Lion",
+            "played": 2,
+            "win": 0,
+            "draw": null,
+            "loss": 2,
+            "for": 29,
+            "against": 72,
+            "diff": -43,
             "points": 0,
             "highlight": null
           }
@@ -6596,6 +6596,18 @@
       "Group 3": {
         "rows": [
           {
+            "team": "Munster",
+            "played": 2,
+            "win": 2,
+            "draw": null,
+            "loss": 0,
+            "for": 48,
+            "against": 39,
+            "diff": 9,
+            "points": 8,
+            "highlight": null
+          },
+          {
             "team": "Stormers",
             "played": 1,
             "win": 1,
@@ -6605,18 +6617,6 @@
             "against": 12,
             "diff": 37,
             "points": 5,
-            "highlight": null
-          },
-          {
-            "team": "Munster",
-            "played": 1,
-            "win": 1,
-            "draw": null,
-            "loss": 0,
-            "for": 33,
-            "against": 25,
-            "diff": 8,
-            "points": 4,
             "highlight": null
           },
           {
@@ -6657,13 +6657,13 @@
           },
           {
             "team": "Bristol Bears",
-            "played": 1,
+            "played": 2,
             "win": 0,
             "draw": null,
-            "loss": 1,
-            "for": 12,
-            "against": 49,
-            "diff": -37,
+            "loss": 2,
+            "for": 26,
+            "against": 64,
+            "diff": -38,
             "points": 0,
             "highlight": null
           }
@@ -6709,26 +6709,26 @@
             "highlight": null
           },
           {
-            "team": "Cardiff Rugby",
-            "played": 1,
-            "win": 0,
+            "team": "Bath Rugby",
+            "played": 2,
+            "win": 1,
             "draw": null,
             "loss": 1,
-            "for": 12,
-            "against": 28,
-            "diff": -16,
-            "points": 0,
+            "for": 54,
+            "against": 67,
+            "diff": -13,
+            "points": 4,
             "highlight": null
           },
           {
-            "team": "Bath Rugby",
-            "played": 1,
+            "team": "Cardiff Rugby",
+            "played": 2,
             "win": 0,
             "draw": null,
-            "loss": 1,
-            "for": 14,
-            "against": 32,
-            "diff": -18,
+            "loss": 2,
+            "for": 47,
+            "against": 68,
+            "diff": -21,
             "points": 0,
             "highlight": null
           },
@@ -57693,7 +57693,7 @@
       "league": "champions-cup-2026",
       "home": "Bristol Bears",
       "away": "Munster",
-      "score": null,
+      "score": "14-15",
       "date": "2026-12-12",
       "time": "20:00",
       "utc": "2026-12-12T20:00:00+00:00",
@@ -57705,7 +57705,7 @@
       "league": "champions-cup-2026",
       "home": "Cardiff Rugby",
       "away": "Bath Rugby",
-      "score": null,
+      "score": "35-40",
       "date": "2026-12-12",
       "time": "20:00",
       "utc": "2026-12-12T20:00:00+00:00",
@@ -57717,7 +57717,7 @@
       "league": "challenge-cup-2026",
       "home": "Newcastle Red Bulls",
       "away": "Castres Olympique",
-      "score": null,
+      "score": "52-36",
       "date": "2026-12-12",
       "time": "20:00",
       "utc": "2026-12-12T20:00:00+00:00",
@@ -57729,7 +57729,7 @@
       "league": "challenge-cup-2026",
       "home": "Toulon",
       "away": "Black Lion",
-      "score": null,
+      "score": "33-15",
       "date": "2026-12-12",
       "time": "20:00",
       "utc": "2026-12-12T20:00:00+00:00",
@@ -57741,7 +57741,7 @@
       "league": "liga-acb-2026-27",
       "home": "Breogán",
       "away": "Real Madrid",
-      "score": null,
+      "score": "104-126",
       "date": "2026-12-12",
       "time": "20:00",
       "utc": "2026-12-12T20:00:00+00:00",
@@ -60126,6 +60126,18 @@
       "source_id": "365scores:4819989"
     },
     {
+      "league": "liga-acb-2026-27",
+      "home": "Baskonia Vitoria",
+      "away": "MoraBanc Andorra",
+      "score": null,
+      "date": "2026-12-20",
+      "time": "11:30",
+      "utc": "2026-12-20T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4819991"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "SaiPa Lappeenranta",
@@ -60340,18 +60352,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809097"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "Baskonia Vitoria",
-      "away": "MoraBanc Andorra",
-      "score": null,
-      "date": "2026-12-20",
-      "time": "17:00",
-      "utc": "2026-12-20T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4819991"
     },
     {
       "league": "lega-a-2026-27",
