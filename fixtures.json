@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-12T19:59:46+00:00",
+  "updated": "2026-12-12T20:10:47+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6286,15 +6286,39 @@
       "Group 2": {
         "rows": [
           {
-            "team": "Scarlets",
-            "played": 1,
-            "win": 1,
+            "team": "Sharks",
+            "played": 2,
+            "win": 2,
             "draw": null,
             "loss": 0,
-            "for": 47,
-            "against": 14,
-            "diff": 33,
+            "for": 88,
+            "against": 47,
+            "diff": 41,
+            "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "Scarlets",
+            "played": 2,
+            "win": 1,
+            "draw": null,
+            "loss": 1,
+            "for": 61,
+            "against": 62,
+            "diff": -1,
             "points": 5,
+            "highlight": null
+          },
+          {
+            "team": "Benetton Treviso",
+            "played": 2,
+            "win": 1,
+            "draw": null,
+            "loss": 1,
+            "for": 52,
+            "against": 37,
+            "diff": 15,
+            "points": 4,
             "highlight": null
           },
           {
@@ -6310,39 +6334,15 @@
             "highlight": null
           },
           {
-            "team": "Sharks",
-            "played": 1,
-            "win": 1,
-            "draw": null,
-            "loss": 0,
-            "for": 40,
-            "against": 33,
-            "diff": 7,
-            "points": 4,
-            "highlight": null
-          },
-          {
             "team": "Lyon",
-            "played": 1,
+            "played": 2,
             "win": 0,
             "draw": null,
-            "loss": 1,
-            "for": 33,
-            "against": 40,
-            "diff": -7,
+            "loss": 2,
+            "for": 52,
+            "against": 83,
+            "diff": -31,
             "points": 1,
-            "highlight": null
-          },
-          {
-            "team": "Benetton Treviso",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 9,
-            "against": 18,
-            "diff": -9,
-            "points": 0,
             "highlight": null
           },
           {
@@ -6455,13 +6455,13 @@
           },
           {
             "team": "Leinster",
-            "played": 1,
+            "played": 2,
             "win": 1,
             "draw": null,
-            "loss": 0,
-            "for": 48,
-            "against": 23,
-            "diff": 25,
+            "loss": 1,
+            "for": 79,
+            "against": 57,
+            "diff": 22,
             "points": 5,
             "highlight": null
           },
@@ -6491,14 +6491,14 @@
           },
           {
             "team": "Sale Sharks",
-            "played": 1,
-            "win": 0,
+            "played": 2,
+            "win": 1,
             "draw": null,
             "loss": 1,
-            "for": 27,
-            "against": 47,
-            "diff": -20,
-            "points": 0,
+            "for": 61,
+            "against": 78,
+            "diff": -17,
+            "points": 4,
             "highlight": null
           },
           {
@@ -6519,6 +6519,18 @@
       "Group 2": {
         "rows": [
           {
+            "team": "La Rochelle",
+            "played": 2,
+            "win": 2,
+            "draw": null,
+            "loss": 0,
+            "for": 60,
+            "against": 40,
+            "diff": 20,
+            "points": 9,
+            "highlight": null
+          },
+          {
             "team": "Stade Toulousain",
             "played": 2,
             "win": 2,
@@ -6528,18 +6540,6 @@
             "against": 47,
             "diff": 24,
             "points": 8,
-            "highlight": null
-          },
-          {
-            "team": "La Rochelle",
-            "played": 1,
-            "win": 1,
-            "draw": null,
-            "loss": 0,
-            "for": 31,
-            "against": 14,
-            "diff": 17,
-            "points": 5,
             "highlight": null
           },
           {
@@ -6568,13 +6568,13 @@
           },
           {
             "team": "Saracens",
-            "played": 1,
+            "played": 2,
             "win": 0,
             "draw": null,
-            "loss": 1,
-            "for": 36,
-            "against": 45,
-            "diff": -9,
+            "loss": 2,
+            "for": 62,
+            "against": 74,
+            "diff": -12,
             "points": 0,
             "highlight": null
           },
@@ -57561,7 +57561,7 @@
       "league": "champions-cup-2026",
       "home": "Saracens",
       "away": "La Rochelle",
-      "score": null,
+      "score": "26-29",
       "date": "2026-12-12",
       "time": "17:30",
       "utc": "2026-12-12T17:30:00+00:00",
@@ -57573,7 +57573,7 @@
       "league": "champions-cup-2026",
       "home": "Leinster",
       "away": "Sale Sharks",
-      "score": null,
+      "score": "31-34",
       "date": "2026-12-12",
       "time": "17:30",
       "utc": "2026-12-12T17:30:00+00:00",
@@ -57585,7 +57585,7 @@
       "league": "challenge-cup-2026",
       "home": "Benetton Treviso",
       "away": "Lyon",
-      "score": null,
+      "score": "43-19",
       "date": "2026-12-12",
       "time": "17:30",
       "utc": "2026-12-12T17:30:00+00:00",
@@ -57597,7 +57597,7 @@
       "league": "challenge-cup-2026",
       "home": "Sharks",
       "away": "Scarlets",
-      "score": null,
+      "score": "48-14",
       "date": "2026-12-12",
       "time": "17:30",
       "utc": "2026-12-12T17:30:00+00:00",
