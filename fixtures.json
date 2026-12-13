@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-13T18:29:54+00:00",
+  "updated": "2026-12-13T18:40:57+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -12368,6 +12368,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Coventry Rugby",
+            "played": 11,
+            "win": 9,
+            "draw": null,
+            "loss": 2,
+            "for": 527,
+            "against": 351,
+            "diff": 176,
+            "points": 42,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Worcester Warriors",
             "played": 11,
             "win": 8,
@@ -12376,18 +12388,6 @@
             "for": 479,
             "against": 288,
             "diff": 191,
-            "points": 38,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Coventry Rugby",
-            "played": 10,
-            "win": 8,
-            "draw": null,
-            "loss": 2,
-            "for": 475,
-            "against": 308,
-            "diff": 167,
             "points": 38,
             "highlight": "#DDFCDD"
           },
@@ -12404,6 +12404,18 @@
             "highlight": "#DDFCDD"
           },
           {
+            "team": "Cornish Pirates",
+            "played": 11,
+            "win": 7,
+            "draw": null,
+            "loss": 4,
+            "for": 394,
+            "against": 336,
+            "diff": 58,
+            "points": 33,
+            "highlight": "#DDFCDD"
+          },
+          {
             "team": "Bedford Blues",
             "played": 11,
             "win": 6,
@@ -12417,26 +12429,14 @@
           },
           {
             "team": "Chinnor",
-            "played": 10,
+            "played": 11,
             "win": 7,
             "draw": null,
-            "loss": 3,
-            "for": 303,
-            "against": 283,
-            "diff": 20,
-            "points": 30,
-            "highlight": "#DDFCDD"
-          },
-          {
-            "team": "Cornish Pirates",
-            "played": 10,
-            "win": 6,
-            "draw": null,
             "loss": 4,
-            "for": 360,
-            "against": 307,
-            "diff": 53,
-            "points": 29,
+            "for": 346,
+            "against": 335,
+            "diff": 11,
+            "points": 30,
             "highlight": null
           },
           {
@@ -12472,7 +12472,7 @@
             "for": 319,
             "against": 449,
             "diff": -130,
-            "points": 16,
+            "points": 17,
             "highlight": null
           },
           {
@@ -12496,19 +12496,19 @@
             "for": 286,
             "against": 368,
             "diff": -82,
-            "points": 13,
+            "points": 14,
             "highlight": "#FFDDDD"
           },
           {
             "team": "Blackheath Rugby",
-            "played": 10,
+            "played": 11,
             "win": 1,
             "draw": 1,
-            "loss": 8,
-            "for": 260,
-            "against": 358,
-            "diff": -98,
-            "points": 9,
+            "loss": 9,
+            "for": 289,
+            "against": 392,
+            "diff": -103,
+            "points": 10,
             "highlight": "#FFDDDD"
           },
           {
@@ -57982,7 +57982,7 @@
       "league": "championship-2026",
       "home": "Coventry Rugby",
       "away": "Chinnor",
-      "score": null,
+      "score": "52-43",
       "date": "2026-12-13",
       "time": "16:00",
       "utc": "2026-12-13T16:00:00+00:00",
