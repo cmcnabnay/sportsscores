@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-13T17:56:54+00:00",
+  "updated": "2026-12-13T18:10:12+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3532,14 +3532,14 @@
         "rows": [
           {
             "team": "EHC Red Bull München",
-            "played": 25,
-            "win": 19,
+            "played": 26,
+            "win": 20,
             "draw": null,
             "loss": 6,
-            "for": 88,
+            "for": 90,
             "against": 66,
-            "diff": 22,
-            "points": 57,
+            "diff": 24,
+            "points": 60,
             "highlight": "#BBF3BB"
           },
           {
@@ -3556,26 +3556,38 @@
           },
           {
             "team": "Nürnberg Ice Tigers",
-            "played": 26,
-            "win": 15,
+            "played": 27,
+            "win": 16,
             "draw": null,
             "loss": 11,
-            "for": 87,
-            "against": 63,
-            "diff": 24,
-            "points": 47,
+            "for": 91,
+            "against": 65,
+            "diff": 26,
+            "points": 50,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Adler Mannheim",
-            "played": 26,
+            "played": 27,
             "win": 15,
             "draw": null,
-            "loss": 11,
-            "for": 88,
-            "against": 74,
-            "diff": 14,
+            "loss": 12,
+            "for": 90,
+            "against": 78,
+            "diff": 12,
             "points": 47,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Straubing Tigers",
+            "played": 26,
+            "win": 14,
+            "draw": null,
+            "loss": 12,
+            "for": 79,
+            "against": 73,
+            "diff": 6,
+            "points": 41,
             "highlight": "#BBF3BB"
           },
           {
@@ -3600,18 +3612,6 @@
             "against": 90,
             "diff": 1,
             "points": 39,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Straubing Tigers",
-            "played": 25,
-            "win": 13,
-            "draw": null,
-            "loss": 12,
-            "for": 75,
-            "against": 72,
-            "diff": 3,
-            "points": 38,
             "highlight": "#BBF3FF"
           },
           {
@@ -3640,13 +3640,13 @@
           },
           {
             "team": "Schwenningen Wild Wings",
-            "played": 27,
+            "played": 28,
             "win": 12,
             "draw": null,
-            "loss": 15,
-            "for": 72,
-            "against": 90,
-            "diff": -18,
+            "loss": 16,
+            "for": 73,
+            "against": 94,
+            "diff": -21,
             "points": 34,
             "highlight": "#BBF3FF"
           },
@@ -3688,13 +3688,13 @@
           },
           {
             "team": "Löwen Frankfurt",
-            "played": 25,
+            "played": 26,
             "win": 8,
             "draw": null,
-            "loss": 17,
+            "loss": 18,
             "for": 55,
-            "against": 75,
-            "diff": -20,
+            "against": 77,
+            "diff": -22,
             "points": 25,
             "highlight": "#FFBBBB"
           }
@@ -5335,26 +5335,14 @@
           },
           {
             "team": "Valencia Basket",
-            "played": 11,
-            "win": 8,
+            "played": 12,
+            "win": 9,
             "draw": null,
             "loss": 3,
-            "for": 1119,
-            "against": 1003,
-            "diff": 116,
-            "points": 16,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "La Laguna Tenerife",
-            "played": 11,
-            "win": 8,
-            "draw": null,
-            "loss": 3,
-            "for": 974,
-            "against": 894,
-            "diff": 80,
-            "points": 16,
+            "for": 1172,
+            "against": 1044,
+            "diff": 128,
+            "points": 18,
             "highlight": "#FFFFBB"
           },
           {
@@ -5370,39 +5358,15 @@
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Barcelona",
-            "played": 11,
-            "win": 7,
+            "team": "La Laguna Tenerife",
+            "played": 12,
+            "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1060,
-            "against": 1004,
-            "diff": 56,
-            "points": 14,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Casademont Zaragoza",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 1108,
-            "against": 1078,
-            "diff": 30,
-            "points": 14,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Unicaja Málaga",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 1045,
-            "against": 1020,
-            "diff": 25,
-            "points": 10,
+            "for": 1016,
+            "against": 951,
+            "diff": 65,
+            "points": 17,
             "highlight": "#FFFFBB"
           },
           {
@@ -5418,6 +5382,54 @@
             "highlight": "#FFFFBB"
           },
           {
+            "team": "Barcelona",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1067,
+            "against": 1015,
+            "diff": 52,
+            "points": 15,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Casademont Zaragoza",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1108,
+            "against": 1078,
+            "diff": 30,
+            "points": 14,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Basquet Girona",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1035,
+            "against": 1079,
+            "diff": -44,
+            "points": 14,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "UCAM Murcia",
+            "played": 12,
+            "win": 6,
+            "draw": null,
+            "loss": 6,
+            "for": 1080,
+            "against": 1069,
+            "diff": 11,
+            "points": 12,
+            "highlight": null
+          },
+          {
             "team": "Breogán",
             "played": 12,
             "win": 6,
@@ -5430,62 +5442,14 @@
             "highlight": null
           },
           {
-            "team": "Joventut de Badalona",
+            "team": "Unicaja Málaga",
             "played": 12,
-            "win": 4,
-            "draw": null,
-            "loss": 8,
-            "for": 1056,
-            "against": 1061,
-            "diff": -5,
-            "points": 8,
-            "highlight": null
-          },
-          {
-            "team": "UCAM Murcia",
-            "played": 11,
             "win": 5,
             "draw": null,
-            "loss": 6,
-            "for": 969,
-            "against": 979,
-            "diff": -10,
-            "points": 10,
-            "highlight": null
-          },
-          {
-            "team": "San Pablo Burgos",
-            "played": 11,
-            "win": 3,
-            "draw": null,
-            "loss": 8,
-            "for": 987,
-            "against": 1017,
-            "diff": -30,
-            "points": 6,
-            "highlight": null
-          },
-          {
-            "team": "Basquet Girona",
-            "played": 11,
-            "win": 6,
-            "draw": null,
-            "loss": 5,
-            "for": 978,
-            "against": 1037,
-            "diff": -59,
-            "points": 12,
-            "highlight": null
-          },
-          {
-            "team": "Baxi Manresa",
-            "played": 11,
-            "win": 5,
-            "draw": null,
-            "loss": 6,
-            "for": 995,
-            "against": 1068,
-            "diff": -73,
+            "loss": 7,
+            "for": 1045,
+            "against": 1020,
+            "diff": 25,
             "points": 10,
             "highlight": null
           },
@@ -5502,6 +5466,42 @@
             "highlight": null
           },
           {
+            "team": "Baxi Manresa",
+            "played": 12,
+            "win": 5,
+            "draw": null,
+            "loss": 7,
+            "for": 1036,
+            "against": 1121,
+            "diff": -85,
+            "points": 11,
+            "highlight": null
+          },
+          {
+            "team": "Joventut de Badalona",
+            "played": 12,
+            "win": 4,
+            "draw": null,
+            "loss": 8,
+            "for": 1056,
+            "against": 1061,
+            "diff": -5,
+            "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "San Pablo Burgos",
+            "played": 12,
+            "win": 4,
+            "draw": null,
+            "loss": 8,
+            "for": 998,
+            "against": 1024,
+            "diff": -26,
+            "points": 8,
+            "highlight": null
+          },
+          {
             "team": "Leyma Coruña",
             "played": 12,
             "win": 4,
@@ -5514,18 +5514,6 @@
             "highlight": null
           },
           {
-            "team": "MoraBanc Andorra",
-            "played": 11,
-            "win": 1,
-            "draw": null,
-            "loss": 10,
-            "for": 961,
-            "against": 1092,
-            "diff": -131,
-            "points": 2,
-            "highlight": "#FFBBBB"
-          },
-          {
             "team": "Forca Lleida",
             "played": 12,
             "win": 2,
@@ -5535,6 +5523,18 @@
             "against": 1231,
             "diff": -146,
             "points": 4,
+            "highlight": "#FFBBBB"
+          },
+          {
+            "team": "MoraBanc Andorra",
+            "played": 12,
+            "win": 1,
+            "draw": null,
+            "loss": 11,
+            "for": 1051,
+            "against": 1203,
+            "diff": -152,
+            "points": 3,
             "highlight": "#FFBBBB"
           }
         ],
@@ -5832,14 +5832,14 @@
         "rows": [
           {
             "team": "Paris Basketball",
-            "played": 11,
-            "win": 10,
+            "played": 12,
+            "win": 11,
             "draw": null,
             "loss": 1,
-            "for": 1075,
-            "against": 942,
-            "diff": 133,
-            "points": 0,
+            "for": 1087,
+            "against": 948,
+            "diff": 139,
+            "points": 2,
             "highlight": "#BBF3BB"
           },
           {
@@ -5851,7 +5851,7 @@
             "for": 1083,
             "against": 978,
             "diff": 105,
-            "points": 2,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -5863,31 +5863,31 @@
             "for": 987,
             "against": 884,
             "diff": 103,
-            "points": 2,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "ASVEL Villeurbanne",
-            "played": 10,
-            "win": 7,
-            "draw": null,
-            "loss": 3,
-            "for": 912,
-            "against": 888,
-            "diff": 24,
             "points": 0,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Dijon",
-            "played": 10,
-            "win": 7,
+            "played": 11,
+            "win": 8,
             "draw": null,
             "loss": 3,
-            "for": 923,
-            "against": 840,
-            "diff": 83,
-            "points": 0,
+            "for": 1022,
+            "against": 935,
+            "diff": 87,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "ASVEL Villeurbanne",
+            "played": 11,
+            "win": 7,
+            "draw": null,
+            "loss": 4,
+            "for": 918,
+            "against": 900,
+            "diff": 18,
+            "points": 1,
             "highlight": "#BBF3BB"
           },
           {
@@ -5911,7 +5911,7 @@
             "for": 1032,
             "against": 949,
             "diff": 83,
-            "points": 1,
+            "points": 0,
             "highlight": "#FFFFBB"
           },
           {
@@ -5923,7 +5923,7 @@
             "for": 1006,
             "against": 1052,
             "diff": -46,
-            "points": 1,
+            "points": 0,
             "highlight": "#FFFFBB"
           },
           {
@@ -5935,19 +5935,7 @@
             "for": 977,
             "against": 1030,
             "diff": -53,
-            "points": 2,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Nancy",
-            "played": 11,
-            "win": 4,
-            "draw": null,
-            "loss": 7,
-            "for": 904,
-            "against": 920,
-            "diff": -16,
-            "points": 1,
+            "points": 0,
             "highlight": "#FFFFBB"
           },
           {
@@ -5959,19 +5947,31 @@
             "for": 969,
             "against": 1002,
             "diff": -33,
-            "points": 1,
+            "points": 0,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Nancy",
+            "played": 11,
+            "win": 4,
+            "draw": null,
+            "loss": 7,
+            "for": 904,
+            "against": 920,
+            "diff": -16,
+            "points": 0,
             "highlight": null
           },
           {
             "team": "Boulazac",
-            "played": 10,
+            "played": 11,
             "win": 3,
             "draw": null,
-            "loss": 7,
-            "for": 794,
-            "against": 851,
-            "diff": -57,
-            "points": 0,
+            "loss": 8,
+            "for": 889,
+            "against": 950,
+            "diff": -61,
+            "points": 1,
             "highlight": null
           },
           {
@@ -5983,7 +5983,7 @@
             "for": 942,
             "against": 975,
             "diff": -33,
-            "points": 1,
+            "points": 0,
             "highlight": null
           },
           {
@@ -5995,7 +5995,7 @@
             "for": 910,
             "against": 1010,
             "diff": -100,
-            "points": 2,
+            "points": 0,
             "highlight": null
           },
           {
@@ -6007,7 +6007,7 @@
             "for": 1035,
             "against": 1150,
             "diff": -115,
-            "points": 2,
+            "points": 0,
             "highlight": "#FFCCCC"
           },
           {
@@ -57922,7 +57922,7 @@
       "league": "liga-acb-2026-27",
       "home": "MoraBanc Andorra",
       "away": "UCAM Murcia",
-      "score": null,
+      "score": "90-111",
       "date": "2026-12-13",
       "time": "15:30",
       "utc": "2026-12-13T15:30:00+00:00",
@@ -57934,7 +57934,7 @@
       "league": "lnb-elite-2026-27",
       "home": "Dijon",
       "away": "Boulazac",
-      "score": null,
+      "score": "99-95",
       "date": "2026-12-13",
       "time": "15:30",
       "utc": "2026-12-13T15:30:00+00:00",
@@ -57946,7 +57946,7 @@
       "league": "del-2026-27",
       "home": "Adler Mannheim",
       "away": "Nürnberg Ice Tigers",
-      "score": null,
+      "score": "2-4",
       "date": "2026-12-13",
       "time": "15:30",
       "utc": "2026-12-13T15:30:00+00:00",
@@ -57958,7 +57958,7 @@
       "league": "del-2026-27",
       "home": "Löwen Frankfurt",
       "away": "EHC Red Bull München",
-      "score": null,
+      "score": "0-2",
       "date": "2026-12-13",
       "time": "15:30",
       "utc": "2026-12-13T15:30:00+00:00",
@@ -57970,7 +57970,7 @@
       "league": "del-2026-27",
       "home": "Straubing Tigers",
       "away": "Schwenningen Wild Wings",
-      "score": null,
+      "score": "4-1",
       "date": "2026-12-13",
       "time": "15:30",
       "utc": "2026-12-13T15:30:00+00:00",
