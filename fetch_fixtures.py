@@ -1212,6 +1212,7 @@ SCORES365_HEADERS = {
 }
 SCORES365_MAX_RETRIES = 3
 # A game's "statusGroup": 2 = scheduled, 3 = live, 4 = finished.
+SCORES365_STATUS_LIVE = 3
 SCORES365_STATUS_FINISHED = 4
 # "Final/OT", "Final/2OT", "Final/SO" (hockey), "Final/OT" (basketball).
 SCORES365_OT_STATUS_RE = re.compile(r"/\s*(?:\d*OT|SO)\b|\b(?:AET|After Pen)", re.IGNORECASE)
@@ -1340,11 +1341,17 @@ def scores365_source_id(game):
     return f"365scores:{game['id']}"
 
 
-def parse_scores365_matches(games, league_key):
+def parse_scores365_matches(games, league_key, include_live=False):
     """Turn 365Scores game objects (see fetch_scores365_games) into this
     project's usual match dict shape. A game that hasn't started yet
     carries -1 as both competitors' "score" (365Scores' sentinel for "no
     score yet"), which is treated the same as a genuinely missing score.
+
+    `include_live` is only ever set by the dedicated live feed (see
+    fetch_live_matches) - never by the season fetch. It stores a running
+    score together with status="live", which is what keeps
+    league_needs_fetch() re-checking the game until the real result
+    lands.
 
     Team names go through canonicalize_team_name() - 365Scores can spell a
     club differently than another source does (short name, old sponsor
@@ -1368,16 +1375,23 @@ def parse_scores365_matches(games, league_key):
 
         home_score, away_score = home_c.get("score"), away_c.get("score")
         score = None
-        # Only a FINISHED game's score is stored (statusGroup 4 - "Final",
-        # "Final/OT", "Final/SO", "Ended"). A live score used to be stored
-        # too, and since league_needs_fetch() never re-checks a match that
-        # already has a score, whatever was live at fetch time stuck -
-        # e.g. KHL Spartak vs Avangard (2026-09-24) stayed 1-1, the score
-        # at the end of regulation, instead of the 1-2 OT final.
-        if (g.get("statusGroup") == SCORES365_STATUS_FINISHED
-                and home_score is not None and away_score is not None
-                and home_score >= 0 and away_score >= 0):
+        is_live = False
+        # A FINISHED game's score (statusGroup 4 - "Final", "Final/OT",
+        # "Final/SO", "Ended") is stored as the result. A live one
+        # (statusGroup 3) is stored too, but only when include_live is
+        # set - i.e. only from the live feed, never from the season fetch -
+        # and always carrying status="live", which is what stops it being
+        # mistaken for a final. An unmarked live score is what stuck KHL
+        # Spartak vs Avangard (2026-09-24) at 1-1, the score at the end of
+        # regulation, instead of the 1-2 OT final.
+        status_group = g.get("statusGroup")
+        has_score = (home_score is not None and away_score is not None
+                     and home_score >= 0 and away_score >= 0)
+        if status_group == SCORES365_STATUS_FINISHED and has_score:
             score = f"{int(home_score)}-{int(away_score)}"
+        elif include_live and status_group == SCORES365_STATUS_LIVE and has_score:
+            score = f"{int(home_score)}-{int(away_score)}"
+            is_live = True
 
         date_out, time_out = normalize_date(g.get("startTime"), None, None)
         utc_out = compute_utc(date_out, time_out, utc_offset=0)  # already UTC - see SCORES365_COMMON_PARAMS
@@ -1393,12 +1407,14 @@ def parse_scores365_matches(games, league_key):
             "venue": None,  # not exposed by this API surface
             "attendance": None,
         }
+        if is_live:
+            match["status"] = "live"
         # Decided in overtime/shootout - matches.html adds an "OT" box under "FT"
         # (or "Pens" if settled on penalties). 365Scores' score already includes the deciding
         # OT goal / shootout goal (confirmed on KHL "Final/SO" games).
-        if score is not None and SCORES365_OT_STATUS_RE.search(g.get("statusText") or ""):
+        if score is not None and not is_live and SCORES365_OT_STATUS_RE.search(g.get("statusText") or ""):
             match["ot"] = True
-        pens = _scores365_pens(g)
+        pens = None if is_live else _scores365_pens(g)
         if pens:
             match["pens"] = pens
         if g.get("id") is not None:
@@ -1572,12 +1588,17 @@ def sevens_team_name(name):
     return SEVENS_TEAM_NAMES.get(name, name)
 
 
-def parse_sofascore_matches(events, league_key, cfg=None):
+def parse_sofascore_matches(events, league_key, cfg=None, include_live=False):
     """Turn SofaScore events into this project's usual match dict shape.
     A score is only recorded once the game's status is "finished" - a live
     game's running score would otherwise be stored as if final, and
     league_needs_fetch() would then never re-check it. "display" is the
     final score including an overtime/shootout winner.
+
+    `include_live` is only ever set by the dedicated live feed (see
+    fetch_live_matches) - never by the season fetch. It stores a running
+    score ("current") together with status="live", which is what keeps
+    league_needs_fetch() re-checking the game until the real result lands.
 
     Postponed/canceled events are skipped: SofaScore leaves a postponed
     game listed at its ORIGINAL date and adds the rescheduled one as a
@@ -1597,6 +1618,7 @@ def parse_sofascore_matches(events, league_key, cfg=None):
             continue
 
         score = None
+        is_live = False
         status = e.get("status") or {}
         if status.get("type") == "finished":
             hs = (e.get("homeScore") or {}).get("display")
@@ -1613,6 +1635,14 @@ def parse_sofascore_matches(events, league_key, cfg=None):
                 elif hs == as_ and e.get("winnerCode") == 2:
                     as_ += 1
                 score = f"{hs}-{as_}"
+        elif include_live and status.get("type") == "inprogress":
+            # "current" is the running score; "display" is only filled in
+            # once the game is over.
+            hs = (e.get("homeScore") or {}).get("current")
+            as_ = (e.get("awayScore") or {}).get("current")
+            if hs is not None and as_ is not None:
+                score = f"{int(hs)}-{int(as_)}"
+                is_live = True
 
         start = e.get("startTimestamp")
         date_out = time_out = utc_out = None
@@ -1632,14 +1662,177 @@ def parse_sofascore_matches(events, league_key, cfg=None):
             "venue": (e.get("venue") or {}).get("name"),
             "attendance": None,
         }
+        if is_live:
+            match["status"] = "live"
         # Decided in overtime (status code 110, "AOT"/"AET") or a shootout
         # (120, "AP") - matches.html adds an "OT" box under "FT".
-        if score is not None and status.get("code") in SOFASCORE_OT_STATUS_CODES:
+        if score is not None and not is_live and status.get("code") in SOFASCORE_OT_STATUS_CODES:
             match["ot"] = True
         if e.get("id") is not None:
             match["source_id"] = f"sofascore:{e['id']}"
         matches.append(match)
     return matches
+
+
+# ---------------------------------------------------------------------------
+# Live scores
+# ---------------------------------------------------------------------------
+# Neither season feed above ever returns an in-progress game: 365Scores'
+# fixtures/results pagers only carry games that haven't started or have
+# finished, and SofaScore's "last"/"next" pages are the same (confirmed:
+# while DEL had live games, last/0 returned 30 finished and next/0 30
+# not-started, with nothing in progress between them). Live games only
+# appear on the dedicated live endpoints, so they're fetched once per run
+# by fetch_live_matches() and overlaid onto whatever the season fetch
+# produced - see apply_live_state().
+SOFASCORE_SPORT_SLUGS = {
+    "hockey": "ice-hockey",
+    "basketball": "basketball",
+    "rugby": "rugby",
+    "rugby-league": "rugby",
+}
+# How long a live score may keep standing in for a final that never arrives
+# (see apply_live_state). A source that showed a game live should publish
+# its result within this - far longer than any real game, however many
+# overtimes. Past it, the last running score is dropped rather than kept
+# forever: the match then reads as finished-but-scoreless, so the league
+# keeps being re-checked (rather than being pinned open by a permanently
+# "live" flag) and nobody is shown a provisional score as if it were final.
+LIVE_SCORE_MAX_AGE = timedelta(hours=12)
+
+
+def fetch_scores365_live_games(competition_ids):
+    """Every currently-live 365Scores game in the given competitions. One
+    request covers all of them - the endpoint takes a comma-separated
+    competition list."""
+    comps = ",".join(sorted({str(c) for c in competition_ids if c is not None}))
+    if not comps:
+        return []
+    data = fetch_scores365_json(
+        f"{SCORES365_GAMES_URL}current/?{SCORES365_COMMON_PARAMS}&competitions={comps}")
+    return [g for g in (data or {}).get("games", [])
+            if g.get("statusGroup") == SCORES365_STATUS_LIVE]
+
+
+def fetch_sofascore_live_events(sports):
+    """Every currently-live SofaScore event for the given sports ("hockey",
+    "basketball", ...). One request per distinct sport; the endpoint returns
+    ALL live events in that sport, not just this project's, so callers
+    filter by tournament id."""
+    slugs = {SOFASCORE_SPORT_SLUGS.get(s) for s in sports} - {None}
+    events = []
+    for slug in sorted(slugs):
+        data = fetch_sofascore_json(f"/sport/{slug}/events/live")
+        events.extend((data or {}).get("events", []))
+    return events
+
+
+def fetch_live_matches(league_keys):
+    """One pass over both live feeds, limited to the leagues in this run.
+    Returns {league_key: [match, ...]}, each match in the usual dict shape
+    with a running score and status="live"."""
+    live_by_league = {}
+
+    comp_to_key = {}
+    for key in league_keys:
+        cid = (LEAGUES.get(key) or {}).get("scores365_competition_id")
+        if cid is not None:
+            comp_to_key[str(cid)] = key
+    if comp_to_key:
+        try:
+            games = fetch_scores365_live_games(comp_to_key.keys())
+        except Exception as e:
+            print(f"  !! live 365Scores fetch failed: {e}", file=sys.stderr)
+            games = []
+        for g in games:
+            key = comp_to_key.get(str(g.get("competitionId")))
+            if key:
+                live_by_league.setdefault(key, []).extend(
+                    parse_scores365_matches([g], key, include_live=True))
+
+    tournament_to_key = {}
+    for key in league_keys:
+        tid = (LEAGUES.get(key) or {}).get("sofascore_tournament_id")
+        if tid is not None:
+            tournament_to_key[int(tid)] = key
+    if tournament_to_key:
+        sports = {LEAGUES[k].get("sport") for k in tournament_to_key.values()}
+        try:
+            events = fetch_sofascore_live_events(sports)
+        except Exception as e:
+            print(f"  !! live SofaScore fetch failed: {e}", file=sys.stderr)
+            events = []
+        for e in events:
+            tid = ((e.get("tournament") or {}).get("uniqueTournament") or {}).get("id")
+            key = tournament_to_key.get(tid)
+            if key:
+                live_by_league.setdefault(key, []).extend(
+                    parse_sofascore_matches([e], key, LEAGUES[key], include_live=True))
+    return live_by_league
+
+
+def apply_live_state(matches, live_matches, previous_live=(), now=None):
+    """Overlay this run's live scores onto a league's freshly merged
+    matches, in place.
+
+    `previous_live` is the league's stored matches that were flagged live
+    before this run: a game that has dropped out of the live feed, but
+    whose real result the season parse still doesn't have, keeps its last
+    known score and stays flagged live - so the league keeps being
+    re-fetched until the final lands, and the flag clears itself the moment
+    a fresh parse supplies one (merge_league_matches() replaces the whole
+    dict). That carry-over is dropped once the game is LIVE_SCORE_MAX_AGE
+    old with still no final, rather than pinning the league open forever.
+    Returns (updated, awaiting_final)."""
+    now = now or datetime.now(timezone.utc)
+    by_source = {}
+    for m in matches:
+        sid = m.get("source_id")
+        if sid:
+            by_source[sid] = m
+
+    live_ids = set()
+    updated = 0
+    for lm in live_matches:
+        sid = lm.get("source_id")
+        if not sid:
+            continue
+        live_ids.add(sid)
+        stored = by_source.get(sid)
+        if stored is None:
+            # A live game the season feed never handed us at all (a
+            # rolling-window source that hasn't published it yet) - add it
+            # outright rather than losing it.
+            matches.append(lm)
+            by_source[sid] = lm
+            updated += 1
+            continue
+        if lm.get("score") != stored.get("score"):
+            updated += 1
+        stored["score"] = lm.get("score")
+        stored["status"] = "live"
+        # A running score isn't decided in overtime yet, whatever an
+        # earlier run left behind on this match.
+        stored.pop("ot", None)
+        stored.pop("pens", None)
+
+    awaiting = 0
+    for m in previous_live:
+        sid = m.get("source_id")
+        if not sid or sid in live_ids or not m.get("score"):
+            continue
+        stored = by_source.get(sid)
+        if stored is None or stored.get("score") is not None:
+            continue
+        instant = _match_instant(m)
+        if instant is not None and now - instant > LIVE_SCORE_MAX_AGE:
+            # The source went quiet with no result - let the match read as
+            # finished-but-scoreless instead (see LIVE_SCORE_MAX_AGE).
+            continue
+        stored["score"] = m["score"]
+        stored["status"] = "live"
+        awaiting += 1
+    return updated, awaiting
 
 
 def fetch_sofascore_standings_groups(cfg, key):
@@ -5207,6 +5400,11 @@ def match_needs_score_check(m, now):
     caught by re-fetching than left to silently never update."""
     if m.get("status") == "postponed":
         return False
+    if m.get("status") == "live":
+        # A live score is provisional by definition (see apply_live_state).
+        # Only a finished result clears this flag, so keep re-checking
+        # however long ago kickoff was.
+        return True
     instant = _match_instant(m)
     if instant is None:
         return True
@@ -5227,17 +5425,33 @@ def match_needs_score_check(m, now):
     return False
 
 
+def match_in_progress(m, now):
+    """True while this match should currently be being played: kickoff has
+    passed, but not long enough ago to assume it's over. This is what makes
+    a league worth re-fetching on the strength of a live game alone - see
+    league_needs_fetch()."""
+    if m.get("status") == "postponed":
+        return False
+    instant = _match_instant(m)
+    if instant is None:
+        return False
+    return instant <= now <= instant + MATCH_COMPLETION_BUFFER
+
+
 def league_needs_fetch(cached_matches, now):
-    """True if at least one of this league's already-stored matches is
-    finished but still missing a score (see match_needs_score_check()) -
-    i.e. there's something worth re-checking the source for. Replaces the
-    old "something's kicking off within +/- 7 days" scrape-window check:
-    a league can have several fixtures due imminently and still not need
-    a fetch (none of them have finished yet, so there's no new score to
-    find), or have nothing due "soon" by date and still need one (a
-    postponed/delayed match whose score never got backfilled, sitting
-    well outside any calendar window)."""
-    return any(match_needs_score_check(m, now) for m in cached_matches)
+    """True if there's something worth re-checking this league's source
+    for: at least one stored match is finished but still missing a score
+    (see match_needs_score_check()), or one is in progress right now (see
+    match_in_progress()) - the latter is what keeps live scores updating,
+    since neither source's season feed carries an in-progress game at all.
+    Replaces the old "something's kicking off within +/- 7 days"
+    scrape-window check: a league can have several fixtures due imminently
+    and still not need a fetch (none of them are under way yet, so there's
+    no new score to find), or have nothing due "soon" by date and still
+    need one (a postponed/delayed match whose score never got backfilled,
+    sitting well outside any calendar window)."""
+    return any(match_needs_score_check(m, now) or match_in_progress(m, now)
+               for m in cached_matches)
 
 
 # Leagues whose source regularly reports attendance separately from (and
@@ -5618,7 +5832,11 @@ SVNS_POOL_LOOKAHEAD_DAYS = 14
 
 
 def _svns_score(m):
-    """(home points, away points) for a scored match, else None."""
+    """(home points, away points) for a scored match, else None. A live
+    game's running score doesn't count - pool tables shouldn't move until
+    a result is final (see apply_live_state)."""
+    if m.get("status") == "live":
+        return None
     s = m.get("score")
     if not s:
         return None
@@ -7548,6 +7766,19 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
     for m in data.get("matches", []):
         existing_by_league.setdefault(m["league"], []).append(m)
 
+    # Live scores. Neither source's season feed ever returns an in-progress
+    # game (see fetch_live_matches), so one pass over the live endpoints
+    # per run supplies the running scores overlaid below. Skipped entirely
+    # when no stored match could be under way (and none is still flagged
+    # live from an earlier run) - the common case, and it keeps those four
+    # extra requests off every quiet run.
+    live_keys = set(league_keys)
+    needs_live = any(
+        m.get("league") in live_keys
+        and (match_in_progress(m, now) or m.get("status") == "live")
+        for m in data.get("matches", []))
+    live_by_league = fetch_live_matches(league_keys) if needs_live else {}
+
     # Matches for leagues being processed this run get re-added below -
     # either freshly merged, or (if skipped) carried forward unchanged -
     # so nothing is dropped here. Leagues NOT in league_keys are untouched.
@@ -7587,7 +7818,7 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
             # all hit this once): keep retrying those until they land,
             # rather than leaving them blank until the next finished match.
             print(f"Skipping {cfg['name']} - none of its {len(cached)} stored "
-                  f"matches are finished but still missing a score; reusing fixtures, "
+                  f"matches are in progress, finished but missing a score; reusing fixtures, "
                   f"standings and bracket as-is (use --force to check anyway)")
             data["matches"].extend(cached)
             data["leagues"].setdefault(
@@ -7625,8 +7856,11 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
         # Matches worth calling out by name once this fetch is done - see
         # report_pending_score_updates(). Captured from `cached` (i.e.
         # before this fetch) since that's the whole reason a fetch not
-        # forced by an empty cache/--force happened at all.
-        pending = [m for m in cached if match_needs_score_check(m, now)]
+        # forced by an empty cache/--force happened at all. Live matches
+        # are left out: they're reported by the "-> live:" line instead,
+        # and their provisional score isn't what this report is about.
+        pending = [m for m in cached
+                   if m.get("status") != "live" and match_needs_score_check(m, now)]
         try:
             # now=None tells per-page skip logic (CFL's team pages) to
             # fetch everything, so --force really re-checks the whole league.
@@ -7655,6 +7889,15 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
             print(f"  -> parsed {len(fresh_matches)} matches on the page: "
                   f"{refreshed} refreshed, {added} newly added, "
                   f"{len(merged)} total now stored (was {len(cached)})")
+            live_updated, live_awaiting = apply_live_state(
+                merged, live_by_league.get(key, []),
+                previous_live=[m for m in cached if m.get("status") == "live"],
+                now=now)
+            if live_updated or live_awaiting:
+                note = f"{live_updated} live score(s) updated"
+                if live_awaiting:
+                    note += f", {live_awaiting} still awaiting the final score"
+                print(f"  -> live: {note}")
             report_pending_score_updates(cfg["name"], pending, merged)
 
             data["matches"].extend(merged)
