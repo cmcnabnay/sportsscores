@@ -1182,11 +1182,12 @@ function enrichMatch(m) {
 const LIVE_WINDOW_MS = 2 * 60 * 60 * 1000; // 2 hours
 // A stated live flag is trusted well past the window above (overtime, a
 // shootout, a long stoppage), but not forever: fetch_fixtures.py keeps
-// re-checking a live game until its final score lands, and if the source
-// never supplies one the last running score would otherwise be badged
-// LIVE for days. Past this, it's displayed like any other match that has
-// a score.
-const LIVE_FLAG_MAX_MS = 6 * 60 * 60 * 1000; // 6 hours
+// re-checking a live game until its final score lands, and gives up on
+// the carry-over after 12 hours (LIVE_SCORE_MAX_AGE there). Matching that
+// here means the two flip together - until then the match reads LIVE,
+// after it there's no score left to show, so it falls back to the normal
+// score-based logic instead of badging a provisional score FT.
+const LIVE_FLAG_MAX_MS = 12 * 60 * 60 * 1000; // 12 hours
 // Rugby sevens games are two 7-minute halves - LIVE for 22 minutes after
 // kickoff (allowing for half-time, stoppages and extra time) instead.
 // Matched by league-key prefix (svns-2027, and an svns3-... tier later).
