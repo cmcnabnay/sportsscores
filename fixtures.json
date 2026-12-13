@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-13T19:55:54+00:00",
+  "updated": "2026-12-13T20:06:12+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6633,14 +6633,26 @@
             "highlight": null
           },
           {
+            "team": "Racing 92",
+            "played": 2,
+            "win": 1,
+            "draw": null,
+            "loss": 1,
+            "for": 77,
+            "against": 57,
+            "diff": 20,
+            "points": 4,
+            "highlight": null
+          },
+          {
             "team": "Gloucester Rugby",
-            "played": 1,
+            "played": 2,
             "win": 0,
             "draw": 1,
-            "loss": 0,
-            "for": 36,
-            "against": 36,
-            "diff": 0,
+            "loss": 1,
+            "for": 60,
+            "against": 88,
+            "diff": -28,
             "points": 2,
             "highlight": null
           },
@@ -6654,18 +6666,6 @@
             "against": 64,
             "diff": -38,
             "points": 1,
-            "highlight": null
-          },
-          {
-            "team": "Racing 92",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 25,
-            "against": 33,
-            "diff": -8,
-            "points": 0,
             "highlight": null
           }
         ],
@@ -58042,7 +58042,7 @@
       "league": "champions-cup-2026",
       "home": "Racing 92",
       "away": "Gloucester Rugby",
-      "score": null,
+      "score": "52-24",
       "date": "2026-12-13",
       "time": "17:30",
       "utc": "2026-12-13T17:30:00+00:00",
