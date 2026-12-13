@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-13T00:48:46+00:00",
+  "updated": "2026-12-13T00:59:46+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -966,12 +966,13 @@
             {
               "seed1": null,
               "team1": "River Plate",
-              "score1": null,
+              "score1": "0 (4)",
               "seed2": null,
               "team2": "Rosario Central",
-              "score2": null,
+              "score2": "0 (2)",
               "date": "2026-12-12",
-              "venue": "Estadio Único Diego Armando Maradona"
+              "venue": "Estadio Único Diego Armando Maradona",
+              "winner": 1
             }
           ]
         }
@@ -13237,7 +13238,7 @@
   "matrix_last_fetch": {
     "velez": "2026-12-12T20:31:44.088039+00:00",
     "torpedo": "2026-12-12T20:31:44.088039+00:00",
-    "velez:playoffs": "2026-12-13T00:48:43.320318+00:00"
+    "velez:playoffs": "2026-12-13T00:59:43.290545+00:00"
   },
   "matches": [
     {
