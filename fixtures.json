@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-13T19:23:54+00:00",
+  "updated": "2026-12-13T19:35:06+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4604,14 +4604,14 @@
         "rows": [
           {
             "team": "Virtus Bologna",
-            "played": 10,
-            "win": 9,
+            "played": 11,
+            "win": 10,
             "draw": null,
             "loss": 1,
-            "for": 980,
-            "against": 867,
-            "diff": 113,
-            "points": 18,
+            "for": 1070,
+            "against": 945,
+            "diff": 125,
+            "points": 20,
             "highlight": "#BBF3BB"
           },
           {
@@ -4663,6 +4663,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Treviso Basket",
+            "played": 11,
+            "win": 7,
+            "draw": null,
+            "loss": 4,
+            "for": 1010,
+            "against": 1013,
+            "diff": -3,
+            "points": 14,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Reyer Venezia",
             "played": 11,
             "win": 6,
@@ -4687,18 +4699,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Treviso Basket",
-            "played": 10,
-            "win": 6,
-            "draw": null,
-            "loss": 4,
-            "for": 897,
-            "against": 909,
-            "diff": -12,
-            "points": 12,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Dolomiti Energia Trento",
             "played": 11,
             "win": 5,
@@ -4712,25 +4712,25 @@
           },
           {
             "team": "Amici Pallacanestro Udinese",
-            "played": 10,
+            "played": 11,
             "win": 5,
             "draw": null,
-            "loss": 5,
-            "for": 809,
-            "against": 812,
-            "diff": -3,
+            "loss": 6,
+            "for": 887,
+            "against": 902,
+            "diff": -15,
             "points": 10,
             "highlight": null
           },
           {
             "team": "Pallacanestro Trieste",
-            "played": 10,
+            "played": 11,
             "win": 4,
             "draw": null,
-            "loss": 6,
-            "for": 909,
-            "against": 884,
-            "diff": 25,
+            "loss": 7,
+            "for": 1013,
+            "against": 997,
+            "diff": 16,
             "points": 8,
             "highlight": null
           },
@@ -5339,10 +5339,22 @@
             "win": 9,
             "draw": null,
             "loss": 3,
-            "for": 1172,
-            "against": 1044,
-            "diff": 128,
+            "for": 1225,
+            "against": 1079,
+            "diff": 146,
             "points": 18,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Barcelona",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 1152,
+            "against": 1064,
+            "diff": 88,
+            "points": 16,
             "highlight": "#FFFFBB"
           },
           {
@@ -5363,9 +5375,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1016,
-            "against": 951,
-            "diff": 65,
+            "for": 1051,
+            "against": 989,
+            "diff": 62,
             "points": 17,
             "highlight": "#FFFFBB"
           },
@@ -5379,18 +5391,6 @@
             "against": 1093,
             "diff": 14,
             "points": 16,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Barcelona",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 1067,
-            "against": 1015,
-            "diff": 52,
-            "points": 15,
             "highlight": "#FFFFBB"
           },
           {
@@ -5411,9 +5411,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 1035,
-            "against": 1079,
-            "diff": -44,
+            "for": 1073,
+            "against": 1114,
+            "diff": -41,
             "points": 14,
             "highlight": "#FFFFBB"
           },
@@ -5471,9 +5471,9 @@
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 1036,
-            "against": 1121,
-            "diff": -85,
+            "for": 1071,
+            "against": 1174,
+            "diff": -103,
             "points": 11,
             "highlight": null
           },
@@ -5490,18 +5490,6 @@
             "highlight": null
           },
           {
-            "team": "San Pablo Burgos",
-            "played": 12,
-            "win": 4,
-            "draw": null,
-            "loss": 8,
-            "for": 998,
-            "against": 1024,
-            "diff": -26,
-            "points": 8,
-            "highlight": null
-          },
-          {
             "team": "Leyma Coruña",
             "played": 12,
             "win": 4,
@@ -5511,6 +5499,18 @@
             "against": 1217,
             "diff": -107,
             "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "San Pablo Burgos",
+            "played": 12,
+            "win": 3,
+            "draw": null,
+            "loss": 9,
+            "for": 1047,
+            "against": 1109,
+            "diff": -62,
+            "points": 7,
             "highlight": null
           },
           {
@@ -57994,7 +57994,7 @@
       "league": "liga-acb-2026-27",
       "home": "La Laguna Tenerife",
       "away": "Basquet Girona",
-      "score": null,
+      "score": "77-95",
       "date": "2026-12-13",
       "time": "17:00",
       "utc": "2026-12-13T17:00:00+00:00",
@@ -58006,7 +58006,7 @@
       "league": "liga-acb-2026-27",
       "home": "Baxi Manresa",
       "away": "Valencia Basket",
-      "score": null,
+      "score": "76-106",
       "date": "2026-12-13",
       "time": "17:00",
       "utc": "2026-12-13T17:00:00+00:00",
@@ -58018,7 +58018,7 @@
       "league": "lega-a-2026-27",
       "home": "Pallacanestro Trieste",
       "away": "Treviso Basket",
-      "score": null,
+      "score": "104-113",
       "date": "2026-12-13",
       "time": "17:00",
       "utc": "2026-12-13T17:00:00+00:00",
@@ -58030,7 +58030,7 @@
       "league": "lega-a-2026-27",
       "home": "Virtus Bologna",
       "away": "Amici Pallacanestro Udinese",
-      "score": null,
+      "score": "90-78",
       "date": "2026-12-13",
       "time": "17:15",
       "utc": "2026-12-13T17:15:00+00:00",
