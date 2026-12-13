@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-13T15:25:00+00:00",
+  "updated": "2026-12-13T15:36:02+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3544,14 +3544,14 @@
           },
           {
             "team": "Eisbären Berlin",
-            "played": 25,
-            "win": 17,
+            "played": 26,
+            "win": 18,
             "draw": null,
             "loss": 8,
-            "for": 89,
-            "against": 57,
-            "diff": 32,
-            "points": 49,
+            "for": 92,
+            "against": 59,
+            "diff": 33,
+            "points": 52,
             "highlight": "#BBF3BB"
           },
           {
@@ -3579,14 +3579,26 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Kölner Haie",
+            "team": "Pinguins Bremerhaven",
             "played": 26,
+            "win": 12,
+            "draw": null,
+            "loss": 14,
+            "for": 68,
+            "against": 68,
+            "diff": 0,
+            "points": 40,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Kölner Haie",
+            "played": 27,
             "win": 13,
             "draw": null,
-            "loss": 13,
-            "for": 89,
-            "against": 85,
-            "diff": 4,
+            "loss": 14,
+            "for": 91,
+            "against": 90,
+            "diff": 1,
             "points": 39,
             "highlight": "#BBF3BB"
           },
@@ -3600,7 +3612,19 @@
             "against": 72,
             "diff": 3,
             "points": 38,
-            "highlight": "#BBF3BB"
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "ERC Ingolstadt",
+            "played": 27,
+            "win": 13,
+            "draw": null,
+            "loss": 14,
+            "for": 83,
+            "against": 89,
+            "diff": -6,
+            "points": 38,
+            "highlight": "#BBF3FF"
           },
           {
             "team": "Augsburger Panther",
@@ -3612,30 +3636,6 @@
             "against": 83,
             "diff": -1,
             "points": 37,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Pinguins Bremerhaven",
-            "played": 25,
-            "win": 11,
-            "draw": null,
-            "loss": 14,
-            "for": 63,
-            "against": 66,
-            "diff": -3,
-            "points": 37,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "ERC Ingolstadt",
-            "played": 26,
-            "win": 12,
-            "draw": null,
-            "loss": 14,
-            "for": 80,
-            "against": 88,
-            "diff": -8,
-            "points": 35,
             "highlight": "#BBF3FF"
           },
           {
@@ -3664,25 +3664,25 @@
           },
           {
             "team": "Krefeld Pinguine",
-            "played": 26,
+            "played": 27,
             "win": 10,
             "draw": null,
-            "loss": 16,
-            "for": 68,
-            "against": 78,
-            "diff": -10,
+            "loss": 17,
+            "for": 70,
+            "against": 81,
+            "diff": -11,
             "points": 31,
             "highlight": null
           },
           {
             "team": "Grizzlys Wolfsburg",
-            "played": 26,
+            "played": 27,
             "win": 10,
             "draw": null,
-            "loss": 16,
-            "for": 62,
-            "against": 81,
-            "diff": -19,
+            "loss": 17,
+            "for": 63,
+            "against": 84,
+            "diff": -21,
             "points": 28,
             "highlight": null
           },
@@ -6218,19 +6218,19 @@
             "for": 69,
             "against": 35,
             "diff": 34,
-            "points": 9,
+            "points": 10,
             "highlight": null
           },
           {
             "team": "Dragons",
-            "played": 1,
-            "win": 1,
+            "played": 2,
+            "win": 2,
             "draw": null,
             "loss": 0,
-            "for": 29,
-            "against": 14,
-            "diff": 15,
-            "points": 4,
+            "for": 58,
+            "against": 40,
+            "diff": 18,
+            "points": 8,
             "highlight": null
           },
           {
@@ -6247,13 +6247,13 @@
           },
           {
             "team": "Cheetahs",
-            "played": 1,
+            "played": 2,
             "win": 0,
             "draw": null,
-            "loss": 1,
-            "for": 27,
-            "against": 29,
-            "diff": -2,
+            "loss": 2,
+            "for": 53,
+            "against": 58,
+            "diff": -5,
             "points": 1,
             "highlight": null
           },
@@ -6295,7 +6295,19 @@
             "for": 88,
             "against": 47,
             "diff": 41,
-            "points": 8,
+            "points": 9,
+            "highlight": null
+          },
+          {
+            "team": "Benetton Treviso",
+            "played": 2,
+            "win": 1,
+            "draw": null,
+            "loss": 1,
+            "for": 52,
+            "against": 37,
+            "diff": 15,
+            "points": 5,
             "highlight": null
           },
           {
@@ -6311,15 +6323,15 @@
             "highlight": null
           },
           {
-            "team": "Benetton Treviso",
+            "team": "Newcastle Red Bulls",
             "played": 2,
             "win": 1,
             "draw": null,
             "loss": 1,
-            "for": 52,
-            "against": 37,
-            "diff": 15,
-            "points": 4,
+            "for": 66,
+            "against": 85,
+            "diff": -19,
+            "points": 5,
             "highlight": null
           },
           {
@@ -6331,18 +6343,6 @@
             "for": 56,
             "against": 61,
             "diff": -5,
-            "points": 4,
-            "highlight": null
-          },
-          {
-            "team": "Newcastle Red Bulls",
-            "played": 2,
-            "win": 1,
-            "draw": null,
-            "loss": 1,
-            "for": 66,
-            "against": 85,
-            "diff": -19,
             "points": 4,
             "highlight": null
           },
@@ -6364,6 +6364,18 @@
       "Group 3": {
         "rows": [
           {
+            "team": "Toulon",
+            "played": 2,
+            "win": 2,
+            "draw": null,
+            "loss": 0,
+            "for": 60,
+            "against": 32,
+            "diff": 28,
+            "points": 9,
+            "highlight": null
+          },
+          {
             "team": "Ospreys",
             "played": 2,
             "win": 2,
@@ -6376,18 +6388,6 @@
             "highlight": null
           },
           {
-            "team": "Toulon",
-            "played": 2,
-            "win": 2,
-            "draw": null,
-            "loss": 0,
-            "for": 60,
-            "against": 32,
-            "diff": 28,
-            "points": 8,
-            "highlight": null
-          },
-          {
             "team": "Harlequins",
             "played": 2,
             "win": 1,
@@ -6396,30 +6396,30 @@
             "for": 74,
             "against": 37,
             "diff": 37,
-            "points": 5,
-            "highlight": null
-          },
-          {
-            "team": "Edinburgh",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 17,
-            "against": 27,
-            "diff": -10,
-            "points": 0,
+            "points": 6,
             "highlight": null
           },
           {
             "team": "Vannes",
-            "played": 1,
-            "win": 0,
+            "played": 2,
+            "win": 1,
             "draw": null,
             "loss": 1,
-            "for": 19,
-            "against": 57,
-            "diff": -38,
+            "for": 41,
+            "against": 77,
+            "diff": -36,
+            "points": 4,
+            "highlight": null
+          },
+          {
+            "team": "Edinburgh",
+            "played": 2,
+            "win": 0,
+            "draw": null,
+            "loss": 2,
+            "for": 37,
+            "against": 49,
+            "diff": -12,
             "points": 0,
             "highlight": null
           },
@@ -6463,7 +6463,7 @@
             "for": 79,
             "against": 57,
             "diff": 22,
-            "points": 5,
+            "points": 6,
             "highlight": null
           },
           {
@@ -6520,6 +6520,18 @@
       "Group 2": {
         "rows": [
           {
+            "team": "Stade Toulousain",
+            "played": 2,
+            "win": 2,
+            "draw": null,
+            "loss": 0,
+            "for": 71,
+            "against": 47,
+            "diff": 24,
+            "points": 9,
+            "highlight": null
+          },
+          {
             "team": "La Rochelle",
             "played": 2,
             "win": 2,
@@ -6532,39 +6544,15 @@
             "highlight": null
           },
           {
-            "team": "Stade Toulousain",
+            "team": "Connacht",
             "played": 2,
             "win": 2,
             "draw": null,
             "loss": 0,
-            "for": 71,
-            "against": 47,
-            "diff": 24,
+            "for": 73,
+            "against": 55,
+            "diff": 18,
             "points": 8,
-            "highlight": null
-          },
-          {
-            "team": "Connacht",
-            "played": 1,
-            "win": 1,
-            "draw": null,
-            "loss": 0,
-            "for": 45,
-            "against": 36,
-            "diff": 9,
-            "points": 4,
-            "highlight": null
-          },
-          {
-            "team": "Exeter Chiefs",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 40,
-            "against": 43,
-            "diff": -3,
-            "points": 1,
             "highlight": null
           },
           {
@@ -6576,7 +6564,19 @@
             "for": 62,
             "against": 74,
             "diff": -12,
-            "points": 0,
+            "points": 1,
+            "highlight": null
+          },
+          {
+            "team": "Exeter Chiefs",
+            "played": 2,
+            "win": 0,
+            "draw": null,
+            "loss": 2,
+            "for": 59,
+            "against": 71,
+            "diff": -12,
+            "points": 1,
             "highlight": null
           },
           {
@@ -6645,18 +6645,6 @@
             "highlight": null
           },
           {
-            "team": "Racing 92",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 25,
-            "against": 33,
-            "diff": -8,
-            "points": 0,
-            "highlight": null
-          },
-          {
             "team": "Bristol Bears",
             "played": 2,
             "win": 0,
@@ -6665,6 +6653,18 @@
             "for": 26,
             "against": 64,
             "diff": -38,
+            "points": 1,
+            "highlight": null
+          },
+          {
+            "team": "Racing 92",
+            "played": 1,
+            "win": 0,
+            "draw": null,
+            "loss": 1,
+            "for": 25,
+            "against": 33,
+            "diff": -8,
             "points": 0,
             "highlight": null
           }
@@ -6706,7 +6706,7 @@
             "for": 58,
             "against": 43,
             "diff": 15,
-            "points": 4,
+            "points": 5,
             "highlight": null
           },
           {
@@ -6730,7 +6730,7 @@
             "for": 47,
             "against": 68,
             "diff": -21,
-            "points": 0,
+            "points": 1,
             "highlight": null
           },
           {
@@ -6742,7 +6742,7 @@
             "for": 51,
             "against": 94,
             "diff": -43,
-            "points": 0,
+            "points": 1,
             "highlight": null
           }
         ],
@@ -57718,7 +57718,7 @@
       "league": "challenge-cup-2026",
       "home": "Newcastle Red Bulls",
       "away": "Castres Olympique",
-      "score": "52-36",
+      "score": "52-38",
       "date": "2026-12-12",
       "time": "20:00",
       "utc": "2026-12-12T20:00:00+00:00",
@@ -57826,7 +57826,7 @@
       "league": "champions-cup-2026",
       "home": "Exeter Chiefs",
       "away": "Connacht",
-      "score": null,
+      "score": "19-28",
       "date": "2026-12-13",
       "time": "13:00",
       "utc": "2026-12-13T13:00:00+00:00",
@@ -57838,7 +57838,7 @@
       "league": "challenge-cup-2026",
       "home": "Cheetahs",
       "away": "Dragons",
-      "score": null,
+      "score": "26-29",
       "date": "2026-12-13",
       "time": "13:00",
       "utc": "2026-12-13T13:00:00+00:00",
@@ -57850,7 +57850,7 @@
       "league": "challenge-cup-2026",
       "home": "Vannes",
       "away": "Edinburgh",
-      "score": null,
+      "score": "22-20",
       "date": "2026-12-13",
       "time": "13:00",
       "utc": "2026-12-13T13:00:00+00:00",
@@ -57862,7 +57862,7 @@
       "league": "del-2026-27",
       "home": "Pinguins Bremerhaven",
       "away": "Kölner Haie",
-      "score": null,
+      "score": "5-2",
       "date": "2026-12-13",
       "time": "13:00",
       "utc": "2026-12-13T13:00:00+00:00",
@@ -57874,7 +57874,7 @@
       "league": "del-2026-27",
       "home": "Eisbären Berlin",
       "away": "Krefeld Pinguine",
-      "score": null,
+      "score": "3-2",
       "date": "2026-12-13",
       "time": "13:00",
       "utc": "2026-12-13T13:00:00+00:00",
@@ -57886,7 +57886,7 @@
       "league": "del-2026-27",
       "home": "ERC Ingolstadt",
       "away": "Grizzlys Wolfsburg",
-      "score": null,
+      "score": "3-1",
       "date": "2026-12-13",
       "time": "13:00",
       "utc": "2026-12-13T13:00:00+00:00",
@@ -57902,7 +57902,7 @@
       "date": "2026-12-13",
       "time": "15:15",
       "utc": "2026-12-13T15:15:00+00:00",
-      "venue": "Stade Andre Moga",
+      "venue": "Stade Chaban-Delmas",
       "attendance": null,
       "source_id": "sofascore:16527931"
     },
@@ -65798,7 +65798,7 @@
       "date": "2027-01-10",
       "time": "15:15",
       "utc": "2027-01-10T15:15:00+00:00",
-      "venue": "Stade Andre Moga",
+      "venue": "Stade Chaban-Delmas",
       "attendance": null,
       "source_id": "sofascore:16527942"
     },
