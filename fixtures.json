@@ -209,9 +209,44 @@
       "name": "SVNS 2026-27",
       "sport": "rugby",
       "completed": false
+    },
+    "u20-wjc-2027": {
+      "name": "U20 World Championship 2027",
+      "sport": "hockey",
+      "completed": false
+    },
+    "u20-wjc-d1a-2027": {
+      "name": "U20 Worlds 2027 Div I A",
+      "sport": "hockey",
+      "completed": true
+    },
+    "u20-wjc-d1b-2027": {
+      "name": "U20 Worlds 2027 Div I B",
+      "sport": "hockey",
+      "completed": true
+    },
+    "u20-wjc-d2a-2027": {
+      "name": "U20 Worlds 2027 Div II A",
+      "sport": "hockey",
+      "completed": false
+    },
+    "u20-wjc-d2b-2027": {
+      "name": "U20 Worlds 2027 Div II B",
+      "sport": "hockey",
+      "completed": false
+    },
+    "u20-wjc-d3a-2027": {
+      "name": "U20 Worlds 2027 Div III A",
+      "sport": "hockey",
+      "completed": false
+    },
+    "u20-wjc-d3b-2027": {
+      "name": "U20 Worlds 2027 Div III B",
+      "sport": "hockey",
+      "completed": false
     }
   },
-  "updated": "2026-12-14T19:30:29+00:00",
+  "updated": "2026-12-14T19:41:07+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -975,6 +1010,563 @@
               "winner": 2
             }
           ]
+        }
+      ]
+    },
+    "u20-wjc-2027": {
+      "name": "U20 World Championship 2027 · Play-offs",
+      "rounds": [
+        {
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-02",
+              "venue": "Marchant Crane Centrium, Red Deer"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-02",
+              "venue": "Rogers Place, Edmonton"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-02",
+              "venue": "Marchant Crane Centrium, Red Deer"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-02",
+              "venue": "Rogers Place, Edmonton"
+            }
+          ]
+        },
+        {
+          "label": "Semifinals",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-04",
+              "venue": "Rogers Place, Edmonton"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-04",
+              "venue": "Rogers Place, Edmonton"
+            }
+          ]
+        },
+        {
+          "label": "Final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-05",
+              "venue": "Rogers Place, Edmonton"
+            }
+          ]
+        },
+        {
+          "label": "Third place",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-05",
+              "venue": "Rogers Place, Edmonton"
+            }
+          ],
+          "standalone": true
+        },
+        {
+          "label": "Relegation round",
+          "matches": [
+            {
+              "seed1": "5A",
+              "team1": null,
+              "score1": null,
+              "seed2": "5B",
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-02",
+              "venue": "Rogers Place, Edmonton"
+            }
+          ],
+          "standalone": true
+        }
+      ]
+    },
+    "u20-wjc-d1a-2027": {
+      "name": "U20 Worlds 2027 Div I A · Play-offs",
+      "rounds": [
+        {
+          "label": "Semifinals",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": "Kazakhstan",
+              "score1": 4,
+              "seed2": null,
+              "team2": "Hungary",
+              "score2": 1,
+              "date": "2026-12-11",
+              "venue": "Vasas Icecenter, Budapest"
+            },
+            {
+              "seed1": null,
+              "team1": "Denmark",
+              "score1": 6,
+              "seed2": null,
+              "team2": "Ukraine",
+              "score2": 4,
+              "date": "2026-12-11",
+              "venue": "Vasas Icecenter, Budapest"
+            }
+          ]
+        },
+        {
+          "label": "Final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": "Denmark",
+              "score1": 6,
+              "seed2": null,
+              "team2": "Kazakhstan",
+              "score2": 3,
+              "date": "2026-12-12",
+              "venue": "Vasas Icecenter, Budapest"
+            }
+          ]
+        },
+        {
+          "label": "Third place",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": "Hungary",
+              "score1": 3,
+              "seed2": null,
+              "team2": "Ukraine",
+              "score2": 0,
+              "date": "2026-12-12",
+              "venue": "Vasas Icecenter, Budapest"
+            }
+          ],
+          "standalone": true
+        },
+        {
+          "label": "Placement series",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": "Slovenia",
+              "score1": 3,
+              "seed2": null,
+              "team2": "Austria",
+              "score2": 4,
+              "date": "2026-12-11",
+              "venue": "Vasas Icecenter, Budapest"
+            },
+            {
+              "seed1": null,
+              "team1": "Austria",
+              "score1": 6,
+              "seed2": null,
+              "team2": "Slovenia",
+              "score2": 0,
+              "date": "2026-12-12",
+              "venue": "Vasas Icecenter, Budapest"
+            }
+          ],
+          "standalone": true
+        }
+      ]
+    },
+    "u20-wjc-d1b-2027": {
+      "name": "U20 Worlds 2027 Div I B · Play-offs",
+      "rounds": [
+        {
+          "label": "Semifinals",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": "Poland",
+              "score1": 2,
+              "seed2": null,
+              "team2": "Japan",
+              "score2": 5,
+              "date": "2026-12-10",
+              "venue": "Krynica Ice Stadium, Krynica-Zdrój"
+            },
+            {
+              "seed1": null,
+              "team1": "Estonia",
+              "score1": 2,
+              "seed2": null,
+              "team2": "Lithuania",
+              "score2": 1,
+              "date": "2026-12-10",
+              "venue": "Krynica Ice Stadium, Krynica-Zdrój"
+            }
+          ]
+        },
+        {
+          "label": "Final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": "Estonia",
+              "score1": 6,
+              "seed2": null,
+              "team2": "Japan",
+              "score2": 5,
+              "date": "2026-12-11",
+              "venue": "Krynica Ice Stadium, Krynica-Zdrój"
+            }
+          ]
+        },
+        {
+          "label": "Third place",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": "Poland",
+              "score1": 6,
+              "seed2": null,
+              "team2": "Lithuania",
+              "score2": 3,
+              "date": "2026-12-11",
+              "venue": "Krynica Ice Stadium, Krynica-Zdrój"
+            }
+          ],
+          "standalone": true
+        },
+        {
+          "label": "Placement series",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": "South Korea",
+              "score1": 2,
+              "seed2": null,
+              "team2": "France",
+              "score2": 9,
+              "date": "2026-12-10",
+              "venue": "Krynica Ice Stadium, Krynica-Zdrój"
+            },
+            {
+              "seed1": null,
+              "team1": "France",
+              "score1": 5,
+              "seed2": null,
+              "team2": "South Korea",
+              "score2": 2,
+              "date": "2026-12-11",
+              "venue": "Krynica Ice Stadium, Krynica-Zdrój"
+            }
+          ],
+          "standalone": true
+        }
+      ]
+    },
+    "u20-wjc-d2a-2027": {
+      "name": "U20 Worlds 2027 Div II A · Play-offs",
+      "rounds": [
+        {
+          "label": "Semifinals",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-15",
+              "venue": "Admiral Ice Dome, Zagreb"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-15",
+              "venue": "Admiral Ice Dome, Zagreb"
+            }
+          ]
+        },
+        {
+          "label": "Final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-16",
+              "venue": "Admiral Ice Dome, Zagreb"
+            }
+          ]
+        },
+        {
+          "label": "Third place",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-16",
+              "venue": "Admiral Ice Dome, Zagreb"
+            }
+          ],
+          "standalone": true
+        },
+        {
+          "label": "Placement series",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-15",
+              "venue": "Admiral Ice Dome, Zagreb"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-16",
+              "venue": "Admiral Ice Dome, Zagreb"
+            }
+          ],
+          "standalone": true
+        }
+      ]
+    },
+    "u20-wjc-d2b-2027": {
+      "name": "U20 Worlds 2027 Div II B · Play-offs",
+      "rounds": [
+        {
+          "label": "Semifinals",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-22",
+              "venue": "Pionir Ice Hall, Belgrade"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-22",
+              "venue": "Pionir Ice Hall, Belgrade"
+            }
+          ]
+        },
+        {
+          "label": "Final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-23",
+              "venue": "Pionir Ice Hall, Belgrade"
+            }
+          ]
+        },
+        {
+          "label": "Third place",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-23",
+              "venue": "Pionir Ice Hall, Belgrade"
+            }
+          ],
+          "standalone": true
+        },
+        {
+          "label": "Placement series",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-22",
+              "venue": "Pionir Ice Hall, Belgrade"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-23",
+              "venue": "Pionir Ice Hall, Belgrade"
+            }
+          ],
+          "standalone": true
+        }
+      ]
+    },
+    "u20-wjc-d3a-2027": {
+      "name": "U20 Worlds 2027 Div III A · Play-offs",
+      "rounds": [
+        {
+          "label": "Semifinals",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-20",
+              "venue": "Zeytinburnu Ice Rink, Istanbul"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-20",
+              "venue": "Zeytinburnu Ice Rink, Istanbul"
+            }
+          ]
+        },
+        {
+          "label": "Final",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-21",
+              "venue": "Zeytinburnu Ice Rink, Istanbul"
+            }
+          ]
+        },
+        {
+          "label": "Third place",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-21",
+              "venue": "Zeytinburnu Ice Rink, Istanbul"
+            }
+          ],
+          "standalone": true
+        },
+        {
+          "label": "Placement series",
+          "matches": [
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-20",
+              "venue": "Zeytinburnu Ice Rink, Istanbul"
+            },
+            {
+              "seed1": null,
+              "team1": null,
+              "score1": null,
+              "seed2": null,
+              "team2": null,
+              "score2": null,
+              "date": "2027-01-21",
+              "venue": "Zeytinburnu Ice Rink, Istanbul"
+            }
+          ],
+          "standalone": true
         }
       ]
     },
@@ -13246,6 +13838,664 @@
           "white": "5th place semi-finals"
         },
         "order": 4
+      }
+    },
+    "u20-wjc-2027": {
+      "Group A": {
+        "rows": [
+          {
+            "team": "Finland",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Germany",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Slovakia",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Sweden",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "United States",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Quarterfinals",
+          "#ffcccc": "Relegation round"
+        }
+      },
+      "Group B": {
+        "rows": [
+          {
+            "team": "Canada",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Czech Republic",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Latvia",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Norway",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Switzerland",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Quarterfinals",
+          "#ffcccc": "Relegation round"
+        }
+      }
+    },
+    "u20-wjc-d1a-2027": {
+      "Group A": {
+        "rows": [
+          {
+            "team": "Denmark",
+            "played": 3,
+            "win": 3,
+            "draw": null,
+            "loss": 0,
+            "for": 14,
+            "against": 7,
+            "diff": 7,
+            "points": 9,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Ukraine",
+            "played": 3,
+            "win": 1,
+            "draw": null,
+            "loss": 2,
+            "for": 5,
+            "against": 8,
+            "diff": -3,
+            "points": 3,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Slovenia",
+            "played": 3,
+            "win": 0,
+            "draw": null,
+            "loss": 3,
+            "for": 9,
+            "against": 14,
+            "diff": -5,
+            "points": 1,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      },
+      "Group B": {
+        "rows": [
+          {
+            "team": "Kazakhstan",
+            "played": 3,
+            "win": 2,
+            "draw": null,
+            "loss": 1,
+            "for": 13,
+            "against": 9,
+            "diff": 4,
+            "points": 6,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Hungary",
+            "played": 3,
+            "win": 2,
+            "draw": null,
+            "loss": 1,
+            "for": 9,
+            "against": 10,
+            "diff": -1,
+            "points": 5,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Austria",
+            "played": 3,
+            "win": 1,
+            "draw": null,
+            "loss": 2,
+            "for": 7,
+            "against": 9,
+            "diff": -2,
+            "points": 3,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      }
+    },
+    "u20-wjc-d1b-2027": {
+      "Group A": {
+        "rows": [
+          {
+            "team": "Poland",
+            "played": 3,
+            "win": 3,
+            "draw": null,
+            "loss": 0,
+            "for": 9,
+            "against": 2,
+            "diff": 7,
+            "points": 9,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Japan",
+            "played": 3,
+            "win": 3,
+            "draw": null,
+            "loss": 0,
+            "for": 10,
+            "against": 6,
+            "diff": 4,
+            "points": 9,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "France",
+            "played": 3,
+            "win": 2,
+            "draw": null,
+            "loss": 1,
+            "for": 17,
+            "against": 8,
+            "diff": 9,
+            "points": 6,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      },
+      "Group B": {
+        "rows": [
+          {
+            "team": "Estonia",
+            "played": 3,
+            "win": 1,
+            "draw": null,
+            "loss": 2,
+            "for": 8,
+            "against": 10,
+            "diff": -2,
+            "points": 3,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Lithuania",
+            "played": 3,
+            "win": 0,
+            "draw": null,
+            "loss": 3,
+            "for": 2,
+            "against": 8,
+            "diff": -6,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "South Korea",
+            "played": 3,
+            "win": 0,
+            "draw": null,
+            "loss": 3,
+            "for": 6,
+            "against": 18,
+            "diff": -12,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      }
+    },
+    "u20-wjc-d2a-2027": {
+      "Group A": {
+        "rows": [
+          {
+            "team": "China",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Italy",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Romania",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      },
+      "Group B": {
+        "rows": [
+          {
+            "team": "Croatia",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Great Britain",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Netherlands",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      }
+    },
+    "u20-wjc-d2b-2027": {
+      "Group A": {
+        "rows": [
+          {
+            "team": "New Zealand",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Serbia",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Spain",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      },
+      "Group B": {
+        "rows": [
+          {
+            "team": "Australia",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Chinese Taipei",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Israel",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      }
+    },
+    "u20-wjc-d3a-2027": {
+      "Group A": {
+        "rows": [
+          {
+            "team": "Iceland",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Thailand",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Turkey",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      },
+      "Group B": {
+        "rows": [
+          {
+            "team": "Belgium",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Bulgaria",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Kyrgyzstan",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Semifinals",
+          "#ffcccc": "Placement series"
+        }
+      }
+    },
+    "u20-wjc-d3b-2027": {
+      "Standings": {
+        "rows": [
+          {
+            "team": "Bosnia & Herzegovina",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Hong Kong",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Luxembourg",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Mexico",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "South Africa",
+            "played": 0,
+            "win": 0,
+            "draw": null,
+            "loss": 0,
+            "for": 0,
+            "against": 0,
+            "diff": 0,
+            "points": 0,
+            "highlight": "#ffcccc"
+          }
+        ],
+        "legend": {
+          "#ccffcc": "Promotion to Division III A",
+          "#ffcccc": "Relegation to Division IV"
+        }
       }
     }
   },
@@ -54963,6 +56213,18 @@
       "source_id": "sofascore:17677328"
     },
     {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Japan",
+      "away": "Lithuania",
+      "score": "2-1",
+      "date": "2026-12-05",
+      "time": "11:30",
+      "utc": "2026-12-05T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530567"
+    },
+    {
       "league": "khl-2026-27",
       "home": "Metallurg Magnitogorsk",
       "away": "Traktor Chelyabinsk",
@@ -55108,6 +56370,18 @@
       "venue": "DHL Stadium, Cape Town",
       "attendance": null,
       "source_id": "sofascore:17677334"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Poland",
+      "away": "Estonia",
+      "score": "1-0",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "utc": "2026-12-05T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530562"
     },
     {
       "league": "premiership-2026",
@@ -55569,6 +56843,18 @@
       "source_id": "sofascore:17677330"
     },
     {
+      "league": "u20-wjc-d1b-2027",
+      "home": "South Korea",
+      "away": "France",
+      "score": "2-10",
+      "date": "2026-12-05",
+      "time": "18:30",
+      "utc": "2026-12-05T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530560"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Monbus Obradoiro",
       "away": "Bilbao Basket",
@@ -55763,6 +57049,30 @@
       "source_id": "sofascore:17707129"
     },
     {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Ukraine",
+      "away": "Austria",
+      "score": "2-1",
+      "date": "2026-12-06",
+      "time": "11:30",
+      "utc": "2026-12-06T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17544012"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Estonia",
+      "away": "Japan",
+      "score": "3-5",
+      "date": "2026-12-06",
+      "time": "11:30",
+      "utc": "2026-12-06T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530563"
+    },
+    {
       "league": "khl-2026-27",
       "home": "Salavat Yulayev Ufa",
       "away": "Severstal Cherepovets",
@@ -55941,6 +57251,30 @@
       "venue": "DHL Stadium, Cape Town",
       "attendance": null,
       "source_id": "sofascore:17707988"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Hungary",
+      "away": "Denmark",
+      "score": "1-4",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "utc": "2026-12-06T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17544013"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "France",
+      "away": "Lithuania",
+      "score": "3-1",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "utc": "2026-12-06T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530578"
     },
     {
       "league": "premiership-2026",
@@ -56186,6 +57520,30 @@
       "source_id": "sofascore:16422594"
     },
     {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Slovenia",
+      "away": "Kazakhstan",
+      "score": "5-7",
+      "date": "2026-12-06",
+      "time": "18:30",
+      "utc": "2026-12-06T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17544014"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Poland",
+      "away": "South Korea",
+      "score": "5-2",
+      "date": "2026-12-06",
+      "time": "18:30",
+      "utc": "2026-12-06T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530577"
+    },
+    {
       "league": "top14-2026",
       "home": "Toulon",
       "away": "Bordeaux Begles",
@@ -56196,6 +57554,43 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16534992"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Kazakhstan",
+      "away": "Ukraine",
+      "score": "3-0",
+      "date": "2026-12-07",
+      "time": "11:30",
+      "utc": "2026-12-07T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17544015"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Denmark",
+      "away": "Austria",
+      "score": "6-3",
+      "date": "2026-12-07",
+      "time": "15:00",
+      "utc": "2026-12-07T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17544016"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Slovenia",
+      "away": "Hungary",
+      "score": "3-4",
+      "date": "2026-12-07",
+      "time": "18:30",
+      "utc": "2026-12-07T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "sofascore:17544017"
     },
     {
       "league": "bbl-2026-27",
@@ -56244,6 +57639,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4819961"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "France",
+      "away": "Estonia",
+      "score": "4-5",
+      "date": "2026-12-08",
+      "time": "11:30",
+      "utc": "2026-12-08T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530575"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Lithuania",
+      "away": "Poland",
+      "score": "0-3",
+      "date": "2026-12-08",
+      "time": "15:00",
+      "utc": "2026-12-08T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530574"
     },
     {
       "league": "eurocup-2026-27",
@@ -56438,6 +57857,18 @@
       "source_id": "365scores:4819962"
     },
     {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Japan",
+      "away": "South Korea",
+      "score": "3-2",
+      "date": "2026-12-08",
+      "time": "18:30",
+      "utc": "2026-12-08T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530568"
+    },
+    {
       "league": "del-2026-27",
       "home": "Straubing Tigers",
       "away": "Nürnberg Ice Tigers",
@@ -56524,6 +57955,18 @@
       "source_id": "365scores:4771477"
     },
     {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Austria",
+      "away": "Slovenia",
+      "score": "3-1",
+      "date": "2026-12-09",
+      "time": "11:30",
+      "utc": "2026-12-09T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17544018"
+    },
+    {
       "league": "fiba-europe-cup-2026-27",
       "home": "Landau Lions",
       "away": "Bakken Bears",
@@ -56534,6 +57977,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:17212184"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Denmark",
+      "away": "Kazakhstan",
+      "score": "4-3",
+      "date": "2026-12-09",
+      "time": "15:00",
+      "utc": "2026-12-09T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17544019"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -56897,6 +58352,18 @@
       "source_id": "sofascore:17212161"
     },
     {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Ukraine",
+      "away": "Hungary",
+      "score": "3-4",
+      "date": "2026-12-09",
+      "time": "18:30",
+      "utc": "2026-12-09T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17544020"
+    },
+    {
       "league": "del-2026-27",
       "home": "Eisbären Berlin",
       "away": "Iserlohn Roosters",
@@ -57056,6 +58523,30 @@
       "source_id": "365scores:4776570"
     },
     {
+      "league": "u20-wjc-d1b-2027",
+      "home": "South Korea",
+      "away": "France",
+      "score": "2-9",
+      "date": "2026-12-10",
+      "time": "11:30",
+      "utc": "2026-12-10T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17728341"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Poland",
+      "away": "Japan",
+      "score": "2-5",
+      "date": "2026-12-10",
+      "time": "15:00",
+      "utc": "2026-12-10T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17728358"
+    },
+    {
       "league": "fiba-europe-cup-2026-27",
       "home": "Gence BK Ganja",
       "away": "BC Rilski Sportist",
@@ -57090,6 +58581,18 @@
       "venue": "Žalgirio Arena",
       "attendance": "14585",
       "source_id": "sofascore:16670630"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Estonia",
+      "away": "Lithuania",
+      "score": "2-1",
+      "date": "2026-12-10",
+      "time": "18:30",
+      "utc": "2026-12-10T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17728356"
     },
     {
       "league": "del-2026-27",
@@ -57188,6 +58691,54 @@
       "source_id": "365scores:4819965"
     },
     {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Slovenia",
+      "away": "Austria",
+      "score": "3-4",
+      "date": "2026-12-11",
+      "time": "11:30",
+      "utc": "2026-12-11T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17739913"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "France",
+      "away": "South Korea",
+      "score": "5-2",
+      "date": "2026-12-11",
+      "time": "11:30",
+      "utc": "2026-12-11T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17728340"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Kazakhstan",
+      "away": "Hungary",
+      "score": "4-1",
+      "date": "2026-12-11",
+      "time": "15:00",
+      "utc": "2026-12-11T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17739921"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Poland",
+      "away": "Lithuania",
+      "score": "6-3",
+      "date": "2026-12-11",
+      "time": "15:00",
+      "utc": "2026-12-11T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17752853"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "Beşiktaş JK",
@@ -57283,6 +58834,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16535151"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Denmark",
+      "away": "Ukraine",
+      "score": "6-4",
+      "date": "2026-12-11",
+      "time": "18:30",
+      "utc": "2026-12-11T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17739923"
+    },
+    {
+      "league": "u20-wjc-d1b-2027",
+      "home": "Estonia",
+      "away": "Japan",
+      "score": "6-5",
+      "date": "2026-12-11",
+      "time": "18:30",
+      "utc": "2026-12-11T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17752852"
     },
     {
       "league": "prod2-2026",
@@ -57529,6 +59104,18 @@
       "source_id": "365scores:4819967"
     },
     {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Austria",
+      "away": "Slovenia",
+      "score": "6-0",
+      "date": "2026-12-12",
+      "time": "11:30",
+      "utc": "2026-12-12T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17739915"
+    },
+    {
       "league": "championship-2026",
       "home": "Caldy RFC",
       "away": "Worcester Warriors",
@@ -57587,6 +59174,18 @@
       "venue": "St Helen's, Swansea",
       "attendance": null,
       "source_id": "sofascore:16527596"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Hungary",
+      "away": "Ukraine",
+      "score": "3-0",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "utc": "2026-12-12T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17757458"
     },
     {
       "league": "championship-2026",
@@ -57833,6 +59432,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4846971"
+    },
+    {
+      "league": "u20-wjc-d1a-2027",
+      "home": "Denmark",
+      "away": "Kazakhstan",
+      "score": "6-3",
+      "date": "2026-12-12",
+      "time": "18:30",
+      "utc": "2026-12-12T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17757459"
     },
     {
       "league": "lega-a-2026-27",
@@ -62047,6 +63658,18 @@
       "source_id": "365scores:4846996"
     },
     {
+      "league": "u20-wjc-2027",
+      "home": "Czech Republic",
+      "away": "Norway",
+      "score": null,
+      "date": "2026-12-26",
+      "time": "18:00",
+      "utc": "2026-12-26T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17314620"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Mitteldeutscher",
       "away": "Bv Chemnitz 99",
@@ -62105,6 +63728,42 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4846997"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Sweden",
+      "away": "Finland",
+      "score": null,
+      "date": "2026-12-26",
+      "time": "20:30",
+      "utc": "2026-12-26T20:30:00+00:00",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "attendance": null,
+      "source_id": "sofascore:17314621"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Canada",
+      "away": "Switzerland",
+      "score": null,
+      "date": "2026-12-26",
+      "time": "23:00",
+      "utc": "2026-12-26T23:00:00+00:00",
+      "venue": "Rogers Place, Edmonton",
+      "attendance": null,
+      "source_id": "sofascore:17314618"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "United States",
+      "away": "Germany",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "01:30",
+      "utc": "2026-12-27T01:30:00+00:00",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "attendance": null,
+      "source_id": "sofascore:17314619"
     },
     {
       "league": "liga-acb-2026-27",
@@ -62587,6 +64246,18 @@
       "source_id": "sofascore:16422678"
     },
     {
+      "league": "u20-wjc-2027",
+      "home": "Latvia",
+      "away": "Czech Republic",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "18:00",
+      "utc": "2026-12-27T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17314624"
+    },
+    {
       "league": "urc-2026",
       "home": "Munster",
       "away": "Leinster",
@@ -62621,6 +64292,42 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16535005"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Slovakia",
+      "away": "Sweden",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "20:30",
+      "utc": "2026-12-27T20:30:00+00:00",
+      "venue": "EASTON Arena Piestany",
+      "attendance": null,
+      "source_id": "sofascore:17314625"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Switzerland",
+      "away": "Norway",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "23:00",
+      "utc": "2026-12-27T23:00:00+00:00",
+      "venue": "Rogers Place, Edmonton",
+      "attendance": null,
+      "source_id": "sofascore:17314622"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Germany",
+      "away": "Finland",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "01:30",
+      "utc": "2026-12-28T01:30:00+00:00",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "attendance": null,
+      "source_id": "sofascore:17314623"
     },
     {
       "league": "liiga-2026-27",
@@ -62791,6 +64498,30 @@
       "source_id": "365scores:4809106"
     },
     {
+      "league": "u20-wjc-2027",
+      "home": "Slovakia",
+      "away": "United States",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "20:30",
+      "utc": "2026-12-28T20:30:00+00:00",
+      "venue": "EASTON Arena Piestany",
+      "attendance": null,
+      "source_id": "sofascore:17314628"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Canada",
+      "away": "Latvia",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "23:00",
+      "utc": "2026-12-28T23:00:00+00:00",
+      "venue": "Rogers Place, Edmonton",
+      "attendance": null,
+      "source_id": "sofascore:17314626"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Porin Ässät",
       "away": "Mikkelin Jukurit",
@@ -62885,6 +64616,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4770100"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Switzerland",
+      "away": "Czech Republic",
+      "score": null,
+      "date": "2026-12-29",
+      "time": "18:00",
+      "utc": "2026-12-29T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17314631"
     },
     {
       "league": "eurocup-2026-27",
@@ -63077,6 +64820,42 @@
       "venue": "Movistar Arena",
       "attendance": null,
       "source_id": "sofascore:16670668"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Finland",
+      "away": "United States",
+      "score": null,
+      "date": "2026-12-29",
+      "time": "20:30",
+      "utc": "2026-12-29T20:30:00+00:00",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "attendance": null,
+      "source_id": "sofascore:17314632"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Norway",
+      "away": "Canada",
+      "score": null,
+      "date": "2026-12-29",
+      "time": "23:00",
+      "utc": "2026-12-29T23:00:00+00:00",
+      "venue": "Rogers Place, Edmonton",
+      "attendance": null,
+      "source_id": "sofascore:17314629"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Sweden",
+      "away": "Germany",
+      "score": null,
+      "date": "2026-12-30",
+      "time": "01:30",
+      "utc": "2026-12-30T01:30:00+00:00",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "attendance": null,
+      "source_id": "sofascore:17314630"
     },
     {
       "league": "liiga-2026-27",
@@ -63427,6 +65206,18 @@
       "source_id": "365scores:4771504"
     },
     {
+      "league": "u20-wjc-2027",
+      "home": "Norway",
+      "away": "Latvia",
+      "score": null,
+      "date": "2026-12-30",
+      "time": "19:00",
+      "utc": "2026-12-30T19:00:00+00:00",
+      "venue": "Rogers Place, Edmonton",
+      "attendance": null,
+      "source_id": "sofascore:17314633"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "Virtus Bologna",
       "away": "Olimpia Milano",
@@ -63475,6 +65266,18 @@
       "source_id": "365scores:4820727"
     },
     {
+      "league": "u20-wjc-2027",
+      "home": "Germany",
+      "away": "Slovakia",
+      "score": null,
+      "date": "2026-12-30",
+      "time": "22:30",
+      "utc": "2026-12-30T22:30:00+00:00",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "attendance": null,
+      "source_id": "sofascore:17314634"
+    },
+    {
       "league": "del-2026-27",
       "home": "Kölner Haie",
       "away": "Pinguins Bremerhaven",
@@ -63497,6 +65300,54 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809111"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Latvia",
+      "away": "Switzerland",
+      "score": null,
+      "date": "2026-12-31",
+      "time": "18:00",
+      "utc": "2026-12-31T18:00:00+00:00",
+      "venue": "Rogers Place, Edmonton",
+      "attendance": null,
+      "source_id": "sofascore:17314637"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Finland",
+      "away": "Slovakia",
+      "score": null,
+      "date": "2026-12-31",
+      "time": "20:30",
+      "utc": "2026-12-31T20:30:00+00:00",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "attendance": null,
+      "source_id": "sofascore:17314638"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Czech Republic",
+      "away": "Canada",
+      "score": null,
+      "date": "2026-12-31",
+      "time": "23:00",
+      "utc": "2026-12-31T23:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17314635"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "United States",
+      "away": "Sweden",
+      "score": null,
+      "date": "2027-01-01",
+      "time": "01:30",
+      "utc": "2027-01-01T01:30:00+00:00",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "attendance": null,
+      "source_id": "sofascore:17314636"
     },
     {
       "league": "championship-2026",
@@ -66007,6 +67858,18 @@
       "source_id": "365scores:4820031"
     },
     {
+      "league": "u20-wjc-d2a-2027",
+      "home": "Romania",
+      "away": "Great Britain",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "11:30",
+      "utc": "2027-01-10T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538200"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Racing 92",
       "away": "Bristol Bears",
@@ -66101,6 +67964,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809125"
+    },
+    {
+      "league": "u20-wjc-d2a-2027",
+      "home": "Netherlands",
+      "away": "Italy",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "15:00",
+      "utc": "2027-01-10T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538201"
     },
     {
       "league": "champions-cup-2026",
@@ -66319,6 +68194,54 @@
       "source_id": "sofascore:16422715"
     },
     {
+      "league": "u20-wjc-d2a-2027",
+      "home": "China",
+      "away": "Croatia",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "18:30",
+      "utc": "2027-01-10T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538202"
+    },
+    {
+      "league": "u20-wjc-d2a-2027",
+      "home": "Romania",
+      "away": "Netherlands",
+      "score": null,
+      "date": "2027-01-11",
+      "time": "11:30",
+      "utc": "2027-01-11T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538203"
+    },
+    {
+      "league": "u20-wjc-d2a-2027",
+      "home": "Great Britain",
+      "away": "China",
+      "score": null,
+      "date": "2027-01-11",
+      "time": "15:00",
+      "utc": "2027-01-11T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538205"
+    },
+    {
+      "league": "u20-wjc-d2a-2027",
+      "home": "Italy",
+      "away": "Croatia",
+      "score": null,
+      "date": "2027-01-11",
+      "time": "18:30",
+      "utc": "2027-01-11T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538206"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "Fenerbahçe Tarfin",
@@ -66499,6 +68422,30 @@
       "source_id": "365scores:4776673"
     },
     {
+      "league": "u20-wjc-d2a-2027",
+      "home": "China",
+      "away": "Netherlands",
+      "score": null,
+      "date": "2027-01-13",
+      "time": "11:30",
+      "utc": "2027-01-13T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538207"
+    },
+    {
+      "league": "u20-wjc-d2a-2027",
+      "home": "Italy",
+      "away": "Great Britain",
+      "score": null,
+      "date": "2027-01-13",
+      "time": "15:00",
+      "utc": "2027-01-13T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538208"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "Cluj Napoca",
@@ -66641,6 +68588,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4771529"
+    },
+    {
+      "league": "u20-wjc-d2a-2027",
+      "home": "Croatia",
+      "away": "Romania",
+      "score": null,
+      "date": "2027-01-13",
+      "time": "18:30",
+      "utc": "2027-01-13T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538209"
     },
     {
       "league": "eurocup-2026-27",
@@ -66991,6 +68950,30 @@
       "source_id": "sofascore:16670694"
     },
     {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Thailand",
+      "away": "Belgium",
+      "score": null,
+      "date": "2027-01-15",
+      "time": "10:00",
+      "utc": "2027-01-15T10:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538222"
+    },
+    {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Kyrgyzstan",
+      "away": "Iceland",
+      "score": null,
+      "date": "2027-01-15",
+      "time": "13:30",
+      "utc": "2027-01-15T13:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538223"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "Maccabi Tel Aviv",
@@ -67061,6 +69044,18 @@
       "venue": "Basketball Development Centre",
       "attendance": null,
       "source_id": "sofascore:16670696"
+    },
+    {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Turkey",
+      "away": "Bulgaria",
+      "score": null,
+      "date": "2027-01-15",
+      "time": "17:00",
+      "utc": "2027-01-15T17:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538224"
     },
     {
       "league": "liiga-2026-27",
@@ -67219,6 +69214,18 @@
       "source_id": "sofascore:16527624"
     },
     {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Iceland",
+      "away": "Belgium",
+      "score": null,
+      "date": "2027-01-16",
+      "time": "10:00",
+      "utc": "2027-01-16T10:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538225"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Pau",
       "away": "Sale Sharks",
@@ -67253,6 +69260,18 @@
       "venue": "Stade Jean-Dauger, Bayonne",
       "attendance": null,
       "source_id": "sofascore:16527608"
+    },
+    {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Bulgaria",
+      "away": "Thailand",
+      "score": null,
+      "date": "2027-01-16",
+      "time": "13:30",
+      "utc": "2027-01-16T13:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538226"
     },
     {
       "league": "shl-2026-27",
@@ -67457,6 +69476,18 @@
       "venue": "Löfbergs Arena",
       "attendance": null,
       "source_id": "sofascore:16230930"
+    },
+    {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Turkey",
+      "away": "Kyrgyzstan",
+      "score": null,
+      "date": "2027-01-16",
+      "time": "17:00",
+      "utc": "2027-01-16T17:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538228"
     },
     {
       "league": "champions-cup-2026",
@@ -67735,6 +69766,18 @@
       "source_id": "365scores:4820737"
     },
     {
+      "league": "u20-wjc-d2b-2027",
+      "home": "New Zealand",
+      "away": "Israel",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "11:30",
+      "utc": "2027-01-17T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538210"
+    },
+    {
       "league": "challenge-cup-2026",
       "home": "Black Lion",
       "away": "Edinburgh",
@@ -67805,6 +69848,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809131"
+    },
+    {
+      "league": "u20-wjc-d2b-2027",
+      "home": "Chinese Taipei",
+      "away": "Spain",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "15:00",
+      "utc": "2027-01-17T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538211"
     },
     {
       "league": "champions-cup-2026",
@@ -68011,6 +70066,78 @@
       "source_id": "365scores:4810709"
     },
     {
+      "league": "u20-wjc-d2b-2027",
+      "home": "Serbia",
+      "away": "Australia",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "18:30",
+      "utc": "2027-01-17T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538213"
+    },
+    {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Thailand",
+      "away": "Kyrgyzstan",
+      "score": null,
+      "date": "2027-01-18",
+      "time": "10:00",
+      "utc": "2027-01-18T10:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538229"
+    },
+    {
+      "league": "u20-wjc-d2b-2027",
+      "home": "Spain",
+      "away": "Israel",
+      "score": null,
+      "date": "2027-01-18",
+      "time": "11:30",
+      "utc": "2027-01-18T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538214"
+    },
+    {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Iceland",
+      "away": "Bulgaria",
+      "score": null,
+      "date": "2027-01-18",
+      "time": "13:30",
+      "utc": "2027-01-18T13:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538230"
+    },
+    {
+      "league": "u20-wjc-d2b-2027",
+      "home": "Australia",
+      "away": "New Zealand",
+      "score": null,
+      "date": "2027-01-18",
+      "time": "15:00",
+      "utc": "2027-01-18T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538216"
+    },
+    {
+      "league": "u20-wjc-d3a-2027",
+      "home": "Belgium",
+      "away": "Turkey",
+      "score": null,
+      "date": "2027-01-18",
+      "time": "17:00",
+      "utc": "2027-01-18T17:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538231"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Wurzburg Baskets",
       "away": "Alba Berlin",
@@ -68021,6 +70148,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809134"
+    },
+    {
+      "league": "u20-wjc-d2b-2027",
+      "home": "Serbia",
+      "away": "Chinese Taipei",
+      "score": null,
+      "date": "2027-01-18",
+      "time": "18:30",
+      "utc": "2027-01-18T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538217"
     },
     {
       "league": "bbl-2026-27",
@@ -68119,6 +70258,30 @@
       "source_id": "sofascore:16337611"
     },
     {
+      "league": "u20-wjc-d2b-2027",
+      "home": "New Zealand",
+      "away": "Chinese Taipei",
+      "score": null,
+      "date": "2027-01-20",
+      "time": "11:30",
+      "utc": "2027-01-20T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538218"
+    },
+    {
+      "league": "u20-wjc-d2b-2027",
+      "home": "Spain",
+      "away": "Australia",
+      "score": null,
+      "date": "2027-01-20",
+      "time": "15:00",
+      "utc": "2027-01-20T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538220"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Tappara Tampere",
       "away": "TPS Turku",
@@ -68153,6 +70316,18 @@
       "venue": "Äijänsuo Arena",
       "attendance": null,
       "source_id": "sofascore:16337614"
+    },
+    {
+      "league": "u20-wjc-d2b-2027",
+      "home": "Israel",
+      "away": "Serbia",
+      "score": null,
+      "date": "2027-01-20",
+      "time": "18:30",
+      "utc": "2027-01-20T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17538221"
     },
     {
       "league": "bbl-2026-27",
@@ -71419,6 +73594,18 @@
       "source_id": "sofascore:16670725"
     },
     {
+      "league": "u20-wjc-d3b-2027",
+      "home": "South Africa",
+      "away": "Hong Kong",
+      "score": null,
+      "date": "2027-02-03",
+      "time": "15:00",
+      "utc": "2027-02-03T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530576"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Porin Ässät",
       "away": "TPS Turku",
@@ -71489,6 +73676,18 @@
       "venue": "Eisstadion am Pulverturm",
       "attendance": null,
       "source_id": "sofascore:16422767"
+    },
+    {
+      "league": "u20-wjc-d3b-2027",
+      "home": "Mexico",
+      "away": "Bosnia & Herzegovina",
+      "score": null,
+      "date": "2027-02-03",
+      "time": "18:30",
+      "utc": "2027-02-03T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530570"
     },
     {
       "league": "euroleague-2026-27",
@@ -71671,6 +73870,18 @@
       "source_id": "sofascore:16422768"
     },
     {
+      "league": "u20-wjc-d3b-2027",
+      "home": "Luxembourg",
+      "away": "South Africa",
+      "score": null,
+      "date": "2027-02-04",
+      "time": "18:30",
+      "utc": "2027-02-04T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530571"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "Real Madrid",
       "away": "Paris Basketball",
@@ -71681,6 +73892,18 @@
       "venue": "Movistar Arena",
       "attendance": null,
       "source_id": "sofascore:16670735"
+    },
+    {
+      "league": "u20-wjc-d3b-2027",
+      "home": "Hong Kong",
+      "away": "Mexico",
+      "score": null,
+      "date": "2027-02-05",
+      "time": "15:00",
+      "utc": "2027-02-05T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530565"
     },
     {
       "league": "liiga-2026-27",
@@ -71825,6 +74048,18 @@
       "venue": "Yayla-Arena",
       "attendance": null,
       "source_id": "sofascore:16422769"
+    },
+    {
+      "league": "u20-wjc-d3b-2027",
+      "home": "Bosnia & Herzegovina",
+      "away": "Luxembourg",
+      "score": null,
+      "date": "2027-02-05",
+      "time": "18:30",
+      "utc": "2027-02-05T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530566"
     },
     {
       "league": "bbl-2026-27",
@@ -72187,6 +74422,18 @@
       "source_id": "365scores:4820745"
     },
     {
+      "league": "u20-wjc-d3b-2027",
+      "home": "South Africa",
+      "away": "Bosnia & Herzegovina",
+      "score": null,
+      "date": "2027-02-06",
+      "time": "18:30",
+      "utc": "2027-02-06T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530564"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Telekom Baskets Bonn",
       "away": "Bv Chemnitz 99",
@@ -72415,6 +74662,18 @@
       "source_id": "365scores:4809162"
     },
     {
+      "league": "u20-wjc-d3b-2027",
+      "home": "Mexico",
+      "away": "South Africa",
+      "score": null,
+      "date": "2027-02-07",
+      "time": "15:00",
+      "utc": "2027-02-07T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530561"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Mitteldeutscher",
       "away": "Gladiators Trier",
@@ -72629,6 +74888,42 @@
       "venue": "Eisstadion am Pulverturm",
       "attendance": null,
       "source_id": "sofascore:16422781"
+    },
+    {
+      "league": "u20-wjc-d3b-2027",
+      "home": "Hong Kong",
+      "away": "Luxembourg",
+      "score": null,
+      "date": "2027-02-07",
+      "time": "18:30",
+      "utc": "2027-02-07T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530569"
+    },
+    {
+      "league": "u20-wjc-d3b-2027",
+      "home": "Luxembourg",
+      "away": "Mexico",
+      "score": null,
+      "date": "2027-02-08",
+      "time": "15:00",
+      "utc": "2027-02-08T15:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530572"
+    },
+    {
+      "league": "u20-wjc-d3b-2027",
+      "home": "Bosnia & Herzegovina",
+      "away": "Hong Kong",
+      "score": null,
+      "date": "2027-02-08",
+      "time": "18:30",
+      "utc": "2027-02-08T18:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:17530573"
     },
     {
       "league": "bbl-2026-27",
