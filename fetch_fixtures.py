@@ -173,6 +173,7 @@ LEAGUES = {
         ],
         "sport": "rugby",
         "parser": "rugbybox",
+        "completed": True,
         # no utc_offset needed - each match states its own UTC offset directly
         "standings": {
             # The two conference tables live on the old parent page (the
@@ -423,7 +424,14 @@ LEAGUES = {
         "parser": "sofascore",
         "sofascore_tournament_id": 401,
         "sofascore_season_id": 98417,
-        "standings": {"sofascore_tournament_id": 401, "sofascore_season_id": 98417},
+        "standings": {
+            "sofascore_tournament_id": 401, 
+            "sofascore_season_id": 98417,
+            "zones": [
+                (1, 3, "#BBF3BB", "Champions Cup round of 16"),
+                (4, 6, "#FFFFCC", "Champions Cup or Challenge Cup round of 16 based on table points among non-top-three teams"),
+            ],
+        },
     },
     "challenge-cup-2026": {
         "name": "European Rugby Challenge Cup 2026-27",
@@ -431,7 +439,14 @@ LEAGUES = {
         "parser": "sofascore",
         "sofascore_tournament_id": 752,
         "sofascore_season_id": 98408,
-        "standings": {"sofascore_tournament_id": 752, "sofascore_season_id": 98408},
+        "standings": {
+            "sofascore_tournament_id": 752, 
+            "sofascore_season_id": 98408,
+            "zones": [
+                (1, 3, "#BBF3BB", "Home round of 16"),
+                (4,    "#FFFFCC", "Away round of 16"),
+            ],
+        },
     },
     # World Rugby's top-tier sevens series: 9 two/three-day events, 29 Nov
     # 2026 (Dubai) - 30 May 2027 (Bordeaux). SofaScore calls the 2026-27
@@ -6564,6 +6579,7 @@ MATRIX_TEAMS = {
         # 365Scores lists the Apertura under the same competition/season
         # as the Clausura tracked here - ignore anything before it.
         "scores365_min_date": "2026-07-01",
+        "completed": True,
         # The season is split into two independent tournaments (Torneo
         # Apertura, Torneo Clausura), each with its own "Standings" section
         # containing a Zone A and Zone B table. This reuses the same
@@ -7956,6 +7972,11 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
     debug_matrix = debug_matrix or set()
     for matrix_key in (matrix_keys if matrix_keys is not None else list(MATRIX_TEAMS)):
         cfg = MATRIX_TEAMS[matrix_key]
+        entry = data["leauges"].get(cfg["leauge_key"])
+        if entry is not None:
+            entry["completed"] = cfg.get("completed", False)
+        if cfg.get("completed") and matrix_keys is None and not force:
+            continue
         checked = None
         try:
             checked = update_matrix_team_results(
