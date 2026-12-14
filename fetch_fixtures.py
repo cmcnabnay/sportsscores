@@ -444,7 +444,7 @@ LEAGUES = {
             "sofascore_season_id": 98408,
             "zones": [
                 (1, 3, "#BBF3BB", "Home round of 16"),
-                (4,    "#FFFFCC", "Away round of 16"),
+                (4, 4, "#FFFFCC", "Away round of 16"),
             ],
         },
     },
@@ -7975,7 +7975,7 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
         entry = data["leagues"].get(cfg["league_key"])
         if entry is not None:
             entry["completed"] = cfg.get("completed", False)
-        if cfg.get("completed") and matrix_keys is None and not force:
+        if cfg.get("completed") and matrix_keys is None:
             continue
         checked = None
         try:

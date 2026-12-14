@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-14T00:34:54+00:00",
+  "updated": "2026-12-14T00:37:41+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6219,7 +6219,7 @@
             "against": 35,
             "diff": 34,
             "points": 10,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Dragons",
@@ -6231,7 +6231,7 @@
             "against": 40,
             "diff": 18,
             "points": 8,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Perpignan",
@@ -6243,7 +6243,7 @@
             "against": 48,
             "diff": 20,
             "points": 4,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Bayonne",
@@ -6255,7 +6255,7 @@
             "against": 56,
             "diff": -13,
             "points": 4,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Cheetahs",
@@ -6282,7 +6282,10 @@
             "highlight": null
           }
         ],
-        "legend": {}
+        "legend": {
+          "#BBF3BB": "Home round of 16",
+          "#FFFFCC": "Away round of 16"
+        }
       },
       "Group 2": {
         "rows": [
@@ -6296,7 +6299,7 @@
             "against": 47,
             "diff": 41,
             "points": 9,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Benetton Treviso",
@@ -6308,7 +6311,7 @@
             "against": 37,
             "diff": 15,
             "points": 5,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Scarlets",
@@ -6320,7 +6323,7 @@
             "against": 62,
             "diff": -1,
             "points": 5,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Newcastle Red Bulls",
@@ -6332,7 +6335,7 @@
             "against": 85,
             "diff": -19,
             "points": 5,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Castres Olympique",
@@ -6359,7 +6362,10 @@
             "highlight": null
           }
         ],
-        "legend": {}
+        "legend": {
+          "#BBF3BB": "Home round of 16",
+          "#FFFFCC": "Away round of 16"
+        }
       },
       "Group 3": {
         "rows": [
@@ -6373,7 +6379,7 @@
             "against": 32,
             "diff": 28,
             "points": 9,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Ospreys",
@@ -6385,7 +6391,7 @@
             "against": 31,
             "diff": 26,
             "points": 9,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Harlequins",
@@ -6397,7 +6403,7 @@
             "against": 37,
             "diff": 37,
             "points": 6,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Vannes",
@@ -6409,7 +6415,7 @@
             "against": 77,
             "diff": -36,
             "points": 4,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Edinburgh",
@@ -6436,7 +6442,10 @@
             "highlight": null
           }
         ],
-        "legend": {}
+        "legend": {
+          "#BBF3BB": "Home round of 16",
+          "#FFFFCC": "Away round of 16"
+        }
       }
     },
     "champions-cup-2026": {
@@ -13249,7 +13258,7 @@
   },
   "matrix_last_fetch": {
     "velez": "2026-12-14T00:32:37.990462+00:00",
-    "torpedo": "2026-12-14T00:32:37.990462+00:00",
+    "torpedo": "2026-12-14T00:37:40.391100+00:00",
     "velez:playoffs": "2026-12-14T00:32:37.990462+00:00"
   },
   "matches": [
@@ -38938,30 +38947,6 @@
       "source_id": "sofascore:16230767"
     },
     {
-      "league": "champions-cup-2026",
-      "home": "Connacht",
-      "away": "Saracens",
-      "score": "45-36",
-      "date": "2026-10-17",
-      "time": "16:30",
-      "utc": "2026-10-17T16:30:00+00:00",
-      "venue": "Galway Sportsgrounds",
-      "attendance": null,
-      "source_id": "sofascore:16527952"
-    },
-    {
-      "league": "champions-cup-2026",
-      "home": "La Rochelle",
-      "away": "Lions",
-      "score": "31-14",
-      "date": "2026-10-17",
-      "time": "16:30",
-      "utc": "2026-10-17T16:30:00+00:00",
-      "venue": "Stade Marcel-Deflandre",
-      "attendance": null,
-      "source_id": "sofascore:16527928"
-    },
-    {
       "league": "lnb-elite-2026-27",
       "home": "Cholet",
       "away": "Chalon-sur-Saône",
@@ -38984,6 +38969,30 @@
       "venue": "SCA Arena",
       "attendance": null,
       "source_id": "sofascore:16230766"
+    },
+    {
+      "league": "champions-cup-2026",
+      "home": "Connacht",
+      "away": "Saracens",
+      "score": "45-36",
+      "date": "2026-10-17",
+      "time": "16:30",
+      "utc": "2026-10-17T16:30:00+00:00",
+      "venue": "Galway Sportsgrounds",
+      "attendance": null,
+      "source_id": "sofascore:16527952"
+    },
+    {
+      "league": "champions-cup-2026",
+      "home": "La Rochelle",
+      "away": "Lions",
+      "score": "31-14",
+      "date": "2026-10-17",
+      "time": "16:30",
+      "utc": "2026-10-17T16:30:00+00:00",
+      "venue": "Stade Marcel-Deflandre",
+      "attendance": null,
+      "source_id": "sofascore:16527928"
     },
     {
       "league": "cfl-2026",
@@ -39034,6 +39043,18 @@
       "source_id": "sofascore:16535091"
     },
     {
+      "league": "liga-acb-2026-27",
+      "home": "San Pablo Burgos",
+      "away": "Monbus Obradoiro",
+      "score": "72-79",
+      "date": "2026-10-17",
+      "time": "19:00",
+      "utc": "2026-10-17T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4820667"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Munster",
       "away": "Racing 92",
@@ -39068,18 +39089,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16527623"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "San Pablo Burgos",
-      "away": "Monbus Obradoiro",
-      "score": "72-79",
-      "date": "2026-10-17",
-      "time": "19:00",
-      "utc": "2026-10-17T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4820667"
     },
     {
       "league": "argentina-liga-profesional-2026",
@@ -39191,42 +39200,6 @@
       "source_id": "365scores:4876860"
     },
     {
-      "league": "champions-cup-2026",
-      "home": "Pau",
-      "away": "Leicester Tigers",
-      "score": "41-17",
-      "date": "2026-10-18",
-      "time": "12:00",
-      "utc": "2026-10-18T12:00:00+00:00",
-      "venue": "Stade du Hameau",
-      "attendance": null,
-      "source_id": "sofascore:16527960"
-    },
-    {
-      "league": "challenge-cup-2026",
-      "home": "Harlequins",
-      "away": "Vannes",
-      "score": "57-19",
-      "date": "2026-10-18",
-      "time": "12:00",
-      "utc": "2026-10-18T12:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16527593"
-    },
-    {
-      "league": "challenge-cup-2026",
-      "home": "Bayonne",
-      "away": "Cheetahs",
-      "score": "29-27",
-      "date": "2026-10-18",
-      "time": "12:00",
-      "utc": "2026-10-18T12:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16527616"
-    },
-    {
       "league": "del-2026-27",
       "home": "Straubing Tigers",
       "away": "Grizzlys Wolfsburg",
@@ -39261,6 +39234,42 @@
       "venue": "Yayla-Arena",
       "attendance": null,
       "source_id": "sofascore:16422488"
+    },
+    {
+      "league": "champions-cup-2026",
+      "home": "Pau",
+      "away": "Leicester Tigers",
+      "score": "41-17",
+      "date": "2026-10-18",
+      "time": "12:00",
+      "utc": "2026-10-18T12:00:00+00:00",
+      "venue": "Stade du Hameau",
+      "attendance": null,
+      "source_id": "sofascore:16527960"
+    },
+    {
+      "league": "challenge-cup-2026",
+      "home": "Harlequins",
+      "away": "Vannes",
+      "score": "57-19",
+      "date": "2026-10-18",
+      "time": "12:00",
+      "utc": "2026-10-18T12:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16527593"
+    },
+    {
+      "league": "challenge-cup-2026",
+      "home": "Bayonne",
+      "away": "Cheetahs",
+      "score": "29-27",
+      "date": "2026-10-18",
+      "time": "12:00",
+      "utc": "2026-10-18T12:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16527616"
     },
     {
       "league": "khl-2026-27",
@@ -39455,6 +39464,18 @@
       "source_id": "365scores:4810304"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Virtus Bologna",
+      "away": "Scafati",
+      "score": "108-83",
+      "date": "2026-10-18",
+      "time": "16:30",
+      "utc": "2026-10-18T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4814642"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Northampton Saints",
       "away": "Cardiff Rugby",
@@ -39477,18 +39498,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16527613"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Virtus Bologna",
-      "away": "Scafati",
-      "score": "108-83",
-      "date": "2026-10-18",
-      "time": "16:30",
-      "utc": "2026-10-18T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4814642"
     },
     {
       "league": "liga-acb-2026-27",
@@ -57303,6 +57312,18 @@
       "source_id": "sofascore:16535146"
     },
     {
+      "league": "liga-acb-2026-27",
+      "home": "La Laguna Tenerife",
+      "away": "Baxi Manresa",
+      "score": "91-97",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "utc": "2026-12-11T20:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4819967"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Glasgow Warriors",
       "away": "Pau",
@@ -57325,18 +57346,6 @@
       "venue": "Stade Jean Bouin",
       "attendance": null,
       "source_id": "sofascore:16527945"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "La Laguna Tenerife",
-      "away": "Baxi Manresa",
-      "score": "91-97",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "utc": "2026-12-11T20:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4819967"
     },
     {
       "league": "championship-2026",
@@ -57571,6 +57580,30 @@
       "source_id": "365scores:4846973"
     },
     {
+      "league": "lnb-elite-2026-27",
+      "home": "Chalon-sur-Saône",
+      "away": "Le Mans",
+      "score": "100-107",
+      "date": "2026-12-12",
+      "time": "17:30",
+      "utc": "2026-12-12T17:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4846967"
+    },
+    {
+      "league": "lnb-elite-2026-27",
+      "home": "Nancy",
+      "away": "Saint Quentin",
+      "score": "94-95",
+      "date": "2026-12-12",
+      "time": "17:30",
+      "utc": "2026-12-12T17:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4846971"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Saracens",
       "away": "La Rochelle",
@@ -57617,30 +57650,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16527604"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Chalon-sur-Saône",
-      "away": "Le Mans",
-      "score": "100-107",
-      "date": "2026-12-12",
-      "time": "17:30",
-      "utc": "2026-12-12T17:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4846967"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Nancy",
-      "away": "Saint Quentin",
-      "score": "94-95",
-      "date": "2026-12-12",
-      "time": "17:30",
-      "utc": "2026-12-12T17:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4846971"
     },
     {
       "league": "lega-a-2026-27",
@@ -57703,6 +57712,18 @@
       "source_id": "365scores:4814660"
     },
     {
+      "league": "liga-acb-2026-27",
+      "home": "Breogán",
+      "away": "Real Madrid",
+      "score": "104-126",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "utc": "2026-12-12T20:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4819973"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Bristol Bears",
       "away": "Munster",
@@ -57749,18 +57770,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16527600"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "Breogán",
-      "away": "Real Madrid",
-      "score": "104-126",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "utc": "2026-12-12T20:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4819973"
     },
     {
       "league": "liga-acb-2026-27",
@@ -57835,42 +57844,6 @@
       "source_id": "365scores:4820721"
     },
     {
-      "league": "champions-cup-2026",
-      "home": "Exeter Chiefs",
-      "away": "Connacht",
-      "score": "19-28",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "utc": "2026-12-13T13:00:00+00:00",
-      "venue": "Sandy Park",
-      "attendance": null,
-      "source_id": "sofascore:16527924"
-    },
-    {
-      "league": "challenge-cup-2026",
-      "home": "Cheetahs",
-      "away": "Dragons",
-      "score": "26-29",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "utc": "2026-12-13T13:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16527618"
-    },
-    {
-      "league": "challenge-cup-2026",
-      "home": "Vannes",
-      "away": "Edinburgh",
-      "score": "22-20",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "utc": "2026-12-13T13:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16527599"
-    },
-    {
       "league": "del-2026-27",
       "home": "Pinguins Bremerhaven",
       "away": "Kölner Haie",
@@ -57905,6 +57878,42 @@
       "venue": "Saturn-Arena",
       "attendance": null,
       "source_id": "sofascore:16422635"
+    },
+    {
+      "league": "champions-cup-2026",
+      "home": "Exeter Chiefs",
+      "away": "Connacht",
+      "score": "19-28",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "utc": "2026-12-13T13:00:00+00:00",
+      "venue": "Sandy Park",
+      "attendance": null,
+      "source_id": "sofascore:16527924"
+    },
+    {
+      "league": "challenge-cup-2026",
+      "home": "Cheetahs",
+      "away": "Dragons",
+      "score": "26-29",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "utc": "2026-12-13T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16527618"
+    },
+    {
+      "league": "challenge-cup-2026",
+      "home": "Vannes",
+      "away": "Edinburgh",
+      "score": "22-20",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "utc": "2026-12-13T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16527599"
     },
     {
       "league": "champions-cup-2026",
@@ -65095,6 +65104,18 @@
       "source_id": "sofascore:16535164"
     },
     {
+      "league": "liga-acb-2026-27",
+      "home": "Baxi Manresa",
+      "away": "Barcelona",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "20:00",
+      "utc": "2027-01-08T20:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4820023"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Glasgow Warriors",
       "away": "Leicester Tigers",
@@ -65131,16 +65152,28 @@
       "source_id": "sofascore:16527626"
     },
     {
-      "league": "liga-acb-2026-27",
-      "home": "Baxi Manresa",
-      "away": "Barcelona",
+      "league": "liiga-2026-27",
+      "home": "Kiekko-Espoo",
+      "away": "Tappara Tampere",
       "score": null,
-      "date": "2027-01-08",
-      "time": "20:00",
-      "utc": "2027-01-08T20:00:00+00:00",
-      "venue": null,
+      "date": "2027-01-09",
+      "time": "13:00",
+      "utc": "2027-01-09T13:00:00+00:00",
+      "venue": "Barona Areena",
       "attendance": null,
-      "source_id": "365scores:4820023"
+      "source_id": "sofascore:16337584"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "TPS Turku",
+      "away": "SaiPa Lappeenranta",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "13:00",
+      "utc": "2027-01-09T13:00:00+00:00",
+      "venue": "Gatorade Center",
+      "attendance": null,
+      "source_id": "sofascore:16337580"
     },
     {
       "league": "champions-cup-2026",
@@ -65189,30 +65222,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16527602"
-    },
-    {
-      "league": "liiga-2026-27",
-      "home": "Kiekko-Espoo",
-      "away": "Tappara Tampere",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "13:00",
-      "utc": "2027-01-09T13:00:00+00:00",
-      "venue": "Barona Areena",
-      "attendance": null,
-      "source_id": "sofascore:16337584"
-    },
-    {
-      "league": "liiga-2026-27",
-      "home": "TPS Turku",
-      "away": "SaiPa Lappeenranta",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "13:00",
-      "utc": "2027-01-09T13:00:00+00:00",
-      "venue": "Gatorade Center",
-      "attendance": null,
-      "source_id": "sofascore:16337580"
     },
     {
       "league": "shl-2026-27",
@@ -65395,30 +65404,6 @@
       "source_id": "sofascore:16230912"
     },
     {
-      "league": "champions-cup-2026",
-      "home": "Leinster",
-      "away": "Pau",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "17:30",
-      "utc": "2027-01-09T17:30:00+00:00",
-      "venue": "RDS arena",
-      "attendance": null,
-      "source_id": "sofascore:16527953"
-    },
-    {
-      "league": "champions-cup-2026",
-      "home": "Montpellier Herault",
-      "away": "Northampton Saints",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "17:30",
-      "utc": "2027-01-09T17:30:00+00:00",
-      "venue": "Altrad Stadium",
-      "attendance": null,
-      "source_id": "sofascore:16527949"
-    },
-    {
       "league": "bbl-2026-27",
       "home": "Brose Bamberg",
       "away": "Rostock Seawolves",
@@ -65441,6 +65426,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809121"
+    },
+    {
+      "league": "champions-cup-2026",
+      "home": "Leinster",
+      "away": "Pau",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "17:30",
+      "utc": "2027-01-09T17:30:00+00:00",
+      "venue": "RDS arena",
+      "attendance": null,
+      "source_id": "sofascore:16527953"
+    },
+    {
+      "league": "champions-cup-2026",
+      "home": "Montpellier Herault",
+      "away": "Northampton Saints",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "17:30",
+      "utc": "2027-01-09T17:30:00+00:00",
+      "venue": "Altrad Stadium",
+      "attendance": null,
+      "source_id": "sofascore:16527949"
     },
     {
       "league": "liga-acb-2026-27",
@@ -65695,42 +65704,6 @@
       "source_id": "365scores:4820031"
     },
     {
-      "league": "champions-cup-2026",
-      "home": "Racing 92",
-      "away": "Bristol Bears",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "13:00",
-      "utc": "2027-01-10T13:00:00+00:00",
-      "venue": "Paris La Defense Arena",
-      "attendance": null,
-      "source_id": "sofascore:16527941"
-    },
-    {
-      "league": "challenge-cup-2026",
-      "home": "Vannes",
-      "away": "Black Lion",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "13:00",
-      "utc": "2027-01-10T13:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16527625"
-    },
-    {
-      "league": "challenge-cup-2026",
-      "home": "Perpignan",
-      "away": "Ulster",
-      "score": null,
-      "date": "2027-01-10",
-      "time": "13:00",
-      "utc": "2027-01-10T13:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16527617"
-    },
-    {
       "league": "del-2026-27",
       "home": "Eisbären Berlin",
       "away": "EHC Red Bull München",
@@ -65765,6 +65738,42 @@
       "venue": "SAP Arena",
       "attendance": null,
       "source_id": "sofascore:16422711"
+    },
+    {
+      "league": "champions-cup-2026",
+      "home": "Racing 92",
+      "away": "Bristol Bears",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "13:00",
+      "utc": "2027-01-10T13:00:00+00:00",
+      "venue": "Paris La Defense Arena",
+      "attendance": null,
+      "source_id": "sofascore:16527941"
+    },
+    {
+      "league": "challenge-cup-2026",
+      "home": "Vannes",
+      "away": "Black Lion",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "13:00",
+      "utc": "2027-01-10T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16527625"
+    },
+    {
+      "league": "challenge-cup-2026",
+      "home": "Perpignan",
+      "away": "Ulster",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "13:00",
+      "utc": "2027-01-10T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16527617"
     },
     {
       "league": "bbl-2026-27",
@@ -67147,6 +67156,18 @@
       "source_id": "sofascore:16230930"
     },
     {
+      "league": "bbl-2026-27",
+      "home": "Brose Bamberg",
+      "away": "Skyliners Frankfurt",
+      "score": null,
+      "date": "2027-01-16",
+      "time": "17:30",
+      "utc": "2027-01-16T17:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4809129"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Munster",
       "away": "Gloucester Rugby",
@@ -67181,18 +67202,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16527611"
-    },
-    {
-      "league": "bbl-2026-27",
-      "home": "Brose Bamberg",
-      "away": "Skyliners Frankfurt",
-      "score": null,
-      "date": "2027-01-16",
-      "time": "17:30",
-      "utc": "2027-01-16T17:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4809129"
     },
     {
       "league": "liga-acb-2026-27",
@@ -67339,6 +67348,18 @@
       "source_id": "365scores:4810714"
     },
     {
+      "league": "liga-acb-2026-27",
+      "home": "Casademont Zaragoza",
+      "away": "La Laguna Tenerife",
+      "score": null,
+      "date": "2027-01-16",
+      "time": "20:00",
+      "utc": "2027-01-16T20:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4820043"
+    },
+    {
       "league": "champions-cup-2026",
       "home": "Leicester Tigers",
       "away": "Leinster",
@@ -67373,18 +67394,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:16527595"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "Casademont Zaragoza",
-      "away": "La Laguna Tenerife",
-      "score": null,
-      "date": "2027-01-16",
-      "time": "20:00",
-      "utc": "2027-01-16T20:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4820043"
     },
     {
       "league": "liga-acb-2026-27",
@@ -67423,30 +67432,6 @@
       "source_id": "365scores:4820737"
     },
     {
-      "league": "challenge-cup-2026",
-      "home": "Black Lion",
-      "away": "Edinburgh",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "13:00",
-      "utc": "2027-01-17T13:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16534894"
-    },
-    {
-      "league": "challenge-cup-2026",
-      "home": "Lyon",
-      "away": "Newcastle Red Bulls",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "13:00",
-      "utc": "2027-01-17T13:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "sofascore:16527615"
-    },
-    {
       "league": "del-2026-27",
       "home": "Eisbären Berlin",
       "away": "Adler Mannheim",
@@ -67469,6 +67454,30 @@
       "venue": "Arena Nuernberger Versicherung",
       "attendance": null,
       "source_id": "sofascore:16422726"
+    },
+    {
+      "league": "challenge-cup-2026",
+      "home": "Black Lion",
+      "away": "Edinburgh",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "13:00",
+      "utc": "2027-01-17T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16534894"
+    },
+    {
+      "league": "challenge-cup-2026",
+      "home": "Lyon",
+      "away": "Newcastle Red Bulls",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "13:00",
+      "utc": "2027-01-17T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "sofascore:16527615"
     },
     {
       "league": "bbl-2026-27",
@@ -67639,18 +67648,6 @@
       "source_id": "365scores:4810710"
     },
     {
-      "league": "champions-cup-2026",
-      "home": "Bath Rugby",
-      "away": "Stade Francais Paris",
-      "score": null,
-      "date": "2027-01-17",
-      "time": "17:30",
-      "utc": "2027-01-17T17:30:00+00:00",
-      "venue": "Recreation Ground",
-      "attendance": null,
-      "source_id": "sofascore:16527961"
-    },
-    {
       "league": "lega-a-2026-27",
       "home": "Maxima Roma",
       "away": "Dolomiti Energia Trento",
@@ -67661,6 +67658,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810712"
+    },
+    {
+      "league": "champions-cup-2026",
+      "home": "Bath Rugby",
+      "away": "Stade Francais Paris",
+      "score": null,
+      "date": "2027-01-17",
+      "time": "17:30",
+      "utc": "2027-01-17T17:30:00+00:00",
+      "venue": "Recreation Ground",
+      "attendance": null,
+      "source_id": "sofascore:16527961"
     },
     {
       "league": "liga-acb-2026-27",
