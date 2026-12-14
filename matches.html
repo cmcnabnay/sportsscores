@@ -428,16 +428,7 @@
     background: #eef1f7 !important;
   }
   table.standings-table tr.attendance-total-row td { font-weight: 700; }
-  table.standings-table tr.attendance-round-heading td {
-    padding-top: 14px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    color: var(--navy);
-    border-top: 2px solid var(--navy);
-  }
-  table.standings-table tr.attendance-round-heading .round-venue {
+  table.standings-table tr.attendance-round-row .round-venue {
     margin-left: 6px;
     font-size: 0.75rem;
     font-weight: 400;
@@ -823,7 +814,7 @@ function matchesLeagueSelection(m, selectedLeague) {
 // Competitions whose sides share a name with the senior team but aren't
 // it (the U20 championship lists plain "Australia") - a separate search
 // result with this suffix, keyed by season-independent league key prefix.
-const TEAM_SEARCH_LEAGUE_SUFFIXES = { 'u20-jwc-': 'U20' };
+const TEAM_SEARCH_LEAGUE_SUFFIXES = { 'u20-jwc-': 'U20', 'u20-wjc-': 'U20' };
 
 // Not real teams - left out of the search entirely.
 const NON_TEAM_RE = /^(?:tbd|tbc|to be (?:confirmed|determined)|winners?\b|losers?\b)/i;
@@ -1997,8 +1988,12 @@ function renderAttendanceTable(rows, leagueKey) {
   // Bottom "Total" row: total home games (GP) and total attendance summed
   // across every team, with the average recomputed from those totals -
   // not an average of each team's own average.
-  const totalGames = rows.reduce((sum, r) => sum + (r.withAttendance || 0), 0);
-  const totalAtt = rows.reduce((sum, r) => sum + (r.totalAttendance || 0), 0);
+  // Neutral-site rounds count towards it too.
+  const rounds = computeNeutralRoundStats(leagueKey);
+  const counted = rows.map(r => ({ games: r.withAttendance || 0, att: r.totalAttendance || 0 }))
+    .concat(rounds.map(r => ({ games: r.games, att: r.totalAttendance })));
+  const totalGames = counted.reduce((sum, r) => sum + r.games, 0);
+  const totalAtt = counted.reduce((sum, r) => sum + r.att, 0);
   const totalAvg = totalGames ? Math.round(totalAtt / totalGames) : null;
 
   const bodyRows = sorted.map(r => {
@@ -2025,14 +2020,10 @@ function renderAttendanceTable(rows, leagueKey) {
     <td>${totalAvg !== null ? totalAvg.toLocaleString() : '\u2013'}</td>
   </tr>`;
 
-  // Neutral-site rounds sit below the team table as their own category:
-  // a heading naming the round and ground, then its games/total/average.
-  const roundRows = computeNeutralRoundStats(leagueKey).map(r => `
-    <tr class="attendance-round-heading">
-      <td colspan="4">${escapeHtml(r.label)}<span class="round-venue">${escapeHtml(r.venue || '')} \u00b7 neutral venue</span></td>
-    </tr>
+  // One row per neutral-site round, below the teams and above the Total.
+  const roundRows = rounds.map(r => `
     <tr class="attendance-round-row">
-      <td class="team-col">Round total</td>
+      <td class="team-col">${escapeHtml(r.label)}<span class="round-venue">${escapeHtml(r.venue || '')} \u00b7 neutral venue</span></td>
       <td>${r.games.toLocaleString()}</td>
       <td class="round-att-clickable" data-round="${r.index}">${r.totalAttendance.toLocaleString()}</td>
       <td>${r.avgAttendance !== null ? r.avgAttendance.toLocaleString() : '\u2013'}</td>
@@ -2045,7 +2036,7 @@ function renderAttendanceTable(rows, leagueKey) {
     <th>Home&nbsp;GP</th>
     <th class="sortable" data-sort="total">Total&nbsp;Att.${arrow('total')}</th>
     <th class="sortable" data-sort="avg">Avg&nbsp;Att.${arrow('avg')}</th>
-  </tr></thead><tbody>${bodyRows}${totalRow}${roundRows}</tbody></table>`;
+  </tr></thead><tbody>${bodyRows}${roundRows}${totalRow}</tbody></table>`;
 }
 
 // Wires up the sortable column headers and the clickable Avg Att. cells

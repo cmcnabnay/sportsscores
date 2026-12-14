@@ -1176,6 +1176,70 @@ LEAGUES = {
     },
 }
 
+# ---- IIHF U20 (World Junior) Championships, every tier SofaScore carries ----
+_WJC_PAGE = "2027 World Junior Ice Hockey Championships"
+_WJC_GREEN, _WJC_RED = "#ccffcc", "#ffcccc"  # the pages' green1 / red1
+
+
+def _wjc_league(name, tournament_id, season_id, zones, page=None, section=None,
+                rounds=None, completed=False):
+    cfg = {
+        "name": name,
+        "sport": "hockey",
+        "parser": "sofascore",
+        "youth": "U20",  # "Sweden U20" is stored as "Sweden"
+        "completed": completed,
+        "sofascore_tournament_id": tournament_id,
+        "sofascore_season_id": season_id,
+        "standings": {"sofascore_tournament_id": tournament_id,
+                      "sofascore_season_id": season_id,
+                      "youth": "U20", "zones": zones},
+    }
+    if rounds:
+        cfg["playoffs"] = {"page": page, "parser": "ihj", "section": section, "rounds": rounds}
+    return cfg
+
+
+def _wjc_rounds(placement=True):
+    rounds = [{"heading": "Semifinals", "label": "Semifinals"},
+              {"heading": "Gold medal game", "label": "Final"},
+              {"heading": "Bronze medal game", "label": "Third place", "standalone": True}]
+    if placement:
+        rounds.append({"heading": "Placement series", "label": "Placement series", "standalone": True})
+    return rounds
+
+
+_WJC_LOWER_ZONES = [(1, 2, _WJC_GREEN, "Semifinals"), (3, 3, _WJC_RED, "Placement series")]
+
+LEAGUES.update({
+    "u20-wjc-2027": _wjc_league(
+        "U20 World Championship 2027", 769, 106218,
+        [(1, 4, _WJC_GREEN, "Quarterfinals"), (5, 5, _WJC_RED, "Relegation round")],
+        _WJC_PAGE, "Top Division",
+        [{"heading": "Quarterfinals", "label": "Quarterfinals"}] + _wjc_rounds(placement=False)
+        + [{"heading": "Relegation round", "label": "Relegation round", "standalone": True}]),
+    "u20-wjc-d1a-2027": _wjc_league(
+        "U20 Worlds 2027 Div I A", 1213, 108556, _WJC_LOWER_ZONES,
+        _WJC_PAGE + " \u2013 Division I", "Division I A", _wjc_rounds(), completed=True),
+    "u20-wjc-d1b-2027": _wjc_league(
+        "U20 Worlds 2027 Div I B", 1215, 108356, _WJC_LOWER_ZONES,
+        _WJC_PAGE + " \u2013 Division I", "Division I B", _wjc_rounds(), completed=True),
+    "u20-wjc-d2a-2027": _wjc_league(
+        "U20 Worlds 2027 Div II A", 11677, 108441, _WJC_LOWER_ZONES,
+        _WJC_PAGE + " \u2013 Division II", "Division II A", _wjc_rounds()),
+    "u20-wjc-d2b-2027": _wjc_league(
+        "U20 Worlds 2027 Div II B", 11675, 108442, _WJC_LOWER_ZONES,
+        _WJC_PAGE + " \u2013 Division II", "Division II B", _wjc_rounds()),
+    "u20-wjc-d3a-2027": _wjc_league(
+        "U20 Worlds 2027 Div III A", 11676, 108443, _WJC_LOWER_ZONES,
+        _WJC_PAGE + " \u2013 Division III", "Division III A", _wjc_rounds()),
+    "u20-wjc-d3b-2027": _wjc_league(
+        "U20 Worlds 2027 Div III B", 31814, 108354,
+        [(1, 1, _WJC_GREEN, "Promotion to Division III A"), (5, 5, _WJC_RED, "Relegation to Division IV")]),
+})
+# Attendance comes from Wikipedia for the top division only.
+LEAGUES["u20-wjc-2027"]["attendance_page"] = {"page": _WJC_PAGE, "parser": "ihj"}
+
 VENUE_UTC_OFFSETS = {
     "tbilisi": 4, "kutaisi": 4,
     "london": 1, "twickenham": 1, "cardiff": 1, "dublin": 1, "edinburgh": 1,
@@ -1725,6 +1789,14 @@ def sevens_team_name(name):
     return SEVENS_TEAM_NAMES.get(name, name)
 
 
+def youth_team_name(name, tag):
+    """"Sweden U20" -> "Sweden", using the national names teams.json has."""
+    if not name:
+        return name
+    name = re.sub(rf"\s+{tag}$", "", name.strip())
+    return {"USA": "United States", "T\u00fcrkiye": "Turkey"}.get(name, name)
+
+
 def parse_sofascore_matches(events, league_key, cfg=None, include_live=False):
     """Turn SofaScore events into this project's usual match dict shape.
     A score is only recorded once the game's status is "finished" - a live
@@ -1750,6 +1822,8 @@ def parse_sofascore_matches(events, league_key, cfg=None, include_live=False):
         away = (e.get("awayTeam") or {}).get("name")
         if (cfg or {}).get("sevens"):
             home, away = sevens_team_name(home), sevens_team_name(away)
+        if (cfg or {}).get("youth"):
+            home, away = youth_team_name(home, cfg["youth"]), youth_team_name(away, cfg["youth"])
         home, away = canonicalize_team_name(home), canonicalize_team_name(away)
         if not home or not away:
             continue
@@ -3787,10 +3861,66 @@ def _parse_wikitext_section_matches(cfg, key, section_text):
         return parse_bare_table_matches(section_text, key, cfg)
     if parser_type == "basketballbox":
         return parse_basketballbox_matches(section_text, key, cfg)
+    if parser_type == "ihj":
+        return parse_ihj_matches(section_text, key, cfg)
     return []
 
 
 _SCORE_RE = re.compile(r"^(\d+)-(\d+)$")
+
+
+_IHJ_NAMES = {
+    "AUS": "Australia", "AUT": "Austria", "BEL": "Belgium", "BIH": "Bosnia & Herzegovina",
+    "BUL": "Bulgaria", "CAN": "Canada", "CHN": "China", "CRO": "Croatia", "CZE": "Czechia",
+    "DEN": "Denmark", "ESP": "Spain", "EST": "Estonia", "FIN": "Finland", "FRA": "France",
+    "GBR": "Great Britain", "GER": "Germany", "HKG": "Hong Kong", "HUN": "Hungary",
+    "ISL": "Iceland", "ISR": "Israel", "ITA": "Italy", "JPN": "Japan", "KAZ": "Kazakhstan",
+    "KGZ": "Kyrgyzstan", "KOR": "South Korea", "LAT": "Latvia", "LTU": "Lithuania",
+    "LUX": "Luxembourg", "MEX": "Mexico", "NED": "Netherlands", "NOR": "Norway",
+    "NZL": "New Zealand", "POL": "Poland", "ROU": "Romania", "RSA": "South Africa",
+    "SRB": "Serbia", "SLO": "Slovenia", "SVN": "Slovenia", "SUI": "Switzerland",
+    "SVK": "Slovakia", "SWE": "Sweden", "THA": "Thailand", "TPE": "Chinese Taipei",
+    "TUR": "Turkey", "UKR": "Ukraine", "USA": "United States",
+}
+
+
+def parse_ihj_matches(wikitext, league_key, cfg):
+    """The {{Ice hockey box}} templates of an IIHF tournament article. A
+    side not decided yet comes out as None, with its slot ("5A") in
+    "home_seed"/"away_seed" where the box states one."""
+    matches = []
+    for inner in find_templates(re.sub(r"<!--.*?-->", "", wikitext, flags=re.DOTALL), "Ice hockey box"):
+        params = {}
+        for p in split_template_params(inner):
+            if "=" in p:
+                k, v = p.split("=", 1)
+                params[k.strip()] = v.strip()
+
+        def side(value):
+            code = re.search(r"\{\{\s*ihj(?:-rt)?\s*\|\s*([A-Z]{3})", value)
+            if code:
+                return _IHJ_NAMES.get(code.group(1), code.group(1)), None
+            seed = value.strip("' ")
+            return None, seed if re.fullmatch(r"\d[A-Z]|[WL]\d+", seed) else None
+
+        home, home_seed = side(params.get("team1", ""))
+        away, away_seed = side(params.get("team2", ""))
+        date = None
+        for fmt in ("%d %B %Y", "%B %d, %Y"):
+            try:
+                date = datetime.strptime(params.get("date", ""), fmt).strftime("%Y-%m-%d")
+                break
+            except ValueError:
+                pass
+        score = re.match(r"\D*(\d+)\s*[\u2013-]\s*(\d+)", params.get("score", ""))
+        attendance = re.sub(r"\D", "", re.split(r"<|\{\{", params.get("attendance", ""))[0])
+        venue = strip_wikilinks(params.get("stadium", "")).strip() or None
+        matches.append({
+            "home": home, "away": away, "home_seed": home_seed, "away_seed": away_seed,
+            "score": f"{score.group(1)}-{score.group(2)}" if score else None,
+            "date": date, "venue": venue, "attendance": attendance or None,
+        })
+    return matches
 
 
 def build_headed_playoff_rounds(cfg, key, wikitext, rounds_cfg):
@@ -3806,6 +3936,12 @@ def build_headed_playoff_rounds(cfg, key, wikitext, rounds_cfg):
     build_bracket_rounds() produces from an actual bracket template
     (seed1/seed2 always None here - the page doesn't state one)."""
     rounds = []
+    section = (cfg.get("playoffs") or {}).get("section")
+    if section:
+        _level, wikitext = find_wikitext_section(wikitext, section)
+        if wikitext is None:
+            print(f"  !! playoffs: couldn't find {section!r} section for {key}", file=sys.stderr)
+            return []
     for entry in rounds_cfg:
         heading = entry["heading"]
         _level, content = find_wikitext_section(wikitext, heading)
@@ -3821,10 +3957,10 @@ def build_headed_playoff_rounds(cfg, key, wikitext, rounds_cfg):
             if m:
                 score1, score2 = int(m.group(1)), int(m.group(2))
             matches.append({
-                "seed1": None,
+                "seed1": sm.get("home_seed"),
                 "team1": sm.get("home"),
                 "score1": score1,
-                "seed2": None,
+                "seed2": sm.get("away_seed"),
                 "team2": sm.get("away"),
                 "score2": score2,
                 "date": sm.get("date"),
@@ -5283,6 +5419,16 @@ def _finalize_standings_groups(result, standings_cfg):
     roster (built from standings) doesn't list a club twice, and drop the
     separate try/losing-bonus columns for leagues that don't show them."""
     name_map = standings_cfg.get("name_map", {})
+    youth = standings_cfg.get("youth")
+    if youth:
+        # SofaScore's labels run "Group B, Group A" / "Div. III, Group B 2027".
+        relabelled = {}
+        for label, group_data in result.items():
+            part = re.search(r"(Group [A-Z])$", label)
+            relabelled[part.group(1) if part and len(result) > 1 else "Standings"] = group_data
+            for row in group_data["rows"]:
+                row["team"] = youth_team_name(row["team"], youth)
+        result = relabelled
     keep_bonus = standings_cfg.get("bonus_points")
     for group_data in result.values():
         for row in group_data["rows"]:
@@ -5783,6 +5929,7 @@ ATTENDANCE_TRACKED_LEAGUES = {
     "super-league-2026",
     "rlwc-2026",  # attendance from Wikipedia, score from SofaScore
     "euroleague-2026-27",  # attendance from the regular-season article
+    "u20-wjc-2027",  # attendance from Wikipedia, score from SofaScore
     "rugby-europe-trophy-2026",  # attendance from the RE Trophy article
     "champions-cup-2026",  # attendance from the Wikipedia pool-stage page
     "challenge-cup-2026",  # attendance from the Wikipedia pool-stage page
@@ -7757,6 +7904,7 @@ def fetch_scores365_game(game_id):
 
 
 _EXTRA_PAGE_PARSERS = {
+    "ihj": parse_ihj_matches,
     "rugbyleaguebox": parse_rugbyleaguebox_matches,
     "rugbybox": parse_rugbybox_matches,
     "rugbybox2": parse_rugbybox2_matches,
