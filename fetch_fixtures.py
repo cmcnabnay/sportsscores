@@ -142,6 +142,25 @@ URC_WIKI_TO_SOFASCORE = {
     "Zebre Parma": "Zebre",
 }
 
+# Same idea for the EPCR pool-stage pages, which supply the Champions/
+# Challenge Cup attendances (SofaScore, the fixture source, has no
+# attendances). The pages use short/club spellings in some places and the
+# full name in others - the pool 1-4 tables' "Ranking of non-top three
+# teams" section is the worst, spelling Clermont and Stade Français
+# differently from every rugbybox on the same page.
+EPCR_WIKI_TO_SOFASCORE = {
+    "Bath": "Bath Rugby",
+    "Benetton": "Benetton Treviso",
+    "Bordeaux Bègles": "Bordeaux Begles",
+    "Cardiff": "Cardiff Rugby",
+    "Castres": "Castres Olympique",
+    "Clermont": "Clermont Auvergne",
+    "Gloucester": "Gloucester Rugby",
+    "Stade Français Paris": "Stade Francais Paris",
+    "Toulouse": "Stade Toulousain",
+    "Zebre Parma": "Zebre",
+}
+
 LEAGUES = {
     "u20-jwc-2026": {
         "name": "World Rugby Junior World Championship 2026",
@@ -421,9 +440,20 @@ LEAGUES = {
     "champions-cup-2026": {
         "name": "European Rugby Champions Cup 2026-27",
         "sport": "rugby",
+        # Fixtures, scores and the four pool tables from SofaScore. The
+        # pool-stage Wikipedia article supplies what SofaScore doesn't:
+        # per-match attendances, and the "Ranking of non-top three teams"
+        # table that decides the last eight knockout places (it aggregates
+        # the 4th/5th/6th-placed clubs from all four pools and has no
+        # SofaScore equivalent).
         "parser": "sofascore",
         "sofascore_tournament_id": 401,
         "sofascore_season_id": 98417,
+        "attendance_page": {
+            "page": "2026–27 European Rugby Champions Cup pool stage",
+            "parser": "rugbybox_club",
+            "name_map": EPCR_WIKI_TO_SOFASCORE,
+        },
         "standings": {
             "sofascore_tournament_id": 401, 
             "sofascore_season_id": 98417,
@@ -431,14 +461,39 @@ LEAGUES = {
                 (1, 3, "#BBF3BB", "Champions Cup round of 16"),
                 (4, 6, "#FFFFCC", "Champions Cup or Challenge Cup round of 16 based on table points among non-top-three teams"),
             ],
+            "name_map": EPCR_WIKI_TO_SOFASCORE,
+            "extra_groups": [
+                {
+                    # Not on SofaScore at all - scraped from the season
+                    # article's own section. Its 12 rows are already in
+                    # rank order, so colour them by position (the table's
+                    # own Module:Sports table colours aren't scrapeable,
+                    # and they're a different green/yellow to the pools
+                    # anyway).
+                    "label": "Ranking of non-top three teams",
+                    "page": "2026–27 European Rugby Champions Cup",
+                    "heading_id": "Ranking_of_non-top_three_teams",
+                    "zones": [
+                        (1, 4, "#BBF3BB", "Champions Cup round of 16"),
+                        (5, 8, "#FFFFCC", "Challenge Cup round of 16"),
+                    ],
+                },
+            ],
         },
     },
     "challenge-cup-2026": {
         "name": "European Rugby Challenge Cup 2026-27",
         "sport": "rugby",
+        # Fixtures/scores from SofaScore, attendances from the pool-stage
+        # Wikipedia article (SofaScore has no attendances).
         "parser": "sofascore",
         "sofascore_tournament_id": 752,
         "sofascore_season_id": 98408,
+        "attendance_page": {
+            "page": "2026–27 EPCR Challenge Cup pool stage",
+            "parser": "rugbybox_club",
+            "name_map": EPCR_WIKI_TO_SOFASCORE,
+        },
         "standings": {
             "sofascore_tournament_id": 752, 
             "sofascore_season_id": 98408,
@@ -4010,13 +4065,47 @@ def parse_rugbybox2_matches(wikitext: str, league_key: str, cfg: dict):
     would otherwise misfire on e.g. "Wellington" (mapped there to New
     Zealand, UTC+12) when the actual venue is Wellington, South Africa.
     """
-    matches = []
-    offset = cfg.get("utc_offset")
-
     # Currie Cup capitalizes the template name, the URC page doesn't -
     # MediaWiki treats the first letter as case-insensitive, so both are
     # the same template.
-    boxes = find_templates(wikitext, "Rugbybox collapsible2") + find_templates(wikitext, "rugbybox collapsible2")
+    return _parse_club_rugbybox_matches(
+        wikitext, league_key, cfg,
+        ("Rugbybox collapsible2", "rugbybox collapsible2"))
+
+
+def parse_rugbybox_club_matches(wikitext: str, league_key: str, cfg: dict):
+    """Parse plain {{rugbybox|...}} instances for CLUB sides, as used on
+    the EPCR pool-stage pages ("home = [[Sale Sharks]] {{flagicon|ENG}}",
+    "score = 27\u201347", "attendance = 4,582").
+
+    Distinct from both other rugbybox parsers: parse_rugbybox_matches()
+    expects the Nations Championship/Nations Cup {{ru|CODE}} country-code
+    spelling, and parse_rugbybox2_matches() expects the Currie Cup's
+    {{Rugbybox collapsible2}} template name. This one is only wired up as
+    an attendance_page parser (see fill_attendance_from_page): the pool
+    fixtures themselves come from SofaScore, so all that's wanted here is
+    the per-match attendance figure and the team names/dates to pair it by.
+    """
+    return _parse_club_rugbybox_matches(
+        wikitext, league_key, cfg, ("rugbybox", "Rugbybox"))
+
+
+def _parse_club_rugbybox_matches(wikitext, league_key, cfg, template_names):
+    """Shared body of parse_rugbybox2_matches()/parse_rugbybox_club_matches():
+    read home=/away=/score=/stadium=/attendance= out of each matching
+    template. template_names are searched case-sensitively (find_templates
+    is a literal string search), then filtered to that exact template, so
+    searching "rugbybox" doesn't also pick up every {{rugbybox
+    collapsible2}} on the page."""
+    matches = []
+    offset = cfg.get("utc_offset")
+
+    boxes = []
+    for name in template_names:
+        for inner in find_templates(wikitext, name):
+            if inner.split("|", 1)[0].strip().lower() == name.lower():
+                boxes.append(inner)
+
     for inner in boxes:
         params = split_template_params(inner)[1:]  # drop template name
         field = {}
@@ -5028,12 +5117,62 @@ def fetch_standings(cfg, key):
     """_fetch_standings_uncoloured(), then colour every table by position
     from the league's zones (its standings config's "zones", else
     STANDINGS_ZONES) - applied per group, so a group stage gets the same
-    zones in each group."""
+    zones in each group. Groups supplied by extra_groups carry their own
+    zones (they aren't the same size as the source's pooled tables), so
+    the league-wide ones are skipped for those."""
     result = _fetch_standings_uncoloured(cfg, key)
-    zones = (cfg.get("standings") or {}).get("zones") or STANDINGS_ZONES.get(key)
+    standings_cfg = cfg.get("standings") or {}
+    zones = standings_cfg.get("zones") or STANDINGS_ZONES.get(key)
+    extra_labels = {g["label"] for g in standings_cfg.get("extra_groups") or []}
     if zones:
-        for group_data in result.values():
+        for label, group_data in result.items():
+            if label in extra_labels:
+                continue
             apply_standings_zones(group_data, zones)
+    return result
+
+
+def _add_extra_standings_groups(result, standings_cfg, key):
+    """Append tables that exist only on Wikipedia to a standings set
+    otherwise scraped from SofaScore/365Scores - currently
+    champions-cup-2026's "Ranking of non-top three teams", which SofaScore
+    doesn't have. Each entry names a page and the heading whose table to
+    read; see fetch_standings() for why its zones are per-group."""
+    for extra in standings_cfg.get("extra_groups") or []:
+        page = extra.get("page") or standings_cfg.get("page")
+        if not page:
+            continue
+        soup = BeautifulSoup(fetch_page_html(page), "html.parser")
+        table = find_table_after_heading(soup, extra["heading_id"])
+        group = build_group_result(table) if table is not None else None
+        if not group:
+            print(f"  !! standings: couldn't find extra table {extra['label']!r} "
+                  f"for {key} on page {page!r} - heading id may need updating",
+                  file=sys.stderr)
+            continue
+        if extra.get("zones"):
+            # Replace whatever colours the page's own table module rendered:
+            # they're a different palette to the rest of this league's
+            # tables, and the module gives no scrapeable legend for them.
+            for row in group["rows"]:
+                row["highlight"] = None
+            apply_standings_zones(group, extra["zones"])
+        result[extra["label"]] = group
+    return result
+
+
+def _finalize_standings_groups(result, standings_cfg):
+    """Rename teams to the match source's spelling, so the Attendance
+    roster (built from standings) doesn't list a club twice, and drop the
+    separate try/losing-bonus columns for leagues that don't show them."""
+    name_map = standings_cfg.get("name_map", {})
+    keep_bonus = standings_cfg.get("bonus_points")
+    for group_data in result.values():
+        for row in group_data["rows"]:
+            row["team"] = name_map.get(row["team"], row["team"])
+            if not keep_bonus:
+                row.pop("try_bonus", None)
+                row.pop("losing_bonus", None)
     return result
 
 
@@ -5057,11 +5196,12 @@ def _fetch_standings_uncoloured(cfg, key):
     if not standings_cfg:
         return {}
 
-    if "scores365_competition_id" in standings_cfg:
-        return fetch_scores365_standings_groups(cfg, key)
-
-    if "sofascore_tournament_id" in standings_cfg:
-        return fetch_sofascore_standings_groups(cfg, key)
+    if "scores365_competition_id" in standings_cfg or "sofascore_tournament_id" in standings_cfg:
+        result = (fetch_scores365_standings_groups(cfg, key)
+                  if "scores365_competition_id" in standings_cfg
+                  else fetch_sofascore_standings_groups(cfg, key))
+        _add_extra_standings_groups(result, standings_cfg, key)
+        return _finalize_standings_groups(result, standings_cfg)
 
     page = standings_cfg["page"]
     html = fetch_page_html(page)
@@ -5132,18 +5272,8 @@ def _fetch_standings_uncoloured(cfg, key):
         for title, group_data in fetch_titled_subtables(split["template"], key).items():
             result[f"{prefix} \u00b7 {title}" if prefix else title] = group_data
 
-    # Rename teams to the match source's spelling, so the Attendance
-    # roster (built from standings) doesn't list a club twice.
-    name_map = standings_cfg.get("name_map", {})
-    keep_bonus = standings_cfg.get("bonus_points")
-    for group_data in result.values():
-        for row in group_data["rows"]:
-            row["team"] = name_map.get(row["team"], row["team"])
-            if not keep_bonus:
-                row.pop("try_bonus", None)
-                row.pop("losing_bonus", None)
-
-    return result
+    _add_extra_standings_groups(result, standings_cfg, key)
+    return _finalize_standings_groups(result, standings_cfg)
 
 
 def fetch_titled_subtables(template, key):
@@ -5535,6 +5665,8 @@ ATTENDANCE_TRACKED_LEAGUES = {
     "nations-championship-2026",  # World Rugby Nations Championship
     "super-league-2026",
     "rlwc-2026",  # attendance from Wikipedia, score from SofaScore
+    "champions-cup-2026",  # attendance from the Wikipedia pool-stage page
+    "challenge-cup-2026",  # attendance from the Wikipedia pool-stage page
     "fiba-wcq-africa-2027",
     "fiba-wcq-americas-2027",
     "fiba-wcq-asia-2027",
@@ -7458,6 +7590,7 @@ def fetch_scores365_game(game_id):
 _EXTRA_PAGE_PARSERS = {
     "rugbyleaguebox": parse_rugbyleaguebox_matches,
     "rugbybox2": parse_rugbybox2_matches,
+    "rugbybox_club": parse_rugbybox_club_matches,
 }
 
 
