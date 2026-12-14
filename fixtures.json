@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-14T00:31:06+00:00",
+  "updated": "2026-12-14T00:34:54+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -965,14 +965,14 @@
           "matches": [
             {
               "seed1": null,
-              "team1": "River Plate",
-              "score1": "0 (4)",
+              "team1": "Rosario Central",
+              "score1": "0 (2)",
               "seed2": null,
-              "team2": "Rosario Central",
-              "score2": "0 (2)",
+              "team2": "River Plate",
+              "score2": "0 (4)",
               "date": "2026-12-12",
               "venue": "Estadio Único Diego Armando Maradona",
-              "winner": 1
+              "winner": 2
             }
           ]
         }
@@ -6452,7 +6452,7 @@
             "against": 39,
             "diff": 51,
             "points": 10,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Leinster",
@@ -6464,7 +6464,7 @@
             "against": 57,
             "diff": 22,
             "points": 6,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Pau",
@@ -6476,7 +6476,7 @@
             "against": 60,
             "diff": -7,
             "points": 5,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Leicester Tigers",
@@ -6488,7 +6488,7 @@
             "against": 55,
             "diff": -10,
             "points": 4,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Sale Sharks",
@@ -6500,7 +6500,7 @@
             "against": 78,
             "diff": -17,
             "points": 4,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Clermont Auvergne",
@@ -6512,10 +6512,13 @@
             "against": 76,
             "diff": -39,
             "points": 0,
-            "highlight": null
+            "highlight": "#FFFFCC"
           }
         ],
-        "legend": {}
+        "legend": {
+          "#BBF3BB": "Champions Cup round of 16",
+          "#FFFFCC": "Champions Cup or Challenge Cup round of 16 based on table points among non-top-three teams"
+        }
       },
       "Group 2": {
         "rows": [
@@ -6529,7 +6532,7 @@
             "against": 47,
             "diff": 24,
             "points": 9,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "La Rochelle",
@@ -6541,7 +6544,7 @@
             "against": 40,
             "diff": 20,
             "points": 9,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Connacht",
@@ -6553,7 +6556,7 @@
             "against": 55,
             "diff": 18,
             "points": 8,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Saracens",
@@ -6565,7 +6568,7 @@
             "against": 74,
             "diff": -12,
             "points": 1,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Exeter Chiefs",
@@ -6577,7 +6580,7 @@
             "against": 71,
             "diff": -12,
             "points": 1,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Lions",
@@ -6589,10 +6592,13 @@
             "against": 59,
             "diff": -38,
             "points": 0,
-            "highlight": null
+            "highlight": "#FFFFCC"
           }
         ],
-        "legend": {}
+        "legend": {
+          "#BBF3BB": "Champions Cup round of 16",
+          "#FFFFCC": "Champions Cup or Challenge Cup round of 16 based on table points among non-top-three teams"
+        }
       },
       "Group 3": {
         "rows": [
@@ -6606,7 +6612,7 @@
             "against": 39,
             "diff": 9,
             "points": 8,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Bordeaux Begles",
@@ -6618,7 +6624,7 @@
             "against": 53,
             "diff": 14,
             "points": 6,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Stormers",
@@ -6630,7 +6636,7 @@
             "against": 43,
             "diff": 23,
             "points": 5,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Racing 92",
@@ -6642,7 +6648,7 @@
             "against": 57,
             "diff": 20,
             "points": 4,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Gloucester Rugby",
@@ -6654,7 +6660,7 @@
             "against": 88,
             "diff": -28,
             "points": 2,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Bristol Bears",
@@ -6666,10 +6672,13 @@
             "against": 64,
             "diff": -38,
             "points": 1,
-            "highlight": null
+            "highlight": "#FFFFCC"
           }
         ],
-        "legend": {}
+        "legend": {
+          "#BBF3BB": "Champions Cup round of 16",
+          "#FFFFCC": "Champions Cup or Challenge Cup round of 16 based on table points among non-top-three teams"
+        }
       },
       "Group 4": {
         "rows": [
@@ -6683,7 +6692,7 @@
             "against": 46,
             "diff": 39,
             "points": 9,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Northampton Saints",
@@ -6695,7 +6704,7 @@
             "against": 43,
             "diff": 23,
             "points": 8,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Montpellier Herault",
@@ -6707,7 +6716,7 @@
             "against": 43,
             "diff": 15,
             "points": 5,
-            "highlight": null
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Bath Rugby",
@@ -6719,7 +6728,7 @@
             "against": 67,
             "diff": -13,
             "points": 4,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Cardiff Rugby",
@@ -6731,7 +6740,7 @@
             "against": 68,
             "diff": -21,
             "points": 1,
-            "highlight": null
+            "highlight": "#FFFFCC"
           },
           {
             "team": "Stade Francais Paris",
@@ -6743,10 +6752,13 @@
             "against": 94,
             "diff": -43,
             "points": 1,
-            "highlight": null
+            "highlight": "#FFFFCC"
           }
         ],
-        "legend": {}
+        "legend": {
+          "#BBF3BB": "Champions Cup round of 16",
+          "#FFFFCC": "Champions Cup or Challenge Cup round of 16 based on table points among non-top-three teams"
+        }
       }
     },
     "euroleague-2026-27": {
@@ -13236,9 +13248,9 @@
     ]
   },
   "matrix_last_fetch": {
-    "velez": "2026-12-13T20:38:09.199321+00:00",
-    "torpedo": "2026-12-13T20:38:09.199321+00:00",
-    "velez:playoffs": "2026-12-13T00:59:43.290545+00:00"
+    "velez": "2026-12-14T00:32:37.990462+00:00",
+    "torpedo": "2026-12-14T00:32:37.990462+00:00",
+    "velez:playoffs": "2026-12-14T00:32:37.990462+00:00"
   },
   "matches": [
     {
