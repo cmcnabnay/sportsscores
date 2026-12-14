@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-14T18:48:15+00:00",
+  "updated": "2026-12-14T18:58:35+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4425,13 +4425,13 @@
           },
           {
             "team": "Mikkelin Jukurit",
-            "played": 33,
+            "played": 34,
             "win": 20,
             "draw": null,
-            "loss": 13,
+            "loss": 14,
             "for": 84,
-            "against": 74,
-            "diff": 10,
+            "against": 77,
+            "diff": 7,
             "points": 56,
             "highlight": "#BBF3BB"
           },
@@ -4472,6 +4472,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Kiekko-Espoo",
+            "played": 33,
+            "win": 15,
+            "draw": null,
+            "loss": 18,
+            "for": 97,
+            "against": 85,
+            "diff": 12,
+            "points": 49,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Oulun Kärpät",
             "played": 32,
             "win": 15,
@@ -4481,18 +4493,6 @@
             "against": 99,
             "diff": -12,
             "points": 47,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Kiekko-Espoo",
-            "played": 32,
-            "win": 14,
-            "draw": null,
-            "loss": 18,
-            "for": 94,
-            "against": 85,
-            "diff": 9,
-            "points": 46,
             "highlight": "#BBF3FF"
           },
           {
@@ -58294,14 +58294,13 @@
       "league": "liiga-2026-27",
       "home": "Kiekko-Espoo",
       "away": "Mikkelin Jukurit",
-      "score": "2-0",
+      "score": "3-0",
       "date": "2026-12-14",
       "time": "16:30",
       "utc": "2026-12-14T16:30:00+00:00",
       "venue": "Barona Areena",
       "attendance": null,
-      "source_id": "sofascore:16337509",
-      "status": "live"
+      "source_id": "sofascore:16337509"
     },
     {
       "league": "khl-2026-27",
@@ -74276,18 +74275,6 @@
       "source_id": "sofascore:16337688"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "Rauman Lukko",
-      "away": "HIFK Helsinki",
-      "score": null,
-      "date": "2027-02-20",
-      "time": "15:00",
-      "utc": "2027-02-20T15:00:00+00:00",
-      "venue": "Äijänsuo Arena",
-      "attendance": null,
-      "source_id": "sofascore:16337693"
-    },
-    {
       "league": "top14-2026",
       "home": "Stade Francais Paris",
       "away": "Bordeaux Begles",
@@ -76236,6 +76223,18 @@
       "venue": "Helsingin jäähalli",
       "attendance": null,
       "source_id": "sofascore:16337718"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "TPS Turku",
+      "away": "JYP Jyväskylä",
+      "score": null,
+      "date": "2027-03-02",
+      "time": "16:30",
+      "utc": "2027-03-02T16:30:00+00:00",
+      "venue": "Gatorade Center",
+      "attendance": null,
+      "source_id": "sofascore:16337721"
     },
     {
       "league": "shl-2026-27",
