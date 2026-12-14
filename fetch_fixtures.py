@@ -4082,7 +4082,7 @@ def parse_rugbybox_club_matches(wikitext: str, league_key: str, cfg: dict):
     expects the Nations Championship/Nations Cup {{ru|CODE}} country-code
     spelling, and parse_rugbybox2_matches() expects the Currie Cup's
     {{Rugbybox collapsible2}} template name. This one is only wired up as
-    an attendance_page parser (see fill_attendance_from_page): the pool
+    an attendance_page parser (see fill_match_details_from_page): the pool
     fixtures themselves come from SofaScore, so all that's wanted here is
     the per-match attendance figure and the team names/dates to pair it by.
     """
@@ -7613,7 +7613,7 @@ def fetch_and_parse(cfg, key, cached=None, now=None):
         wikitext = fetch_page_wikitext(extra["page"])
         matches.extend(parse_fn(wikitext, key, cfg))
     if cfg.get("attendance_page"):
-        fill_attendance_from_page(matches, cfg, key)
+        fill_match_details_from_page(matches, cfg, key)
     # Not every parser guards against placeholder slots itself (only the
     # wikitable/rugbybox2 ones do) - drop them here for all of them, so a
     # not-yet-decided slot never gets stored alongside the real fixture.
@@ -7622,31 +7622,54 @@ def fetch_and_parse(cfg, key, cached=None, now=None):
             and not is_placeholder_team_name(m.get("away"))]
 
 
-def fill_attendance_from_page(matches, cfg, key):
-    """Copy per-match attendances from a Wikipedia page onto matches that
-    came from another source (urc-2026: fixtures from SofaScore, which
-    has no attendances). Pairs by home/away team plus a date within a day
-    (SofaScore dates are UTC, the page's are local). name_map renames the
-    page's teams to the main source's spelling."""
+def fill_match_details_from_page(matches, cfg, key):
+    """Copy the details only Wikipedia carries onto matches that came from
+    another source - currently per-match attendance, and a venue for a
+    league whose source doesn't supply one (challenge-cup-2026: SofaScore
+    returns no venue for its games, unlike the Champions Cup's). Pairs by
+    home/away team plus a date within a day (SofaScore dates are UTC, the
+    page's are local). name_map renames the page's teams to the main
+    source's spelling."""
     att_cfg = cfg["attendance_page"]
     parse_fn = _EXTRA_PAGE_PARSERS[att_cfg["parser"]]
     name_map = att_cfg.get("name_map", {})
     page_matches = parse_fn(fetch_page_wikitext(att_cfg["page"]), key, cfg)
     by_teams = {}
+    figures = 0
     for pm in page_matches:
-        if pm.get("attendance") and pm.get("date"):
-            teams = (name_map.get(pm["home"], pm["home"]), name_map.get(pm["away"], pm["away"]))
-            by_teams.setdefault(teams, []).append(pm)
-    filled = 0
+        if not pm.get("date"):
+            continue
+        teams = (name_map.get(pm["home"], pm["home"]), name_map.get(pm["away"], pm["away"]))
+        by_teams.setdefault(teams, []).append(pm)
+        if pm.get("attendance"):
+            figures += 1
+    filled = venues = 0
     for m in matches:
         for pm in by_teams.get((m.get("home"), m.get("away")), []):
             days = _date_diff_days(m.get("date"), pm["date"])
-            if days is not None and days <= 1:
-                m["attendance"] = pm["attendance"]
-                filled += 1
+            # Same day, or a day either side for a UTC-vs-venue-local date
+            # rollover. Also accept a gap of about a year: a page box can
+            # carry the wrong year (challenge-cup-2026's Bayonne v Zebre
+            # pool game is written "16 January 2026" for a 2027 fixture).
+            # The home/away pair has already been matched exactly, so this
+            # can't pair two different fixtures.
+            near = days is not None and (
+                days <= 1 or abs(days - 365) <= 1 or abs(days - 366) <= 1)
+            if near:
+                if pm.get("attendance"):
+                    m["attendance"] = pm["attendance"]
+                    filled += 1
+                # A source with no venue at all would otherwise show a game
+                # with no ground against it - on the card and in the
+                # Attendance popup. Never overwrite one the source did give.
+                if pm.get("venue") and not m.get("venue"):
+                    m["venue"] = pm["venue"]
+                    venues += 1
                 break
-    print(f"  -> attendance: {filled} of {sum(len(v) for v in by_teams.values())} "
-          f"page figure(s) matched from {att_cfg['page']}")
+    note = f"  -> attendance: {filled} of {figures} page figure(s) matched from {att_cfg['page']}"
+    if venues:
+        note += f" (+ {venues} venue(s) filled in)"
+    print(note)
 
 
 def _fetch_and_parse_main(cfg, key, cached=None, now=None):
