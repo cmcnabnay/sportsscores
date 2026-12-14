@@ -1499,6 +1499,38 @@ function splitArchivedLeagueKeys(allKeys) {
   return { active, archived };
 }
 
+// Fill a league <select> with entries {value, label, group}, grouped under
+// one <optgroup> per sport (the same groups and order as the Sport
+// dropdown). A list covering only one sport stays flat - the group label
+// would just repeat what the Sport filter already says.
+function appendGroupedLeagueOptions(select, entries) {
+  const groupNames = [...new Set(entries.map(e => e.group))];
+  const addOption = (entry) => {
+    const opt = document.createElement('option');
+    opt.value = entry.value;
+    opt.textContent = entry.label;
+    select.appendChild(opt);
+  };
+  if (groupNames.length <= 1) {
+    entries.forEach(addOption);
+    return;
+  }
+  const ordered = [...new Set([...Object.values(SPORT_GROUPS), 'Other'])];
+  for (const group of ordered) {
+    const inGroup = entries.filter(e => e.group === group);
+    if (!inGroup.length) continue;
+    const optgroup = document.createElement('optgroup');
+    optgroup.label = group;
+    inGroup.forEach(entry => {
+      const opt = document.createElement('option');
+      opt.value = entry.value;
+      opt.textContent = entry.label;
+      optgroup.appendChild(opt);
+    });
+    select.appendChild(optgroup);
+  }
+}
+
 // Shared league picker for the Standings and Attendance views: a dropdown
 // (instead of the old horizontal pill-scroller) for `visibleKeys`, plus -
 // only when `archivedCount` is non-zero - an "Archived" toggle button so a
@@ -1522,12 +1554,11 @@ function renderLeagueSelector(view, { visibleKeys, activeKey, archivedCount, sho
   const select = document.createElement('select');
   select.className = 'league-select-dropdown';
   select.setAttribute('aria-label', 'Select league');
-  for (const key of visibleKeys) {
-    const opt = document.createElement('option');
-    opt.value = key;
-    opt.textContent = (leagues[key] && leagues[key].name) || key;
-    select.appendChild(opt);
-  }
+  appendGroupedLeagueOptions(select, visibleKeys.map(key => ({
+    value: key,
+    label: (leagues[key] && leagues[key].name) || key,
+    group: leagueSportGroup(key),
+  })));
   select.value = activeKey;
   select.addEventListener('change', () => onSelect(select.value));
   row.appendChild(select);
@@ -2334,11 +2365,15 @@ function populateSportOptions() {
 
 // Rebuilt whenever the Sport dropdown changes, so it only lists that
 // sport's leagues; a selected league outside the sport falls back to "all".
+// With "All sports" selected the options are grouped under a heading per
+// sport, same as the Standings/Attendance pickers (see
+// appendGroupedLeagueOptions()).
 function populateLeagueOptions() {
   const previous = leagueSelect.value;
   leagueSelect.innerHTML = '<option value="all">All leagues</option>';
   const sport = sportSelect.value;
   const addedTeamFilters = new Set();
+  const entries = [];
   for (const [key, info] of Object.entries(leagues)) {
     if (sport !== 'all' && leagueSportGroup(key) !== sport) continue;
     const teamFilterKey = LEAGUE_KEY_TO_TEAM_FILTER[key];
@@ -2350,17 +2385,17 @@ function populateLeagueOptions() {
       // duplicate option.
       if (addedTeamFilters.has(teamFilterKey)) continue;
       addedTeamFilters.add(teamFilterKey);
-      const opt = document.createElement('option');
-      opt.value = teamFilterKey;
-      opt.textContent = TEAM_LEAGUE_FILTERS[teamFilterKey].label;
-      leagueSelect.appendChild(opt);
+      const filter = TEAM_LEAGUE_FILTERS[teamFilterKey];
+      entries.push({
+        value: teamFilterKey,
+        label: filter.label,
+        group: leagueSportGroup(filter.leagueKeys[0]),
+      });
       continue;
     }
-    const opt = document.createElement('option');
-    opt.value = key;
-    opt.textContent = info.name || key;
-    leagueSelect.appendChild(opt);
+    entries.push({ value: key, label: info.name || key, group: leagueSportGroup(key) });
   }
+  appendGroupedLeagueOptions(leagueSelect, entries);
   const stillListed = [...leagueSelect.options].some(o => o.value === previous);
   leagueSelect.value = stillListed ? previous : 'all';
 }
