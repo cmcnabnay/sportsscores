@@ -5831,6 +5831,27 @@ def league_needs_fetch_for(key, cached_matches, now):
     return any(match_needs_attendance_check(m, now) for m in cached_matches)
 
 
+# A league with a game this close that still has no kickoff time (TBC) is
+# fetched once a day to pick the time up, even with nothing live or finished.
+TBC_LOOKAHEAD_DAYS = 7
+
+
+def time_check_due(data, key, cached_matches, now):
+    """True if one of these games is unplayed, has no kickoff time, falls
+    within TBC_LOOKAHEAD_DAYS, and the league hasn't had its once-a-day
+    check for that yet (stamped in "matrix_last_fetch" as "tbc:<key>" by
+    mark_matrix_fetched())."""
+    first = now.date().isoformat()
+    last = (now.date() + timedelta(days=TBC_LOOKAHEAD_DAYS)).isoformat()
+    soon = any(
+        not m.get("time") and not m.get("utc")
+        and m.get("score") in (None, "", "-")
+        and m.get("status") != "postponed"
+        and first <= (m.get("date") or "") <= last
+        for m in cached_matches)
+    return soon and matrix_daily_check_due(data, f"tbc:{key}", now)
+
+
 def _match_identity(m):
     """Identity used to match a freshly parsed match against one already
     stored from a previous run, so an update can be applied in place
@@ -7417,7 +7438,9 @@ def update_matrix_team_results(data, matrix_key, cfg, now, force=False, debug=Fa
         return
 
     if "scores365_competition_id" in cfg:
+        tbc_due = time_check_due(data, cfg["league_key"], team_matches, now)
         due = (force
+               or tbc_due
                or league_needs_fetch_for(cfg["league_key"], team_matches, now)
                or (not cfg.get("league_rules") and matrix_daily_check_due(data, matrix_key, now)))
         if not due:
@@ -7426,6 +7449,8 @@ def update_matrix_team_results(data, matrix_key, cfg, now, force=False, debug=Fa
                   f"(use --force to check anyway)")
             return False
         pending = [m for m in team_matches if match_needs_score_check(m, now)]
+        if tbc_due:
+            mark_matrix_fetched(data, f"tbc:{cfg['league_key']}", now)
         update_matrix_team_results_scores365(data, cfg, team_matches)
         if cfg.get("league_rules"):
             apply_matrix_live_state(cfg, team_matches, now)
@@ -8181,7 +8206,8 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
         # full run to catch a newly-published fixture or postponement
         # this check can't see (it only knows about matches already on
         # record).
-        if (not force and cached and not league_needs_fetch_for(key, cached, now)
+        tbc_due = time_check_due(data, key, cached, now)
+        if (not force and cached and not tbc_due and not league_needs_fetch_for(key, cached, now)
                 and not svns_leg_in_progress(cfg, now)):
             # Nothing finished since the last fetch, so the standings,
             # attendance table and bracket can't have changed either - skip
@@ -8235,6 +8261,8 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
             pages = cfg.get("pages") or ([cfg["page"]] if "page" in cfg else [])
             source_desc = ", ".join(pages)
         print(f"Fetching {cfg['name']} ({source_desc}) ...")
+        if tbc_due:
+            mark_matrix_fetched(data, f"tbc:{key}", now)
         # Matches worth calling out by name once this fetch is done - see
         # report_pending_score_updates(). Captured from `cached` (i.e.
         # before this fetch) since that's the whole reason a fetch not
