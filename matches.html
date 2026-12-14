@@ -1090,7 +1090,13 @@ function showTeamGamesModal(leagueKey, team) {
 }
 
 function toISODate(d) {
-  return d.toISOString().slice(0, 10);
+  // YYYY-MM-DD in the *browser's* timezone - deliberately not
+  // d.toISOString().slice(0, 10), which is the UTC calendar date and is a
+  // different day from the user's for part of every day (8pm in New York
+  // is already tomorrow in UTC, 8am in Tokyo is still yesterday). It also
+  // made the prev/next buttons step the wrong way for anyone east of UTC:
+  // they build a local-midnight Date, which lands on the previous UTC day.
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
 function shiftDate(days) {
@@ -1161,7 +1167,7 @@ function enrichMatch(m) {
     console.log("getHours():", d.getHours());
     console.log("getMinutes():", d.getMinutes());
     console.log("getTimezoneOffset():", d.getTimezoneOffset());
-    m._localDate = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    m._localDate = toISODate(d);
     m._localTime = `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
     m._timeIsLocal = true;
   } else {
