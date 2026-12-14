@@ -1205,7 +1205,7 @@ function enrichMatch(m) {
 // played, and that wins outright - see getMatchStatus(). Everything else
 // (the Wikipedia-backed leagues) only gives us date/time/score, so a match
 // still shows LIVE for up to this long after its scheduled kickoff even if
-// it actually finished early, and flips to FT/upcoming outside this window
+// it actually finished early, and flips to Final/upcoming outside this window
 // based on whether a score has been parsed.
 const LIVE_WINDOW_MS = 2 * 60 * 60 * 1000; // 2 hours
 // Rugby sevens games are two 7-minute halves - LIVE for 22 minutes after
@@ -1323,9 +1323,9 @@ function render() {
       statusLabel = 'LIVE';
       statusClass = 'status-live';
     } else if (status === 'final') {
-      statusLabel = 'FT';
+      statusLabel = 'Final';
       statusClass = 'status-final';
-      // A second box under FT: "Pens" for a game settled on penalties
+      // A second box under Final: "Pens" for a game settled on penalties
       // (m.pens - see fetch_fixtures.py's _scores365_pens), else "OT" for
       // one decided in overtime/shootout (m.ot - SCORES365_OT_STATUS_RE /
       // SOFASCORE_OT_STATUS_CODES).

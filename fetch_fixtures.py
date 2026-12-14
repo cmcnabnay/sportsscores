@@ -1543,7 +1543,7 @@ def parse_scores365_matches(games, league_key, include_live=False):
         }
         if is_live:
             match["status"] = "live"
-        # Decided in overtime/shootout - matches.html adds an "OT" box under "FT"
+        # Decided in overtime/shootout - matches.html adds an "OT" box under "Final"
         # (or "Pens" if settled on penalties). 365Scores' score already includes the deciding
         # OT goal / shootout goal (confirmed on KHL "Final/SO" games).
         if score is not None and not is_live and SCORES365_OT_STATUS_RE.search(g.get("statusText") or ""):
@@ -1799,7 +1799,7 @@ def parse_sofascore_matches(events, league_key, cfg=None, include_live=False):
         if is_live:
             match["status"] = "live"
         # Decided in overtime (status code 110, "AOT"/"AET") or a shootout
-        # (120, "AP") - matches.html adds an "OT" box under "FT".
+        # (120, "AP") - matches.html adds an "OT" box under "Final".
         if score is not None and not is_live and status.get("code") in SOFASCORE_OT_STATUS_CODES:
             match["ot"] = True
         if e.get("id") is not None:
