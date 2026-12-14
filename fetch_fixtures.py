@@ -1237,6 +1237,12 @@ LEAGUES.update({
         "U20 Worlds 2027 Div III B", 31814, 108354,
         [(1, 1, _WJC_GREEN, "Promotion to Division III A"), (5, 5, _WJC_RED, "Relegation to Division IV")]),
 })
+# SofaScore has no venues for the lower divisions - take just those from
+# their Wikipedia pages.
+for _key, _division in (("d1a", "I"), ("d1b", "I"), ("d2a", "II"), ("d2b", "II"),
+                        ("d3a", "III"), ("d3b", "III")):
+    LEAGUES[f"u20-wjc-{_key}-2027"]["attendance_page"] = {
+        "page": f"{_WJC_PAGE} \u2013 Division {_division}", "parser": "ihj", "venue_only": True}
 # Attendance comes from Wikipedia for the top division only.
 LEAGUES["u20-wjc-2027"]["attendance_page"] = {"page": _WJC_PAGE, "parser": "ihj"}
 
@@ -3871,7 +3877,7 @@ _SCORE_RE = re.compile(r"^(\d+)-(\d+)$")
 
 _IHJ_NAMES = {
     "AUS": "Australia", "AUT": "Austria", "BEL": "Belgium", "BIH": "Bosnia & Herzegovina",
-    "BUL": "Bulgaria", "CAN": "Canada", "CHN": "China", "CRO": "Croatia", "CZE": "Czechia",
+    "BGR": "Bulgaria", "BUL": "Bulgaria", "CAN": "Canada", "CHN": "China", "CRO": "Croatia", "CZE": "Czechia",
     "DEN": "Denmark", "ESP": "Spain", "EST": "Estonia", "FIN": "Finland", "FRA": "France",
     "GBR": "Great Britain", "GER": "Germany", "HKG": "Hong Kong", "HUN": "Hungary",
     "ISL": "Iceland", "ISR": "Israel", "ITA": "Italy", "JPN": "Japan", "KAZ": "Kazakhstan",
@@ -7975,7 +7981,7 @@ def fill_match_details_from_page(matches, cfg, key):
             near = days is not None and (
                 days <= 1 or abs(days - 365) <= 1 or abs(days - 366) <= 1)
             if near:
-                if pm.get("attendance"):
+                if pm.get("attendance") and not att_cfg.get("venue_only"):
                     m["attendance"] = pm["attendance"]
                     filled += 1
                 # A source with no venue at all would otherwise show a game
