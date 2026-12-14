@@ -415,7 +415,8 @@
     user-select: none;
   }
   table.standings-table th.sortable:hover { color: var(--navy); }
-  table.standings-table td.total-att-clickable {
+  table.standings-table td.total-att-clickable,
+  table.standings-table td.round-att-clickable {
     cursor: pointer;
     text-decoration: underline;
     text-decoration-style: dotted;
@@ -427,6 +428,25 @@
     background: #eef1f7 !important;
   }
   table.standings-table tr.attendance-total-row td { font-weight: 700; }
+  table.standings-table tr.attendance-round-heading td {
+    padding-top: 14px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--navy);
+    border-top: 2px solid var(--navy);
+  }
+  table.standings-table tr.attendance-round-heading .round-venue {
+    margin-left: 6px;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--grey);
+  }
+  table.standings-table tr.attendance-round-row { background: #f6f7fb !important; }
+  table.standings-table tr.attendance-round-row td { font-weight: 700; }
   table.standings-table td.dash-cell { color: var(--grey); }
 
   .bracket-outer {
@@ -1058,7 +1078,7 @@ function escapeHtml(str) {
 function showTeamGamesModal(leagueKey, team) {
   const games = allMatches
     .filter(m => m.league === leagueKey && normalizeTeamName(m.home) === team)
-    .filter(m => !isNeutralVenue(m.venue) && !isExcludedHomeMatch(m))
+    .filter(m => !isNeutralVenue(m.venue) && !isExcludedHomeMatch(m) && !neutralRoundFor(m))
     .slice()
     .sort((a, b) => (a.date || '9999-99-99').localeCompare(b.date || '9999-99-99'));
 
@@ -1714,6 +1734,26 @@ function isExcludedHomeMatch(m) {
   return EXCLUDED_HOME_MATCHES.has(`${m.league}|${m.date}|${m.home}|${m.away}`);
 }
 
+// Rounds a league staged at a neutral ground, keyed by league. Unlike
+// NEUTRAL_VENUES this can't be a venue-wide rule: Twickenham is England's
+// real home, so only the dates listed here are neutral - the Rugby Nations
+// Championship's final round, played there with no home side. Those games
+// are kept out of every team's home record and summarised as their own
+// "Final Round" category under the Attendance table instead.
+const NEUTRAL_ROUNDS = {
+  'nations-championship-2026': [
+    { label: 'Final Round', venue: 'Twickenham Stadium', dates: ['2026-11-27', '2026-11-28', '2026-11-29'] },
+  ],
+};
+
+// The round descriptor if `m` is one of its neutral-site games, else null.
+function neutralRoundFor(m) {
+  const rounds = NEUTRAL_ROUNDS[m.league] || [];
+  return rounds.find(r =>
+    (!r.venue || (m.venue && m.venue.includes(r.venue)))
+    && (!r.dates || r.dates.includes(m.date))) || null;
+}
+
 // Some source tables glue a footnote/marker onto an otherwise-normal team
 // name - a leading "x-"/"y-"/"z-" clinched-status marker, a trailing "[a]"-
 // style footnote reference, or a trailing "(H)"/"(A)" host/away designation
@@ -1795,7 +1835,7 @@ function computeAttendanceStats(leagueKey) {
   for (const m of allMatches) {
     if (m.league !== leagueKey || !m.home) continue;
     if (PLACEHOLDER_TEAM_RE.test(m.home.trim())) continue;
-    if (isNeutralVenue(m.venue) || isExcludedHomeMatch(m)) continue;
+    if (isNeutralVenue(m.venue) || isExcludedHomeMatch(m) || neutralRoundFor(m)) continue;
     const played = m.score !== null && m.score !== undefined && m.score !== '';
     if (!played) continue;
     const homeTeam = normalizeTeamName(m.home);
@@ -1834,6 +1874,70 @@ function computeAttendanceStats(leagueKey) {
     avgAttendance: s.withAttendance ? Math.round(s.totalAttendance / s.withAttendance) : null,
     noData: s.withAttendance === 0,
   }));
+}
+
+// A neutral-site round's games aren't anybody's home games, but their
+// attendances still happened - one "Final Round"-style row per round
+// summarises them: played games that state an attendance, the total of
+// those figures, and the per-game average (same arithmetic as a team row).
+function computeNeutralRoundStats(leagueKey) {
+  const rounds = NEUTRAL_ROUNDS[leagueKey] || [];
+  return rounds.map((round, index) => {
+    let games = 0;
+    let total = 0;
+    for (const m of allMatches) {
+      if (neutralRoundFor(m) !== round) continue;
+      const played = m.score !== null && m.score !== undefined && m.score !== '';
+      if (!played) continue;
+      const att = Number(m.attendance);
+      if (m.attendance === null || m.attendance === undefined || m.attendance === '' || Number.isNaN(att)) continue;
+      games += 1;
+      total += att;
+    }
+    return {
+      index,
+      label: round.label,
+      venue: round.venue,
+      games,
+      totalAttendance: total,
+      avgAttendance: games ? Math.round(total / games) : null,
+    };
+  }).filter(r => r.games > 0);
+}
+
+// Popup listing a neutral-site round's games, in the same format as the
+// team popup, labelled by the two sides rather than just the opponent.
+function showRoundGamesModal(leagueKey, roundIndex) {
+  const round = (NEUTRAL_ROUNDS[leagueKey] || [])[roundIndex];
+  if (!round) return;
+
+  const games = allMatches
+    .filter(m => m.league === leagueKey && neutralRoundFor(m) === round)
+    .slice()
+    .sort((a, b) => (a.date || '9999-99-99').localeCompare(b.date || '9999-99-99'));
+
+  modalTitle.textContent = `${round.label} \u00b7 ${round.venue}`;
+
+  if (!games.length) {
+    modalBody.innerHTML = '<div class="empty-state">No games recorded for this round yet.</div>';
+  } else {
+    modalBody.innerHTML = games.map(m => {
+      const attNum = Number(m.attendance);
+      const att = (m.attendance !== null && m.attendance !== undefined && m.attendance !== '' && !Number.isNaN(attNum))
+        ? attNum.toLocaleString()
+        : '-';
+      const venueLine = m.venue ? `<div class="game-venue">${escapeHtml(m.venue)}</div>` : '';
+      return `<div class="modal-game-row">
+        <div class="game-main">
+          <div>${formatShortDate(m.date)} \u00b7 ${escapeHtml(m.home)} v ${escapeHtml(m.away)}</div>
+          ${venueLine}
+        </div>
+        <span class="att-figure">${att}</span>
+      </div>`;
+    }).join('');
+  }
+
+  gameModalOverlay.style.display = 'flex';
 }
 
 // Normalize an official scraped attendance table (see attendance_tables in
@@ -1910,6 +2014,19 @@ function renderAttendanceTable(rows, leagueKey) {
     <td>${totalAvg !== null ? totalAvg.toLocaleString() : '\u2013'}</td>
   </tr>`;
 
+  // Neutral-site rounds sit below the team table as their own category:
+  // a heading naming the round and ground, then its games/total/average.
+  const roundRows = computeNeutralRoundStats(leagueKey).map(r => `
+    <tr class="attendance-round-heading">
+      <td colspan="4">${escapeHtml(r.label)}<span class="round-venue">${escapeHtml(r.venue || '')} \u00b7 neutral venue</span></td>
+    </tr>
+    <tr class="attendance-round-row">
+      <td class="team-col">Round total</td>
+      <td>${r.games.toLocaleString()}</td>
+      <td class="round-att-clickable" data-round="${r.index}">${r.totalAttendance.toLocaleString()}</td>
+      <td>${r.avgAttendance !== null ? r.avgAttendance.toLocaleString() : '\u2013'}</td>
+    </tr>`).join('');
+
   const arrow = (key) => attendanceSort.key === key ? (attendanceSort.dir === 'asc' ? ' \u2191' : ' \u2193') : '';
 
   return `<table class="standings-table"><thead><tr>
@@ -1917,7 +2034,7 @@ function renderAttendanceTable(rows, leagueKey) {
     <th>Home&nbsp;GP</th>
     <th class="sortable" data-sort="total">Total&nbsp;Att.${arrow('total')}</th>
     <th class="sortable" data-sort="avg">Avg&nbsp;Att.${arrow('avg')}</th>
-  </tr></thead><tbody>${bodyRows}${totalRow}</tbody></table>`;
+  </tr></thead><tbody>${bodyRows}${totalRow}${roundRows}</tbody></table>`;
 }
 
 // Wires up the sortable column headers and the clickable Avg Att. cells
@@ -1938,6 +2055,9 @@ function attachAttendanceTableHandlers(container, leagueKey) {
   container.querySelectorAll('.total-att-clickable').forEach(td => {
     td.addEventListener('click', () => showTeamGamesModal(leagueKey, td.dataset.team));
   });
+  container.querySelectorAll('.round-att-clickable').forEach(td => {
+    td.addEventListener('click', () => showRoundGamesModal(leagueKey, Number(td.dataset.round)));
+  });
 }
 
 function renderAttendance() {
@@ -1949,6 +2069,7 @@ function renderAttendance() {
   // Standings.
   const leagueKeys = Object.keys(leagues).filter(key => {
     if ((attendanceTables[key] || []).length) return true;
+    if (computeNeutralRoundStats(key).length) return true;
     return computeAttendanceStats(key).some(r => r.withAttendance > 0);
   });
 
