@@ -1218,6 +1218,12 @@ function liveWindowMs(m) {
   return SEVENS_LEAGUE_PREFIXES.some(p => league.startsWith(p)) ? SEVENS_LIVE_WINDOW_MS : LIVE_WINDOW_MS;
 }
 
+// The individually tracked teams (Torpedo Moscow, Vélez) store an unplayed
+// match's score as "-" rather than null.
+function hasScore(m) {
+  return m.score !== null && m.score !== undefined && m.score !== '' && m.score !== '-';
+}
+
 function getMatchStatus(m, now) {
   // Set by fetch_fixtures.py's MANUAL_MATCH_STATUS.
   if (m.status === 'postponed') return 'postponed';
@@ -1233,13 +1239,13 @@ function getMatchStatus(m, now) {
   if (m.status === 'live') return 'live';
   // No usable kickoff instant - fall back to score-only logic (old behavior)
   if (!m.utc) {
-    return (m.score !== null && m.score !== undefined) ? 'final' : 'upcoming';
+    return hasScore(m) ? 'final' : 'upcoming';
   }
   const start = new Date(m.utc);
   const elapsed = now - start;
   if (elapsed < 0) return 'upcoming';
   if (elapsed <= liveWindowMs(m)) return 'live';
-  return (m.score !== null && m.score !== undefined) ? 'final' : 'upcoming';
+  return hasScore(m) ? 'final' : 'upcoming';
 }
 
 function formatDateLabel(iso) {
@@ -1313,6 +1319,9 @@ function render() {
       }
     }
 
+    // A leading team isn't a winner until the game is over.
+    if (status !== 'final') homeWin = awayWin = false;
+
     const leagueName = (leagues[m.league] && leagues[m.league].name) || m.league;
 
     let statusLabel, statusClass, extraLabel = null;
@@ -1325,11 +1334,13 @@ function render() {
     } else if (status === 'final') {
       statusLabel = 'Final';
       statusClass = 'status-final';
-      // A second box under Final: "Pens" for a game settled on penalties
+      // A second box under Final: "SO" for a hockey game decided in a
+      // shootout (m.status 'so'), "Pens" for a game settled on penalties
       // (m.pens - see fetch_fixtures.py's _scores365_pens), else "OT" for
       // one decided in overtime/shootout (m.ot - SCORES365_OT_STATUS_RE /
       // SOFASCORE_OT_STATUS_CODES).
-      if (m.pens) extraLabel = 'Pens';
+      if (m.status === 'so') extraLabel = 'SO';
+      else if (m.pens) extraLabel = 'Pens';
       else if (m.ot) extraLabel = 'OT';
     } else {
       statusLabel = m._timeIsLocal ? startLabel(m.league) : (m._localTime ? 'venue time' : startLabel(m.league));
@@ -2129,8 +2140,11 @@ function renderBracketMatch(m, leagueKey) {
   // A tie settled on penalties ("1 (4)" v "1 (3)" - 365Scores-sourced
   // brackets) states its winner side (1/2) since the scores aren't plain
   // numbers; otherwise the higher score wins.
-  const team1Wins = played && (m.winner ? m.winner === 1 : Number(m.score1) > Number(m.score2));
-  const team2Wins = played && (m.winner ? m.winner === 2 : Number(m.score2) > Number(m.score1));
+  // Nobody is bolded while this pairing's game is still being played.
+  const live = allMatches.some(g => g.league === leagueKey && getMatchStatus(g, new Date()) === 'live'
+    && [g.home, g.away].includes(m.team1) && [g.home, g.away].includes(m.team2));
+  const team1Wins = played && !live && (m.winner ? m.winner === 1 : Number(m.score1) > Number(m.score2));
+  const team2Wins = played && !live && (m.winner ? m.winner === 2 : Number(m.score2) > Number(m.score1));
 
   const teamRow = (seed, rawTeam, score, isWinner) => {
     const team = rawTeam && displayTeamName(leagueKey, rawTeam);

@@ -1548,6 +1548,9 @@ def parse_scores365_matches(games, league_key, include_live=False):
         # OT goal / shootout goal (confirmed on KHL "Final/SO" games).
         if score is not None and not is_live and SCORES365_OT_STATUS_RE.search(g.get("statusText") or ""):
             match["ot"] = True
+            # Shootout ("Final/SO") - matches.html shows "SO" instead of "OT".
+            if (LEAGUES.get(league_key) or {}).get("sport") == "hockey" and re.search(r"/\s*SO\b", g.get("statusText") or "", re.IGNORECASE):
+                match["status"] = "so"
         pens = None if is_live else _scores365_pens(g)
         if pens:
             match["pens"] = pens
@@ -1802,6 +1805,9 @@ def parse_sofascore_matches(events, league_key, cfg=None, include_live=False):
         # (120, "AP") - matches.html adds an "OT" box under "Final".
         if score is not None and not is_live and status.get("code") in SOFASCORE_OT_STATUS_CODES:
             match["ot"] = True
+            # Shootout (code 120) - matches.html shows "SO" instead of "OT".
+            if (LEAGUES.get(league_key) or {}).get("sport") == "hockey" and status.get("code") == 120:
+                match["status"] = "so"
         if e.get("id") is not None:
             match["source_id"] = f"sofascore:{e['id']}"
         matches.append(match)
@@ -6926,6 +6932,11 @@ MATRIX_TEAMS = {
         # Standings below are UNCHANGED - still scraped from Wikipedia.
         "scores365_competition_id": 92,
         "scores365_team_id": 1115,
+        # Fetched on the same terms as a LEAGUES entry: only while a game is
+        # live or played without a final score (no once-a-day check), shows
+        # live scores, and is skipped when other leagues are named on the
+        # command line.
+        "league_rules": True,
         # Russia spans several time zones (Moscow, Yekaterinburg, Ufa,
         # Krasnoyarsk, Khabarovsk, ...), but the Wikipedia-matrix version
         # of this entry always rendered every match - home AND away - in
@@ -7355,6 +7366,22 @@ def mark_matrix_fetched(data, matrix_key, now):
     data.setdefault("matrix_last_fetch", {})[matrix_key] = now.isoformat()
 
 
+def apply_matrix_live_state(cfg, team_matches, now):
+    """Overlay the 365Scores live feed onto a "league_rules" tracked team's
+    games, as apply_live_state() does for a LEAGUES entry."""
+    if not any(match_maybe_live(m, now) for m in team_matches):
+        return
+    try:
+        games = fetch_scores365_live_games([str(cfg["scores365_competition_id"])])
+    except Exception as e:
+        print(f"  !! live 365Scores fetch failed: {e}", file=sys.stderr)
+        return
+    ids = {m.get("source_id") for m in team_matches}
+    live = [lm for lm in parse_scores365_matches(games, cfg["league_key"], include_live=True)
+            if lm.get("source_id") in ids]
+    report_live_state(*apply_live_state(team_matches, live, now=now))
+
+
 def update_matrix_team_results(data, matrix_key, cfg, now, force=False, debug=False):
     """Fill in one team's results in fixtures.json's matches for its
     league from that league's Wikipedia results-matrix page (see the
@@ -7392,7 +7419,7 @@ def update_matrix_team_results(data, matrix_key, cfg, now, force=False, debug=Fa
     if "scores365_competition_id" in cfg:
         due = (force
                or league_needs_fetch_for(cfg["league_key"], team_matches, now)
-               or matrix_daily_check_due(data, matrix_key, now))
+               or (not cfg.get("league_rules") and matrix_daily_check_due(data, matrix_key, now)))
         if not due:
             print(f"Skipping {team_name} fixtures - none of its {len(team_matches)} stored "
                   f"matches are finished but still missing a score; reusing as-is "
@@ -7400,6 +7427,8 @@ def update_matrix_team_results(data, matrix_key, cfg, now, force=False, debug=Fa
             return False
         pending = [m for m in team_matches if match_needs_score_check(m, now)]
         update_matrix_team_results_scores365(data, cfg, team_matches)
+        if cfg.get("league_rules"):
+            apply_matrix_live_state(cfg, team_matches, now)
         report_pending_score_updates(team_name, pending, team_matches)
         mark_matrix_fetched(data, matrix_key, now)
         return
@@ -7595,6 +7624,8 @@ def update_matrix_team_results_scores365(data, cfg, team_matches):
             updated_schedule += 1
         score = _scores365_final_score(g)
         pens = _scores365_pens(g)
+        if score is not None and m.get("status") == "live":
+            del m["status"]
         if score is not None and (m.get("score") != score or m.get("pens") != pens):
             m["score"] = score
             if pens:
@@ -8081,6 +8112,10 @@ def prune_stale_rescheduled_matches(data):
 
 
 def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
+    # Tracked teams' league keys aren't LEAGUES entries - set them aside for
+    # the MATRIX_TEAMS loop, so the LEAGUES code below never sees them.
+    team_leagues = {k for k in league_keys if k not in LEAGUES}
+    league_keys = [k for k in league_keys if k in LEAGUES]
     data = load_existing()
     data["matches"] = drop_manual_removed_matches(data.get("matches", []))
     apply_manual_match_status(data["matches"])
@@ -8304,6 +8339,8 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
             entry["completed"] = cfg.get("completed", False)
         if cfg.get("completed") and matrix_keys is None:
             continue
+        if cfg.get("league_rules") and matrix_keys is None and cfg["league_key"] not in team_leagues:
+            continue
         checked = None
         try:
             checked = update_matrix_team_results(
@@ -8394,8 +8431,10 @@ def main():
     # tournaments are over and their stored data (matches + standings) is
     # left untouched rather than re-fetched every run. Naming a completed
     # league explicitly still works, for a manual one-off re-check.
-    keys = args.leagues or [k for k, cfg in LEAGUES.items() if not cfg.get("completed")]
-    unknown = [k for k in keys if k not in LEAGUES]
+    team_leagues = [c["league_key"] for c in MATRIX_TEAMS.values()
+                    if c.get("league_rules") and not c.get("completed")]
+    keys = args.leagues or [k for k, cfg in LEAGUES.items() if not cfg.get("completed")] + team_leagues
+    unknown = [k for k in keys if k not in LEAGUES and k not in team_leagues]
     if unknown:
         print(f"Unknown league key(s): {', '.join(unknown)}", file=sys.stderr)
         print("Use --list to see configured leagues.", file=sys.stderr)
