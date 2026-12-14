@@ -1733,13 +1733,18 @@ def fetch_sofascore_live_events(sports):
     """Every currently-live SofaScore event for the given sports ("hockey",
     "basketball", ...). One request per distinct sport; the endpoint returns
     ALL live events in that sport, not just this project's, so callers
-    filter by tournament id."""
+    filter by tournament id.
+
+    Only "inprogress" events are returned: the live feed can still list a
+    game for a moment after it ends, and a finished event must be left to
+    the season fetch - otherwise apply_live_state() would re-flag a real
+    final as live."""
     slugs = {SOFASCORE_SPORT_SLUGS.get(s) for s in sports} - {None}
     events = []
     for slug in sorted(slugs):
         data = fetch_sofascore_json(f"/sport/{slug}/events/live")
         events.extend((data or {}).get("events", []))
-    return events
+    return [e for e in events if (e.get("status") or {}).get("type") == "inprogress"]
 
 
 def fetch_live_matches(league_keys):
@@ -1786,6 +1791,18 @@ def fetch_live_matches(league_keys):
     return live_by_league
 
 
+def report_live_state(updated, awaiting):
+    """One line per league whose live scores moved this run, or that's
+    still holding a running score while waiting for the final - the
+    per-game detail behind "-> live:" in the run output."""
+    if not (updated or awaiting):
+        return
+    note = f"{updated} live score(s) updated"
+    if awaiting:
+        note += f", {awaiting} still awaiting the final score"
+    print(f"  -> live: {note}")
+
+
 def apply_live_state(matches, live_matches, previous_live=(), now=None):
     """Overlay this run's live scores onto a league's freshly merged
     matches, in place.
@@ -1809,6 +1826,12 @@ def apply_live_state(matches, live_matches, previous_live=(), now=None):
     live_ids = set()
     updated = 0
     for lm in live_matches:
+        if lm.get("status") != "live":
+            # Only a genuinely in-progress game belongs here. A final that
+            # leaked in from the live feed must not be flagged live (nor
+            # overwrite the season fetch's result), or the league would be
+            # re-fetched for hours over a game that's already over.
+            continue
         sid = lm.get("source_id")
         if not sid:
             continue
@@ -5325,6 +5348,15 @@ def fetch_attendance_table(cfg, key):
 # re-fetch a whole league).
 MATCH_COMPLETION_BUFFER = timedelta(hours=2.5)
 
+# How far after its scheduled kickoff a match is still worth asking the
+# live feeds about (see match_maybe_live()). This is not another guess at
+# how long a game lasts - it only decides whether the live endpoints get
+# queried at all. The sources themselves say whether a game is still
+# running, so a game running past MATCH_COMPLETION_BUFFER (a long
+# overtime, a delayed start, a sevens final going to extra time) is still
+# covered as long as we keep asking.
+LIVE_LOOKBACK = timedelta(hours=8)
+
 
 def _match_instant(m):
     """Best-effort datetime for a match, for the fetch-worthiness checks
@@ -5451,6 +5483,26 @@ def match_in_progress(m, now):
     if instant is None:
         return False
     return instant <= now <= instant + MATCH_COMPLETION_BUFFER
+
+
+def match_maybe_live(m, now):
+    """True if the live feeds are worth asking about this match - i.e. it
+    can't be ruled out as still under way. Deliberately wider than
+    match_in_progress(): that one is the "surely it's over by now" clock
+    used to decide whether a missing score is suspicious, whereas this one
+    only decides whether the live endpoints get queried. A game can start
+    early, start late (weather, venue, the previous game going long), or
+    run well past MATCH_COMPLETION_BUFFER in overtime - and only the source
+    knows which, so keep asking across a window wide enough to contain all
+    of that, and let the source's own status settle it."""
+    if m.get("status") == "postponed":
+        return False
+    if m.get("status") == "live":
+        return True
+    instant = _match_instant(m)
+    if instant is None:
+        return False
+    return instant - MATCH_COMPLETION_BUFFER <= now <= instant + LIVE_LOOKBACK
 
 
 def league_needs_fetch(cached_matches, now):
@@ -7790,8 +7842,7 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
     # extra requests off every quiet run.
     live_keys = set(league_keys)
     needs_live = any(
-        m.get("league") in live_keys
-        and (match_in_progress(m, now) or m.get("status") == "live")
+        m.get("league") in live_keys and match_maybe_live(m, now)
         for m in data.get("matches", []))
     live_by_league = fetch_live_matches(league_keys) if needs_live else {}
 
@@ -7836,6 +7887,15 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
             print(f"Skipping {cfg['name']} - none of its {len(cached)} stored "
                   f"matches are in progress, finished but missing a score; reusing fixtures, "
                   f"standings and bracket as-is (use --force to check anyway)")
+            # The season feed has nothing new for us, but the live feeds
+            # might: a game that kicked off early or late, or is running
+            # long, still has to update without waiting for a finished
+            # result. These requests were already made above - applying
+            # them here touches no network at all.
+            report_live_state(*apply_live_state(
+                cached, live_by_league.get(key, []),
+                previous_live=[m for m in cached if m.get("status") == "live"],
+                now=now))
             data["matches"].extend(cached)
             data["leagues"].setdefault(
                 key, {"name": cfg["name"], "sport": cfg["sport"], "completed": cfg.get("completed", False)})
@@ -7909,11 +7969,7 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
                 merged, live_by_league.get(key, []),
                 previous_live=[m for m in cached if m.get("status") == "live"],
                 now=now)
-            if live_updated or live_awaiting:
-                note = f"{live_updated} live score(s) updated"
-                if live_awaiting:
-                    note += f", {live_awaiting} still awaiting the final score"
-                print(f"  -> live: {note}")
+            report_live_state(live_updated, live_awaiting)
             report_pending_score_updates(cfg["name"], pending, merged)
 
             data["matches"].extend(merged)

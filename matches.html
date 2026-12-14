@@ -1173,21 +1173,15 @@ function enrichMatch(m) {
 }
 
 // How long after kickoff a match is still considered "live" for display
-// purposes. This is a fallback display heuristic: most sources only give
-// us date/time/score, so a match still shows LIVE for up to this long
-// after its scheduled kickoff even if it actually finished early, and
-// flips to FT/upcoming outside this window based on whether a score has
-// been parsed. A source that reports a real live/final signal sets
-// m.status = 'live', which wins over this - see getMatchStatus().
+// purposes when the source doesn't tell us. Leagues with a live source
+// (365Scores/SofaScore) never reach this: fetch_fixtures.py writes
+// m.status = 'live' from the source's own status while the game is being
+// played, and that wins outright - see getMatchStatus(). Everything else
+// (the Wikipedia-backed leagues) only gives us date/time/score, so a match
+// still shows LIVE for up to this long after its scheduled kickoff even if
+// it actually finished early, and flips to FT/upcoming outside this window
+// based on whether a score has been parsed.
 const LIVE_WINDOW_MS = 2 * 60 * 60 * 1000; // 2 hours
-// A stated live flag is trusted well past the window above (overtime, a
-// shootout, a long stoppage), but not forever: fetch_fixtures.py keeps
-// re-checking a live game until its final score lands, and gives up on
-// the carry-over after 12 hours (LIVE_SCORE_MAX_AGE there). Matching that
-// here means the two flip together - until then the match reads LIVE,
-// after it there's no score left to show, so it falls back to the normal
-// score-based logic instead of badging a provisional score FT.
-const LIVE_FLAG_MAX_MS = 12 * 60 * 60 * 1000; // 12 hours
 // Rugby sevens games are two 7-minute halves - LIVE for 22 minutes after
 // kickoff (allowing for half-time, stoppages and extra time) instead.
 // Matched by league-key prefix (svns-2027, and an svns3-... tier later).
@@ -1201,14 +1195,16 @@ function liveWindowMs(m) {
 function getMatchStatus(m, now) {
   // Set by fetch_fixtures.py's MANUAL_MATCH_STATUS.
   if (m.status === 'postponed') return 'postponed';
-  // Set by fetch_fixtures.py's live feed while a game is in progress (see
-  // apply_live_state) - trust it over the kickoff+window heuristic below,
-  // which overtime or a long stoppage can outlast. Only up to a point: a
-  // live score whose final never arrived would otherwise say LIVE forever,
-  // so a stale flag falls through to the normal score-based logic.
-  if (m.status === 'live') {
-    if (!m.utc || now - new Date(m.utc) <= LIVE_FLAG_MAX_MS) return 'live';
-  }
+  // Set by fetch_fixtures.py from the source's own live status (365Scores
+  // statusGroup 3, SofaScore status "inprogress") while a game is being
+  // played - see apply_live_state(). The source is the only thing that
+  // actually knows whether a game is over, so this wins outright and with
+  // no time limit: overtime, a shootout, a long stoppage or a sevens final
+  // going to extra time all outlast any fixed window, and a match wrongly
+  // marked finished is a match that stops being re-fetched. An API league
+  // therefore never falls through to the elapsed-time estimate below; the
+  // flag is cleared by a real final score, never by the clock.
+  if (m.status === 'live') return 'live';
   // No usable kickoff instant - fall back to score-only logic (old behavior)
   if (!m.utc) {
     return (m.score !== null && m.score !== undefined) ? 'final' : 'upcoming';
