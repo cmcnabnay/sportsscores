@@ -161,6 +161,32 @@ EPCR_WIKI_TO_SOFASCORE = {
     "Zebre Parma": "Zebre",
 }
 
+# EuroLeague's regular-season article -> SofaScore's club spellings, for
+# the attendances the SofaScore feed doesn't carry. The page is faithful
+# to each round's sponsor name (and has a couple of typos: "Meridanbet",
+# "Panathianikos"), so several clubs need more than one entry. Baskonia's
+# "Kosner Baskonia" spelling is already resolved by TEAM_NAME_ALIASES.
+EUROLEAGUE_WIKI_TO_SOFASCORE = {
+    "Armani Olimpia Milan": "Olimpia Milano",
+    "Baskonia": "Baskonia Vitoria",
+    "Beşiktaş": "Beşiktaş JK",
+    "Beşiktaş Fuzul": "Beşiktaş JK",
+    "Crvena zvezda Meridanbet": "KK Crvena zvezda",
+    "Crvena zvezda Meridianbet": "KK Crvena zvezda",
+    "Dubai Basketball": "BC Dubai",
+    "FC Barcelona": "Barcelona",
+    "FC Bayern Munich": "Bayern Munich",
+    "Hapoel IBI Tel Aviv": "Hapoel Tel-Aviv",
+    "LDLC ASVEL": "ASVEL Villeurbanne",
+    "Maccabi Rapyd Tel Aviv": "Maccabi Tel Aviv",
+    "Olympiacos": "Olympiacos BC",
+    "Panathianikos AKTOR": "Panathinaikos BC",
+    "Panathinaikos AKTOR": "Panathinaikos BC",
+    "Partizan Mozzart Bet": "KK Partizan Mozzart Bet",
+    "Žalgiris": "Kauno Žalgiris",
+    "Žalgiris Kaunas": "Kauno Žalgiris",
+}
+
 LEAGUES = {
     "u20-jwc-2026": {
         "name": "World Rugby Junior World Championship 2026",
@@ -575,7 +601,38 @@ LEAGUES = {
         "parser": "sofascore",
         "sofascore_tournament_id": 25920,
         "sofascore_season_id": 104710,
-        "standings": {"sofascore_tournament_id": 25920, "sofascore_season_id": 104710},
+        "attendance_page": {
+            "page": "2026–27 Rugby Europe Trophy",
+            "parser": "rugbybox",
+            # The page's {{ru|CODE}} sides come out as bare codes from
+            # parse_rugbybox_matches() when RUGBY_COUNTRY_CODES doesn't
+            # cover them; map the six to SofaScore's full country names.
+            "name_map": {
+                "CZE": "Czech Republic",
+                "DEN": "Denmark",
+                "GER": "Germany",
+                "LTU": "Lithuania",
+                "MLT": "Malta",
+                "SWE": "Sweden",
+            },
+        },
+        "standings": {
+            "sofascore_tournament_id": 25920,
+            "sofascore_season_id": 104710,
+            # SofaScore returns the same six rows twice: the current
+            # season's table and the two-year aggregate used for
+            # promotion/relegation. Only the season table is shown.
+            "ignore_groups": ["2 Year Table"],
+            # The page's own qualification colours (Module:Sports table's
+            # result1 = C, result4 = RPO, result5/6 = R): one champion
+            # into the promotion play-off, one into the relegation
+            # play-off, the bottom two relegated to the Conference.
+            "zones": [
+                (1, 1, "#ccffcc", "Champions and advances to Promotion play-off"),
+                (4, 4, "#ffcccc", "Advances to Relegation play-off"),
+                (5, 6, "#FFBBBB", "Relegated to Rugby Europe Conference"),
+            ],
+        },
     },
     "nrl-2026": {
         "name": "NRL 2026",
@@ -1027,6 +1084,13 @@ LEAGUES = {
         "parser": "sofascore",
         "sofascore_tournament_id": 138,
         "sofascore_season_id": 99582,
+        # Fixtures/scores/venues from SofaScore; per-match attendances
+        # from the regular-season article's basketballbox templates.
+        "attendance_page": {
+            "page": "2026–27 EuroLeague regular season",
+            "parser": "basketballbox_club",
+            "name_map": EUROLEAGUE_WIKI_TO_SOFASCORE,
+        },
         "standings": {"sofascore_tournament_id": 138, "sofascore_season_id": 99582},
     },
     "eurocup-2026-27": {
@@ -1939,6 +2003,7 @@ def fetch_sofascore_standings_groups(cfg, key):
     data = fetch_sofascore_json(
         f"/unique-tournament/{standings_cfg['sofascore_tournament_id']}"
         f"/season/{standings_cfg['sofascore_season_id']}/standings/total")
+    ignore = [s.lower() for s in (standings_cfg.get("ignore_groups") or [])]
     result = {}
     for table in (data or {}).get("standings", []):
         rows_out = []
@@ -1970,6 +2035,10 @@ def fetch_sofascore_standings_groups(cfg, key):
             label = table.get("name") or cfg["name"]
             if len(data["standings"]) > 1:
                 label = label.rsplit(", ", 1)[-1]
+            # Some feeds repeat the same competition as an extra table
+            # (Rugby Europe Trophy's "2 Year Table") - ignored by name.
+            if any(s in label.lower() for s in ignore):
+                continue
             result[label] = {"rows": rows_out, "legend": {}}
     return result
 
@@ -4264,6 +4333,40 @@ def parse_basketballbox_matches(wikitext: str, league_key: str, cfg: dict):
     city, the 'location' field's country, or the home team's country, so
     DST is applied correctly for each match's actual date.
     """
+    return _parse_basketballbox_matches(wikitext, league_key, cfg, club_names=False)
+
+
+def parse_basketballbox_club_matches(wikitext: str, league_key: str, cfg: dict):
+    """Parse the same {{basketballbox collapsible}} template as it's
+    written on club-competition pages (EuroLeague's regular-season
+    article): teamA/teamB hold full club names through ordinary wikilinks
+    - "'''[[Dubai Basketball]]''' {{#invoke:bka|icon|UAE}}" - instead of
+    the {{bk|CODE}} country codes, and the host city is in "place" rather
+    than "location".
+
+    Only wired up as an attendance_page parser (see
+    fill_match_details_from_page): the fixtures and scores come from
+    SofaScore, and the article supplies the per-match attendances it
+    doesn't have.
+    """
+    return _parse_basketballbox_matches(wikitext, league_key, cfg, club_names=True)
+
+
+BASKETBALL_INVOKE_ICON_RE = re.compile(r"\{\{#invoke:[^{}]*\}\}")
+
+
+def _clean_basketball_club_cell(raw):
+    """Team name from a club-competition basketballbox cell: an ordinary
+    wikilink, sometimes bolded as the winner, beside an
+    {{#invoke:bka|icon|XXX}} flag template."""
+    raw = BASKETBALL_INVOKE_ICON_RE.sub("", raw)
+    raw = strip_flag_templates(raw)
+    return clean_team_name(strip_wikilinks(raw).replace("'''", ""))
+
+
+def _parse_basketballbox_matches(wikitext, league_key, cfg, club_names):
+    """Shared body of the two public parsers above - see
+    parse_basketballbox_matches() for the template's shape."""
     matches = []
     code_pattern = re.compile(r"\{\{bk(?:-rt)?\|([A-Za-z]{2,4})")
 
@@ -4277,13 +4380,18 @@ def parse_basketballbox_matches(wikitext: str, league_key: str, cfg: dict):
 
         teamA_raw = field.get("teama", "")
         teamB_raw = field.get("teamb", "")
-        mA = code_pattern.search(teamA_raw)
-        mB = code_pattern.search(teamB_raw)
-        if not mA or not mB:
-            continue
-
-        home = BASKETBALL_COUNTRY_CODES.get(mA.group(1).upper(), mA.group(1).upper())
-        away = BASKETBALL_COUNTRY_CODES.get(mB.group(1).upper(), mB.group(1).upper())
+        if club_names:
+            home = _clean_basketball_club_cell(teamA_raw)
+            away = _clean_basketball_club_cell(teamB_raw)
+            if not home or not away:
+                continue
+        else:
+            mA = code_pattern.search(teamA_raw)
+            mB = code_pattern.search(teamB_raw)
+            if not mA or not mB:
+                continue
+            home = BASKETBALL_COUNTRY_CODES.get(mA.group(1).upper(), mA.group(1).upper())
+            away = BASKETBALL_COUNTRY_CODES.get(mB.group(1).upper(), mB.group(1).upper())
 
         score_a = field.get("scorea", "").replace("'''", "").strip()
         score_b = field.get("scoreb", "").replace("'''", "").strip()
@@ -4296,7 +4404,10 @@ def parse_basketballbox_matches(wikitext: str, league_key: str, cfg: dict):
         venue = strip_citations(strip_wikilinks(field.get("arena", "")))
         venue = venue if venue else None
 
-        location = strip_citations(strip_wikilinks(field.get("location", "")))
+        # Country pages say "location"; club pages put the host city in
+        # "place".
+        location = strip_citations(strip_wikilinks(
+            field.get("place" if club_names else "location", "")))
 
         # Prefer a specific host city (handles multi-timezone countries
         # like Australia/Perth), then a country named directly in the
@@ -5665,6 +5776,8 @@ ATTENDANCE_TRACKED_LEAGUES = {
     "nations-championship-2026",  # World Rugby Nations Championship
     "super-league-2026",
     "rlwc-2026",  # attendance from Wikipedia, score from SofaScore
+    "euroleague-2026-27",  # attendance from the regular-season article
+    "rugby-europe-trophy-2026",  # attendance from the RE Trophy article
     "champions-cup-2026",  # attendance from the Wikipedia pool-stage page
     "challenge-cup-2026",  # attendance from the Wikipedia pool-stage page
     "fiba-wcq-africa-2027",
@@ -7589,8 +7702,10 @@ def fetch_scores365_game(game_id):
 
 _EXTRA_PAGE_PARSERS = {
     "rugbyleaguebox": parse_rugbyleaguebox_matches,
+    "rugbybox": parse_rugbybox_matches,
     "rugbybox2": parse_rugbybox2_matches,
     "rugbybox_club": parse_rugbybox_club_matches,
+    "basketballbox_club": parse_basketballbox_club_matches,
 }
 
 

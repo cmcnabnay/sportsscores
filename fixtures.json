@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-14T01:38:58+00:00",
+  "updated": "2026-12-14T01:44:40+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -12738,7 +12738,7 @@
             "against": 72,
             "diff": 42,
             "points": 14,
-            "highlight": null
+            "highlight": "#ccffcc"
           },
           {
             "team": "Malta",
@@ -12774,7 +12774,7 @@
             "against": 89,
             "diff": 33,
             "points": 5,
-            "highlight": null
+            "highlight": "#ffcccc"
           },
           {
             "team": "Denmark",
@@ -12786,7 +12786,7 @@
             "against": 154,
             "diff": -94,
             "points": 0,
-            "highlight": null
+            "highlight": "#FFBBBB"
           },
           {
             "team": "Lithuania",
@@ -12798,87 +12798,14 @@
             "against": 145,
             "diff": -96,
             "points": 0,
-            "highlight": null
+            "highlight": "#FFBBBB"
           }
         ],
-        "legend": {}
-      },
-      "Rugby Europe Trophy - 2 Year Table": {
-        "rows": [
-          {
-            "team": "Czech Republic",
-            "played": 3,
-            "win": 3,
-            "draw": null,
-            "loss": 0,
-            "for": 114,
-            "against": 72,
-            "diff": 42,
-            "points": 14,
-            "highlight": null
-          },
-          {
-            "team": "Malta",
-            "played": 3,
-            "win": 3,
-            "draw": null,
-            "loss": 0,
-            "for": 109,
-            "against": 80,
-            "diff": 29,
-            "points": 12,
-            "highlight": null
-          },
-          {
-            "team": "Germany",
-            "played": 3,
-            "win": 2,
-            "draw": null,
-            "loss": 1,
-            "for": 149,
-            "against": 63,
-            "diff": 86,
-            "points": 10,
-            "highlight": null
-          },
-          {
-            "team": "Sweden",
-            "played": 3,
-            "win": 1,
-            "draw": null,
-            "loss": 2,
-            "for": 122,
-            "against": 89,
-            "diff": 33,
-            "points": 5,
-            "highlight": null
-          },
-          {
-            "team": "Denmark",
-            "played": 3,
-            "win": 0,
-            "draw": null,
-            "loss": 3,
-            "for": 60,
-            "against": 154,
-            "diff": -94,
-            "points": 0,
-            "highlight": null
-          },
-          {
-            "team": "Lithuania",
-            "played": 3,
-            "win": 0,
-            "draw": null,
-            "loss": 3,
-            "for": 49,
-            "against": 145,
-            "diff": -96,
-            "points": 0,
-            "highlight": null
-          }
-        ],
-        "legend": {}
+        "legend": {
+          "#ccffcc": "Champions and advances to Promotion play-off",
+          "#ffcccc": "Advances to Relegation play-off",
+          "#FFBBBB": "Relegated to Rugby Europe Conference"
+        }
       }
     },
     "svns-2027": {
@@ -13430,7 +13357,7 @@
   },
   "matrix_last_fetch": {
     "velez": "2026-12-14T00:32:37.990462+00:00",
-    "torpedo": "2026-12-14T01:33:46.312045+00:00",
+    "torpedo": "2026-12-14T01:43:58.973084+00:00",
     "velez:playoffs": "2026-12-14T00:32:37.990462+00:00"
   },
   "matches": [
@@ -30312,7 +30239,7 @@
       "time": "16:00",
       "utc": "2026-09-24T16:00:00+00:00",
       "venue": "Coca-Cola Arena",
-      "attendance": null,
+      "attendance": "7269",
       "source_id": "sofascore:16670551"
     },
     {
@@ -30474,7 +30401,7 @@
       "time": "18:00",
       "utc": "2026-09-24T18:00:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "16420",
       "source_id": "sofascore:16670558"
     },
     {
@@ -30486,7 +30413,7 @@
       "time": "18:15",
       "utc": "2026-09-24T18:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "17013",
       "source_id": "sofascore:16670550"
     },
     {
@@ -30498,7 +30425,7 @@
       "time": "18:30",
       "utc": "2026-09-24T18:30:00+00:00",
       "venue": "Fernando Buesa Arena",
-      "attendance": null,
+      "attendance": "6848",
       "source_id": "sofascore:16670561"
     },
     {
@@ -30510,7 +30437,7 @@
       "time": "18:30",
       "utc": "2026-09-24T18:30:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": null,
+      "attendance": "5621",
       "source_id": "sofascore:16670562"
     },
     {
@@ -30522,7 +30449,7 @@
       "time": "18:45",
       "utc": "2026-09-24T18:45:00+00:00",
       "venue": "LDLC Arena",
-      "attendance": null,
+      "attendance": "7105",
       "source_id": "sofascore:16670549"
     },
     {
@@ -30690,7 +30617,7 @@
       "time": "17:00",
       "utc": "2026-09-25T17:00:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "5103",
       "source_id": "sofascore:16670556"
     },
     {
@@ -30836,7 +30763,7 @@
       "time": "17:45",
       "utc": "2026-09-25T17:45:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "8850",
       "source_id": "sofascore:16670555"
     },
     {
@@ -30969,7 +30896,7 @@
       "time": "18:45",
       "utc": "2026-09-25T18:45:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "13783",
       "source_id": "sofascore:16670565"
     },
     {
@@ -32298,7 +32225,7 @@
       "time": "16:00",
       "utc": "2026-09-29T16:00:00+00:00",
       "venue": "Coca-Cola Arena",
-      "attendance": null,
+      "attendance": "7313",
       "source_id": "sofascore:16670564"
     },
     {
@@ -32334,7 +32261,7 @@
       "time": "17:00",
       "utc": "2026-09-29T17:00:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "8087",
       "source_id": "sofascore:16670559"
     },
     {
@@ -32346,7 +32273,7 @@
       "time": "17:00",
       "utc": "2026-09-29T17:00:00+00:00",
       "venue": "Žalgirio Arena",
-      "attendance": null,
+      "attendance": "15267",
       "source_id": "sofascore:16670547"
     },
     {
@@ -32418,7 +32345,7 @@
       "time": "17:45",
       "utc": "2026-09-29T17:45:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "8133",
       "source_id": "sofascore:16670563"
     },
     {
@@ -32430,7 +32357,7 @@
       "time": "18:00",
       "utc": "2026-09-29T18:00:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "14247",
       "source_id": "sofascore:16670546"
     },
     {
@@ -32454,7 +32381,7 @@
       "time": "18:30",
       "utc": "2026-09-29T18:30:00+00:00",
       "venue": "Roig Arena",
-      "attendance": null,
+      "attendance": "12156",
       "source_id": "sofascore:16670553"
     },
     {
@@ -32466,7 +32393,7 @@
       "time": "18:30",
       "utc": "2026-09-29T18:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "6950",
       "source_id": "sofascore:16670552"
     },
     {
@@ -32490,7 +32417,7 @@
       "time": "18:45",
       "utc": "2026-09-29T18:45:00+00:00",
       "venue": "Porte de La Chapelle Arena",
-      "attendance": null,
+      "attendance": "5680",
       "source_id": "sofascore:16670548"
     },
     {
@@ -32742,7 +32669,7 @@
       "time": "18:05",
       "utc": "2026-09-30T18:05:00+00:00",
       "venue": "Aleksandar Nikolic Hall",
-      "attendance": null,
+      "attendance": "427",
       "source_id": "sofascore:16670557"
     },
     {
@@ -32754,7 +32681,7 @@
       "time": "18:15",
       "utc": "2026-09-30T18:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "15733",
       "source_id": "sofascore:16670554"
     },
     {
@@ -32961,7 +32888,7 @@
       "time": "18:00",
       "utc": "2026-10-01T18:00:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "14081",
       "source_id": "sofascore:16670569"
     },
     {
@@ -32985,7 +32912,7 @@
       "time": "18:45",
       "utc": "2026-10-01T18:45:00+00:00",
       "venue": "Porte de La Chapelle Arena",
-      "attendance": null,
+      "attendance": "3746",
       "source_id": "sofascore:16670572"
     },
     {
@@ -33142,7 +33069,7 @@
       "time": "17:00",
       "utc": "2026-10-02T17:00:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "8500",
       "source_id": "sofascore:16667984"
     },
     {
@@ -33226,7 +33153,7 @@
       "time": "17:45",
       "utc": "2026-10-02T17:45:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "8497",
       "source_id": "sofascore:16670571"
     },
     {
@@ -33250,7 +33177,7 @@
       "time": "18:00",
       "utc": "2026-10-02T18:00:00+00:00",
       "venue": "LDLC Arena",
-      "attendance": null,
+      "attendance": "8125",
       "source_id": "sofascore:16670570"
     },
     {
@@ -33262,7 +33189,7 @@
       "time": "18:00",
       "utc": "2026-10-02T18:00:00+00:00",
       "venue": "SAP Garden",
-      "attendance": null,
+      "attendance": "11500",
       "source_id": "sofascore:16670576"
     },
     {
@@ -33286,7 +33213,7 @@
       "time": "18:15",
       "utc": "2026-10-02T18:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "17003",
       "source_id": "sofascore:16670573"
     },
     {
@@ -33298,7 +33225,7 @@
       "time": "18:30",
       "utc": "2026-10-02T18:30:00+00:00",
       "venue": "Fernando Buesa Arena",
-      "attendance": null,
+      "attendance": "7283",
       "source_id": "sofascore:16670574"
     },
     {
@@ -35377,7 +35304,7 @@
       "time": "18:45",
       "utc": "2026-10-07T18:45:00+00:00",
       "venue": "Porte de La Chapelle Arena",
-      "attendance": null,
+      "attendance": "6628",
       "source_id": "sofascore:16670575"
     },
     {
@@ -35426,7 +35353,7 @@
       "time": "16:00",
       "utc": "2026-10-08T16:00:00+00:00",
       "venue": "Coca-Cola Arena",
-      "attendance": null,
+      "attendance": "5270",
       "source_id": "sofascore:16670582"
     },
     {
@@ -35438,7 +35365,7 @@
       "time": "16:00",
       "utc": "2026-10-08T16:00:00+00:00",
       "venue": "Aleksandar Nikolic Hall",
-      "attendance": null,
+      "attendance": "254",
       "source_id": "sofascore:16670577"
     },
     {
@@ -35582,7 +35509,7 @@
       "time": "18:00",
       "utc": "2026-10-08T18:00:00+00:00",
       "venue": "SAP Garden",
-      "attendance": null,
+      "attendance": "10374",
       "source_id": "sofascore:16670579"
     },
     {
@@ -35594,7 +35521,7 @@
       "time": "18:15",
       "utc": "2026-10-08T18:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "18768",
       "source_id": "sofascore:16670578"
     },
     {
@@ -35618,7 +35545,7 @@
       "time": "18:45",
       "utc": "2026-10-08T18:45:00+00:00",
       "venue": "Movistar Arena",
-      "attendance": null,
+      "attendance": "8579",
       "source_id": "sofascore:16670581"
     },
     {
@@ -35908,7 +35835,7 @@
       "time": "18:15",
       "utc": "2026-10-09T18:15:00+00:00",
       "venue": "SUNEL Arena",
-      "attendance": null,
+      "attendance": "5935",
       "source_id": "sofascore:16670590"
     },
     {
@@ -35920,7 +35847,7 @@
       "time": "18:30",
       "utc": "2026-10-09T18:30:00+00:00",
       "venue": "Fernando Buesa Arena",
-      "attendance": null,
+      "attendance": "7351",
       "source_id": "sofascore:16670583"
     },
     {
@@ -35932,7 +35859,7 @@
       "time": "18:30",
       "utc": "2026-10-09T18:30:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": null,
+      "attendance": "4346",
       "source_id": "sofascore:16670586"
     },
     {
@@ -37290,7 +37217,7 @@
       "time": "17:45",
       "utc": "2026-10-13T17:45:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "7214",
       "source_id": "sofascore:16670585"
     },
     {
@@ -37338,7 +37265,7 @@
       "time": "18:00",
       "utc": "2026-10-13T18:00:00+00:00",
       "venue": "Astroballe",
-      "attendance": null,
+      "attendance": "5282",
       "source_id": "sofascore:16670584"
     },
     {
@@ -37387,7 +37314,7 @@
       "time": "18:30",
       "utc": "2026-10-13T18:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "6604",
       "source_id": "sofascore:16670588"
     },
     {
@@ -37399,7 +37326,7 @@
       "time": "18:30",
       "utc": "2026-10-13T18:30:00+00:00",
       "venue": "Fernando Buesa Arena",
-      "attendance": null,
+      "attendance": "6290",
       "source_id": "sofascore:16670587"
     },
     {
@@ -37411,7 +37338,7 @@
       "time": "18:30",
       "utc": "2026-10-13T18:30:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "20073",
       "source_id": "sofascore:16670593"
     },
     {
@@ -37423,7 +37350,7 @@
       "time": "18:30",
       "utc": "2026-10-13T18:30:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": null,
+      "attendance": "3637",
       "source_id": "sofascore:16670589"
     },
     {
@@ -37447,7 +37374,7 @@
       "time": "19:00",
       "utc": "2026-10-13T19:00:00+00:00",
       "venue": "Roig Arena",
-      "attendance": null,
+      "attendance": "13054",
       "ot": true,
       "source_id": "sofascore:16670591"
     },
@@ -37570,7 +37497,7 @@
       "time": "16:00",
       "utc": "2026-10-14T16:00:00+00:00",
       "venue": "Arena Sofia",
-      "attendance": null,
+      "attendance": "218",
       "source_id": "sofascore:16670592"
     },
     {
@@ -37846,7 +37773,7 @@
       "time": "17:30",
       "utc": "2026-10-14T17:30:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "3603",
       "source_id": "sofascore:16670594"
     },
     {
@@ -37942,7 +37869,7 @@
       "time": "18:45",
       "utc": "2026-10-14T18:45:00+00:00",
       "venue": "Porte de La Chapelle Arena",
-      "attendance": null,
+      "attendance": "5343",
       "source_id": "sofascore:16670595"
     },
     {
@@ -38150,7 +38077,7 @@
       "time": "17:45",
       "utc": "2026-10-15T17:45:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "8176",
       "source_id": "sofascore:16670596"
     },
     {
@@ -38162,7 +38089,7 @@
       "time": "18:30",
       "utc": "2026-10-15T18:30:00+00:00",
       "venue": "Roig Arena",
-      "attendance": null,
+      "attendance": "10361",
       "source_id": "sofascore:16670599"
     },
     {
@@ -38174,7 +38101,7 @@
       "time": "18:30",
       "utc": "2026-10-15T18:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "5891",
       "source_id": "sofascore:16670598"
     },
     {
@@ -38198,7 +38125,7 @@
       "time": "19:00",
       "utc": "2026-10-15T19:00:00+00:00",
       "venue": "Movistar Arena",
-      "attendance": null,
+      "attendance": "6723",
       "source_id": "sofascore:16670597"
     },
     {
@@ -38369,7 +38296,7 @@
       "time": "17:00",
       "utc": "2026-10-16T17:00:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "5206",
       "source_id": "sofascore:16670600"
     },
     {
@@ -38381,7 +38308,7 @@
       "time": "17:00",
       "utc": "2026-10-16T17:00:00+00:00",
       "venue": "Žalgirio Arena",
-      "attendance": null,
+      "attendance": "15133",
       "source_id": "sofascore:16670601"
     },
     {
@@ -38514,7 +38441,7 @@
       "time": "18:00",
       "utc": "2026-10-16T18:00:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "16124",
       "source_id": "sofascore:16665307"
     },
     {
@@ -38538,7 +38465,7 @@
       "time": "18:15",
       "utc": "2026-10-16T18:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "17015",
       "source_id": "sofascore:16665308"
     },
     {
@@ -38550,7 +38477,7 @@
       "time": "18:30",
       "utc": "2026-10-16T18:30:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": null,
+      "attendance": "5394",
       "ot": true,
       "source_id": "sofascore:16665309"
     },
@@ -38563,7 +38490,7 @@
       "time": "18:30",
       "utc": "2026-10-16T18:30:00+00:00",
       "venue": "PalaDozza",
-      "attendance": null,
+      "attendance": "5471",
       "source_id": "sofascore:16665313"
     },
     {
@@ -40205,7 +40132,7 @@
       "time": "16:00",
       "utc": "2026-10-21T16:00:00+00:00",
       "venue": "Arena Sofia",
-      "attendance": null,
+      "attendance": "432",
       "source_id": "sofascore:16665311"
     },
     {
@@ -40737,7 +40664,7 @@
       "time": "17:30",
       "utc": "2026-10-22T17:30:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "4325",
       "source_id": "sofascore:16665310"
     },
     {
@@ -40749,7 +40676,7 @@
       "time": "18:00",
       "utc": "2026-10-22T18:00:00+00:00",
       "venue": "SAP Garden",
-      "attendance": null,
+      "attendance": "9154",
       "source_id": "sofascore:16665316"
     },
     {
@@ -40761,7 +40688,7 @@
       "time": "18:05",
       "utc": "2026-10-22T18:05:00+00:00",
       "venue": "Aleksandar Nikolic Hall",
-      "attendance": null,
+      "attendance": "102",
       "source_id": "sofascore:16665312"
     },
     {
@@ -40773,7 +40700,7 @@
       "time": "18:15",
       "utc": "2026-10-22T18:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "14633",
       "source_id": "sofascore:16665314"
     },
     {
@@ -40785,7 +40712,7 @@
       "time": "18:30",
       "utc": "2026-10-22T18:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "6657",
       "source_id": "sofascore:16665315"
     },
     {
@@ -40797,7 +40724,7 @@
       "time": "18:45",
       "utc": "2026-10-22T18:45:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "19102",
       "ot": true,
       "source_id": "sofascore:16665317"
     },
@@ -40967,7 +40894,7 @@
       "time": "17:00",
       "utc": "2026-10-23T17:00:00+00:00",
       "venue": "Žalgirio Arena",
-      "attendance": null,
+      "attendance": "14834",
       "source_id": "sofascore:16665318"
     },
     {
@@ -41147,7 +41074,7 @@
       "time": "18:15",
       "utc": "2026-10-23T18:15:00+00:00",
       "venue": "SUNEL Arena",
-      "attendance": null,
+      "attendance": "7214",
       "source_id": "sofascore:16665320"
     },
     {
@@ -41219,7 +41146,7 @@
       "time": "18:45",
       "utc": "2026-10-23T18:45:00+00:00",
       "venue": "Porte de La Chapelle Arena",
-      "attendance": null,
+      "attendance": "8042",
       "source_id": "sofascore:16665319"
     },
     {
@@ -42366,7 +42293,7 @@
       "time": "16:00",
       "utc": "2026-10-27T16:00:00+00:00",
       "venue": "Coca-Cola Arena",
-      "attendance": null,
+      "attendance": "5900",
       "source_id": "sofascore:16665322"
     },
     {
@@ -42572,7 +42499,7 @@
       "time": "19:00",
       "utc": "2026-10-27T19:00:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "11765",
       "source_id": "sofascore:16665321"
     },
     {
@@ -42584,7 +42511,7 @@
       "time": "19:00",
       "utc": "2026-10-27T19:00:00+00:00",
       "venue": "SAP Garden",
-      "attendance": null,
+      "attendance": "11124",
       "source_id": "sofascore:16665325"
     },
     {
@@ -42632,7 +42559,7 @@
       "time": "19:15",
       "utc": "2026-10-27T19:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "17088",
       "source_id": "sofascore:16665323"
     },
     {
@@ -42656,7 +42583,7 @@
       "time": "19:30",
       "utc": "2026-10-27T19:30:00+00:00",
       "venue": "Roig Arena",
-      "attendance": null,
+      "attendance": "13177",
       "source_id": "sofascore:16665324"
     },
     {
@@ -42668,7 +42595,7 @@
       "time": "20:00",
       "utc": "2026-10-27T20:00:00+00:00",
       "venue": "Fernando Buesa Arena",
-      "attendance": null,
+      "attendance": "8136",
       "source_id": "sofascore:16665327"
     },
     {
@@ -43008,7 +42935,7 @@
       "time": "17:30",
       "utc": "2026-10-28T17:30:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "6431",
       "source_id": "sofascore:16665328"
     },
     {
@@ -43068,7 +42995,7 @@
       "time": "18:00",
       "utc": "2026-10-28T18:00:00+00:00",
       "venue": "Arena Botevgrad",
-      "attendance": null,
+      "attendance": "312",
       "source_id": "sofascore:16665326"
     },
     {
@@ -43176,7 +43103,7 @@
       "time": "19:00",
       "utc": "2026-10-28T19:00:00+00:00",
       "venue": "LDLC Arena",
-      "attendance": null,
+      "attendance": "8424",
       "source_id": "sofascore:16665329"
     },
     {
@@ -43212,7 +43139,7 @@
       "time": "19:30",
       "utc": "2026-10-28T19:30:00+00:00",
       "venue": "PalaDozza",
-      "attendance": null,
+      "attendance": "5471",
       "source_id": "sofascore:16665331"
     },
     {
@@ -43443,7 +43370,7 @@
       "time": "19:00",
       "utc": "2026-10-29T19:00:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "15236",
       "source_id": "sofascore:16665330"
     },
     {
@@ -43455,7 +43382,7 @@
       "time": "19:05",
       "utc": "2026-10-29T19:05:00+00:00",
       "venue": "Aleksandar Nikolic Hall",
-      "attendance": null,
+      "attendance": "88",
       "source_id": "sofascore:16665332"
     },
     {
@@ -43467,7 +43394,7 @@
       "time": "19:45",
       "utc": "2026-10-29T19:45:00+00:00",
       "venue": "Movistar Arena",
-      "attendance": null,
+      "attendance": "9826",
       "source_id": "sofascore:16665333"
     },
     {
@@ -43540,7 +43467,7 @@
       "time": "16:00",
       "utc": "2026-10-30T16:00:00+00:00",
       "venue": "Coca-Cola Arena",
-      "attendance": null,
+      "attendance": "2700",
       "source_id": "sofascore:16665334"
     },
     {
@@ -43661,7 +43588,7 @@
       "time": "17:30",
       "utc": "2026-10-30T17:30:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "9923",
       "source_id": "sofascore:16665335"
     },
     {
@@ -43697,7 +43624,7 @@
       "time": "18:00",
       "utc": "2026-10-30T18:00:00+00:00",
       "venue": "Žalgirio Arena",
-      "attendance": null,
+      "attendance": "14799",
       "source_id": "sofascore:16665337"
     },
     {
@@ -43842,7 +43769,7 @@
       "time": "19:00",
       "utc": "2026-10-30T19:00:00+00:00",
       "venue": "LDLC Arena",
-      "attendance": null,
+      "attendance": "8712",
       "source_id": "sofascore:16665336"
     },
     {
@@ -43866,7 +43793,7 @@
       "time": "19:15",
       "utc": "2026-10-30T19:15:00+00:00",
       "venue": "SUNEL Arena",
-      "attendance": null,
+      "attendance": "5147",
       "source_id": "sofascore:16665338"
     },
     {
@@ -43878,7 +43805,7 @@
       "time": "19:30",
       "utc": "2026-10-30T19:30:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": null,
+      "attendance": "6004",
       "source_id": "sofascore:16665343"
     },
     {
@@ -43890,7 +43817,7 @@
       "time": "19:30",
       "utc": "2026-10-30T19:30:00+00:00",
       "venue": "PalaDozza",
-      "attendance": null,
+      "attendance": "5471",
       "source_id": "sofascore:16665339"
     },
     {
@@ -44056,8 +43983,8 @@
       "date": "2026-10-31",
       "time": "13:00",
       "utc": "2026-10-31T13:00:30+00:00",
-      "venue": null,
-      "attendance": null,
+      "venue": "Erritsø Rugby Stadium, Fredericia",
+      "attendance": "500",
       "source_id": "sofascore:17192561"
     },
     {
@@ -44068,8 +43995,8 @@
       "date": "2026-10-31",
       "time": "13:00",
       "utc": "2026-10-31T13:00:30+00:00",
-      "venue": null,
-      "attendance": null,
+      "venue": "Rugby Stadium Gardino, Šiauliai",
+      "attendance": "400",
       "source_id": "sofascore:17192562"
     },
     {
@@ -44103,8 +44030,8 @@
       "date": "2026-10-31",
       "time": "14:00",
       "utc": "2026-10-31T14:00:30+00:00",
-      "venue": null,
-      "attendance": null,
+      "venue": "Trelleborg Rugby Arena, Trelleborg",
+      "attendance": "400",
       "source_id": "sofascore:17192563"
     },
     {
@@ -45824,7 +45751,7 @@
       "time": "19:45",
       "utc": "2026-11-04T19:45:00+00:00",
       "venue": "Movistar Arena",
-      "attendance": null,
+      "attendance": "10164",
       "ot": true,
       "source_id": "sofascore:16665341"
     },
@@ -45886,7 +45813,7 @@
       "time": "17:15",
       "utc": "2026-11-05T17:15:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "4342",
       "source_id": "sofascore:16665345"
     },
     {
@@ -45898,7 +45825,7 @@
       "time": "18:00",
       "utc": "2026-11-05T18:00:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "7542",
       "source_id": "sofascore:16665340"
     },
     {
@@ -45910,7 +45837,7 @@
       "time": "18:45",
       "utc": "2026-11-05T18:45:00+00:00",
       "venue": "Arena Sofia",
-      "attendance": null,
+      "attendance": "3428",
       "source_id": "sofascore:16665342"
     },
     {
@@ -45922,7 +45849,7 @@
       "time": "19:00",
       "utc": "2026-11-05T19:00:00+00:00",
       "venue": "LDLC Arena",
-      "attendance": null,
+      "attendance": "7042",
       "source_id": "sofascore:16665344"
     },
     {
@@ -45934,7 +45861,7 @@
       "time": "19:30",
       "utc": "2026-11-05T19:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "6317",
       "source_id": "sofascore:16665346"
     },
     {
@@ -46044,7 +45971,7 @@
       "time": "17:00",
       "utc": "2026-11-06T17:00:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "6350",
       "source_id": "sofascore:16665347"
     },
     {
@@ -46163,7 +46090,7 @@
       "time": "19:15",
       "utc": "2026-11-06T19:15:00+00:00",
       "venue": "Peace And Friendship Stadium",
-      "attendance": null,
+      "attendance": "7237",
       "source_id": "sofascore:16665351"
     },
     {
@@ -46175,7 +46102,7 @@
       "time": "19:30",
       "utc": "2026-11-06T19:30:00+00:00",
       "venue": "Virtus Arena",
-      "attendance": null,
+      "attendance": "5458",
       "source_id": "sofascore:16665349"
     },
     {
@@ -46199,7 +46126,7 @@
       "time": "19:45",
       "utc": "2026-11-06T19:45:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "13812",
       "source_id": "sofascore:16665350"
     },
     {
@@ -46282,8 +46209,8 @@
       "date": "2026-11-07",
       "time": "12:00",
       "utc": "2026-11-07T12:00:00+00:00",
-      "venue": null,
-      "attendance": null,
+      "venue": "Rugby Stadium Gardino, Siauliai",
+      "attendance": "350",
       "source_id": "sofascore:17192565"
     },
     {
@@ -46294,7 +46221,7 @@
       "date": "2026-11-07",
       "time": "12:00",
       "utc": "2026-11-07T12:00:00+00:00",
-      "venue": null,
+      "venue": "Erritsø Rugby Stadium, Fredericia",
       "attendance": null,
       "source_id": "sofascore:17192564"
     },
@@ -46329,7 +46256,7 @@
       "date": "2026-11-07",
       "time": "13:00",
       "utc": "2026-11-07T13:00:00+00:00",
-      "venue": null,
+      "venue": "Tony Bezzina Stadium",
       "attendance": null,
       "source_id": "sofascore:17192567"
     },
@@ -47802,7 +47729,7 @@
       "time": "19:45",
       "utc": "2026-11-11T19:45:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "13706",
       "source_id": "sofascore:16665352"
     },
     {
@@ -47814,7 +47741,7 @@
       "time": "19:45",
       "utc": "2026-11-11T19:45:00+00:00",
       "venue": "AccorHotels Arena",
-      "attendance": null,
+      "attendance": "11774",
       "ot": true,
       "source_id": "sofascore:16665348"
     },
@@ -48032,7 +47959,7 @@
       "time": "19:05",
       "utc": "2026-11-12T19:05:00+00:00",
       "venue": "Spyros Kyprianou Athletic Center",
-      "attendance": null,
+      "attendance": "1212",
       "source_id": "sofascore:16665353"
     },
     {
@@ -48044,7 +47971,7 @@
       "time": "19:15",
       "utc": "2026-11-12T19:15:00+00:00",
       "venue": "SUNEL Arena",
-      "attendance": null,
+      "attendance": "5129",
       "source_id": "sofascore:16665354"
     },
     {
@@ -48056,7 +47983,7 @@
       "time": "19:30",
       "utc": "2026-11-12T19:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "6476",
       "source_id": "sofascore:16665355"
     },
     {
@@ -48068,7 +47995,7 @@
       "time": "19:30",
       "utc": "2026-11-12T19:30:00+00:00",
       "venue": "Roig Arena",
-      "attendance": null,
+      "attendance": "12927",
       "source_id": "sofascore:16665356"
     },
     {
@@ -48080,7 +48007,7 @@
       "time": "20:00",
       "utc": "2026-11-12T20:00:00+00:00",
       "venue": "Movistar Arena",
-      "attendance": null,
+      "attendance": "8670",
       "source_id": "sofascore:16665357"
     },
     {
@@ -48201,7 +48128,7 @@
       "time": "17:30",
       "utc": "2026-11-13T17:30:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "3855",
       "source_id": "sofascore:16665363"
     },
     {
@@ -48322,7 +48249,7 @@
       "time": "19:15",
       "utc": "2026-11-13T19:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "19073",
       "source_id": "sofascore:16665358"
     },
     {
@@ -48334,7 +48261,7 @@
       "time": "19:30",
       "utc": "2026-11-13T19:30:00+00:00",
       "venue": "LDLC Arena",
-      "attendance": null,
+      "attendance": "8267",
       "source_id": "sofascore:16665361"
     },
     {
@@ -48392,8 +48319,8 @@
       "date": "2026-11-14",
       "time": "12:30",
       "utc": "2026-11-14T12:30:00+00:00",
-      "venue": null,
-      "attendance": null,
+      "venue": "Rugby-Park Köln, Cologne",
+      "attendance": "2350",
       "source_id": "sofascore:17192571"
     },
     {
@@ -48440,7 +48367,7 @@
       "time": "13:00",
       "utc": "2026-11-14T13:00:30+00:00",
       "venue": "Tony Bezzina Stadium",
-      "attendance": null,
+      "attendance": "1600",
       "source_id": "sofascore:17192570"
     },
     {
@@ -48875,8 +48802,8 @@
       "date": "2026-11-14",
       "time": "19:30",
       "utc": "2026-11-14T19:30:00+00:00",
-      "venue": null,
-      "attendance": null,
+      "venue": "Marketa Stadium, Prague",
+      "attendance": "200",
       "source_id": "sofascore:17192575"
     },
     {
@@ -49454,7 +49381,7 @@
       "time": "16:00",
       "utc": "2026-11-17T16:00:00+00:00",
       "venue": "Coca-Cola Arena",
-      "attendance": null,
+      "attendance": "5470",
       "source_id": "sofascore:16665360"
     },
     {
@@ -49490,7 +49417,7 @@
       "time": "17:00",
       "utc": "2026-11-17T17:00:00+00:00",
       "venue": "Menora Mivtachim Arena",
-      "attendance": null,
+      "attendance": "2313",
       "ot": true,
       "source_id": "sofascore:16665366"
     },
@@ -49575,7 +49502,7 @@
       "time": "18:00",
       "utc": "2026-11-17T18:00:00+00:00",
       "venue": "Žalgirio Arena",
-      "attendance": null,
+      "attendance": "14618",
       "ot": true,
       "source_id": "sofascore:16665362"
     },
@@ -49588,7 +49515,7 @@
       "time": "18:00",
       "utc": "2026-11-17T18:00:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "8316",
       "source_id": "sofascore:16665359"
     },
     {
@@ -49697,7 +49624,7 @@
       "time": "19:30",
       "utc": "2026-11-17T19:30:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": null,
+      "attendance": "5534",
       "source_id": "sofascore:16665367"
     },
     {
@@ -49709,7 +49636,7 @@
       "time": "19:30",
       "utc": "2026-11-17T19:30:00+00:00",
       "venue": "Fernando Buesa Arena",
-      "attendance": null,
+      "attendance": "2186",
       "source_id": "sofascore:16665365"
     },
     {
@@ -49721,7 +49648,7 @@
       "time": "19:30",
       "utc": "2026-11-17T19:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "6252",
       "source_id": "sofascore:16665364"
     },
     {
@@ -49745,7 +49672,7 @@
       "time": "19:45",
       "utc": "2026-11-17T19:45:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "13956",
       "source_id": "sofascore:16665369"
     },
     {
@@ -49976,7 +49903,7 @@
       "time": "17:00",
       "utc": "2026-11-18T17:00:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "8086",
       "source_id": "sofascore:16665370"
     },
     {
@@ -50340,7 +50267,7 @@
       "time": "17:15",
       "utc": "2026-11-19T17:15:00+00:00",
       "venue": "Spyros Kyprianou Athletic Center",
-      "attendance": null,
+      "attendance": "662",
       "source_id": "sofascore:16665372"
     },
     {
@@ -50352,7 +50279,7 @@
       "time": "18:00",
       "utc": "2026-11-19T18:00:00+00:00",
       "venue": "Žalgirio Arena",
-      "attendance": null,
+      "attendance": "15110",
       "source_id": "sofascore:16665371"
     },
     {
@@ -50474,7 +50401,7 @@
       "time": "19:00",
       "utc": "2026-11-19T19:00:00+00:00",
       "venue": "BMW Park",
-      "attendance": null,
+      "attendance": "8012",
       "source_id": "sofascore:16665376"
     },
     {
@@ -50486,7 +50413,7 @@
       "time": "19:30",
       "utc": "2026-11-19T19:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "7203",
       "source_id": "sofascore:16665373"
     },
     {
@@ -50498,7 +50425,7 @@
       "time": "19:45",
       "utc": "2026-11-19T19:45:00+00:00",
       "venue": "Porte de La Chapelle Arena",
-      "attendance": null,
+      "attendance": "6365",
       "source_id": "sofascore:16665374"
     },
     {
@@ -50522,7 +50449,7 @@
       "time": "20:00",
       "utc": "2026-11-19T20:00:00+00:00",
       "venue": "Roig Arena",
-      "attendance": null,
+      "attendance": "12362",
       "source_id": "sofascore:16665378"
     },
     {
@@ -50657,7 +50584,7 @@
       "time": "17:30",
       "utc": "2026-11-20T17:30:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "5423",
       "source_id": "sofascore:16665377"
     },
     {
@@ -50851,7 +50778,7 @@
       "time": "19:15",
       "utc": "2026-11-20T19:15:00+00:00",
       "venue": "Peace And Friendship Stadium",
-      "attendance": null,
+      "attendance": "8238",
       "source_id": "sofascore:16665375"
     },
     {
@@ -50863,7 +50790,7 @@
       "time": "19:30",
       "utc": "2026-11-20T19:30:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": null,
+      "attendance": "4915",
       "ot": true,
       "source_id": "sofascore:16665379"
     },
@@ -50888,7 +50815,7 @@
       "time": "19:45",
       "utc": "2026-11-20T19:45:00+00:00",
       "venue": "Aleksandar Nikolic Hall",
-      "attendance": null,
+      "attendance": "7032",
       "ot": true,
       "source_id": "sofascore:16665380"
     },
@@ -51966,7 +51893,7 @@
       "time": "17:00",
       "utc": "2026-11-24T17:00:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "3323",
       "source_id": "sofascore:16665381"
     },
     {
@@ -51978,7 +51905,7 @@
       "time": "18:00",
       "utc": "2026-11-24T18:00:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": null,
+      "attendance": "14529",
       "source_id": "sofascore:16670602"
     },
     {
@@ -52078,7 +52005,7 @@
       "time": "19:00",
       "utc": "2026-11-24T19:00:00+00:00",
       "venue": "BMW Park",
-      "attendance": null,
+      "attendance": "7832",
       "source_id": "sofascore:16670604"
     },
     {
@@ -52090,7 +52017,7 @@
       "time": "19:30",
       "utc": "2026-11-24T19:30:00+00:00",
       "venue": "Roig Arena",
-      "attendance": null,
+      "attendance": "14310",
       "source_id": "sofascore:16670603"
     },
     {
@@ -52102,7 +52029,7 @@
       "time": "19:45",
       "utc": "2026-11-24T19:45:00+00:00",
       "venue": "LDLC Arena",
-      "attendance": null,
+      "attendance": "7504",
       "source_id": "sofascore:16670605"
     },
     {
@@ -52114,7 +52041,7 @@
       "time": "20:00",
       "utc": "2026-11-24T20:00:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": null,
+      "attendance": "5698",
       "source_id": "sofascore:16670608"
     },
     {
@@ -52150,7 +52077,7 @@
       "time": "16:00",
       "utc": "2026-11-25T16:00:00+00:00",
       "venue": "Coca-Cola Arena",
-      "attendance": null,
+      "attendance": "5370",
       "source_id": "sofascore:16670609"
     },
     {
@@ -52247,7 +52174,7 @@
       "time": "19:15",
       "utc": "2026-11-25T19:15:00+00:00",
       "venue": "Peace And Friendship Stadium",
-      "attendance": null,
+      "attendance": "6337",
       "source_id": "sofascore:16670606"
     },
     {
@@ -52259,7 +52186,7 @@
       "time": "19:30",
       "utc": "2026-11-25T19:30:00+00:00",
       "venue": "Fernando Buesa Arena",
-      "attendance": null,
+      "attendance": "6702",
       "source_id": "sofascore:16670607"
     },
     {
@@ -52271,7 +52198,7 @@
       "time": "19:45",
       "utc": "2026-11-25T19:45:00+00:00",
       "venue": "Movistar Arena",
-      "attendance": null,
+      "attendance": "8179",
       "source_id": "sofascore:16670610"
     },
     {
@@ -54334,7 +54261,7 @@
       "time": "17:30",
       "utc": "2026-12-03T17:30:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "5692",
       "source_id": "sofascore:16670611"
     },
     {
@@ -54346,7 +54273,7 @@
       "time": "17:45",
       "utc": "2026-12-03T17:45:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "8073",
       "source_id": "sofascore:16670614"
     },
     {
@@ -54457,7 +54384,7 @@
       "time": "18:45",
       "utc": "2026-12-03T18:45:00+00:00",
       "venue": "Shlomo Group Arena",
-      "attendance": null,
+      "attendance": "540",
       "source_id": "sofascore:16670612"
     },
     {
@@ -54469,7 +54396,7 @@
       "time": "19:00",
       "utc": "2026-12-03T19:00:00+00:00",
       "venue": "BMW Park",
-      "attendance": null,
+      "attendance": "8364",
       "source_id": "sofascore:16670613"
     },
     {
@@ -54481,7 +54408,7 @@
       "time": "19:45",
       "utc": "2026-12-03T19:45:00+00:00",
       "venue": "Movistar Arena",
-      "attendance": null,
+      "attendance": "11587",
       "source_id": "sofascore:16670615"
     },
     {
@@ -54505,7 +54432,7 @@
       "time": "20:00",
       "utc": "2026-12-03T20:00:00+00:00",
       "venue": "Virtus Arena",
-      "attendance": null,
+      "attendance": "5478",
       "source_id": "sofascore:16670621"
     },
     {
@@ -54517,7 +54444,7 @@
       "time": "20:00",
       "utc": "2026-12-03T20:00:00+00:00",
       "venue": "Fernando Buesa Arena",
-      "attendance": null,
+      "attendance": "2344",
       "source_id": "sofascore:16670618"
     },
     {
@@ -54652,7 +54579,7 @@
       "time": "17:00",
       "utc": "2026-12-04T17:00:00+00:00",
       "venue": "Basketball Development Centre",
-      "attendance": null,
+      "attendance": "7253",
       "source_id": "sofascore:16670616"
     },
     {
@@ -54700,7 +54627,7 @@
       "time": "18:00",
       "utc": "2026-12-04T18:00:00+00:00",
       "venue": "Žalgirio Arena",
-      "attendance": null,
+      "attendance": "14694",
       "source_id": "sofascore:16670620"
     },
     {
@@ -54834,7 +54761,7 @@
       "time": "19:15",
       "utc": "2026-12-04T19:15:00+00:00",
       "venue": "Peace And Friendship Stadium",
-      "attendance": null,
+      "attendance": "5767",
       "source_id": "sofascore:16670617"
     },
     {
@@ -57068,7 +56995,7 @@
       "time": "17:45",
       "utc": "2026-12-10T17:45:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": null,
+      "attendance": "11521",
       "source_id": "sofascore:16670619"
     },
     {
@@ -57080,7 +57007,7 @@
       "time": "18:00",
       "utc": "2026-12-10T18:00:00+00:00",
       "venue": "Žalgirio Arena",
-      "attendance": null,
+      "attendance": "14585",
       "source_id": "sofascore:16670630"
     },
     {
@@ -57104,7 +57031,7 @@
       "time": "18:45",
       "utc": "2026-12-10T18:45:00+00:00",
       "venue": "Arena Botevgrad",
-      "attendance": null,
+      "attendance": "884",
       "source_id": "sofascore:16670625"
     },
     {
@@ -57128,7 +57055,7 @@
       "time": "19:30",
       "utc": "2026-12-10T19:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": null,
+      "attendance": "7114",
       "source_id": "sofascore:16950607"
     },
     {
@@ -57140,7 +57067,7 @@
       "time": "19:30",
       "utc": "2026-12-10T19:30:00+00:00",
       "venue": "Roig Arena",
-      "attendance": null,
+      "attendance": "12230",
       "source_id": "sofascore:16670624"
     },
     {
@@ -57152,7 +57079,7 @@
       "time": "19:45",
       "utc": "2026-12-10T19:45:00+00:00",
       "venue": "Porte de La Chapelle Arena",
-      "attendance": null,
+      "attendance": "8310",
       "source_id": "sofascore:16670626"
     },
     {
@@ -57188,7 +57115,7 @@
       "time": "16:00",
       "utc": "2026-12-11T16:00:00+00:00",
       "venue": "Coca-Cola Arena",
-      "attendance": null,
+      "attendance": "5960",
       "source_id": "sofascore:16670627"
     },
     {
@@ -57432,7 +57359,7 @@
       "time": "19:15",
       "utc": "2026-12-11T19:15:00+00:00",
       "venue": "Telekom Center Athens",
-      "attendance": null,
+      "attendance": "19013",
       "source_id": "sofascore:16670629"
     },
     {
@@ -57444,7 +57371,7 @@
       "time": "19:30",
       "utc": "2026-12-11T19:30:00+00:00",
       "venue": "Virtus Arena",
-      "attendance": null,
+      "attendance": "7746",
       "source_id": "sofascore:16670622"
     },
     {
@@ -57456,7 +57383,7 @@
       "time": "19:45",
       "utc": "2026-12-11T19:45:00+00:00",
       "venue": "Aleksandar Nikolic Hall",
-      "attendance": null,
+      "attendance": "20069",
       "source_id": "sofascore:16670783"
     },
     {
@@ -75267,7 +75194,7 @@
       "date": "2027-02-27",
       "time": "14:00",
       "utc": "2027-02-27T14:00:19+00:00",
-      "venue": null,
+      "venue": "Tony Bezzina Stadium",
       "attendance": null,
       "source_id": "sofascore:17192585"
     },
@@ -76797,7 +76724,7 @@
       "date": "2027-03-06",
       "time": "14:00",
       "utc": "2027-03-06T14:00:19+00:00",
-      "venue": null,
+      "venue": "Marketa Stadium, Prague",
       "attendance": null,
       "source_id": "sofascore:17192590"
     },
@@ -80223,6 +80150,18 @@
     },
     {
       "league": "euroleague-2026-27",
+      "home": "KK Crvena zvezda",
+      "away": "Valencia Basket",
+      "score": null,
+      "date": "2027-03-26",
+      "time": "19:00",
+      "utc": "2027-03-26T19:00:00+00:00",
+      "venue": "Belgrade Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670804"
+    },
+    {
+      "league": "euroleague-2026-27",
       "home": "Olympiacos BC",
       "away": "Virtus Bologna",
       "score": null,
@@ -80337,7 +80276,7 @@
       "date": "2027-03-27",
       "time": "14:00",
       "utc": "2027-03-27T14:00:19+00:00",
-      "venue": null,
+      "venue": "Fritz-Grunebaum-Sportpark, Heidelberg",
       "attendance": null,
       "source_id": "sofascore:17192586"
     },
@@ -80349,7 +80288,7 @@
       "date": "2027-03-27",
       "time": "14:00",
       "utc": "2027-03-27T14:00:19+00:00",
-      "venue": null,
+      "venue": "Erritsø Rugby Stadium, Fredericia",
       "attendance": null,
       "source_id": "sofascore:17192588"
     },
@@ -81213,7 +81152,7 @@
       "date": "2027-04-02",
       "time": "18:00",
       "utc": "2027-04-02T18:00:19+00:00",
-      "venue": null,
+      "venue": "TBC",
       "attendance": null,
       "source_id": "sofascore:17192594"
     },
@@ -81225,7 +81164,7 @@
       "date": "2027-04-02",
       "time": "18:00",
       "utc": "2027-04-02T18:00:19+00:00",
-      "venue": null,
+      "venue": "TBC",
       "attendance": null,
       "source_id": "sofascore:17192593"
     },
