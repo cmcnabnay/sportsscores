@@ -7972,7 +7972,7 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
     debug_matrix = debug_matrix or set()
     for matrix_key in (matrix_keys if matrix_keys is not None else list(MATRIX_TEAMS)):
         cfg = MATRIX_TEAMS[matrix_key]
-        entry = data["leauges"].get(cfg["leauge_key"])
+        entry = data["leagues"].get(cfg["league_key"])
         if entry is not None:
             entry["completed"] = cfg.get("completed", False)
         if cfg.get("completed") and matrix_keys is None and not force:
