@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-14T01:07:13+00:00",
+  "updated": "2026-12-14T01:17:31+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -630,24 +630,24 @@
           "label": "Semifinals",
           "matches": [
             {
-              "date": "2026-09-06",
               "seed1": null,
-              "seed2": null,
               "team1": "Griquas",
-              "team2": "Lions",
-              "venue": "Griqua Park, Kimberley",
               "score1": 52,
-              "score2": 12
+              "seed2": null,
+              "team2": "Lions",
+              "score2": 12,
+              "date": "2026-09-06",
+              "venue": "Griqua Park, Kimberley"
             },
             {
-              "date": "2026-09-06",
               "seed1": null,
-              "seed2": null,
               "team1": "Cheetahs",
-              "team2": "Pumas",
-              "venue": "Free State Stadium, Bloemfontein",
               "score1": 24,
-              "score2": 27
+              "seed2": null,
+              "team2": "Pumas",
+              "score2": 27,
+              "date": "2026-09-06",
+              "venue": "Free State Stadium, Bloemfontein"
             }
           ]
         },
@@ -655,14 +655,14 @@
           "label": "Final",
           "matches": [
             {
-              "date": "2026-09-12",
               "seed1": null,
-              "seed2": null,
               "team1": "Griquas",
-              "team2": "Pumas",
-              "venue": "Griqua Park, Kimberley",
               "score1": 23,
-              "score2": 16
+              "seed2": null,
+              "team2": "Pumas",
+              "score2": 16,
+              "date": "2026-09-12",
+              "venue": "Griqua Park, Kimberley"
             }
           ]
         }
@@ -2137,28 +2137,28 @@
         "rows": [
           {
             "team": "Benetton Treviso",
-            "played": 2,
+            "played": 3,
             "win": 1,
-            "draw": 0,
+            "draw": 1,
             "loss": 1,
-            "for": 51,
-            "against": 36,
+            "for": 61,
+            "against": 46,
             "diff": 15,
-            "points": 6,
+            "points": 8,
             "try_bonus": 1,
             "losing_bonus": 1,
             "highlight": "#d8ffeb"
           },
           {
             "team": "Glasgow Warriors",
-            "played": 1,
+            "played": 2,
             "win": 1,
-            "draw": 0,
+            "draw": 1,
             "loss": 0,
-            "for": 24,
-            "against": 20,
+            "for": 34,
+            "against": 30,
             "diff": 4,
-            "points": 5,
+            "points": 7,
             "try_bonus": 1,
             "losing_bonus": 0,
             "highlight": null
@@ -4805,100 +4805,108 @@
       "Premier Division": {
         "rows": [
           {
-            "for": 271,
-            "win": 6,
-            "diff": 128,
-            "draw": 0,
-            "loss": 1,
             "team": "Griquas",
             "played": 7,
-            "points": 31,
+            "win": 6,
+            "draw": 0,
+            "loss": 1,
+            "for": 271,
             "against": 143,
-            "highlight": "#E8FFD8"
+            "diff": 128,
+            "points": 31,
+            "highlight": "#E8FFD8",
+            "status": null
           },
           {
-            "for": 245,
-            "win": 5,
-            "diff": 19,
-            "draw": 0,
-            "loss": 2,
             "team": "Cheetahs",
             "played": 7,
-            "points": 27,
+            "win": 5,
+            "draw": 0,
+            "loss": 2,
+            "for": 245,
             "against": 226,
-            "highlight": "#E8FFD8"
+            "diff": 19,
+            "points": 27,
+            "highlight": "#E8FFD8",
+            "status": null
           },
           {
-            "for": 201,
-            "win": 4,
-            "diff": 6,
-            "draw": 0,
-            "loss": 3,
             "team": "Pumas",
             "played": 7,
-            "points": 22,
+            "win": 4,
+            "draw": 0,
+            "loss": 3,
+            "for": 201,
             "against": 195,
-            "highlight": "#E8FFD8"
+            "diff": 6,
+            "points": 22,
+            "highlight": "#E8FFD8",
+            "status": null
           },
           {
-            "for": 227,
-            "win": 3,
-            "diff": 47,
-            "draw": 1,
-            "loss": 3,
             "team": "Lions",
             "played": 7,
-            "points": 20,
-            "against": 180,
-            "highlight": "#E8FFD8"
-          },
-          {
-            "for": 190,
             "win": 3,
-            "diff": -24,
             "draw": 1,
             "loss": 3,
+            "for": 227,
+            "against": 180,
+            "diff": 47,
+            "points": 20,
+            "highlight": "#E8FFD8",
+            "status": null
+          },
+          {
             "team": "Sharks XV",
             "played": 7,
-            "points": 18,
+            "win": 3,
+            "draw": 1,
+            "loss": 3,
+            "for": 190,
             "against": 214,
-            "highlight": "transparent"
+            "diff": -24,
+            "points": 18,
+            "highlight": "transparent",
+            "status": null
           },
           {
-            "for": 171,
-            "win": 3,
-            "diff": 9,
-            "draw": 0,
-            "loss": 4,
             "team": "Boland Cavaliers",
             "played": 7,
-            "points": 16,
-            "against": 162,
-            "highlight": "transparent"
-          },
-          {
-            "for": 159,
             "win": 3,
-            "diff": -51,
             "draw": 0,
             "loss": 4,
-            "team": "Stormers XXIII",
-            "played": 7,
+            "for": 171,
+            "against": 162,
+            "diff": 9,
             "points": 16,
-            "against": 210,
-            "highlight": "transparent"
+            "highlight": "transparent",
+            "status": null
           },
           {
-            "for": 186,
-            "win": 0,
-            "diff": -134,
+            "team": "Stormers XXIII",
+            "played": 7,
+            "win": 3,
             "draw": 0,
-            "loss": 7,
+            "loss": 4,
+            "for": 159,
+            "against": 210,
+            "diff": -51,
+            "points": 16,
+            "highlight": "transparent",
+            "status": null
+          },
+          {
             "team": "Bulls XV",
             "played": 7,
-            "points": 6,
+            "win": 0,
+            "draw": 0,
+            "loss": 7,
+            "for": 186,
             "against": 320,
-            "highlight": "transparent"
+            "diff": -134,
+            "points": 6,
+            "highlight": "transparent",
+            "status": null
           }
         ],
         "legend": {}
@@ -6767,6 +6775,170 @@
         "legend": {
           "#BBF3BB": "Champions Cup round of 16",
           "#FFFFCC": "Champions Cup or Challenge Cup round of 16 based on table points among non-top-three teams"
+        }
+      },
+      "Ranking of non-top three teams": {
+        "rows": [
+          {
+            "team": "Racing 92",
+            "played": 2,
+            "win": 1,
+            "draw": 0,
+            "loss": 1,
+            "for": 77,
+            "against": 57,
+            "diff": 20,
+            "points": 5,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Bath Rugby",
+            "played": 2,
+            "win": 1,
+            "draw": 0,
+            "loss": 1,
+            "for": 54,
+            "against": 67,
+            "diff": -13,
+            "points": 5,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Leicester Tigers",
+            "played": 2,
+            "win": 1,
+            "draw": 0,
+            "loss": 1,
+            "for": 45,
+            "against": 55,
+            "diff": -10,
+            "points": 4,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Sale Sharks",
+            "played": 2,
+            "win": 1,
+            "draw": 0,
+            "loss": 1,
+            "for": 61,
+            "against": 78,
+            "diff": -17,
+            "points": 4,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Gloucester Rugby",
+            "played": 2,
+            "win": 0,
+            "draw": 1,
+            "loss": 1,
+            "for": 60,
+            "against": 88,
+            "diff": -28,
+            "points": 2,
+            "highlight": "#FFFFCC",
+            "status": null
+          },
+          {
+            "team": "Saracens",
+            "played": 2,
+            "win": 0,
+            "draw": 0,
+            "loss": 2,
+            "for": 62,
+            "against": 74,
+            "diff": -12,
+            "points": 1,
+            "highlight": "#FFFFCC",
+            "status": null
+          },
+          {
+            "team": "Exeter Chiefs",
+            "played": 2,
+            "win": 0,
+            "draw": 0,
+            "loss": 2,
+            "for": 59,
+            "against": 71,
+            "diff": -12,
+            "points": 1,
+            "highlight": "#FFFFCC",
+            "status": null
+          },
+          {
+            "team": "Cardiff Rugby",
+            "played": 2,
+            "win": 0,
+            "draw": 0,
+            "loss": 2,
+            "for": 47,
+            "against": 68,
+            "diff": -21,
+            "points": 1,
+            "highlight": "#FFFFCC",
+            "status": null
+          },
+          {
+            "team": "Bristol Bears",
+            "played": 2,
+            "win": 0,
+            "draw": 0,
+            "loss": 2,
+            "for": 26,
+            "against": 64,
+            "diff": -38,
+            "points": 1,
+            "highlight": null,
+            "status": null
+          },
+          {
+            "team": "Stade Francais Paris",
+            "played": 2,
+            "win": 0,
+            "draw": 0,
+            "loss": 2,
+            "for": 51,
+            "against": 94,
+            "diff": -43,
+            "points": 1,
+            "highlight": null,
+            "status": null
+          },
+          {
+            "team": "Lions",
+            "played": 2,
+            "win": 0,
+            "draw": 0,
+            "loss": 2,
+            "for": 21,
+            "against": 59,
+            "diff": -38,
+            "points": 0,
+            "highlight": null,
+            "status": null
+          },
+          {
+            "team": "Clermont Auvergne",
+            "played": 2,
+            "win": 0,
+            "draw": 0,
+            "loss": 2,
+            "for": 37,
+            "against": 76,
+            "diff": -39,
+            "points": 0,
+            "highlight": null,
+            "status": null
+          }
+        ],
+        "legend": {
+          "#BBF3BB": "Champions Cup round of 16",
+          "#FFFFCC": "Challenge Cup round of 16"
         }
       }
     },
@@ -13258,7 +13430,7 @@
   },
   "matrix_last_fetch": {
     "velez": "2026-12-14T00:32:37.990462+00:00",
-    "torpedo": "2026-12-14T00:37:40.391100+00:00",
+    "torpedo": "2026-12-14T01:17:17.348911+00:00",
     "velez:playoffs": "2026-12-14T00:32:37.990462+00:00"
   },
   "matches": [
@@ -22683,17 +22855,6 @@
       "attendance": null
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Cheetahs",
-      "away": "Lions",
-      "score": "29-27",
-      "date": "2026-07-19",
-      "time": "13:00",
-      "utc": "2026-07-19T11:00:00+00:00",
-      "venue": "Free State Stadium, Bloemfontein",
-      "attendance": null
-    },
-    {
       "league": "efa-2026",
       "home": "Prague Lions",
       "away": "Munich Ravens",
@@ -22713,6 +22874,17 @@
       "time": "13:00",
       "utc": "2026-07-19T11:00:00+00:00",
       "venue": null,
+      "attendance": null
+    },
+    {
+      "league": "currie-cup-2026",
+      "home": "Cheetahs",
+      "away": "Lions",
+      "score": "29-27",
+      "date": "2026-07-19",
+      "time": "13:00",
+      "utc": "2026-07-19T11:00:00+00:00",
+      "venue": "Free State Stadium, Bloemfontein",
       "attendance": null
     },
     {
@@ -22993,17 +23165,6 @@
       "attendance": "1655"
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Lions",
-      "away": "Pumas",
-      "score": "52-29",
-      "date": "2026-07-25",
-      "time": "15:00",
-      "utc": "2026-07-25T13:00:00+00:00",
-      "venue": "Ellis Park, Johannesburg",
-      "attendance": null
-    },
-    {
       "league": "super-league-2026",
       "home": "York Knights",
       "away": "Huddersfield Giants",
@@ -23024,6 +23185,17 @@
       "utc": "2026-07-25T05:00:00+00:00",
       "venue": "GIO Stadium",
       "attendance": "16223"
+    },
+    {
+      "league": "currie-cup-2026",
+      "home": "Lions",
+      "away": "Pumas",
+      "score": "52-29",
+      "date": "2026-07-25",
+      "time": "15:00",
+      "utc": "2026-07-25T13:00:00+00:00",
+      "venue": "Ellis Park, Johannesburg",
+      "attendance": null
     },
     {
       "league": "cfl-2026",
@@ -23103,17 +23275,6 @@
       "attendance": "9031"
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Boland Cavaliers",
-      "away": "Stormers XXIII",
-      "score": "41-3",
-      "date": "2026-07-26",
-      "time": "15:00",
-      "utc": "2026-07-26T13:00:00+00:00",
-      "venue": "Boland Stadium, Wellington",
-      "attendance": null
-    },
-    {
       "league": "super-league-2026",
       "home": "Leeds Rhinos",
       "away": "Bradford Bulls",
@@ -23123,6 +23284,17 @@
       "utc": "2026-07-26T14:00:00+00:00",
       "venue": "Headingley Stadium",
       "attendance": "16548"
+    },
+    {
+      "league": "currie-cup-2026",
+      "home": "Boland Cavaliers",
+      "away": "Stormers XXIII",
+      "score": "41-3",
+      "date": "2026-07-26",
+      "time": "15:00",
+      "utc": "2026-07-26T13:00:00+00:00",
+      "venue": "Boland Stadium, Wellington",
+      "attendance": null
     },
     {
       "league": "nrl-2026",
@@ -23391,17 +23563,6 @@
       "attendance": null
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Stormers XXIII",
-      "away": "Sharks XV",
-      "score": "36-28",
-      "date": "2026-08-01",
-      "time": "15:00",
-      "utc": "2026-08-01T13:00:00+00:00",
-      "venue": "Cape Town Stadium, Cape Town",
-      "attendance": null
-    },
-    {
       "league": "cfl-2026",
       "home": "Hamilton Tiger-Cats",
       "away": "Calgary Stampeders",
@@ -23435,6 +23596,17 @@
       "attendance": "25181"
     },
     {
+      "league": "currie-cup-2026",
+      "home": "Stormers XXIII",
+      "away": "Sharks XV",
+      "score": "36-28",
+      "date": "2026-08-01",
+      "time": "15:00",
+      "utc": "2026-08-01T13:00:00+00:00",
+      "venue": "Cape Town Stadium, Cape Town",
+      "attendance": null
+    },
+    {
       "league": "cfl-2026",
       "home": "Edmonton Elks",
       "away": "Saskatchewan Roughriders",
@@ -23446,17 +23618,6 @@
       "attendance": "31757"
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Lions",
-      "away": "Bulls XV",
-      "score": "42-19",
-      "date": "2026-08-01",
-      "time": "17:05",
-      "utc": "2026-08-01T15:05:00+00:00",
-      "venue": "UJ Stadium, Johannesburg",
-      "attendance": null
-    },
-    {
       "league": "npc-2026",
       "home": "Southland",
       "away": "Otago",
@@ -23465,6 +23626,17 @@
       "time": "17:05",
       "utc": "2026-08-01T05:05:00+00:00",
       "venue": "Rugby Park Stadium",
+      "attendance": null
+    },
+    {
+      "league": "currie-cup-2026",
+      "home": "Lions",
+      "away": "Bulls XV",
+      "score": "42-19",
+      "date": "2026-08-01",
+      "time": "17:05",
+      "utc": "2026-08-01T15:05:00+00:00",
+      "venue": "UJ Stadium, Johannesburg",
       "attendance": null
     },
     {
@@ -23611,17 +23783,6 @@
       "attendance": null
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Boland Cavaliers",
-      "away": "Pumas",
-      "score": "15-20",
-      "date": "2026-08-02",
-      "time": "15:00",
-      "utc": "2026-08-02T13:00:00+00:00",
-      "venue": "Boland Stadium, Wellington",
-      "attendance": null
-    },
-    {
       "league": "russian-first-league-2026-27",
       "home": "Arsenal Tula",
       "away": "Torpedo Moscow",
@@ -23632,6 +23793,17 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4760498"
+    },
+    {
+      "league": "currie-cup-2026",
+      "home": "Boland Cavaliers",
+      "away": "Pumas",
+      "score": "15-20",
+      "date": "2026-08-02",
+      "time": "15:00",
+      "utc": "2026-08-02T13:00:00+00:00",
+      "venue": "Boland Stadium, Wellington",
+      "attendance": null
     },
     {
       "league": "afle-2026",
@@ -24947,17 +25119,6 @@
       "attendance": null
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Cheetahs",
-      "away": "Boland Cavaliers",
-      "score": "33-24",
-      "date": "2026-08-23",
-      "time": "15:00",
-      "utc": "2026-08-23T13:00:00+00:00",
-      "venue": "Free State Stadium, Bloemfontein",
-      "attendance": null
-    },
-    {
       "league": "super-league-2026",
       "home": "Warrington Wolves",
       "away": "Huddersfield Giants",
@@ -24978,6 +25139,17 @@
       "utc": "2026-08-23T14:00:00+00:00",
       "venue": "York Community Stadium",
       "attendance": "8251"
+    },
+    {
+      "league": "currie-cup-2026",
+      "home": "Cheetahs",
+      "away": "Boland Cavaliers",
+      "score": "33-24",
+      "date": "2026-08-23",
+      "time": "15:00",
+      "utc": "2026-08-23T13:00:00+00:00",
+      "venue": "Free State Stadium, Bloemfontein",
+      "attendance": null
     },
     {
       "league": "cfl-2026",
@@ -27037,17 +27209,6 @@
       "attendance": null
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Cheetahs",
-      "away": "Pumas",
-      "score": "24-27",
-      "date": "2026-09-06",
-      "time": "15:30",
-      "utc": "2026-09-06T13:30:00+00:00",
-      "venue": "Free State Stadium, Bloemfontein",
-      "attendance": null
-    },
-    {
       "league": "afle-2026",
       "home": "Vienna Vikings",
       "away": "Panthers Wrocław",
@@ -27059,6 +27220,17 @@
       "attendance": "6113",
       "group": "Playoffs",
       "round": "Gold Bowl"
+    },
+    {
+      "league": "currie-cup-2026",
+      "home": "Cheetahs",
+      "away": "Pumas",
+      "score": "24-27",
+      "date": "2026-09-06",
+      "time": "15:30",
+      "utc": "2026-09-06T13:30:00+00:00",
+      "venue": "Free State Stadium, Bloemfontein",
+      "attendance": null
     },
     {
       "league": "nrl-2026",
@@ -27859,17 +28031,6 @@
       "source_id": "sofascore:16529128"
     },
     {
-      "league": "currie-cup-2026",
-      "home": "Griquas",
-      "away": "Pumas",
-      "score": "23-16",
-      "date": "2026-09-12",
-      "time": "15:00",
-      "utc": "2026-09-12T13:00:00+00:00",
-      "venue": "Griqua Park, Kimberley",
-      "attendance": null
-    },
-    {
       "league": "cfl-2026",
       "home": "Winnipeg Blue Bombers",
       "away": "Saskatchewan Roughriders",
@@ -27890,6 +28051,17 @@
       "utc": "2026-09-12T14:00:00+00:00",
       "venue": "Accu Stadium",
       "attendance": "5376"
+    },
+    {
+      "league": "currie-cup-2026",
+      "home": "Griquas",
+      "away": "Pumas",
+      "score": "23-16",
+      "date": "2026-09-12",
+      "time": "15:00",
+      "utc": "2026-09-12T13:00:00+00:00",
+      "venue": "Griqua Park, Kimberley",
+      "attendance": null
     },
     {
       "league": "pacific-nations-cup-2026",
@@ -38450,7 +38622,7 @@
       "time": "19:00",
       "utc": "2026-10-16T19:00:00+00:00",
       "venue": "Kingsholm Stadium",
-      "attendance": null,
+      "attendance": "12102",
       "source_id": "sofascore:16527962"
     },
     {
@@ -38462,7 +38634,7 @@
       "time": "19:00",
       "utc": "2026-10-16T19:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "7201",
       "source_id": "sofascore:16527598"
     },
     {
@@ -38474,7 +38646,7 @@
       "time": "19:00",
       "utc": "2026-10-16T19:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "4636",
       "source_id": "sofascore:16527606"
     },
     {
@@ -38592,7 +38764,7 @@
       "time": "12:00",
       "utc": "2026-10-17T12:00:00+00:00",
       "venue": "Loftus Versfeld Stadium",
-      "attendance": null,
+      "attendance": "8942",
       "source_id": "sofascore:16527944"
     },
     {
@@ -38604,7 +38776,7 @@
       "time": "12:00",
       "utc": "2026-10-17T12:00:00+00:00",
       "venue": "Salford Community Stadium",
-      "attendance": null,
+      "attendance": "4582",
       "source_id": "sofascore:16527921"
     },
     {
@@ -38616,7 +38788,7 @@
       "time": "12:00",
       "utc": "2026-10-17T12:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "2700",
       "source_id": "sofascore:16534917"
     },
     {
@@ -38628,7 +38800,7 @@
       "time": "12:00",
       "utc": "2026-10-17T12:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "10666",
       "source_id": "sofascore:16527605"
     },
     {
@@ -38847,7 +39019,7 @@
       "time": "14:15",
       "utc": "2026-10-17T14:15:00+00:00",
       "venue": "Stade Marcel-Michelin",
-      "attendance": null,
+      "attendance": "17521",
       "source_id": "sofascore:16527935"
     },
     {
@@ -38859,7 +39031,7 @@
       "time": "14:15",
       "utc": "2026-10-17T14:15:00+00:00",
       "venue": "DHL Stadium",
-      "attendance": null,
+      "attendance": "16570",
       "source_id": "sofascore:16527963"
     },
     {
@@ -38871,7 +39043,7 @@
       "time": "14:15",
       "utc": "2026-10-17T14:15:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "2861",
       "source_id": "sofascore:16527619"
     },
     {
@@ -38955,7 +39127,7 @@
       "time": "16:30",
       "utc": "2026-10-17T16:30:00+00:00",
       "venue": "Galway Sportsgrounds",
-      "attendance": null,
+      "attendance": "10019",
       "source_id": "sofascore:16527952"
     },
     {
@@ -38967,7 +39139,7 @@
       "time": "16:30",
       "utc": "2026-10-17T16:30:00+00:00",
       "venue": "Stade Marcel-Deflandre",
-      "attendance": null,
+      "attendance": "18000",
       "source_id": "sofascore:16527928"
     },
     {
@@ -39051,7 +39223,7 @@
       "time": "19:00",
       "utc": "2026-10-17T19:00:00+00:00",
       "venue": "Pairc Ui Chaoimh",
-      "attendance": null,
+      "attendance": "24906",
       "source_id": "sofascore:16527932"
     },
     {
@@ -39063,7 +39235,7 @@
       "time": "19:00",
       "utc": "2026-10-17T19:00:00+00:00",
       "venue": "Recreation Ground",
-      "attendance": null,
+      "attendance": "14501",
       "source_id": "sofascore:16527955"
     },
     {
@@ -39075,7 +39247,7 @@
       "time": "19:00",
       "utc": "2026-10-17T19:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "5692",
       "source_id": "sofascore:16527623"
     },
     {
@@ -39208,7 +39380,7 @@
       "time": "12:00",
       "utc": "2026-10-18T12:00:00+00:00",
       "venue": "Stade du Hameau",
-      "attendance": null,
+      "attendance": "14288",
       "source_id": "sofascore:16527960"
     },
     {
@@ -39220,7 +39392,7 @@
       "time": "12:00",
       "utc": "2026-10-18T12:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "7122",
       "source_id": "sofascore:16527593"
     },
     {
@@ -39232,7 +39404,7 @@
       "time": "12:00",
       "utc": "2026-10-18T12:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "14563",
       "source_id": "sofascore:16527616"
     },
     {
@@ -39329,7 +39501,7 @@
       "time": "14:15",
       "utc": "2026-10-18T14:15:00+00:00",
       "venue": "Stadium de Toulouse",
-      "attendance": null,
+      "attendance": "32684",
       "source_id": "sofascore:16527929"
     },
     {
@@ -39472,7 +39644,7 @@
       "time": "16:30",
       "utc": "2026-10-18T16:30:00+00:00",
       "venue": "Franklin's Gardens",
-      "attendance": null,
+      "attendance": "13983",
       "source_id": "sofascore:16527943"
     },
     {
@@ -39484,7 +39656,7 @@
       "time": "16:30",
       "utc": "2026-10-18T16:30:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "9856",
       "source_id": "sofascore:16527613"
     },
     {
@@ -54818,7 +54990,7 @@
       "time": "12:30",
       "utc": "2026-12-05T12:30:00+00:00",
       "venue": "Emirates Airline Park",
-      "attendance": null,
+      "attendance": "8",
       "source_id": "sofascore:16527493"
     },
     {
@@ -55447,7 +55619,7 @@
       "time": "19:45",
       "utc": "2026-12-05T19:45:00+00:00",
       "venue": "Scotstoun Stadium",
-      "attendance": null,
+      "attendance": "6441",
       "source_id": "sofascore:16527500"
     },
     {
@@ -55459,7 +55631,7 @@
       "time": "19:45",
       "utc": "2026-12-05T19:45:00+00:00",
       "venue": "Stadio Sergio Lanfranchi",
-      "attendance": null,
+      "attendance": "2051",
       "source_id": "sofascore:16527498"
     },
     {
@@ -57320,7 +57492,7 @@
       "time": "20:00",
       "utc": "2026-12-11T20:00:00+00:00",
       "venue": "Scotstoun Stadium",
-      "attendance": null,
+      "attendance": "6586",
       "source_id": "sofascore:16527951"
     },
     {
@@ -57332,7 +57504,7 @@
       "time": "20:00",
       "utc": "2026-12-11T20:00:00+00:00",
       "venue": "Stade Jean Bouin",
-      "attendance": null,
+      "attendance": "9978",
       "source_id": "sofascore:16527945"
     },
     {
@@ -57380,7 +57552,7 @@
       "time": "13:00",
       "utc": "2026-12-12T13:00:00+00:00",
       "venue": "Emirates Airline Park",
-      "attendance": null,
+      "attendance": "8251",
       "source_id": "sofascore:16527915"
     },
     {
@@ -57392,7 +57564,7 @@
       "time": "13:00",
       "utc": "2026-12-12T13:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "10649",
       "source_id": "sofascore:16527621"
     },
     {
@@ -57516,7 +57688,7 @@
       "time": "15:15",
       "utc": "2026-12-12T15:15:00+00:00",
       "venue": "Altrad Stadium",
-      "attendance": null,
+      "attendance": "7180",
       "source_id": "sofascore:16527950"
     },
     {
@@ -57528,7 +57700,7 @@
       "time": "15:15",
       "utc": "2026-12-12T15:15:00+00:00",
       "venue": "Welford Road Stadium",
-      "attendance": null,
+      "attendance": "11031",
       "source_id": "sofascore:16527959"
     },
     {
@@ -57588,7 +57760,7 @@
       "time": "17:30",
       "utc": "2026-12-12T17:30:00+00:00",
       "venue": "Allianz Park",
-      "attendance": null,
+      "attendance": "6965",
       "source_id": "sofascore:16527918"
     },
     {
@@ -57600,7 +57772,7 @@
       "time": "17:30",
       "utc": "2026-12-12T17:30:00+00:00",
       "venue": "RDS arena",
-      "attendance": null,
+      "attendance": "19035",
       "source_id": "sofascore:16527957"
     },
     {
@@ -57720,7 +57892,7 @@
       "time": "20:00",
       "utc": "2026-12-12T20:00:00+00:00",
       "venue": "Ashton Gate",
-      "attendance": null,
+      "attendance": "14603",
       "source_id": "sofascore:16527933"
     },
     {
@@ -57732,7 +57904,7 @@
       "time": "20:00",
       "utc": "2026-12-12T20:00:00+00:00",
       "venue": "Cardiff Arms Park",
-      "attendance": null,
+      "attendance": "12125",
       "source_id": "sofascore:16527947"
     },
     {
@@ -57852,7 +58024,7 @@
       "time": "13:00",
       "utc": "2026-12-13T13:00:00+00:00",
       "venue": "Sandy Park",
-      "attendance": null,
+      "attendance": "9037",
       "source_id": "sofascore:16527924"
     },
     {
@@ -57864,7 +58036,7 @@
       "time": "13:00",
       "utc": "2026-12-13T13:00:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "493",
       "source_id": "sofascore:16527618"
     },
     {
@@ -57924,7 +58096,7 @@
       "time": "15:15",
       "utc": "2026-12-13T15:15:00+00:00",
       "venue": "Stade Chaban-Delmas",
-      "attendance": null,
+      "attendance": "32930",
       "source_id": "sofascore:16527931"
     },
     {
@@ -57936,7 +58108,7 @@
       "time": "15:15",
       "utc": "2026-12-13T15:15:00+00:00",
       "venue": null,
-      "attendance": null,
+      "attendance": "7054",
       "source_id": "sofascore:16527620"
     },
     {
@@ -58068,7 +58240,7 @@
       "time": "17:30",
       "utc": "2026-12-13T17:30:00+00:00",
       "venue": "Paris La Defense Arena",
-      "attendance": null,
+      "attendance": "7268",
       "source_id": "sofascore:16527937"
     },
     {
@@ -59500,6 +59672,30 @@
       "source_id": "sofascore:16662840"
     },
     {
+      "league": "urc-2026",
+      "home": "Munster",
+      "away": "Scarlets",
+      "score": null,
+      "date": "2026-12-18",
+      "time": "19:45",
+      "utc": "2026-12-18T19:45:00+00:00",
+      "venue": "Thomond Park",
+      "attendance": null,
+      "source_id": "sofascore:16527503"
+    },
+    {
+      "league": "urc-2026",
+      "home": "Ulster",
+      "away": "Ospreys",
+      "score": null,
+      "date": "2026-12-18",
+      "time": "19:45",
+      "utc": "2026-12-18T19:45:00+00:00",
+      "venue": "Ravenhill",
+      "attendance": null,
+      "source_id": "sofascore:16527513"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "Barcelona",
       "away": "Virtus Bologna",
@@ -59536,42 +59732,6 @@
       "source_id": "sofascore:16535155"
     },
     {
-      "league": "urc-2026",
-      "home": "Munster",
-      "away": "Scarlets",
-      "score": null,
-      "date": "2026-12-18",
-      "time": "20:45",
-      "utc": "2026-12-18T20:45:00+00:00",
-      "venue": "Thomond Park",
-      "attendance": null,
-      "source_id": "sofascore:16527503"
-    },
-    {
-      "league": "urc-2026",
-      "home": "Ulster",
-      "away": "Ospreys",
-      "score": null,
-      "date": "2026-12-18",
-      "time": "20:45",
-      "utc": "2026-12-18T20:45:00+00:00",
-      "venue": "Ravenhill",
-      "attendance": null,
-      "source_id": "sofascore:16527513"
-    },
-    {
-      "league": "urc-2026",
-      "home": "Stormers",
-      "away": "Lions",
-      "score": null,
-      "date": "2026-12-19",
-      "time": "13:00",
-      "utc": "2026-12-19T13:00:00+00:00",
-      "venue": "DHL Stadium",
-      "attendance": null,
-      "source_id": "sofascore:16527507"
-    },
-    {
       "league": "top14-2026",
       "home": "Lyon",
       "away": "Toulon",
@@ -59594,6 +59754,18 @@
       "venue": "Stadio Sergio Lanfranchi",
       "attendance": null,
       "source_id": "sofascore:16527509"
+    },
+    {
+      "league": "urc-2026",
+      "home": "Stormers",
+      "away": "Lions",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "14:00",
+      "utc": "2026-12-19T14:00:00+00:00",
+      "venue": "DHL Stadium",
+      "attendance": null,
+      "source_id": "sofascore:16527507"
     },
     {
       "league": "shl-2026-27",
@@ -59692,6 +59864,18 @@
       "source_id": "sofascore:16662837"
     },
     {
+      "league": "urc-2026",
+      "home": "Cardiff Rugby",
+      "away": "Dragons",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "15:00",
+      "utc": "2026-12-19T15:00:00+00:00",
+      "venue": "Cardiff Arms Park",
+      "attendance": null,
+      "source_id": "sofascore:16527502"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Rauman Lukko",
       "away": "Tampereen Ilves",
@@ -59776,18 +59960,6 @@
       "source_id": "sofascore:16662737"
     },
     {
-      "league": "urc-2026",
-      "home": "Sharks",
-      "away": "Bulls",
-      "score": null,
-      "date": "2026-12-19",
-      "time": "15:30",
-      "utc": "2026-12-19T15:30:00+00:00",
-      "venue": "Kings Park Stadium",
-      "attendance": null,
-      "source_id": "sofascore:16527517"
-    },
-    {
       "league": "top14-2026",
       "home": "La Rochelle",
       "away": "Castres Olympique",
@@ -59836,18 +60008,6 @@
       "source_id": "sofascore:16534994"
     },
     {
-      "league": "urc-2026",
-      "home": "Cardiff Rugby",
-      "away": "Dragons",
-      "score": null,
-      "date": "2026-12-19",
-      "time": "16:00",
-      "utc": "2026-12-19T16:00:00+00:00",
-      "venue": "Cardiff Arms Park",
-      "attendance": null,
-      "source_id": "sofascore:16527502"
-    },
-    {
       "league": "lega-a-2026-27",
       "home": "Napoli Basket",
       "away": "Pallacanestro Varese",
@@ -59858,6 +60018,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810633"
+    },
+    {
+      "league": "urc-2026",
+      "home": "Sharks",
+      "away": "Bulls",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "16:30",
+      "utc": "2026-12-19T16:30:00+00:00",
+      "venue": "Kings Park Stadium",
+      "attendance": null,
+      "source_id": "sofascore:16527517"
     },
     {
       "league": "liga-acb-2026-27",
@@ -59944,6 +60116,18 @@
       "source_id": "sofascore:16662738"
     },
     {
+      "league": "urc-2026",
+      "home": "Leinster",
+      "away": "Glasgow Warriors",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "17:30",
+      "utc": "2026-12-19T17:30:00+00:00",
+      "venue": "RDS arena",
+      "attendance": null,
+      "source_id": "sofascore:16527506"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Bv Chemnitz 99",
       "away": "Baskets Oldenburg",
@@ -59978,18 +60162,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4846977"
-    },
-    {
-      "league": "urc-2026",
-      "home": "Leinster",
-      "away": "Glasgow Warriors",
-      "score": null,
-      "date": "2026-12-19",
-      "time": "18:30",
-      "utc": "2026-12-19T18:30:00+00:00",
-      "venue": "RDS arena",
-      "attendance": null,
-      "source_id": "sofascore:16527506"
     },
     {
       "league": "liga-acb-2026-27",
@@ -60064,6 +60236,18 @@
       "source_id": "365scores:4846976"
     },
     {
+      "league": "urc-2026",
+      "home": "Connacht",
+      "away": "Edinburgh",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "19:45",
+      "utc": "2026-12-19T19:45:00+00:00",
+      "venue": "Galway Sportsgrounds",
+      "attendance": null,
+      "source_id": "sofascore:16527512"
+    },
+    {
       "league": "top14-2026",
       "home": "Stade Francais Paris",
       "away": "Stade Toulousain",
@@ -60086,18 +60270,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4819987"
-    },
-    {
-      "league": "urc-2026",
-      "home": "Connacht",
-      "away": "Edinburgh",
-      "score": null,
-      "date": "2026-12-19",
-      "time": "20:45",
-      "utc": "2026-12-19T20:45:00+00:00",
-      "venue": "Galway Sportsgrounds",
-      "attendance": null,
-      "source_id": "sofascore:16527512"
     },
     {
       "league": "liga-acb-2026-27",
