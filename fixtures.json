@@ -211,7 +211,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-14T01:19:41+00:00",
+  "updated": "2026-12-14T01:27:50+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -26834,6 +26834,56 @@
       "source_id": "365scores:4758247"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "Salavat Yulayev Ufa",
+      "score": "2-3",
+      "date": "2026-09-05",
+      "time": "14:00",
+      "utc": "2026-09-05T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4758245"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Spartak Moscow",
+      "away": "Torpedo Nizhny Novgorod",
+      "score": "0-1",
+      "date": "2026-09-05",
+      "time": "14:00",
+      "utc": "2026-09-05T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4758250"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "AK Bars",
+      "away": "Sibir Novosibirsk",
+      "score": "4-3",
+      "date": "2026-09-05",
+      "time": "14:00",
+      "utc": "2026-09-05T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4758246"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Lada Togliatti",
+      "score": "4-3",
+      "date": "2026-09-05",
+      "time": "14:00",
+      "utc": "2026-09-05T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4758251"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "Vaasan Sport",
@@ -26892,56 +26942,6 @@
       "venue": "Äijänsuo Arena",
       "attendance": null,
       "source_id": "sofascore:16337427"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Severstal Cherepovets",
-      "away": "Salavat Yulayev Ufa",
-      "score": "2-3",
-      "date": "2026-09-05",
-      "time": "14:00",
-      "utc": "2026-09-05T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4758245"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Spartak Moscow",
-      "away": "Torpedo Nizhny Novgorod",
-      "score": "0-1",
-      "date": "2026-09-05",
-      "time": "14:00",
-      "utc": "2026-09-05T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4758250"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "AK Bars",
-      "away": "Sibir Novosibirsk",
-      "score": "4-3",
-      "date": "2026-09-05",
-      "time": "14:00",
-      "utc": "2026-09-05T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4758246"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Lada Togliatti",
-      "score": "4-3",
-      "date": "2026-09-05",
-      "time": "14:00",
-      "utc": "2026-09-05T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4758251"
     },
     {
       "league": "npc-2026",
@@ -28888,18 +28888,6 @@
       "source_id": "365scores:4856163"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "KooKoo Kouvola",
-      "away": "SaiPa Lappeenranta",
-      "score": "0-4",
-      "date": "2026-09-18",
-      "time": "16:30",
-      "utc": "2026-09-18T16:30:00+00:00",
-      "venue": "Lumon Areena",
-      "attendance": null,
-      "source_id": "sofascore:16337277"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Torpedo Nizhny Novgorod",
       "away": "CSKA Moscow",
@@ -28934,6 +28922,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4856159"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "KooKoo Kouvola",
+      "away": "SaiPa Lappeenranta",
+      "score": "0-4",
+      "date": "2026-09-18",
+      "time": "16:30",
+      "utc": "2026-09-18T16:30:00+00:00",
+      "venue": "Lumon Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337277"
     },
     {
       "league": "prod2-2026",
@@ -30280,30 +30280,6 @@
       "source_id": "sofascore:16337295"
     },
     {
-      "league": "euroleague-2026-27",
-      "home": "BC Dubai",
-      "away": "Real Madrid",
-      "score": "78-77",
-      "date": "2026-09-24",
-      "time": "16:00",
-      "utc": "2026-09-24T16:00:00+00:00",
-      "venue": "Coca-Cola Arena",
-      "attendance": null,
-      "source_id": "sofascore:16670551"
-    },
-    {
-      "league": "euroleague-2026-27",
-      "home": "Hapoel Tel-Aviv",
-      "away": "Bayern Munich",
-      "score": "84-86",
-      "date": "2026-09-24",
-      "time": "16:00",
-      "utc": "2026-09-24T16:00:00+00:00",
-      "venue": "Shlomo Group Arena",
-      "attendance": null,
-      "source_id": "sofascore:16670560"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Torpedo Nizhny Novgorod",
       "away": "HC Sochi",
@@ -30326,6 +30302,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4860632"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "BC Dubai",
+      "away": "Real Madrid",
+      "score": "78-77",
+      "date": "2026-09-24",
+      "time": "16:00",
+      "utc": "2026-09-24T16:00:00+00:00",
+      "venue": "Coca-Cola Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670551"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Hapoel Tel-Aviv",
+      "away": "Bayern Munich",
+      "score": "84-86",
+      "date": "2026-09-24",
+      "time": "16:00",
+      "utc": "2026-09-24T16:00:00+00:00",
+      "venue": "Shlomo Group Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670560"
     },
     {
       "league": "bbl-2026-27",
@@ -31198,6 +31198,54 @@
       "source_id": "sofascore:16527467"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Dinamo Minsk",
+      "score": "2-1",
+      "date": "2026-09-26",
+      "time": "14:00",
+      "utc": "2026-09-26T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4862138"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dynamo Moscow",
+      "away": "Salavat Yulayev Ufa",
+      "score": "1-3",
+      "date": "2026-09-26",
+      "time": "14:00",
+      "utc": "2026-09-26T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4862137"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "HC Sochi",
+      "score": "3-1",
+      "date": "2026-09-26",
+      "time": "14:00",
+      "utc": "2026-09-26T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4862131"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Spartak Moscow",
+      "away": "Avtomobilist Yekaterinburg",
+      "score": "2-4",
+      "date": "2026-09-26",
+      "time": "14:00",
+      "utc": "2026-09-26T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4862132"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "KalPa Kuopio",
       "away": "Rauman Lukko",
@@ -31281,54 +31329,6 @@
       "venue": "Nokia Arena",
       "attendance": null,
       "source_id": "sofascore:16337303"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Shanghai Dragons",
-      "away": "Dinamo Minsk",
-      "score": "2-1",
-      "date": "2026-09-26",
-      "time": "14:00",
-      "utc": "2026-09-26T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4862138"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Dynamo Moscow",
-      "away": "Salavat Yulayev Ufa",
-      "score": "1-3",
-      "date": "2026-09-26",
-      "time": "14:00",
-      "utc": "2026-09-26T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4862137"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Severstal Cherepovets",
-      "away": "HC Sochi",
-      "score": "3-1",
-      "date": "2026-09-26",
-      "time": "14:00",
-      "utc": "2026-09-26T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4862131"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Spartak Moscow",
-      "away": "Avtomobilist Yekaterinburg",
-      "score": "2-4",
-      "date": "2026-09-26",
-      "time": "14:00",
-      "utc": "2026-09-26T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4862132"
     },
     {
       "league": "npc-2026",
@@ -31760,18 +31760,6 @@
       "source_id": "365scores:4819847"
     },
     {
-      "league": "liga-acb-2026-27",
-      "home": "San Pablo Burgos",
-      "away": "Baskonia Vitoria",
-      "score": "97-98",
-      "date": "2026-09-27",
-      "time": "10:30",
-      "utc": "2026-09-27T10:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4819846"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Sibir Novosibirsk",
       "away": "Lokomotiv Yaroslavl",
@@ -31785,6 +31773,18 @@
     },
     {
       "league": "liga-acb-2026-27",
+      "home": "San Pablo Burgos",
+      "away": "Baskonia Vitoria",
+      "score": "97-98",
+      "date": "2026-09-27",
+      "time": "10:30",
+      "utc": "2026-09-27T10:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4819846"
+    },
+    {
+      "league": "liga-acb-2026-27",
       "home": "La Laguna Tenerife",
       "away": "Casademont Zaragoza",
       "score": "80-81",
@@ -31794,6 +31794,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4819848"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Barys Astana",
+      "away": "SKA St. Petersburg",
+      "score": "3-5",
+      "date": "2026-09-27",
+      "time": "12:00",
+      "utc": "2026-09-27T12:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4862937"
     },
     {
       "league": "liiga-2026-27",
@@ -31842,18 +31854,6 @@
       "venue": "Uber Arena",
       "attendance": null,
       "source_id": "sofascore:16422443"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Barys Astana",
-      "away": "SKA St. Petersburg",
-      "score": "3-5",
-      "date": "2026-09-27",
-      "time": "12:00",
-      "utc": "2026-09-27T12:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4862937"
     },
     {
       "league": "russian-first-league-2026-27",
@@ -32554,6 +32554,18 @@
       "source_id": "sofascore:16337306"
     },
     {
+      "league": "khl-2026-27",
+      "home": "AK Bars",
+      "away": "Barys Astana",
+      "score": "4-1",
+      "date": "2026-09-30",
+      "time": "16:00",
+      "utc": "2026-09-30T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4865571"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "Rīgas Zelli",
       "away": "Derthona Basket Tortona",
@@ -32603,42 +32615,6 @@
     },
     {
       "league": "khl-2026-27",
-      "home": "AK Bars",
-      "away": "Barys Astana",
-      "score": "4-1",
-      "date": "2026-09-30",
-      "time": "16:00",
-      "utc": "2026-09-30T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4865571"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "PAOK",
-      "away": "Baxi Manresa",
-      "score": "93-78",
-      "date": "2026-09-30",
-      "time": "16:30",
-      "utc": "2026-09-30T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4770159"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "Lietkabelis",
-      "away": "KK Bosna",
-      "score": "75-72",
-      "date": "2026-09-30",
-      "time": "16:30",
-      "utc": "2026-09-30T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4866071"
-    },
-    {
-      "league": "khl-2026-27",
       "home": "Spartak Moscow",
       "away": "Traktor Chelyabinsk",
       "score": "2-4",
@@ -32684,6 +32660,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4865572"
+    },
+    {
+      "league": "eurocup-2026-27",
+      "home": "PAOK",
+      "away": "Baxi Manresa",
+      "score": "93-78",
+      "date": "2026-09-30",
+      "time": "16:30",
+      "utc": "2026-09-30T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4770159"
+    },
+    {
+      "league": "eurocup-2026-27",
+      "home": "Lietkabelis",
+      "away": "KK Bosna",
+      "score": "75-72",
+      "date": "2026-09-30",
+      "time": "16:30",
+      "utc": "2026-09-30T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4866071"
     },
     {
       "league": "eurocup-2026-27",
@@ -33110,18 +33110,6 @@
       "source_id": "365scores:4866699"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "Porin Ässät",
-      "away": "Rauman Lukko",
-      "score": "0-3",
-      "date": "2026-10-02",
-      "time": "16:30",
-      "utc": "2026-10-02T16:30:00+00:00",
-      "venue": "Isomäki Areena",
-      "attendance": null,
-      "source_id": "sofascore:16337314"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Spartak Moscow",
       "away": "Metallurg Magnitogorsk",
@@ -33132,6 +33120,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4866701"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Porin Ässät",
+      "away": "Rauman Lukko",
+      "score": "0-3",
+      "date": "2026-10-02",
+      "time": "16:30",
+      "utc": "2026-10-02T16:30:00+00:00",
+      "venue": "Isomäki Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337314"
     },
     {
       "league": "euroleague-2026-27",
@@ -33539,6 +33539,45 @@
       "source_id": "sofascore:16527473"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "Shanghai Dragons",
+      "score": "2-1",
+      "date": "2026-10-03",
+      "time": "14:00",
+      "utc": "2026-10-03T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4867327"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Admiral Vladivostok",
+      "score": "6-5",
+      "date": "2026-10-03",
+      "time": "14:00",
+      "utc": "2026-10-03T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4867329"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "CSKA Moscow",
+      "away": "Dynamo Moscow",
+      "score": "4-3",
+      "date": "2026-10-03",
+      "time": "14:00",
+      "utc": "2026-10-03T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4867328"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Rauman Lukko",
       "away": "Porin Ässät",
@@ -33636,45 +33675,6 @@
       "attendance": null,
       "ot": true,
       "source_id": "sofascore:16337318"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Severstal Cherepovets",
-      "away": "Shanghai Dragons",
-      "score": "2-1",
-      "date": "2026-10-03",
-      "time": "14:00",
-      "utc": "2026-10-03T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4867327"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Admiral Vladivostok",
-      "score": "6-5",
-      "date": "2026-10-03",
-      "time": "14:00",
-      "utc": "2026-10-03T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4867329"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "CSKA Moscow",
-      "away": "Dynamo Moscow",
-      "score": "4-3",
-      "date": "2026-10-03",
-      "time": "14:00",
-      "utc": "2026-10-03T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4867328"
     },
     {
       "league": "npc-2026",
@@ -33891,6 +33891,18 @@
       "source_id": "365scores:4809014"
     },
     {
+      "league": "khl-2026-27",
+      "home": "HC Sochi",
+      "away": "Torpedo Nizhny Novgorod",
+      "score": "0-6",
+      "date": "2026-10-03",
+      "time": "16:30",
+      "utc": "2026-10-03T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4867326"
+    },
+    {
       "league": "lnb-elite-2026-27",
       "home": "Limoges",
       "away": "Saint Quentin",
@@ -33913,18 +33925,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4846892"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "HC Sochi",
-      "away": "Torpedo Nizhny Novgorod",
-      "score": "0-6",
-      "date": "2026-10-03",
-      "time": "16:30",
-      "utc": "2026-10-03T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4867326"
     },
     {
       "league": "npc-2026",
@@ -34213,18 +34213,6 @@
       "source_id": "sofascore:16662714"
     },
     {
-      "league": "lega-a-2026-27",
-      "home": "BC Roma SPQR",
-      "away": "Derthona Basket Tortona",
-      "score": "108-70",
-      "date": "2026-10-04",
-      "time": "14:00",
-      "utc": "2026-10-04T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810263"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Spartak Moscow",
       "away": "Barys Astana",
@@ -34236,6 +34224,18 @@
       "attendance": null,
       "ot": true,
       "source_id": "365scores:4868406"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "BC Roma SPQR",
+      "away": "Derthona Basket Tortona",
+      "score": "108-70",
+      "date": "2026-10-04",
+      "time": "14:00",
+      "utc": "2026-10-04T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810263"
     },
     {
       "league": "npc-2026",
@@ -34681,6 +34681,18 @@
       "source_id": "sofascore:16611502"
     },
     {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Severstal Cherepovets",
+      "score": "2-5",
+      "date": "2026-10-06",
+      "time": "16:30",
+      "utc": "2026-10-06T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4869700"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "KK Cedevita Olimpija",
       "away": "Hapoel Jerusalem",
@@ -34703,18 +34715,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4776405"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Severstal Cherepovets",
-      "score": "2-5",
-      "date": "2026-10-06",
-      "time": "16:30",
-      "utc": "2026-10-06T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4869700"
     },
     {
       "league": "eurocup-2026-27",
@@ -35128,6 +35128,30 @@
       "source_id": "sofascore:17228366"
     },
     {
+      "league": "khl-2026-27",
+      "home": "HC Sochi",
+      "away": "Spartak Moscow",
+      "score": "2-5",
+      "date": "2026-10-07",
+      "time": "16:30",
+      "utc": "2026-10-07T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4870132"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dynamo Moscow",
+      "away": "Shanghai Dragons",
+      "score": "2-3",
+      "date": "2026-10-07",
+      "time": "16:30",
+      "utc": "2026-10-07T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4870131"
+    },
+    {
       "league": "fiba-europe-cup-2026-27",
       "home": "KB Trepça",
       "away": "Promitheas Patras BC Vikos Cola",
@@ -35162,30 +35186,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:17212152"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "HC Sochi",
-      "away": "Spartak Moscow",
-      "score": "2-5",
-      "date": "2026-10-07",
-      "time": "16:30",
-      "utc": "2026-10-07T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4870132"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Dynamo Moscow",
-      "away": "Shanghai Dragons",
-      "score": "2-3",
-      "date": "2026-10-07",
-      "time": "16:30",
-      "utc": "2026-10-07T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4870131"
     },
     {
       "league": "bcl-2026-27",
@@ -35708,18 +35708,6 @@
       "source_id": "sofascore:16337332"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "KalPa Kuopio",
-      "away": "Tappara Tampere",
-      "score": "2-3",
-      "date": "2026-10-09",
-      "time": "16:30",
-      "utc": "2026-10-09T16:30:00+00:00",
-      "venue": "Olvi Areena",
-      "attendance": null,
-      "source_id": "sofascore:16337337"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Dynamo Moscow",
       "away": "CSKA Moscow",
@@ -35742,6 +35730,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4871344"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "KalPa Kuopio",
+      "away": "Tappara Tampere",
+      "score": "2-3",
+      "date": "2026-10-09",
+      "time": "16:30",
+      "utc": "2026-10-09T16:30:00+00:00",
+      "venue": "Olvi Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337337"
     },
     {
       "league": "prod2-2026",
@@ -36247,6 +36247,30 @@
       "source_id": "365scores:4809030"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Lokomotiv Yaroslavl",
+      "away": "Dinamo Minsk",
+      "score": "6-1",
+      "date": "2026-10-10",
+      "time": "14:00",
+      "utc": "2026-10-10T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4873291"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "AK Bars",
+      "away": "Severstal Cherepovets",
+      "score": "1-4",
+      "date": "2026-10-10",
+      "time": "14:00",
+      "utc": "2026-10-10T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4873293"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "Oulun Kärpät",
@@ -36295,30 +36319,6 @@
       "venue": "Helsinki Halli",
       "attendance": null,
       "source_id": "sofascore:16337345"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Lokomotiv Yaroslavl",
-      "away": "Dinamo Minsk",
-      "score": "6-1",
-      "date": "2026-10-10",
-      "time": "14:00",
-      "utc": "2026-10-10T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4873291"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "AK Bars",
-      "away": "Severstal Cherepovets",
-      "score": "1-4",
-      "date": "2026-10-10",
-      "time": "14:00",
-      "utc": "2026-10-10T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4873293"
     },
     {
       "league": "premiership-2026",
@@ -36824,6 +36824,19 @@
       "source_id": "sofascore:16662710"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Dynamo Moscow",
+      "away": "SKA St. Petersburg",
+      "score": "4-3",
+      "date": "2026-10-11",
+      "time": "14:00",
+      "utc": "2026-10-11T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4873573"
+    },
+    {
       "league": "lega-a-2026-27",
       "home": "Olimpia Milano",
       "away": "Treviso Basket",
@@ -36846,19 +36859,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4846905"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Dynamo Moscow",
-      "away": "SKA St. Petersburg",
-      "score": "4-3",
-      "date": "2026-10-11",
-      "time": "14:00",
-      "utc": "2026-10-11T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4873573"
     },
     {
       "league": "bbl-2026-27",
@@ -37186,6 +37186,18 @@
       "source_id": "sofascore:17212146"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "SKA St. Petersburg",
+      "score": "2-0",
+      "date": "2026-10-13",
+      "time": "16:00",
+      "utc": "2026-10-13T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4874811"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "Bahçeşehir Koleji",
       "away": "Baxi Manresa",
@@ -37244,18 +37256,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:17228368"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Severstal Cherepovets",
-      "away": "SKA St. Petersburg",
-      "score": "2-0",
-      "date": "2026-10-13",
-      "time": "16:00",
-      "utc": "2026-10-13T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4874811"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -37682,6 +37682,30 @@
       "source_id": "365scores:4875454"
     },
     {
+      "league": "khl-2026-27",
+      "home": "CSKA Moscow",
+      "away": "Dynamo Moscow",
+      "score": "1-0",
+      "date": "2026-10-14",
+      "time": "16:30",
+      "utc": "2026-10-14T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4875455"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Traktor Chelyabinsk",
+      "score": "2-6",
+      "date": "2026-10-14",
+      "time": "16:30",
+      "utc": "2026-10-14T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4875451"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "Ratiopharm Ulm",
       "away": "KK Bosna",
@@ -37740,30 +37764,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:17212155"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "CSKA Moscow",
-      "away": "Dynamo Moscow",
-      "score": "1-0",
-      "date": "2026-10-14",
-      "time": "16:30",
-      "utc": "2026-10-14T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4875455"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Shanghai Dragons",
-      "away": "Traktor Chelyabinsk",
-      "score": "2-6",
-      "date": "2026-10-14",
-      "time": "16:30",
-      "utc": "2026-10-14T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4875451"
     },
     {
       "league": "bcl-2026-27",
@@ -38323,19 +38323,6 @@
       "source_id": "365scores:4875994"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "JYP Jyväskylä",
-      "away": "Oulun Kärpät",
-      "score": "4-5",
-      "date": "2026-10-16",
-      "time": "16:30",
-      "utc": "2026-10-16T16:30:00+00:00",
-      "venue": "LahiTapiola Areena",
-      "attendance": null,
-      "ot": true,
-      "source_id": "sofascore:16337352"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Shanghai Dragons",
       "away": "AK Bars",
@@ -38347,6 +38334,19 @@
       "attendance": null,
       "ot": true,
       "source_id": "365scores:4875991"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "JYP Jyväskylä",
+      "away": "Oulun Kärpät",
+      "score": "4-5",
+      "date": "2026-10-16",
+      "time": "16:30",
+      "utc": "2026-10-16T16:30:00+00:00",
+      "venue": "LahiTapiola Areena",
+      "attendance": null,
+      "ot": true,
+      "source_id": "sofascore:16337352"
     },
     {
       "league": "prod2-2026",
@@ -38913,6 +38913,18 @@
       "source_id": "sofascore:16662528"
     },
     {
+      "league": "khl-2026-27",
+      "home": "HC Sochi",
+      "away": "Lokomotiv Yaroslavl",
+      "score": "3-6",
+      "date": "2026-10-17",
+      "time": "14:00",
+      "utc": "2026-10-17T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4876291"
+    },
+    {
       "league": "lega-a-2026-27",
       "home": "BC Roma SPQR",
       "away": "Reyer Venezia",
@@ -38997,18 +39009,6 @@
       "venue": "Olvi Areena",
       "attendance": null,
       "source_id": "sofascore:16337355"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "HC Sochi",
-      "away": "Lokomotiv Yaroslavl",
-      "score": "3-6",
-      "date": "2026-10-17",
-      "time": "14:00",
-      "utc": "2026-10-17T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4876291"
     },
     {
       "league": "champions-cup-2026",
@@ -39867,6 +39867,18 @@
       "source_id": "sofascore:16611508"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Lokomotiv Yaroslavl",
+      "away": "Neftekhimik Nizhnekamsk",
+      "score": "0-1",
+      "date": "2026-10-20",
+      "time": "16:00",
+      "utc": "2026-10-20T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4877824"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "BC Balkan Botevgrad",
       "away": "Lietkabelis",
@@ -39892,30 +39904,6 @@
     },
     {
       "league": "khl-2026-27",
-      "home": "Lokomotiv Yaroslavl",
-      "away": "Neftekhimik Nizhnekamsk",
-      "score": "0-1",
-      "date": "2026-10-20",
-      "time": "16:00",
-      "utc": "2026-10-20T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4877824"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "Turk Telekom",
-      "away": "Siauliai",
-      "score": "84-94",
-      "date": "2026-10-20",
-      "time": "16:30",
-      "utc": "2026-10-20T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4771430"
-    },
-    {
-      "league": "khl-2026-27",
       "home": "Dynamo Moscow",
       "away": "Sibir Novosibirsk",
       "score": "2-3",
@@ -39938,6 +39926,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4877825"
+    },
+    {
+      "league": "eurocup-2026-27",
+      "home": "Turk Telekom",
+      "away": "Siauliai",
+      "score": "84-94",
+      "date": "2026-10-20",
+      "time": "16:30",
+      "utc": "2026-10-20T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4771430"
     },
     {
       "league": "bcl-2026-27",
@@ -40172,6 +40172,31 @@
       "source_id": "sofascore:16611499"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "Shanghai Dragons",
+      "score": "1-5",
+      "date": "2026-10-21",
+      "time": "16:00",
+      "utc": "2026-10-21T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4878309"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "AK Bars",
+      "away": "Torpedo Nizhny Novgorod",
+      "score": "1-2",
+      "date": "2026-10-21",
+      "time": "16:00",
+      "utc": "2026-10-21T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4878310"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "Virtus Bologna",
@@ -40281,31 +40306,6 @@
       "source_id": "sofascore:17206964"
     },
     {
-      "league": "khl-2026-27",
-      "home": "Severstal Cherepovets",
-      "away": "Shanghai Dragons",
-      "score": "1-5",
-      "date": "2026-10-21",
-      "time": "16:00",
-      "utc": "2026-10-21T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4878309"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "AK Bars",
-      "away": "Torpedo Nizhny Novgorod",
-      "score": "1-2",
-      "date": "2026-10-21",
-      "time": "16:00",
-      "utc": "2026-10-21T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4878310"
-    },
-    {
       "league": "bcl-2026-27",
       "home": "Bnei Penlink Herzliya",
       "away": "Porto",
@@ -40316,6 +40316,18 @@
       "venue": "Hayovel Herzeliya",
       "attendance": null,
       "source_id": "sofascore:16611539"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Spartak Moscow",
+      "away": "CSKA Moscow",
+      "score": "2-0",
+      "date": "2026-10-21",
+      "time": "16:30",
+      "utc": "2026-10-21T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4878304"
     },
     {
       "league": "eurocup-2026-27",
@@ -40389,18 +40401,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "sofascore:17206978"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Spartak Moscow",
-      "away": "CSKA Moscow",
-      "score": "2-0",
-      "date": "2026-10-21",
-      "time": "16:30",
-      "utc": "2026-10-21T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4878304"
     },
     {
       "league": "eurocup-2026-27",
@@ -40923,18 +40923,6 @@
       "source_id": "365scores:4882546"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "Kiekko-Espoo",
-      "away": "HIFK Helsinki",
-      "score": "0-3",
-      "date": "2026-10-23",
-      "time": "16:30",
-      "utc": "2026-10-23T16:30:00+00:00",
-      "venue": "Barona Areena",
-      "attendance": null,
-      "source_id": "sofascore:16337372"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Spartak Moscow",
       "away": "Severstal Cherepovets",
@@ -40945,6 +40933,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4882544"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Kiekko-Espoo",
+      "away": "HIFK Helsinki",
+      "score": "0-3",
+      "date": "2026-10-23",
+      "time": "16:30",
+      "utc": "2026-10-23T16:30:00+00:00",
+      "venue": "Barona Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337372"
     },
     {
       "league": "prod2-2026",
@@ -41412,6 +41412,19 @@
       "source_id": "sofascore:16527480"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Torpedo Nizhny Novgorod",
+      "away": "Dinamo Minsk",
+      "score": "1-2",
+      "date": "2026-10-24",
+      "time": "14:00",
+      "utc": "2026-10-24T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4883123"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "HPK Hämeenlinna",
       "away": "HIFK Helsinki",
@@ -41508,19 +41521,6 @@
       "venue": "Lumon Areena",
       "attendance": null,
       "source_id": "sofascore:16337375"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Torpedo Nizhny Novgorod",
-      "away": "Dinamo Minsk",
-      "score": "1-2",
-      "date": "2026-10-24",
-      "time": "14:00",
-      "utc": "2026-10-24T14:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4883123"
     },
     {
       "league": "premiership-2026",
@@ -41874,6 +41874,18 @@
       "source_id": "sofascore:15217759"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Lada Togliatti",
+      "away": "HC Sochi",
+      "score": "3-4",
+      "date": "2026-10-25",
+      "time": "11:00",
+      "utc": "2026-10-25T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4883439"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "MoraBanc Andorra",
@@ -41908,18 +41920,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810331"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Lada Togliatti",
-      "away": "HC Sochi",
-      "score": "3-4",
-      "date": "2026-10-25",
-      "time": "11:00",
-      "utc": "2026-10-25T11:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4883439"
     },
     {
       "league": "khl-2026-27",
@@ -42382,18 +42382,6 @@
       "source_id": "365scores:4771442"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "KalPa Kuopio",
-      "away": "Vaasan Sport",
-      "score": "5-2",
-      "date": "2026-10-27",
-      "time": "16:30",
-      "utc": "2026-10-27T16:30:00+00:00",
-      "venue": "Olvi Areena",
-      "attendance": null,
-      "source_id": "sofascore:16337379"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Neftekhimik Nizhnekamsk",
       "away": "Metallurg Magnitogorsk",
@@ -42417,6 +42405,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4884221"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "KalPa Kuopio",
+      "away": "Vaasan Sport",
+      "score": "5-2",
+      "date": "2026-10-27",
+      "time": "16:30",
+      "utc": "2026-10-27T16:30:00+00:00",
+      "venue": "Olvi Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337379"
     },
     {
       "league": "eurocup-2026-27",
@@ -42684,6 +42684,18 @@
       "source_id": "sofascore:17228359"
     },
     {
+      "league": "khl-2026-27",
+      "home": "AK Bars",
+      "away": "Avangard Omsk",
+      "score": "0-4",
+      "date": "2026-10-28",
+      "time": "16:00",
+      "utc": "2026-10-28T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4884743"
+    },
+    {
       "league": "fiba-europe-cup-2026-27",
       "home": "BC Batumi 2010",
       "away": "KB Trepça",
@@ -42709,18 +42721,6 @@
     },
     {
       "league": "khl-2026-27",
-      "home": "AK Bars",
-      "away": "Avangard Omsk",
-      "score": "0-4",
-      "date": "2026-10-28",
-      "time": "16:00",
-      "utc": "2026-10-28T16:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4884743"
-    },
-    {
-      "league": "khl-2026-27",
       "home": "Dinamo Minsk",
       "away": "Barys Astana",
       "score": "0-1",
@@ -42730,6 +42730,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4884741"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dynamo Moscow",
+      "away": "Amur Khabarovsk",
+      "score": "2-1",
+      "date": "2026-10-28",
+      "time": "16:30",
+      "utc": "2026-10-28T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4884740"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "CSKA Moscow",
+      "away": "Traktor Chelyabinsk",
+      "score": "5-1",
+      "date": "2026-10-28",
+      "time": "16:30",
+      "utc": "2026-10-28T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4884742"
     },
     {
       "league": "eurocup-2026-27",
@@ -42841,30 +42865,6 @@
       "venue": "Lumon Areena",
       "attendance": null,
       "source_id": "sofascore:16337386"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Dynamo Moscow",
-      "away": "Amur Khabarovsk",
-      "score": "2-1",
-      "date": "2026-10-28",
-      "time": "16:30",
-      "utc": "2026-10-28T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4884740"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "CSKA Moscow",
-      "away": "Traktor Chelyabinsk",
-      "score": "5-1",
-      "date": "2026-10-28",
-      "time": "16:30",
-      "utc": "2026-10-28T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4884742"
     },
     {
       "league": "eurocup-2026-27",
@@ -43508,18 +43508,6 @@
       "source_id": "365scores:4886029"
     },
     {
-      "league": "euroleague-2026-27",
-      "home": "BC Dubai",
-      "away": "Hapoel Tel-Aviv",
-      "score": "97-83",
-      "date": "2026-10-30",
-      "time": "16:00",
-      "utc": "2026-10-30T16:00:00+00:00",
-      "venue": "Coca-Cola Arena",
-      "attendance": null,
-      "source_id": "sofascore:16665334"
-    },
-    {
       "league": "khl-2026-27",
       "home": "AK Bars",
       "away": "Amur Khabarovsk",
@@ -43544,6 +43532,18 @@
       "source_id": "365scores:4886026"
     },
     {
+      "league": "euroleague-2026-27",
+      "home": "BC Dubai",
+      "away": "Hapoel Tel-Aviv",
+      "score": "97-83",
+      "date": "2026-10-30",
+      "time": "16:00",
+      "utc": "2026-10-30T16:00:00+00:00",
+      "venue": "Coca-Cola Arena",
+      "attendance": null,
+      "source_id": "sofascore:16665334"
+    },
+    {
       "league": "khl-2026-27",
       "home": "Dinamo Minsk",
       "away": "Traktor Chelyabinsk",
@@ -43554,6 +43554,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4886030"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Barys Astana",
+      "score": "2-4",
+      "date": "2026-10-30",
+      "time": "16:30",
+      "utc": "2026-10-30T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4886027"
     },
     {
       "league": "liiga-2026-27",
@@ -43627,18 +43639,6 @@
       "venue": "Isomäki Areena",
       "attendance": null,
       "source_id": "sofascore:16337392"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Shanghai Dragons",
-      "away": "Barys Astana",
-      "score": "2-4",
-      "date": "2026-10-30",
-      "time": "16:30",
-      "utc": "2026-10-30T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4886027"
     },
     {
       "league": "bbl-2026-27",
@@ -44691,6 +44691,32 @@
       "source_id": "365scores:4886887"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Traktor Chelyabinsk",
+      "away": "CSKA Moscow",
+      "score": "2-3",
+      "date": "2026-11-01",
+      "time": "11:00",
+      "utc": "2026-11-01T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4886891"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "HC Sochi",
+      "away": "Avangard Omsk",
+      "score": "2-1",
+      "date": "2026-11-01",
+      "time": "11:00",
+      "utc": "2026-11-01T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4886889"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Monbus Obradoiro",
       "away": "Breogán",
@@ -44725,32 +44751,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810357"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Traktor Chelyabinsk",
-      "away": "CSKA Moscow",
-      "score": "2-3",
-      "date": "2026-11-01",
-      "time": "11:00",
-      "utc": "2026-11-01T11:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4886891"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "HC Sochi",
-      "away": "Avangard Omsk",
-      "score": "2-1",
-      "date": "2026-11-01",
-      "time": "11:00",
-      "utc": "2026-11-01T11:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4886889"
     },
     {
       "league": "liga-acb-2026-27",
@@ -46734,30 +46734,6 @@
       "source_id": "sofascore:17465796"
     },
     {
-      "league": "liga-acb-2026-27",
-      "home": "Barcelona",
-      "away": "Breogán",
-      "score": "99-91",
-      "date": "2026-11-08",
-      "time": "11:00",
-      "utc": "2026-11-08T11:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4819920"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Trieste",
-      "away": "BC Roma SPQR",
-      "score": "116-100",
-      "date": "2026-11-08",
-      "time": "11:00",
-      "utc": "2026-11-08T11:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4810378"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Neftekhimik Nizhnekamsk",
       "away": "Lokomotiv Yaroslavl",
@@ -46781,6 +46757,30 @@
       "attendance": null,
       "ot": true,
       "source_id": "365scores:4890121"
+    },
+    {
+      "league": "liga-acb-2026-27",
+      "home": "Barcelona",
+      "away": "Breogán",
+      "score": "99-91",
+      "date": "2026-11-08",
+      "time": "11:00",
+      "utc": "2026-11-08T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4819920"
+    },
+    {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Trieste",
+      "away": "BC Roma SPQR",
+      "score": "116-100",
+      "date": "2026-11-08",
+      "time": "11:00",
+      "utc": "2026-11-08T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4810378"
     },
     {
       "league": "liga-acb-2026-27",
@@ -47058,19 +47058,6 @@
       "source_id": "365scores:4890942"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "TPS Turku",
-      "away": "KalPa Kuopio",
-      "score": "3-2",
-      "date": "2026-11-09",
-      "time": "16:30",
-      "utc": "2026-11-09T16:30:00+00:00",
-      "venue": "Gatorade Center",
-      "attendance": null,
-      "ot": true,
-      "source_id": "sofascore:16337401"
-    },
-    {
       "league": "khl-2026-27",
       "home": "CSKA Moscow",
       "away": "Sibir Novosibirsk",
@@ -47093,6 +47080,19 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4890943"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "TPS Turku",
+      "away": "KalPa Kuopio",
+      "score": "3-2",
+      "date": "2026-11-09",
+      "time": "16:30",
+      "utc": "2026-11-09T16:30:00+00:00",
+      "venue": "Gatorade Center",
+      "attendance": null,
+      "ot": true,
+      "source_id": "sofascore:16337401"
     },
     {
       "league": "bbl-2026-27",
@@ -47348,6 +47348,44 @@
       "source_id": "sofascore:17228365"
     },
     {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Dynamo Moscow",
+      "score": "1-2",
+      "date": "2026-11-11",
+      "time": "16:30",
+      "utc": "2026-11-11T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4891443"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "HC Sochi",
+      "away": "Lada Togliatti",
+      "score": "3-4",
+      "date": "2026-11-11",
+      "time": "16:30",
+      "utc": "2026-11-11T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4891444"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "CSKA Moscow",
+      "away": "Torpedo Nizhny Novgorod",
+      "score": "5-1",
+      "date": "2026-11-11",
+      "time": "16:30",
+      "utc": "2026-11-11T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4891445"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "Siauliai",
       "away": "La Laguna Tenerife",
@@ -47442,44 +47480,6 @@
       "venue": "Äijänsuo Arena",
       "attendance": null,
       "source_id": "sofascore:16337407"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Dynamo Moscow",
-      "score": "1-2",
-      "date": "2026-11-11",
-      "time": "16:30",
-      "utc": "2026-11-11T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4891443"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "HC Sochi",
-      "away": "Lada Togliatti",
-      "score": "3-4",
-      "date": "2026-11-11",
-      "time": "16:30",
-      "utc": "2026-11-11T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4891444"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "CSKA Moscow",
-      "away": "Torpedo Nizhny Novgorod",
-      "score": "5-1",
-      "date": "2026-11-11",
-      "time": "16:30",
-      "utc": "2026-11-11T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4891445"
     },
     {
       "league": "bcl-2026-27",
@@ -48109,6 +48109,18 @@
       "source_id": "365scores:4892132"
     },
     {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Dinamo Minsk",
+      "score": "1-4",
+      "date": "2026-11-13",
+      "time": "16:30",
+      "utc": "2026-11-13T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4892130"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "TPS Turku",
       "away": "Jokerit Helsinki",
@@ -48179,18 +48191,6 @@
       "venue": "Lumon Areena",
       "attendance": null,
       "source_id": "sofascore:16337411"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Dinamo Minsk",
-      "score": "1-4",
-      "date": "2026-11-13",
-      "time": "16:30",
-      "utc": "2026-11-13T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4892130"
     },
     {
       "league": "euroleague-2026-27",
@@ -49433,18 +49433,6 @@
       "source_id": "365scores:4894036"
     },
     {
-      "league": "euroleague-2026-27",
-      "home": "BC Dubai",
-      "away": "Anadolu Efes",
-      "score": "80-75",
-      "date": "2026-11-17",
-      "time": "16:00",
-      "utc": "2026-11-17T16:00:00+00:00",
-      "venue": "Coca-Cola Arena",
-      "attendance": null,
-      "source_id": "sofascore:16665360"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Neftekhimik Nizhnekamsk",
       "away": "Dinamo Minsk",
@@ -49458,16 +49446,16 @@
       "source_id": "365scores:4894038"
     },
     {
-      "league": "eurocup-2026-27",
-      "home": "Turk Telekom",
-      "away": "La Laguna Tenerife",
-      "score": "88-91",
+      "league": "euroleague-2026-27",
+      "home": "BC Dubai",
+      "away": "Anadolu Efes",
+      "score": "80-75",
       "date": "2026-11-17",
-      "time": "16:30",
-      "utc": "2026-11-17T16:30:00+00:00",
-      "venue": null,
+      "time": "16:00",
+      "utc": "2026-11-17T16:00:00+00:00",
+      "venue": "Coca-Cola Arena",
       "attendance": null,
-      "source_id": "365scores:4771466"
+      "source_id": "sofascore:16665360"
     },
     {
       "league": "khl-2026-27",
@@ -49480,6 +49468,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4894037"
+    },
+    {
+      "league": "eurocup-2026-27",
+      "home": "Turk Telekom",
+      "away": "La Laguna Tenerife",
+      "score": "88-91",
+      "date": "2026-11-17",
+      "time": "16:30",
+      "utc": "2026-11-17T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4771466"
     },
     {
       "league": "euroleague-2026-27",
@@ -49797,6 +49797,18 @@
       "source_id": "sofascore:17236872"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "HC Sochi",
+      "score": "4-2",
+      "date": "2026-11-18",
+      "time": "16:00",
+      "utc": "2026-11-18T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4894511"
+    },
+    {
       "league": "fiba-europe-cup-2026-27",
       "home": "Esenler Erokspor",
       "away": "BC Rilski Sportist",
@@ -49822,15 +49834,28 @@
     },
     {
       "league": "khl-2026-27",
-      "home": "Severstal Cherepovets",
-      "away": "HC Sochi",
+      "home": "CSKA Moscow",
+      "away": "Lokomotiv Yaroslavl",
       "score": "4-2",
       "date": "2026-11-18",
-      "time": "16:00",
-      "utc": "2026-11-18T16:00:00+00:00",
+      "time": "16:30",
+      "utc": "2026-11-18T16:30:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4894511"
+      "source_id": "365scores:4894508"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Amur Khabarovsk",
+      "score": "2-3",
+      "date": "2026-11-18",
+      "time": "16:30",
+      "utc": "2026-11-18T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4894509"
     },
     {
       "league": "eurocup-2026-27",
@@ -49917,31 +49942,6 @@
       "venue": "Olvi Areena",
       "attendance": null,
       "source_id": "sofascore:16337434"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "CSKA Moscow",
-      "away": "Lokomotiv Yaroslavl",
-      "score": "4-2",
-      "date": "2026-11-18",
-      "time": "16:30",
-      "utc": "2026-11-18T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4894508"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Shanghai Dragons",
-      "away": "Amur Khabarovsk",
-      "score": "2-3",
-      "date": "2026-11-18",
-      "time": "16:30",
-      "utc": "2026-11-18T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4894509"
     },
     {
       "league": "bcl-2026-27",
@@ -50294,19 +50294,6 @@
       "source_id": "365scores:4894699"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "Tappara Tampere",
-      "away": "Vaasan Sport",
-      "score": "2-3",
-      "date": "2026-11-19",
-      "time": "16:30",
-      "utc": "2026-11-19T16:30:00+00:00",
-      "venue": "Nokia Arena",
-      "attendance": null,
-      "ot": true,
-      "source_id": "sofascore:16337432"
-    },
-    {
       "league": "khl-2026-27",
       "home": "AK Bars",
       "away": "Spartak Moscow",
@@ -50330,6 +50317,19 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4894700"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Tappara Tampere",
+      "away": "Vaasan Sport",
+      "score": "2-3",
+      "date": "2026-11-19",
+      "time": "16:30",
+      "utc": "2026-11-19T16:30:00+00:00",
+      "venue": "Nokia Arena",
+      "attendance": null,
+      "ot": true,
+      "source_id": "sofascore:16337432"
     },
     {
       "league": "euroleague-2026-27",
@@ -50550,19 +50550,6 @@
       "source_id": "365scores:4895003"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "KooKoo Kouvola",
-      "away": "Oulun Kärpät",
-      "score": "5-4",
-      "date": "2026-11-20",
-      "time": "16:00",
-      "utc": "2026-11-20T16:00:00+00:00",
-      "venue": "Lumon Areena",
-      "attendance": null,
-      "ot": true,
-      "source_id": "sofascore:16337433"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Severstal Cherepovets",
       "away": "Amur Khabarovsk",
@@ -50586,6 +50573,31 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4895004"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "KooKoo Kouvola",
+      "away": "Oulun Kärpät",
+      "score": "5-4",
+      "date": "2026-11-20",
+      "time": "16:00",
+      "utc": "2026-11-20T16:00:00+00:00",
+      "venue": "Lumon Areena",
+      "attendance": null,
+      "ot": true,
+      "source_id": "sofascore:16337433"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "CSKA Moscow",
+      "score": "0-5",
+      "date": "2026-11-20",
+      "time": "16:30",
+      "utc": "2026-11-20T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4895001"
     },
     {
       "league": "liiga-2026-27",
@@ -50635,18 +50647,6 @@
       "venue": "Isku Areena",
       "attendance": null,
       "source_id": "sofascore:16337436"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Shanghai Dragons",
-      "away": "CSKA Moscow",
-      "score": "0-5",
-      "date": "2026-11-20",
-      "time": "16:30",
-      "utc": "2026-11-20T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4895001"
     },
     {
       "league": "euroleague-2026-27",
@@ -51476,6 +51476,18 @@
       "attendance": "80000"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Avangard Omsk",
+      "away": "AK Bars",
+      "score": "3-1",
+      "date": "2026-11-22",
+      "time": "11:00",
+      "utc": "2026-11-22T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4895982"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "Baskonia Vitoria",
@@ -51501,15 +51513,15 @@
     },
     {
       "league": "khl-2026-27",
-      "home": "Avangard Omsk",
-      "away": "AK Bars",
-      "score": "3-1",
+      "home": "Barys Astana",
+      "away": "Dinamo Minsk",
+      "score": "1-2",
       "date": "2026-11-22",
-      "time": "11:00",
-      "utc": "2026-11-22T11:00:00+00:00",
+      "time": "11:30",
+      "utc": "2026-11-22T11:30:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4895982"
+      "source_id": "365scores:4895981"
     },
     {
       "league": "liga-acb-2026-27",
@@ -51522,18 +51534,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4820711"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Barys Astana",
-      "away": "Dinamo Minsk",
-      "score": "1-2",
-      "date": "2026-11-22",
-      "time": "11:30",
-      "utc": "2026-11-22T11:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4895981"
     },
     {
       "league": "del-2026-27",
@@ -51909,6 +51909,18 @@
       "source_id": "365scores:4898148"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Dynamo Moscow",
+      "away": "Avtomobilist Yekaterinburg",
+      "score": "4-2",
+      "date": "2026-11-24",
+      "time": "16:30",
+      "utc": "2026-11-24T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4898145"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Tampereen Ilves",
       "away": "Porin Ässät",
@@ -51944,18 +51956,6 @@
       "venue": "Kisapuisto",
       "attendance": null,
       "source_id": "sofascore:16337448"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Dynamo Moscow",
-      "away": "Avtomobilist Yekaterinburg",
-      "score": "4-2",
-      "date": "2026-11-24",
-      "time": "16:30",
-      "utc": "2026-11-24T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4898145"
     },
     {
       "league": "euroleague-2026-27",
@@ -52130,6 +52130,18 @@
       "source_id": "365scores:4898466"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Torpedo Nizhny Novgorod",
+      "away": "Sibir Novosibirsk",
+      "score": "5-3",
+      "date": "2026-11-25",
+      "time": "16:00",
+      "utc": "2026-11-25T16:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4898465"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "KK Partizan Mozzart Bet",
@@ -52143,15 +52155,15 @@
     },
     {
       "league": "khl-2026-27",
-      "home": "Torpedo Nizhny Novgorod",
-      "away": "Sibir Novosibirsk",
-      "score": "5-3",
+      "home": "SKA St. Petersburg",
+      "away": "Lokomotiv Yaroslavl",
+      "score": "2-3",
       "date": "2026-11-25",
-      "time": "16:00",
-      "utc": "2026-11-25T16:00:00+00:00",
+      "time": "16:30",
+      "utc": "2026-11-25T16:30:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4898465"
+      "source_id": "365scores:4898467"
     },
     {
       "league": "liiga-2026-27",
@@ -52201,18 +52213,6 @@
       "venue": "Helsingin jäähalli",
       "attendance": null,
       "source_id": "sofascore:16337451"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Lokomotiv Yaroslavl",
-      "score": "2-3",
-      "date": "2026-11-25",
-      "time": "16:30",
-      "utc": "2026-11-25T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4898467"
     },
     {
       "league": "del-2026-27",
@@ -52337,19 +52337,6 @@
       "attendance": "150"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "Vaasan Sport",
-      "away": "Tampereen Ilves",
-      "score": "2-3",
-      "date": "2026-11-26",
-      "time": "16:30",
-      "utc": "2026-11-26T16:30:00+00:00",
-      "venue": "Vaasa Arena",
-      "attendance": null,
-      "ot": true,
-      "source_id": "sofascore:16337456"
-    },
-    {
       "league": "khl-2026-27",
       "home": "HC Sochi",
       "away": "Neftekhimik Nizhnekamsk",
@@ -52373,6 +52360,19 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4898926"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Vaasan Sport",
+      "away": "Tampereen Ilves",
+      "score": "2-3",
+      "date": "2026-11-26",
+      "time": "16:30",
+      "utc": "2026-11-26T16:30:00+00:00",
+      "venue": "Vaasa Arena",
+      "attendance": null,
+      "ot": true,
+      "source_id": "sofascore:16337456"
     },
     {
       "league": "shl-2026-27",
@@ -52640,6 +52640,18 @@
       "source_id": "365scores:4899875"
     },
     {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Barys Astana",
+      "score": "4-7",
+      "date": "2026-11-27",
+      "time": "16:30",
+      "utc": "2026-11-27T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4899874"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Tappara Tampere",
       "away": "Kiekko-Espoo",
@@ -52674,18 +52686,6 @@
       "venue": "Olvi Areena",
       "attendance": null,
       "source_id": "sofascore:16337455"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Barys Astana",
-      "score": "4-7",
-      "date": "2026-11-27",
-      "time": "16:30",
-      "utc": "2026-11-27T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4899874"
     },
     {
       "league": "nations-championship-2026",
@@ -54157,6 +54157,30 @@
       "source_id": "365scores:4902876"
     },
     {
+      "league": "khl-2026-27",
+      "home": "CSKA Moscow",
+      "away": "Severstal Cherepovets",
+      "score": "2-1",
+      "date": "2026-12-02",
+      "time": "16:30",
+      "utc": "2026-12-02T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4902873"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Torpedo Nizhny Novgorod",
+      "away": "HC Sochi",
+      "score": "6-0",
+      "date": "2026-12-02",
+      "time": "16:30",
+      "utc": "2026-12-02T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4902875"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Porin Ässät",
       "away": "JYP Jyväskylä",
@@ -54240,30 +54264,6 @@
       "venue": "Barona Areena",
       "attendance": null,
       "source_id": "sofascore:16337471"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "CSKA Moscow",
-      "away": "Severstal Cherepovets",
-      "score": "2-1",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "utc": "2026-12-02T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4902873"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Torpedo Nizhny Novgorod",
-      "away": "HC Sochi",
-      "score": "6-0",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "utc": "2026-12-02T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4902875"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -54583,6 +54583,30 @@
       "source_id": "365scores:4903722"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Dinamo Minsk",
+      "away": "Dynamo Moscow",
+      "score": "0-3",
+      "date": "2026-12-04",
+      "time": "16:30",
+      "utc": "2026-12-04T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4903718"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Torpedo Nizhny Novgorod",
+      "away": "Admiral Vladivostok",
+      "score": "2-1",
+      "date": "2026-12-04",
+      "time": "16:30",
+      "utc": "2026-12-04T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4903721"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "SaiPa Lappeenranta",
@@ -54618,30 +54642,6 @@
       "venue": "Gatorade Center",
       "attendance": null,
       "source_id": "sofascore:16337483"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Dinamo Minsk",
-      "away": "Dynamo Moscow",
-      "score": "0-3",
-      "date": "2026-12-04",
-      "time": "16:30",
-      "utc": "2026-12-04T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4903718"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Torpedo Nizhny Novgorod",
-      "away": "Admiral Vladivostok",
-      "score": "2-1",
-      "date": "2026-12-04",
-      "time": "16:30",
-      "utc": "2026-12-04T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4903721"
     },
     {
       "league": "euroleague-2026-27",
@@ -55695,6 +55695,19 @@
       "source_id": "sofascore:17707128"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Avangard Omsk",
+      "away": "Amur Khabarovsk",
+      "score": "3-2",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "utc": "2026-12-06T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "ot": true,
+      "source_id": "365scores:4905323"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Basquet Girona",
       "away": "Barcelona",
@@ -55731,19 +55744,6 @@
       "source_id": "365scores:4810451"
     },
     {
-      "league": "khl-2026-27",
-      "home": "Avangard Omsk",
-      "away": "Amur Khabarovsk",
-      "score": "3-2",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "utc": "2026-12-06T11:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "ot": true,
-      "source_id": "365scores:4905323"
-    },
-    {
       "league": "svns-2027",
       "home": "South Africa",
       "away": "Fiji",
@@ -55754,18 +55754,6 @@
       "venue": "DHL Stadium, Cape Town",
       "attendance": null,
       "source_id": "sofascore:17707129"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "Real Madrid",
-      "away": "MoraBanc Andorra",
-      "score": "116-78",
-      "date": "2026-12-06",
-      "time": "11:30",
-      "utc": "2026-12-06T11:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4819957"
     },
     {
       "league": "khl-2026-27",
@@ -55792,6 +55780,18 @@
       "source_id": "365scores:4905327"
     },
     {
+      "league": "liga-acb-2026-27",
+      "home": "Real Madrid",
+      "away": "MoraBanc Andorra",
+      "score": "116-78",
+      "date": "2026-12-06",
+      "time": "11:30",
+      "utc": "2026-12-06T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4819957"
+    },
+    {
       "league": "svns-2027",
       "home": "Spain",
       "away": "United States",
@@ -55802,6 +55802,18 @@
       "venue": "DHL Stadium, Cape Town",
       "attendance": null,
       "source_id": "sofascore:17708127"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Lada Togliatti",
+      "away": "CSKA Moscow",
+      "score": "2-3",
+      "date": "2026-12-06",
+      "time": "13:00",
+      "utc": "2026-12-06T13:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4905326"
     },
     {
       "league": "del-2026-27",
@@ -55826,18 +55838,6 @@
       "venue": "Curt-Frenzel-Stadion",
       "attendance": null,
       "source_id": "sofascore:16422585"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Lada Togliatti",
-      "away": "CSKA Moscow",
-      "score": "2-3",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "utc": "2026-12-06T13:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4905326"
     },
     {
       "league": "svns-2027",
@@ -58328,30 +58328,6 @@
       "source_id": "365scores:4905664"
     },
     {
-      "league": "liiga-2026-27",
-      "home": "Tampereen Ilves",
-      "away": "HPK Hämeenlinna",
-      "score": null,
-      "date": "2026-12-15",
-      "time": "16:30",
-      "utc": "2026-12-15T16:30:00+00:00",
-      "venue": "Nokia Arena",
-      "attendance": null,
-      "source_id": "sofascore:16337511"
-    },
-    {
-      "league": "liiga-2026-27",
-      "home": "KooKoo Kouvola",
-      "away": "KalPa Kuopio",
-      "score": null,
-      "date": "2026-12-15",
-      "time": "16:30",
-      "utc": "2026-12-15T16:30:00+00:00",
-      "venue": "Lumon Areena",
-      "attendance": null,
-      "source_id": "sofascore:16337512"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Shanghai Dragons",
       "away": "Lokomotiv Yaroslavl",
@@ -58398,6 +58374,30 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4905666"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Tampereen Ilves",
+      "away": "HPK Hämeenlinna",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "16:30",
+      "utc": "2026-12-15T16:30:00+00:00",
+      "venue": "Nokia Arena",
+      "attendance": null,
+      "source_id": "sofascore:16337511"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "KooKoo Kouvola",
+      "away": "KalPa Kuopio",
+      "score": null,
+      "date": "2026-12-15",
+      "time": "16:30",
+      "utc": "2026-12-15T16:30:00+00:00",
+      "venue": "Lumon Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337512"
     },
     {
       "league": "euroleague-2026-27",
@@ -58724,6 +58724,18 @@
       "source_id": "365scores:4918999"
     },
     {
+      "league": "khl-2026-27",
+      "home": "AK Bars",
+      "away": "Salavat Yulayev Ufa",
+      "score": null,
+      "date": "2026-12-16",
+      "time": "16:30",
+      "utc": "2026-12-16T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4918997"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "Reyer Venezia",
@@ -58782,18 +58794,6 @@
       "venue": "Helsingin jäähalli",
       "attendance": null,
       "source_id": "sofascore:16337513"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "AK Bars",
-      "away": "Salavat Yulayev Ufa",
-      "score": null,
-      "date": "2026-12-16",
-      "time": "16:30",
-      "utc": "2026-12-16T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4918997"
     },
     {
       "league": "bcl-2026-27",
