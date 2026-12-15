@@ -1613,6 +1613,11 @@ def parse_scores365_matches(games, league_key, include_live=False):
         }
         if is_live:
             match["status"] = "live"
+            # Running period ("Q2", "HT") - no ticking clock: 365Scores'
+            # game clock isn't consistent across sports.
+            period = short_period_label(g.get("shortStatusText") or g.get("statusText"))
+            if period:
+                match["period"] = period
         # Decided in overtime/shootout - matches.html adds an "OT" box under "Final"
         # (or "Pens" if settled on penalties). 365Scores' score already includes the deciding
         # OT goal / shootout goal (confirmed on KHL "Final/SO" games).
@@ -1881,6 +1886,12 @@ def parse_sofascore_matches(events, league_key, cfg=None, include_live=False):
         }
         if is_live:
             match["status"] = "live"
+            period = short_period_label(status.get("description"))
+            if period:
+                match["period"] = period
+            clock = sofascore_live_clock(e, (LEAGUES.get(league_key) or {}).get("sport"))
+            if clock:
+                match["clock"] = clock
         # Decided in overtime (status code 110, "AOT"/"AET") or a shootout
         # (120, "AP") - matches.html adds an "OT" box under "Final".
         if score is not None and not is_live and status.get("code") in SOFASCORE_OT_STATUS_CODES:
@@ -1919,6 +1930,60 @@ SOFASCORE_SPORT_SLUGS = {
 # keeps being re-checked (rather than being pinned open by a permanently
 # "live" flag) and nobody is shown a provisional score as if it were final.
 LIVE_SCORE_MAX_AGE = timedelta(hours=12)
+
+
+# --- live period / clock labels -------------------------------------------
+# Shown in place of "LIVE" on a running game: "Q4", "P2", "HT" plus, where
+# the source gives a ticking clock (SofaScore), a "clock" dict matches.html
+# counts live between runs. Both are dropped the moment a game stops being
+# live (apply_live_state / the final merge).
+_PERIOD_ORD_RE = re.compile(r"^(\d)(?:st|nd|rd|th)\s+(quarter|period|half|inning)$", re.IGNORECASE)
+_PERIOD_LETTER = {"quarter": "Q", "period": "P", "half": "H", "inning": "I"}
+
+
+def short_period_label(text):
+    """'4th quarter' -> 'Q4', '2nd period' -> 'P2', '1st half' -> '1H',
+    'Halftime' -> 'HT', 'Pause' -> 'Break', 'Overtime' -> 'OT'. Anything
+    already short (365Scores' 'Q2', 'HT') or unrecognised passes through;
+    empty -> None so the page falls back to plain LIVE."""
+    t = (text or "").strip()
+    if not t:
+        return None
+    m = _PERIOD_ORD_RE.match(t)
+    if m:
+        n, kind = m.group(1), m.group(2).lower()
+        return f"{n}H" if kind == "half" else f"{_PERIOD_LETTER[kind]}{n}"
+    low = t.lower()
+    if low in ("halftime", "half time"):
+        return "HT"
+    if low in ("pause", "break", "intermission"):
+        return "Break"
+    if low in ("overtime", "extra time"):
+        return "OT"
+    return t[:12]
+
+
+def sofascore_live_clock(e, sport):
+    """Data for matches.html to tick a running clock from: the period's
+    start instant, its length, and (for count-up sports like rugby) the
+    minutes already played before this period. None when the game is on a
+    break or the feed has no usable timing."""
+    t = e.get("time") or {}
+    code = (e.get("status") or {}).get("code")
+    start = t.get("currentPeriodStartTimestamp")
+    if start is None or code == 30:  # 30 = Pause
+        return None
+    desc = ((e.get("status") or {}).get("description") or "").lower()
+    if sport in ("hockey", "basketball"):
+        length = t.get("overtimeLength") if "overtime" in desc else t.get("periodLength")
+        if not length:
+            return None
+        return {"start": int(start), "len": int(length), "down": True}
+    played, updated = t.get("played"), t.get("playedLastUpdatedTimestamp")
+    if played is None or updated is None:
+        return None
+    return {"start": int(start), "base": max(0, int(played) - max(0, int(updated) - int(start))), "down": False}
+
 
 
 def fetch_scores365_live_games(competition_ids):
@@ -2054,6 +2119,11 @@ def apply_live_state(matches, live_matches, previous_live=(), now=None):
             updated += 1
         stored["score"] = lm.get("score")
         stored["status"] = "live"
+        for k in ("period", "clock"):
+            if lm.get(k) is not None:
+                stored[k] = lm[k]
+            else:
+                stored.pop(k, None)
         # A running score isn't decided in overtime yet, whatever an
         # earlier run left behind on this match.
         stored.pop("ot", None)
@@ -7804,6 +7874,8 @@ def update_matrix_team_results_scores365(data, cfg, team_matches):
         pens = _scores365_pens(g)
         if score is not None and m.get("status") == "live":
             del m["status"]
+            m.pop("period", None)
+            m.pop("clock", None)
         if score is not None and (m.get("score") != score or m.get("pens") != pens):
             m["score"] = score
             if pens:

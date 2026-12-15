@@ -408,6 +408,7 @@
     0%, 100% { opacity: 1; }
     50% { opacity: 0.55; }
   }
+  .status-pending { background: #eceff3; color: #5a6575; }
   .match-time.is-live { color: var(--red); }
 
   table.standings-table th.sortable {
@@ -667,6 +668,7 @@ const SUPABASE_PAGE_SIZE = 1000; // Supabase's default max rows per request
 const INTL_CLUB_LEAGUE_PREFIXES = ['euroleague-', 'eurocup-', 'bcl-', 'fiba-europe-cup-', 'champions-cup-', 'challenge-cup-'];
 
 let allMatches = [];
+let fixturesUpdatedAt = null; // Date of the snapshot's `updated` stamp (see liveFlagTrusted)
 let teamInfo = {}; // { 'sport|name': {logo_url, flag_url, is_national} } - Supabase `teams` table or teams.json
 let leagues = {};
 let standings = {}; // { leagueKey: { groupLabel: [ {team, played, win, draw, loss, for, against, diff, points}, ... ] } }
@@ -1215,6 +1217,15 @@ function hasScore(m) {
   return m.score !== null && m.score !== undefined && m.score !== '' && m.score !== '-';
 }
 
+// The fetch service runs about every 11 minutes. If the snapshot is older
+// than this, nothing has been cleared or updated since, so a stored live
+// flag can't be believed any more (computer off, service down).
+const LIVE_FLAG_MAX_AGE_MS = 30 * 60 * 1000;
+function liveFlagTrusted(now) {
+  if (!fixturesUpdatedAt || isNaN(fixturesUpdatedAt)) return true; // unknown: behave as before
+  return now - fixturesUpdatedAt <= LIVE_FLAG_MAX_AGE_MS;
+}
+
 function getMatchStatus(m, now) {
   // Set by fetch_fixtures.py's MANUAL_MATCH_STATUS.
   if (m.status === 'postponed') return 'postponed';
@@ -1227,7 +1238,16 @@ function getMatchStatus(m, now) {
   // marked finished is a match that stops being re-fetched. An API league
   // therefore never falls through to the elapsed-time estimate below; the
   // flag is cleared by a real final score, never by the clock.
-  if (m.status === 'live') return 'live';
+  // ...but only while the snapshot is fresh. On a stale one the flag may
+  // be long out of date: a game still inside its normal window stays live
+  // (it may genuinely still be on); past it the result is unknown, so it
+  // reads 'pending' rather than Final - the stored score is a running one.
+  if (m.status === 'live') {
+    if (liveFlagTrusted(now)) return 'live';
+    const kickoff = m.utc ? new Date(m.utc) : null;
+    if (kickoff && now - kickoff > liveWindowMs(m)) return 'pending';
+    return 'live';
+  }
   // No usable kickoff instant - fall back to score-only logic (old behavior)
   if (!m.utc) {
     return hasScore(m) ? 'final' : 'upcoming';
@@ -1242,6 +1262,24 @@ function getMatchStatus(m, now) {
 function formatDateLabel(iso) {
   const d = new Date(iso + 'T00:00:00');
   return d.toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+}
+
+// What the red badge says on a live game: "Q4 5:12", "P2 11:30", "HT", or
+// plain LIVE when the source gave no period. The clock ticks from the
+// period's start instant (m.clock, see fetch_fixtures.py's
+// sofascore_live_clock) so it keeps moving between 11-minute fetches; on a
+// stale snapshot the clock is dropped and only the period is shown.
+function liveLabel(m, now) {
+  const period = m.period || '';
+  const c = m.clock;
+  if (!period) return 'LIVE';
+  if (!c || !liveFlagTrusted(now)) return period;
+  const elapsed = Math.max(0, (c.base || 0) + (now.getTime() / 1000 - c.start));
+  let secs;
+  if (c.down) secs = Math.max(0, c.len - elapsed);
+  else secs = elapsed;
+  const mm = Math.floor(secs / 60), ss = Math.floor(secs % 60);
+  return `${period} ${c.down ? String(mm).padStart(2, '0') : mm}:${String(ss).padStart(2, '0')}`;
 }
 
 function render() {
@@ -1320,8 +1358,11 @@ function render() {
       statusLabel = 'Postponed';
       statusClass = 'status-postponed';
     } else if (status === 'live') {
-      statusLabel = 'LIVE';
+      statusLabel = liveLabel(m, now);
       statusClass = 'status-live';
+    } else if (status === 'pending') {
+      statusLabel = 'Result pending';
+      statusClass = 'status-pending';
     } else if (status === 'final') {
       statusLabel = 'Final';
       statusClass = 'status-final';
@@ -1358,7 +1399,7 @@ function render() {
     card.innerHTML = `
       <div class="match-time ${status === 'live' ? 'is-live' : ''}">
         ${m._localTime || 'TBC'}
-        <span class="status-badge ${statusClass}">${statusLabel}</span>
+        <span class="status-badge ${statusClass}"${m.clock && status === 'live' && liveFlagTrusted(now) ? ' data-live-clock' : ''}>${statusLabel}</span>
         ${extraLabel ? `<span class="status-badge status-final status-extra">${extraLabel}</span>` : ''}
       </div>
       <div class="match-teams">
@@ -1369,6 +1410,8 @@ function render() {
         </div>
       </div>
     `;
+    const clockBadge = card.querySelector('[data-live-clock]');
+    if (clockBadge) clockBadge._match = m;
     matchList.appendChild(card);
   }
 }
@@ -2132,7 +2175,7 @@ function renderBracketMatch(m, leagueKey) {
   // brackets) states its winner side (1/2) since the scores aren't plain
   // numbers; otherwise the higher score wins.
   // Nobody is bolded while this pairing's game is still being played.
-  const live = allMatches.some(g => g.league === leagueKey && getMatchStatus(g, new Date()) === 'live'
+  const live = allMatches.some(g => g.league === leagueKey && ['live', 'pending'].includes(getMatchStatus(g, new Date()))
     && [g.home, g.away].includes(m.team1) && [g.home, g.away].includes(m.team2));
   const team1Wins = played && !live && (m.winner ? m.winner === 1 : Number(m.score1) > Number(m.score2));
   const team2Wins = played && !live && (m.winner ? m.winner === 2 : Number(m.score2) > Number(m.score1));
@@ -2716,6 +2759,7 @@ function loadFixtures(isRefresh) {
       leagueTeamNames = {};
       resolvedNameCache = {};
       allMatches = (data.matches || []).map(enrichMatch);
+      fixturesUpdatedAt = data.updated ? new Date(data.updated) : null;
       leagues = data.leagues || {};
       standings = data.standings || {};
       attendanceTables = data.attendance_tables || {};
@@ -2747,6 +2791,13 @@ loadFixtures(false);
 // Re-render every 30s so a match crossing into/out of its LIVE window
 // updates on screen without the user touching anything.
 setInterval(render, 30 * 1000);
+// Tick the running clocks on live badges every second without a full re-render.
+setInterval(() => {
+  const now = new Date();
+  document.querySelectorAll('[data-live-clock]').forEach(el => {
+    if (el._match) el.textContent = liveLabel(el._match, now);
+  });
+}, 1000);
 
 // Re-fetch fixtures every 5 min to pick up new scores/kickoffs written
 // by the fetch_fixtures.py pipeline, without a full page reload.
