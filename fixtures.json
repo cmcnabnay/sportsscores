@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-15T12:20:04+00:00",
+  "updated": "2026-12-15T12:30:58+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4387,7 +4387,7 @@
           },
           {
             "team": "SKA St. Petersburg",
-            "played": 33,
+            "played": 34,
             "win": 15,
             "draw": null,
             "loss": 16,
@@ -4552,7 +4552,7 @@
           },
           {
             "team": "Sibir Novosibirsk",
-            "played": 34,
+            "played": 35,
             "win": 13,
             "draw": null,
             "loss": 17,
@@ -59929,13 +59929,14 @@
       "league": "khl-2026-27",
       "home": "Sibir Novosibirsk",
       "away": "SKA St. Petersburg",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-15",
       "time": "12:30",
       "utc": "2026-12-15T12:30:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4905663"
+      "source_id": "365scores:4905663",
+      "status": "live"
     },
     {
       "league": "khl-2026-27",
