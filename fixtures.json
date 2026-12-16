@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-16T15:53:02+00:00",
+  "updated": "2026-12-16T16:03:48+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4472,8 +4472,8 @@
             "win": 18,
             "draw": null,
             "loss": 12,
-            "for": 96,
-            "against": 98,
+            "for": 97,
+            "against": 99,
             "diff": -2,
             "points": 42,
             "highlight": "#BBF3FF"
@@ -4484,8 +4484,8 @@
             "win": 18,
             "draw": null,
             "loss": 12,
-            "for": 88,
-            "against": 79,
+            "for": 89,
+            "against": 80,
             "diff": 9,
             "points": 40,
             "highlight": "#BBF3FF"
@@ -60313,7 +60313,7 @@
       "league": "khl-2026-27",
       "home": "Avtomobilist Yekaterinburg",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": "3-1",
+      "score": "4-2",
       "date": "2026-12-16",
       "time": "14:00",
       "utc": "2026-12-16T14:00:00+00:00",
@@ -60321,19 +60321,23 @@
       "attendance": null,
       "source_id": "365scores:4918998",
       "status": "live",
-      "period": "P3"
+      "period": "P3",
+      "game_clock": "5:40"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Esenler Erokspor",
       "away": "Kolossos Rodou",
-      "score": null,
+      "score": "4-2",
       "date": "2026-12-16",
       "time": "16:00",
       "utc": "2026-12-16T16:00:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "sofascore:17206907"
+      "source_id": "sofascore:17206907",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "7:54"
     },
     {
       "league": "khl-2026-27",
@@ -60874,18 +60878,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4922018"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Shanghai Dragons",
-      "away": "Spartak Moscow",
-      "score": null,
-      "date": "2026-12-17",
-      "time": "16:30",
-      "utc": "2026-12-17T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4922016"
     },
     {
       "league": "liiga-2026-27",
