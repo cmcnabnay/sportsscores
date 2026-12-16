@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-16T20:52:42+00:00",
+  "updated": "2026-12-16T21:03:38+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3523,9 +3523,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 1037,
-            "against": 1015,
-            "diff": 22,
+            "for": 1046,
+            "against": 1028,
+            "diff": 18,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -3643,9 +3643,9 @@
             "win": 3,
             "draw": null,
             "loss": 9,
-            "for": 1004,
-            "against": 1159,
-            "diff": -155,
+            "for": 1017,
+            "against": 1168,
+            "diff": -151,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -4094,9 +4094,9 @@
             "win": 2,
             "draw": null,
             "loss": 3,
-            "for": 366,
-            "against": 370,
-            "diff": -4,
+            "for": 380,
+            "against": 376,
+            "diff": 4,
             "points": 7,
             "highlight": "#BBF3FF"
           },
@@ -4106,9 +4106,9 @@
             "win": 0,
             "draw": null,
             "loss": 5,
-            "for": 380,
-            "against": 430,
-            "diff": -50,
+            "for": 386,
+            "against": 444,
+            "diff": -58,
             "points": 5,
             "highlight": null
           }
@@ -5616,9 +5616,9 @@
             "win": 8,
             "draw": null,
             "loss": 2,
-            "for": 870,
-            "against": 767,
-            "diff": 103,
+            "for": 878,
+            "against": 774,
+            "diff": 104,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -5628,9 +5628,9 @@
             "win": 6,
             "draw": null,
             "loss": 4,
-            "for": 854,
-            "against": 804,
-            "diff": 50,
+            "for": 861,
+            "against": 812,
+            "diff": 49,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -5752,13 +5752,13 @@
           {
             "team": "Bv Chemnitz 99",
             "played": 10,
-            "win": 6,
+            "win": 5,
             "draw": null,
-            "loss": 4,
-            "for": 894,
-            "against": 881,
-            "diff": 13,
-            "points": 16,
+            "loss": 5,
+            "for": 898,
+            "against": 890,
+            "diff": 8,
+            "points": 15,
             "highlight": "#BBF3BB"
           },
           {
@@ -5776,13 +5776,13 @@
           {
             "team": "Dolomiti Energia Trento",
             "played": 10,
-            "win": 4,
+            "win": 5,
             "draw": null,
-            "loss": 6,
-            "for": 871,
-            "against": 895,
-            "diff": -24,
-            "points": 14,
+            "loss": 5,
+            "for": 880,
+            "against": 899,
+            "diff": -19,
+            "points": 15,
             "highlight": null
           },
           {
@@ -7555,9 +7555,9 @@
             "win": 12,
             "draw": null,
             "loss": 5,
-            "for": 1442,
-            "against": 1326,
-            "diff": 116,
+            "for": 1445,
+            "against": 1334,
+            "diff": 111,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -7603,9 +7603,9 @@
             "win": 10,
             "draw": null,
             "loss": 7,
-            "for": 1458,
-            "against": 1426,
-            "diff": 32,
+            "for": 1466,
+            "against": 1429,
+            "diff": 37,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7670,18 +7670,6 @@
             "highlight": null
           },
           {
-            "team": "Barcelona",
-            "played": 17,
-            "win": 8,
-            "draw": null,
-            "loss": 8,
-            "for": 1449,
-            "against": 1455,
-            "diff": -6,
-            "points": 1,
-            "highlight": null
-          },
-          {
             "team": "Virtus Bologna",
             "played": 17,
             "win": 8,
@@ -7691,6 +7679,18 @@
             "against": 1512,
             "diff": -7,
             "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Barcelona",
+            "played": 17,
+            "win": 8,
+            "draw": null,
+            "loss": 9,
+            "for": 1454,
+            "against": 1466,
+            "diff": -12,
+            "points": 1,
             "highlight": null
           },
           {
@@ -7730,6 +7730,18 @@
             "highlight": null
           },
           {
+            "team": "Baskonia Vitoria",
+            "played": 17,
+            "win": 5,
+            "draw": null,
+            "loss": 12,
+            "for": 1382,
+            "against": 1486,
+            "diff": -104,
+            "points": 2,
+            "highlight": null
+          },
+          {
             "team": "Bayern Munich",
             "played": 17,
             "win": 5,
@@ -7739,18 +7751,6 @@
             "against": 1599,
             "diff": -108,
             "points": 0,
-            "highlight": null
-          },
-          {
-            "team": "Baskonia Vitoria",
-            "played": 17,
-            "win": 4,
-            "draw": null,
-            "loss": 12,
-            "for": 1371,
-            "against": 1481,
-            "diff": -110,
-            "points": 1,
             "highlight": null
           },
           {
@@ -60604,7 +60604,7 @@
       "league": "eurocup-2026-27",
       "home": "Bv Chemnitz 99",
       "away": "Dolomiti Energia Trento",
-      "score": "112-111",
+      "score": "116-118",
       "date": "2026-12-16",
       "time": "18:00",
       "utc": "2026-12-16T18:00:00+00:00",
@@ -60612,8 +60612,7 @@
       "attendance": null,
       "source_id": "365scores:4770092",
       "status": "live",
-      "period": "OT",
-      "game_clock": "0:06"
+      "period": "OT"
     },
     {
       "league": "eurocup-2026-27",
@@ -60688,16 +60687,13 @@
       "league": "bbl-2026-27",
       "home": "Basketball Lowen Braunschweig",
       "away": "Alba Berlin",
-      "score": "75-94",
+      "score": "88-103",
       "date": "2026-12-16",
       "time": "19:00",
       "utc": "2026-12-16T19:00:00+00:00",
       "venue": "Volkswagenhalle",
       "attendance": null,
-      "source_id": "365scores:4809089",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "3:46"
+      "source_id": "365scores:4809089"
     },
     {
       "league": "bcl-2026-27",
@@ -60745,7 +60741,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "Fribourg Olympic Basket",
       "away": "Lokomotiv Plovdiv 1926",
-      "score": "77-74",
+      "score": "83-81",
       "date": "2026-12-16",
       "time": "19:00",
       "utc": "2026-12-16T19:00:00+00:00",
@@ -60753,8 +60749,7 @@
       "attendance": null,
       "source_id": "365scores:4874160",
       "status": "live",
-      "period": "Q4",
-      "game_clock": "1:22"
+      "period": "Q4"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -60775,7 +60770,7 @@
       "league": "euroleague-2026-27",
       "home": "Panathinaikos BC",
       "away": "KK Crvena zvezda",
-      "score": "71-76",
+      "score": "76-84",
       "date": "2026-12-16",
       "time": "19:15",
       "utc": "2026-12-16T19:15:00+00:00",
@@ -60784,13 +60779,13 @@
       "source_id": "365scores:4798510",
       "status": "live",
       "period": "Q4",
-      "game_clock": "9:45"
+      "game_clock": "5:46"
     },
     {
       "league": "bcl-2026-27",
       "home": "Porto",
       "away": "Bnei Penlink Herzliya",
-      "score": "72-63",
+      "score": "86-69",
       "date": "2026-12-16",
       "time": "19:30",
       "utc": "2026-12-16T19:30:00+00:00",
@@ -60799,13 +60794,13 @@
       "source_id": "365scores:4773683",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:30"
+      "game_clock": "1:37"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Barcelona",
-      "score": "47-45",
+      "score": "56-52",
       "date": "2026-12-16",
       "time": "19:30",
       "utc": "2026-12-16T19:30:00+00:00",
@@ -60814,13 +60809,13 @@
       "source_id": "365scores:4798512",
       "status": "live",
       "period": "Q3",
-      "game_clock": "4:34"
+      "game_clock": "0:09"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Maxima Roma",
       "away": "La Laguna Tenerife",
-      "score": "59-48",
+      "score": "66-57",
       "date": "2026-12-16",
       "time": "19:30",
       "utc": "2026-12-16T19:30:00+00:00",
@@ -60828,14 +60823,14 @@
       "attendance": null,
       "source_id": "365scores:4776593",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "2:51"
+      "period": "Q4",
+      "game_clock": "9:58"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "SL Benfica",
       "away": "Lions de Genève pwd by Grand-Saconnex",
-      "score": "51-41",
+      "score": "51-43",
       "date": "2026-12-16",
       "time": "20:00",
       "utc": "2026-12-16T20:00:00+00:00",
@@ -60843,8 +60838,7 @@
       "attendance": null,
       "source_id": "365scores:4865123",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "0:51"
+      "period": "HT"
     },
     {
       "league": "khl-2026-27",
