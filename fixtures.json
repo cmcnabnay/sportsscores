@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-16T16:25:40+00:00",
+  "updated": "2026-12-16T16:36:42+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4366,23 +4366,23 @@
             "played": 36,
             "win": 20,
             "draw": null,
-            "loss": 13,
+            "loss": 14,
             "for": 83,
-            "against": 79,
-            "diff": 4,
+            "against": 80,
+            "diff": 3,
             "points": 42,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Dinamo Minsk",
             "played": 35,
-            "win": 15,
+            "win": 16,
             "draw": null,
             "loss": 12,
-            "for": 84,
+            "for": 85,
             "against": 86,
-            "diff": -2,
-            "points": 37,
+            "diff": -1,
+            "points": 39,
             "highlight": "#BBF3BB"
           },
           {
@@ -4516,7 +4516,7 @@
           },
           {
             "team": "Salavat Yulayev Ufa",
-            "played": 34,
+            "played": 35,
             "win": 18,
             "draw": null,
             "loss": 13,
@@ -4564,7 +4564,7 @@
           },
           {
             "team": "AK Bars",
-            "played": 35,
+            "played": 36,
             "win": 13,
             "draw": null,
             "loss": 17,
@@ -5635,6 +5635,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Reyer Venezia",
+            "played": 10,
+            "win": 6,
+            "draw": null,
+            "loss": 4,
+            "for": 820,
+            "against": 741,
+            "diff": 79,
+            "points": 16,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Maxima Roma",
             "played": 9,
             "win": 5,
@@ -5643,18 +5655,6 @@
             "for": 795,
             "against": 755,
             "diff": 40,
-            "points": 14,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Reyer Venezia",
-            "played": 9,
-            "win": 5,
-            "draw": null,
-            "loss": 4,
-            "for": 811,
-            "against": 735,
-            "diff": 76,
             "points": 14,
             "highlight": "#BBF3BB"
           },
@@ -5683,18 +5683,6 @@
             "highlight": null
           },
           {
-            "team": "Turk Telekom",
-            "played": 9,
-            "win": 3,
-            "draw": null,
-            "loss": 6,
-            "for": 728,
-            "against": 754,
-            "diff": -26,
-            "points": 12,
-            "highlight": null
-          },
-          {
             "team": "Siauliai",
             "played": 9,
             "win": 3,
@@ -5704,6 +5692,18 @@
             "against": 764,
             "diff": -64,
             "points": 12,
+            "highlight": null
+          },
+          {
+            "team": "Turk Telekom",
+            "played": 10,
+            "win": 3,
+            "draw": null,
+            "loss": 7,
+            "for": 734,
+            "against": 763,
+            "diff": -29,
+            "points": 13,
             "highlight": null
           }
         ],
@@ -60325,7 +60325,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "Esenler Erokspor",
       "away": "Kolossos Rodou",
-      "score": "33-18",
+      "score": "38-32",
       "date": "2026-12-16",
       "time": "16:00",
       "utc": "2026-12-16T16:00:00+00:00",
@@ -60334,13 +60334,13 @@
       "source_id": "365scores:4865124",
       "status": "live",
       "period": "Q2",
-      "game_clock": "6:45"
+      "game_clock": "1:15"
     },
     {
       "league": "khl-2026-27",
       "home": "Dinamo Minsk",
       "away": "Severstal Cherepovets",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-16",
       "time": "16:10",
       "utc": "2026-12-16T16:10:00+00:00",
@@ -60349,79 +60349,97 @@
       "source_id": "365scores:4918999",
       "status": "live",
       "period": "P1",
-      "game_clock": "12:19"
+      "game_clock": "6:03"
     },
     {
       "league": "khl-2026-27",
       "home": "AK Bars",
       "away": "Salavat Yulayev Ufa",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4918997"
+      "source_id": "365scores:4918997",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "17:10"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "Reyer Venezia",
-      "score": null,
+      "score": "5-9",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4770090"
+      "source_id": "365scores:4770090",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "7:13"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Biotekno Körfez Basket",
       "away": "Valmiera Glass VIA",
-      "score": null,
+      "score": "5-5",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4867569"
+      "source_id": "365scores:4867569",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "6:52"
     },
     {
       "league": "liiga-2026-27",
       "home": "Vaasan Sport",
       "away": "JYP Jyväskylä",
-      "score": null,
+      "score": "1-0",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
       "venue": "Vaasa Arena",
       "attendance": null,
-      "source_id": "sofascore:16337515"
+      "source_id": "sofascore:16337515",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:46"
     },
     {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "Rauman Lukko",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
       "venue": "Helsinki Halli",
       "attendance": null,
-      "source_id": "sofascore:16337517"
+      "source_id": "sofascore:16337517",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:05"
     },
     {
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "Lahti Pelicans",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
       "venue": "Helsingin jäähalli",
       "attendance": null,
-      "source_id": "sofascore:16337513"
+      "source_id": "sofascore:16337513",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "17:13"
     },
     {
       "league": "bcl-2026-27",
@@ -60878,6 +60896,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4922018"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2026-12-17",
+      "time": "16:30",
+      "utc": "2026-12-17T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4922016"
     },
     {
       "league": "liiga-2026-27",
@@ -76646,6 +76676,30 @@
       "venue": "Äijänsuo Arena",
       "attendance": null,
       "source_id": "sofascore:16337693"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "KooKoo Kouvola",
+      "away": "SaiPa Lappeenranta",
+      "score": null,
+      "date": "2027-02-20",
+      "time": "15:00",
+      "utc": "2027-02-20T15:00:00+00:00",
+      "venue": "Lumon Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337692"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "KalPa Kuopio",
+      "away": "Oulun Kärpät",
+      "score": null,
+      "date": "2027-02-20",
+      "time": "15:00",
+      "utc": "2027-02-20T15:00:00+00:00",
+      "venue": "Olvi Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337691"
     },
     {
       "league": "top14-2026",
