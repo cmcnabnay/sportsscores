@@ -334,7 +334,7 @@
     gap: 14px;
   }
   .match-time {
-    width: 56px;
+    width: 72px;
     flex-shrink: 0;
     text-align: center;
     font-weight: 700;
@@ -399,14 +399,32 @@
   .status-final { background: #fdeceb; color: var(--red-dark); }
   .status-extra { margin-top: 3px; }
   .status-postponed { background: #fff4d6; color: #7a5200; }
-  .status-live {
+  /* ESPN-style: a flashing red dot beside the period/clock. */
+  .match-time .status-live {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0;
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: none;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .status-live::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-radius: 50%;
     background: var(--red);
-    color: white;
-    animation: live-pulse 1.6s ease-in-out infinite;
+    animation: live-pulse 1.2s ease-in-out infinite;
   }
   @keyframes live-pulse {
     0%, 100% { opacity: 1; }
-    50% { opacity: 0.55; }
+    50% { opacity: 0.15; }
   }
   .status-pending { background: #eceff3; color: #5a6575; }
   .match-time.is-live { color: var(--red); }
@@ -1221,7 +1239,8 @@ function hasScore(m) {
 // than this, nothing has been cleared or updated since, so a stored live
 // flag can't be believed any more (computer off, service down).
 const LIVE_FLAG_MAX_AGE_MS = 30 * 60 * 1000;
-function liveFlagTrusted(now) {
+function liveFlagTrusted(now, m) {
+  if (m && m._polledAt && now - m._polledAt <= LIVE_FLAG_MAX_AGE_MS) return true; // see pollLiveGames
   if (!fixturesUpdatedAt || isNaN(fixturesUpdatedAt)) return true; // unknown: behave as before
   return now - fixturesUpdatedAt <= LIVE_FLAG_MAX_AGE_MS;
 }
@@ -1243,11 +1262,14 @@ function getMatchStatus(m, now) {
   // (it may genuinely still be on); past it the result is unknown, so it
   // reads 'pending' rather than Final - the stored score is a running one.
   if (m.status === 'live') {
-    if (liveFlagTrusted(now)) return 'live';
+    if (liveFlagTrusted(now, m)) return 'live';
     const kickoff = m.utc ? new Date(m.utc) : null;
     if (kickoff && now - kickoff > liveWindowMs(m)) return 'pending';
     return 'live';
   }
+  // A game tracked by a live source is flagged 'live' for as long as it's
+  // on, so a score without the flag is the result, however early it ended.
+  if (m.source_id && hasScore(m)) return 'final';
   // No usable kickoff instant - fall back to score-only logic (old behavior)
   if (!m.utc) {
     return hasScore(m) ? 'final' : 'upcoming';
@@ -1264,22 +1286,113 @@ function formatDateLabel(iso) {
   return d.toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
 }
 
-// What the red badge says on a live game: "Q4 5:12", "P2 11:30", "HT", or
-// plain LIVE when the source gave no period. The clock ticks from the
-// period's start instant (m.clock, see fetch_fixtures.py's
-// sofascore_live_clock) so it keeps moving between 11-minute fetches; on a
-// stale snapshot the clock is dropped and only the period is shown.
+// What a live game says next to the red dot: "P3 8:13" / "Q4 5:12" for
+// hockey and basketball, just "64'" for rugby and soccer, "HT" on a break,
+// or plain Live when the source gave no period.
 function liveLabel(m, now) {
-  const period = m.period || '';
-  const c = m.clock;
-  if (!period) return 'LIVE';
-  if (!c || !liveFlagTrusted(now)) return period;
-  const elapsed = Math.max(0, (c.base || 0) + (now.getTime() / 1000 - c.start));
-  let secs;
-  if (c.down) secs = Math.max(0, c.len - elapsed);
-  else secs = elapsed;
-  const mm = Math.floor(secs / 60), ss = Math.floor(secs % 60);
-  return `${period} ${c.down ? String(mm).padStart(2, '0') : mm}:${String(ss).padStart(2, '0')}`;
+  if (!liveFlagTrusted(now, m)) return m.period || 'Live';
+  const clock = m.game_clock || '';
+  if (clock.endsWith("'")) return clock;
+  return [m.period, clock].filter(Boolean).join(' ') || 'Live';
+}
+
+// ---- Live polling ----
+// fixtures.json is only rebuilt every ~10 minutes, far too slow for a game
+// clock, so while a game is on (and the tab is visible) the page asks
+// 365Scores directly, matching by m.source_id. SofaScore refuses requests
+// from other websites (403), so its games show the last fixtures.json
+// reading, as do 365Scores' if it can't be reached.
+const LIVE_POLL_MS = 20 * 1000;
+const LIVE_POLL_MAX_AGE_MS = 12 * 60 * 60 * 1000; // stop asking about a game this long after kickoff
+const MINUTE_CLOCK_SPORTS = new Set(['rugby', 'rugby-league', 'football']);
+// Games 365Scores lists with home and away the wrong way round - same ids as
+// fetch_fixtures.py's "scores365_corrections".
+const SCORES365_SWAPPED_GAMES = new Set([4865122, 4865131]);
+let liveUpdates = {}; // source_id -> latest polled state
+
+// Same labels as fetch_fixtures.py's short_period_label().
+function shortPeriodLabel(text) {
+  const t = (text || '').trim();
+  const nth = t.match(/^(\d)(?:st|nd|rd|th)\s+(quarter|period|half)$/i);
+  if (nth) return nth[2].toLowerCase() === 'half' ? `${nth[1]}H` : nth[2][0].toUpperCase() + nth[1];
+  if (/^half ?time$/i.test(t)) return 'HT';
+  if (/^(pause|break|intermission)$/i.test(t)) return 'Break';
+  if (/^(overtime|extra time)$/i.test(t)) return 'OT';
+  return t.slice(0, 12);
+}
+
+// Mirrors fetch_fixtures.py's scores365_game_clock().
+function scores365Clock(g, sport) {
+  if (g.gameTimeAndStatusDisplayType === 1) return '';
+  if (MINUTE_CLOCK_SPORTS.has(sport)) return g.gameTime > 0 ? `${Math.floor(g.gameTime)}'` : '';
+  const t = (g.gameTimeDisplay || '').match(/^(\d+):(\d\d)$/);
+  return t ? `${Number(t[1])}:${t[2]}` : '';
+}
+
+function applyLiveUpdate(m) {
+  const u = m.source_id && liveUpdates[m.source_id];
+  if (!u || Date.now() - u.at > LIVE_FLAG_MAX_AGE_MS) return;
+  if (m.status !== 'live' && hasScore(m)) return; // fixtures.json already has the result
+  m.score = u.score;
+  m._polledAt = u.at;
+  delete m.period;
+  delete m.game_clock;
+  if (u.final) {
+    delete m.status;
+    if (u.so) m.status = 'so';
+    if (u.ot) m.ot = true;
+    return;
+  }
+  m.status = 'live';
+  if (u.period) m.period = u.period;
+  if (u.clock) m.game_clock = u.clock;
+}
+
+async function pollScores365(byId) {
+  const ids = Object.keys(byId);
+  const r = await fetch('https://webws.365scores.com/web/games/?appTypeId=5&langId=1&timezoneName=UTC&games=' + ids.join(','));
+  if (!r.ok) throw new Error(`365Scores: HTTP ${r.status}`);
+  for (const g of (await r.json()).games || []) {
+    const m = byId[g.id];
+    let hs = (g.homeCompetitor || {}).score, as = (g.awayCompetitor || {}).score;
+    if (SCORES365_SWAPPED_GAMES.has(g.id)) [hs, as] = [as, hs];
+    if (!m || !(hs >= 0) || !(as >= 0) || ![3, 4].includes(g.statusGroup)) continue;
+    const sport = (leagues[m.league] || {}).sport;
+    const final = g.statusGroup === 4;
+    // Soccer/rugby finals can carry a penalty shootout; fetch_fixtures.py handles those.
+    if (final && MINUTE_CLOCK_SPORTS.has(sport)) continue;
+    const text = g.statusText || '';
+    liveUpdates[m.source_id] = {
+      at: Date.now(), score: `${hs}-${as}`, final,
+      ot: final && /\/\s*(\d*OT|SO)\b/i.test(text),
+      so: final && sport === 'hockey' && /\/\s*SO\b/i.test(text),
+      period: shortPeriodLabel(g.shortStatusText || text),
+      clock: scores365Clock(g, sport),
+    };
+  }
+}
+
+let livePollRunning = false;
+async function pollLiveGames() {
+  if (livePollRunning || document.hidden) return;
+  const now = new Date();
+  const byId = {};
+  for (const m of allMatches) {
+    if (!m.source_id || !m.source_id.startsWith('365scores:')) continue;
+    if (!m.utc || now - new Date(m.utc) > LIVE_POLL_MAX_AGE_MS) continue;
+    if (['live', 'pending'].includes(getMatchStatus(m, now))) byId[m.source_id.split(':')[1]] = m;
+  }
+  if (!Object.keys(byId).length) return;
+  livePollRunning = true;
+  try {
+    await pollScores365(byId);
+    allMatches.forEach(applyLiveUpdate);
+    render();
+  } catch (err) {
+    console.warn('Live poll failed:', err);
+  } finally {
+    livePollRunning = false;
+  }
 }
 
 function render() {
@@ -1398,8 +1511,8 @@ function render() {
 
     card.innerHTML = `
       <div class="match-time ${status === 'live' ? 'is-live' : ''}">
-        ${m._localTime || 'TBC'}
-        <span class="status-badge ${statusClass}"${m.clock && status === 'live' && liveFlagTrusted(now) ? ' data-live-clock' : ''}>${statusLabel}</span>
+        ${status === 'live' ? '' : (m._localTime || 'TBC')}
+        <span class="status-badge ${statusClass}">${escapeHtml(statusLabel)}</span>
         ${extraLabel ? `<span class="status-badge status-final status-extra">${extraLabel}</span>` : ''}
       </div>
       <div class="match-teams">
@@ -1410,8 +1523,6 @@ function render() {
         </div>
       </div>
     `;
-    const clockBadge = card.querySelector('[data-live-clock]');
-    if (clockBadge) clockBadge._match = m;
     matchList.appendChild(card);
   }
 }
@@ -2620,6 +2731,10 @@ function rowToMatch(r) {
   if (r.round) m.round = r.round;
   if (r.referee) m.referee = r.referee;
   if (r.status) m.status = r.status;
+  if (r.source_id) m.source_id = r.source_id; // live polling matches games by this
+  if (r.period) m.period = r.period;
+  if (r.game_clock) m.game_clock = r.game_clock;
+  if (r.note) m.note = r.note;
   return m;
 }
 
@@ -2633,7 +2748,7 @@ function fetchFixturesData() {
   }
   const meta = supabaseGet('fixtures_meta?id=eq.1&select=data').then(r => r.json());
   const matches = supabaseGetAll(
-    'matches?select=league,home,away,score,date,time,utc,venue,attendance,ot,group_name,round,referee,status' +
+    'matches?select=*' +
     '&order=date.asc.nullslast,time.asc.nullslast,match_id.asc');
   return Promise.all([meta, matches]).then(([metaRows, rows]) => {
     if (!metaRows.length) throw new Error('No fixtures in the database yet');
@@ -2759,6 +2874,7 @@ function loadFixtures(isRefresh) {
       leagueTeamNames = {};
       resolvedNameCache = {};
       allMatches = (data.matches || []).map(enrichMatch);
+      allMatches.forEach(applyLiveUpdate); // keep newer polled scores over an older snapshot
       fixturesUpdatedAt = data.updated ? new Date(data.updated) : null;
       leagues = data.leagues || {};
       standings = data.standings || {};
@@ -2774,6 +2890,7 @@ function loadFixtures(isRefresh) {
       updateNote.textContent = '';
       updateNote.style.display = 'none';
       render();
+      pollLiveGames();
     })
     .catch(err => {
       console.error('loadFixtures:', err);
@@ -2791,13 +2908,9 @@ loadFixtures(false);
 // Re-render every 30s so a match crossing into/out of its LIVE window
 // updates on screen without the user touching anything.
 setInterval(render, 30 * 1000);
-// Tick the running clocks on live badges every second without a full re-render.
-setInterval(() => {
-  const now = new Date();
-  document.querySelectorAll('[data-live-clock]').forEach(el => {
-    if (el._match) el.textContent = liveLabel(el._match, now);
-  });
-}, 1000);
+// Keep live scores and clocks current (see pollLiveGames).
+setInterval(pollLiveGames, LIVE_POLL_MS);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) pollLiveGames(); });
 
 // Re-fetch fixtures every 5 min to pick up new scores/kickoffs written
 // by the fetch_fixtures.py pipeline, without a full page reload.

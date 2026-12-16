@@ -166,7 +166,7 @@ EPCR_WIKI_TO_SOFASCORE = {
 # to each round's sponsor name (and has a couple of typos: "Meridanbet",
 # "Panathianikos"), so several clubs need more than one entry. Baskonia's
 # "Kosner Baskonia" spelling is already resolved by TEAM_NAME_ALIASES.
-EUROLEAGUE_WIKI_TO_SOFASCORE = {
+EUROLEAGUE_WIKI_NAMES = {
     "Armani Olimpia Milan": "Olimpia Milano",
     "Baskonia": "Baskonia Vitoria",
     "Beşiktaş": "Beşiktaş JK",
@@ -186,6 +186,68 @@ EUROLEAGUE_WIKI_TO_SOFASCORE = {
     "Žalgiris": "Kauno Žalgiris",
     "Žalgiris Kaunas": "Kauno Žalgiris",
 }
+
+# 365Scores' spellings of the European-cup basketball clubs -> the names this
+# project already stores (and teams.json files logos under). These leagues
+# came from SofaScore until 2026-12-16. Applied per league ("team_aliases"
+# and the standings' "name_map") rather than through TEAM_NAME_ALIASES: a
+# bare "Juventus", "Benfica" or "Split" is another club in another sport.
+SCORES365_EURO_BASKETBALL_NAMES = {
+    "AEK": "AEK BC",
+    "ASP Promitheas Patras": "Promitheas Patras BC Vikos Cola",
+    "Aek Larnaca": "AEK Larnaca B.C.",
+    "Benfica": "SL Benfica",
+    "Besiktas": "Beşiktaş JK",
+    "Bnei Hertzliya": "Bnei Penlink Herzliya",
+    "CSU Craiova": "SCM Universitatea Craiova",
+    "Crvena Zvezda": "KK Crvena zvezda",
+    "Denizli Basket": "Denizli Basket Spor Kulübü",
+    "Dinamo Bucharest": "CS Dinamo București",
+    "FC Porto": "Porto",
+    "Fenerbahçe": "Fenerbahçe Tarfin",
+    "Fribourg Olympic": "Fribourg Olympic Basket",
+    "Galatasaray": "Galatasaray MCT Technic",
+    "Genève Lions": "Lions de Genève pwd by Grand-Saconnex",
+    "Hapoel Holon": "Hapoel Netanel Holon",
+    "Hapoel Tel Aviv": "Hapoel Tel-Aviv",
+    "Iraklis": "Iraklis BC",
+    "Juventus": "Utenos Juventus",
+    "KK Cibona Zagreb": "KK Cibona",
+    "KK Igokea": "Igokea m:tel",
+    "KK Partizan": "KK Partizan Mozzart Bet",
+    "Kb Bashkimi": "KB Bashkimi",
+    "Keravnos": "Keravnos Strovolou",
+    "King Szczecin": "King Wilki Morskie Szczecin",
+    "Kk Spartak Subotica": "KK Spartak Office Shoes",
+    "Kolossos Rhodes": "Kolossos Rodou",
+    "Korvpalliklubi Parnu": "BC Pärnu",
+    "Levice": "Patrioti Levice",
+    "Lokomotiv Plovdiv": "Lokomotiv Plovdiv 1926",
+    "Manchester Giants": "Manchester Basketball",
+    "Manisa Basket": "Biotekno Körfez Basket",
+    "Mykonos": "AO Mykonou",
+    "Mzt Skopje": "MZT Skopje Aerodrom",
+    "Neftchi IK": "Neftchi BC",
+    "Olympiacos": "Olympiacos BC",
+    "Panathinaikos": "Panathinaikos BC",
+    "Pardubice": "BK JIP Pardubice",
+    "Peristeri": "Peristeri BC",
+    "Prievidza": "BC Prievidza",
+    "Rilski Sportist": "BC Rilski Sportist",
+    "Rytas": "Rytas Vilnius",
+    "Sabah Baku": "BC Sabah",
+    "Salon Vilpas": "Salon Vilpas Vikings",
+    "Slavia Praha": "SK Slavia Praha",
+    "Split": "KK Split",
+    "Szolnoki Olajbanyasz": "NHSZ-Szolnoki Olajbányász",
+    "Szombathely": "Falco KC-Szombathely",
+    "Tartu Ülikool": "Tartu Ülikool Maks & Moorits",
+    "VEF Riga": "VEF Rīga",
+    "Valmiera": "Valmiera Glass VIA",
+    "Zalgiris Kaunas": "Kauno Žalgiris",
+    "Zwolle Landstede": "Landstede Hammers",
+}
+_EURO_BASKETBALL_ALIASES = {k.lower(): v for k, v in SCORES365_EURO_BASKETBALL_NAMES.items()}
 
 LEAGUES = {
     "u20-jwc-2026": {
@@ -1053,10 +1115,14 @@ LEAGUES = {
     "bcl-2026-27": {
         "name": "Basketball Champions League 2026-27",
         "sport": "basketball",
-        "parser": "sofascore",
-        "sofascore_tournament_id": 9357,
-        "sofascore_season_id": 98086,
-        "standings": {"sofascore_tournament_id": 9357, "sofascore_season_id": 98086},
+        "parser": "scores365",
+        "scores365_competition_id": 6391,
+        "scores365_season_num": 11,
+        # Every game is listed, so unplayed ones that vanish are pruned.
+        "full_season": True,
+        "team_aliases": _EURO_BASKETBALL_ALIASES,
+        "standings": {"scores365_competition_id": 6391,
+                      "name_map": SCORES365_EURO_BASKETBALL_NAMES},
     },
     "khl-2026-27": {
         "name": "KHL 2026-27",
@@ -1081,17 +1147,28 @@ LEAGUES = {
     "euroleague-2026-27": {
         "name": "EuroLeague 2026-27",
         "sport": "basketball",
-        "parser": "sofascore",
-        "sofascore_tournament_id": 138,
-        "sofascore_season_id": 99582,
-        # Fixtures/scores/venues from SofaScore; per-match attendances
-        # from the regular-season article's basketballbox templates.
+        "parser": "scores365",
+        "scores365_competition_id": 569,
+        "scores365_season_num": 71,
+        # Not full_season: 365Scores leaves out a postponed game until it has
+        # a new date (Partizan v Anadolu Efes, 2027-03-11), and that would
+        # prune it - see relink_changed_source().
+        "scores365_corrections": {
+            # Finals 365Scores has wrong (Wikipedia and SofaScore agree).
+            4798469: {"score": "92-87"},   # Valencia v Virtus Bologna
+            4798418: {"score": "86-104"},  # Baskonia v Real Madrid
+        },
+        "team_aliases": _EURO_BASKETBALL_ALIASES,
+        # Fixtures/scores from 365Scores; per-match attendances, and venues
+        # for games without one, from the regular-season article's
+        # basketballbox templates.
         "attendance_page": {
             "page": "2026–27 EuroLeague regular season",
             "parser": "basketballbox_club",
-            "name_map": EUROLEAGUE_WIKI_TO_SOFASCORE,
+            "name_map": EUROLEAGUE_WIKI_NAMES,
         },
-        "standings": {"sofascore_tournament_id": 138, "sofascore_season_id": 99582},
+        "standings": {"scores365_competition_id": 569,
+                      "name_map": SCORES365_EURO_BASKETBALL_NAMES},
     },
     "eurocup-2026-27": {
         "name": "EuroCup 2026-27",
@@ -1115,9 +1192,22 @@ LEAGUES = {
     "fiba-europe-cup-2026-27": {
         "name": "FIBA Europe Cup 2026-27",
         "sport": "basketball",
-        "parser": "sofascore",
-        "sofascore_tournament_id": 2165,
-        "sofascore_season_id": 98674,
+        "parser": "scores365",
+        "scores365_competition_id": 6282,
+        "scores365_season_num": 12,
+        # Every game is listed, so unplayed ones that vanish are pruned.
+        "full_season": True,
+        "scores365_corrections": {
+            # Home and away the wrong way round on 365Scores. matches.html's
+            # SCORES365_SWAPPED_GAMES lists the same games.
+            4865037: {"swap": True},  # Wurzburg v Dziki Warszawa
+            4865122: {"swap": True},  # Dziki Warszawa v Wurzburg
+            4865060: {"swap": True},  # Batumi v Split
+            4865131: {"swap": True},  # Split v Batumi
+        },
+        "team_aliases": _EURO_BASKETBALL_ALIASES,
+        # Standings still from SofaScore: 365Scores' Group G table has no
+        # Denizli, which puts the wrong team in a qualifying place.
         "standings": {"sofascore_tournament_id": 2165, "sofascore_season_id": 98674},
     },
     "liga-acb-2026-27": {
@@ -1568,10 +1658,15 @@ def parse_scores365_matches(games, league_key, include_live=False):
         name = canonicalize_team_name(raw)
         return league_aliases.get((name or "").strip().lower(), name)
 
+    corrections = (LEAGUES.get(league_key) or {}).get("scores365_corrections", {})
+
     matches = []
     for g in games:
         home_c = g.get("homeCompetitor") or {}
         away_c = g.get("awayCompetitor") or {}
+        fix = corrections.get(g.get("id"), {})
+        if fix.get("swap"):
+            home_c, away_c = away_c, home_c
         home = team_name(home_c.get("name"))
         away = team_name(away_c.get("name"))
         if not home or not away:
@@ -1592,7 +1687,7 @@ def parse_scores365_matches(games, league_key, include_live=False):
         has_score = (home_score is not None and away_score is not None
                      and home_score >= 0 and away_score >= 0)
         if status_group == SCORES365_STATUS_FINISHED and has_score:
-            score = f"{int(home_score)}-{int(away_score)}"
+            score = fix.get("score") or f"{int(home_score)}-{int(away_score)}"
         elif include_live and status_group == SCORES365_STATUS_LIVE and has_score:
             score = f"{int(home_score)}-{int(away_score)}"
             is_live = True
@@ -1613,11 +1708,13 @@ def parse_scores365_matches(games, league_key, include_live=False):
         }
         if is_live:
             match["status"] = "live"
-            # Running period ("Q2", "HT") - no ticking clock: 365Scores'
-            # game clock isn't consistent across sports.
+            # Running period ("Q2", "HT") and the game clock.
             period = short_period_label(g.get("shortStatusText") or g.get("statusText"))
             if period:
                 match["period"] = period
+            clock = scores365_game_clock(g, (LEAGUES.get(league_key) or {}).get("sport"))
+            if clock:
+                match["game_clock"] = clock
         # Decided in overtime/shootout - matches.html adds an "OT" box under "Final"
         # (or "Pens" if settled on penalties). 365Scores' score already includes the deciding
         # OT goal / shootout goal (confirmed on KHL "Final/SO" games).
@@ -1690,6 +1787,14 @@ def fetch_scores365_standings_groups(cfg, key):
             "highlight": None,
         }
 
+    def finish(rows):
+        # A competition ranked on wins alone (EuroLeague) comes with 0
+        # points for everyone - no figure, so the column isn't shown.
+        if any(r["win"] for r in rows) and not any(r["points"] for r in rows):
+            for r in rows:
+                r["points"] = None
+        return {"rows": rows, "legend": {}}
+
     result = {}
     for table in data.get("standings", []):
         group_names = {
@@ -1702,19 +1807,19 @@ def fetch_scores365_standings_groups(cfg, key):
                     if row.get("groupNum") == group_num and (r := build_row(row))
                 ]
                 if rows_out:
-                    result[group_names[group_num]] = {"rows": rows_out, "legend": {}}
+                    result[group_names[group_num]] = finish(rows_out)
         else:
             rows_out = [r for row in table.get("rows", []) if (r := build_row(row))]
             if rows_out:
-                result[table.get("displayName") or cfg["name"]] = {"rows": rows_out, "legend": {}}
+                result[table.get("displayName") or cfg["name"]] = finish(rows_out)
     return result
 
 
 # ---------------------------------------------------------------------------
 # SofaScore (used for liiga/shl/del-2026-27 - 365Scores hadn't loaded any
 # 2026-27 games for those three as of 2026-09-24, SofaScore had the full
-# seasons - and for euroleague/bcl-2026-27, whose 365Scores standings
-# were missing or incomplete). SofaScore's API rejects ordinary Python HTTP clients with a 403
+# seasons; euroleague/bcl/fiba-europe-cup-2026-27 moved to 365Scores on
+# 2026-12-16, once its tables were complete). SofaScore's API rejects ordinary Python HTTP clients with a 403
 # based on the TLS handshake itself (headers alone don't help - confirmed
 # with browser User-Agent/Referer/Origin), so requests go through
 # curl_cffi, which imitates a real Chrome connection. Installed with
@@ -1889,9 +1994,10 @@ def parse_sofascore_matches(events, league_key, cfg=None, include_live=False):
             period = short_period_label(status.get("description"))
             if period:
                 match["period"] = period
-            clock = sofascore_live_clock(e, (LEAGUES.get(league_key) or {}).get("sport"))
+            clock = sofascore_game_clock(e, (LEAGUES.get(league_key) or {}).get("sport"),
+                                         sevens=bool((cfg or {}).get("sevens")))
             if clock:
-                match["clock"] = clock
+                match["game_clock"] = clock
         # Decided in overtime (status code 110, "AOT"/"AET") or a shootout
         # (120, "AP") - matches.html adds an "OT" box under "Final".
         if score is not None and not is_live and status.get("code") in SOFASCORE_OT_STATUS_CODES:
@@ -1933,10 +2039,14 @@ LIVE_SCORE_MAX_AGE = timedelta(hours=12)
 
 
 # --- live period / clock labels -------------------------------------------
-# Shown in place of "LIVE" on a running game: "Q4", "P2", "HT" plus, where
-# the source gives a ticking clock (SofaScore), a "clock" dict matches.html
-# counts live between runs. Both are dropped the moment a game stops being
-# live (apply_live_state / the final merge).
+# Shown in place of "LIVE" on a running game: "period" ("Q4", "P2", "HT")
+# plus "game_clock", ready to display: time left in the period ("8:13") for
+# hockey/basketball, the match minute ("64'") for rugby/soccer. These are a
+# reading taken at fetch time; for 365Scores games matches.html also polls
+# the source itself and mirrors scores365_game_clock() (see its
+# pollLiveGames()). Both are dropped the moment a game stops being live (apply_live_state / the final
+# merge).
+MINUTE_CLOCK_SPORTS = {"rugby", "rugby-league", "football"}
 _PERIOD_ORD_RE = re.compile(r"^(\d)(?:st|nd|rd|th)\s+(quarter|period|half|inning)$", re.IGNORECASE)
 _PERIOD_LETTER = {"quarter": "Q", "period": "P", "half": "H", "inning": "I"}
 
@@ -1963,27 +2073,55 @@ def short_period_label(text):
     return t[:12]
 
 
-def sofascore_live_clock(e, sport):
-    """Data for matches.html to tick a running clock from: the period's
-    start instant, its length, and (for count-up sports like rugby) the
-    minutes already played before this period. None when the game is on a
-    break or the feed has no usable timing."""
-    t = e.get("time") or {}
-    code = (e.get("status") or {}).get("code")
-    start = t.get("currentPeriodStartTimestamp")
-    if start is None or code == 30:  # 30 = Pause
+def scores365_game_clock(g, sport):
+    """The "game_clock" for a live 365Scores game, or None on a break or
+    when the feed has no time. Its hockey/basketball gameTimeDisplay
+    ("08:13") already counts down; gameTime is the match minute in soccer
+    and rugby. gameTimeAndStatusDisplayType 1 means "status only" (HT)."""
+    if g.get("gameTimeAndStatusDisplayType") == 1:
         return None
-    desc = ((e.get("status") or {}).get("description") or "").lower()
-    if sport in ("hockey", "basketball"):
-        length = t.get("overtimeLength") if "overtime" in desc else t.get("periodLength")
-        if not length:
-            return None
-        return {"start": int(start), "len": int(length), "down": True}
-    played, updated = t.get("played"), t.get("playedLastUpdatedTimestamp")
-    if played is None or updated is None:
-        return None
-    return {"start": int(start), "base": max(0, int(played) - max(0, int(updated) - int(start))), "down": False}
+    if sport in MINUTE_CLOCK_SPORTS:
+        minute = int(g.get("gameTime") or 0)
+        return f"{minute}'" if minute > 0 else None
+    m = re.match(r"^(\d+):(\d\d)$", g.get("gameTimeDisplay") or "")
+    return f"{int(m.group(1))}:{m.group(2)}" if m else None
 
+
+def sofascore_game_clock(e, sport, sevens=False, now=None):
+    """The "game_clock" for a live SofaScore event, or None on a break or
+    when the feed has no usable timing. Worked out from "played" (seconds
+    of game time so far, across all periods), not from when the period
+    started: stoppages make those two drift many minutes apart."""
+    t = e.get("time") or {}
+    played = t.get("played")
+    desc = ((e.get("status") or {}).get("description") or "").lower()
+    if played is None:
+        return None
+    nth = re.match(r"^(\d)(?:st|nd|rd|th)\s+(?:quarter|period|half)$", desc)
+    if sport in MINUTE_CLOCK_SPORTS:
+        if not nth and "extra" not in desc:
+            return None
+        updated = t.get("playedLastUpdatedTimestamp")
+        if updated:
+            played += max(0, int((time.time() if now is None else now) - updated))
+        minute = int(played) // 60 + 1
+        if nth:  # don't run past the end of the half
+            minute = min(minute, int(nth.group(1)) * (7 if sevens else 40))
+        return f"{minute}'"
+    length = t.get("periodLength")
+    if not length:
+        return None
+    if nth:
+        elapsed = played - (int(nth.group(1)) - 1) * length
+    elif "overtime" in desc and t.get("overtimeLength"):
+        elapsed = played - (t.get("totalPeriodCount") or 0) * length
+        length = t["overtimeLength"]
+        if elapsed > length:  # second overtime onwards
+            elapsed %= length
+    else:
+        return None
+    left = int(max(0, min(length, length - elapsed)))
+    return f"{left // 60}:{left % 60:02d}"
 
 
 def fetch_scores365_live_games(competition_ids):
@@ -2119,7 +2257,8 @@ def apply_live_state(matches, live_matches, previous_live=(), now=None):
             updated += 1
         stored["score"] = lm.get("score")
         stored["status"] = "live"
-        for k in ("period", "clock"):
+        stored.pop("clock", None)  # older runs' format
+        for k in ("period", "game_clock"):
             if lm.get(k) is not None:
                 stored[k] = lm[k]
             else:
@@ -2320,6 +2459,8 @@ TEAM_NAME_ALIASES = {
     "río breogán": "Breogán",
     "élan chalon": "Chalon-sur-Saône",
     "cholet basket": "Cholet",
+    # SofaScore added the sponsor mid-season, splitting the club in two.
+    "kk crvena zvezda meridianbet": "KK Crvena zvezda",
     "tbb trier": "Gladiators Trier",  # renamed in 2015; 365Scores still has the old name
     "joventut badalona": "Joventut de Badalona",
     "sluc nancy basket": "Nancy",
@@ -5869,6 +6010,8 @@ MANUAL_REMOVED_MATCHES = {
     ("internationals-2026", "2026-10-31", "Belgium", "Hong Kong"),
     # 365Scores placeholder: no venue, 00:00 kickoff, never got a score.
     ("internationals-2026", "2026-11-14", "Paraguay", "Brazil"),
+    # Leftover SofaScore copy of a game already played on 2026-10-09.
+    ("euroleague-2026-27", "2027-03-26", "Barcelona", "Kauno Žalgiris"),
 }
 
 
@@ -6141,6 +6284,95 @@ def _more_complete_match(a, b):
         has_real_venue = m.get("venue") not in (None, "TBD", "TBC")
         return (has_time, has_real_venue)
     return a if completeness(a) >= completeness(b) else b
+
+
+# 365Scores' game lists carry no venue, but its single-game page does for
+# basketball (its KHL and rugby pages don't). One request per game, so only
+# games without one are looked up, a limited number per run, and upcoming
+# ones only once they're close - far-off games can still be at a placeholder.
+SCORES365_VENUE_LOOKBACK = timedelta(days=3)
+SCORES365_VENUE_LOOKAHEAD = timedelta(days=14)
+SCORES365_VENUE_MAX_PER_RUN = 40
+
+
+def scores365_venue(game):
+    """The venue name on a 365Scores game detail, or None. One filed in
+    another country than the home team's is a wrong database match (Science
+    City Jena's games came with an arena in Denmark), so it's ignored."""
+    venue = game.get("venue") or {}
+    home_country = (game.get("homeCompetitor") or {}).get("countryId")
+    if venue.get("country") and home_country and venue["country"] != home_country:
+        return None
+    return (venue.get("name") or "").strip() or None
+
+
+def fill_scores365_venues(matches, now):
+    """Fill in missing venues (in place) for basketball leagues fetched from
+    365Scores, nearest games first."""
+    due = []
+    for m in matches:
+        cfg = LEAGUES.get(m.get("league")) or {}
+        if m.get("venue") or cfg.get("parser") != "scores365" or cfg.get("sport") != "basketball":
+            continue
+        instant = _match_instant(m)
+        if not (m.get("source_id") or "").startswith("365scores:") or instant is None:
+            continue
+        if -SCORES365_VENUE_LOOKBACK <= instant - now <= SCORES365_VENUE_LOOKAHEAD:
+            due.append((abs(instant - now), m))
+    due.sort(key=lambda d: d[0])
+    filled = 0
+    for _, m in due[:SCORES365_VENUE_MAX_PER_RUN]:
+        game = fetch_scores365_game(m["source_id"].split(":", 1)[1])
+        venue = scores365_venue(game) if game else None
+        if venue:
+            m["venue"] = venue
+            filled += 1
+        time.sleep(0.1)
+    if due:
+        print(f"365Scores venues: filled {filled} of {len(due)} nearby game(s) without one")
+
+
+def relink_changed_source(existing_matches, fresh_matches):
+    """When a league has moved to another source, its stored games still
+    carry the old one's ids. Same-day games are matched by team pair + date
+    anyway; this catches an unplayed game the new source lists on another
+    date, by giving the stored copy the new id (in place) so
+    merge_league_matches() replaces it instead of adding a second one. Only
+    for a home/away pairing that appears exactly once on both sides."""
+    sources = {m["source_id"].split(":")[0] for m in fresh_matches if m.get("source_id")}
+    if not sources:
+        return
+
+    def by_pair(matches):
+        pairs = {}
+        for m in matches:
+            pairs.setdefault((m.get("home"), m.get("away")), []).append(m)
+        return pairs
+
+    fresh_pairs = by_pair(fresh_matches)
+    for pair, stored in by_pair(existing_matches).items():
+        fresh = fresh_pairs.get(pair, [])
+        if len(stored) != 1 or len(fresh) != 1 or stored[0].get("score") is not None:
+            continue
+        sid = stored[0].get("source_id")
+        if sid and sid.split(":")[0] not in sources and fresh[0].get("source_id"):
+            stored[0]["source_id"] = fresh[0]["source_id"]
+
+
+def keep_stored_venues(existing_matches, fresh_matches):
+    """365Scores never supplies a venue, and a fresh match replaces its
+    stored copy outright - so carry over a venue already known from
+    elsewhere (the league's previous source, Wikipedia). The stored one
+    wins over one just filled in from Wikipedia, so a ground keeps a single
+    spelling."""
+    by_source = {m["source_id"]: m for m in existing_matches if m.get("source_id")}
+    by_ident = {(m.get("home"), m.get("away"), m.get("date")): m for m in existing_matches}
+    for m in fresh_matches:
+        if not (m.get("source_id") or "").startswith("365scores:"):
+            continue
+        stored = by_source.get(m["source_id"]) or by_ident.get((m.get("home"), m.get("away"), m.get("date")))
+        if stored and stored.get("venue"):
+            m["venue"] = stored["venue"]
 
 
 def merge_league_matches(existing_matches, freshly_parsed_matches, detect_reschedules=True):
@@ -6844,7 +7076,8 @@ SUPABASE_WRITE_BATCH = 500
 MATCH_CORE_FIELDS = ("league", "home", "away", "score", "date", "time", "utc", "venue", "attendance")
 MATCH_EXTRA_FIELDS = (("ot", "ot"), ("group", "group_name"), ("round", "round"),
                       ("referee", "referee"), ("status", "status"), ("source_id", "source_id"),
-                      ("pens", "pens"))
+                      ("pens", "pens"), ("period", "period"), ("game_clock", "game_clock"),
+                      ("note", "note"))
 
 # Snapshot of what Supabase held when load_existing() ran, so save() only
 # writes rows that actually changed. None = not loaded from Supabase.
@@ -6862,10 +7095,13 @@ def supabase_enabled():
 # Whether the matches table has each newer optional column yet (added with
 #   alter table matches add column if not exists source_id text;
 #   alter table matches add column if not exists pens text;
+#   alter table matches add column if not exists period text;
+#   alter table matches add column if not exists game_clock text;
+#   alter table matches add column if not exists note text;
 # in the Supabase SQL editor). Until it does, that field is kept in the
 # local fixtures.json only and left out of every row sent to Supabase -
 # for source_id, matching then falls back to team pair + date, as before.
-_OPTIONAL_COLUMNS = ("source_id", "pens")
+_OPTIONAL_COLUMNS = ("source_id", "pens", "period", "game_clock", "note")
 _column_present = {}
 
 
@@ -7876,6 +8112,7 @@ def update_matrix_team_results_scores365(data, cfg, team_matches):
             del m["status"]
             m.pop("period", None)
             m.pop("clock", None)
+            m.pop("game_clock", None)
         if score is not None and (m.get("score") != score or m.get("pens") != pens):
             m["score"] = score
             if pens:
@@ -8511,6 +8748,8 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
             added = sum(1 for ident in fresh_by_ident if ident not in stored_idents)
 
             full_season = is_full_season(cfg)
+            relink_changed_source(cached, fresh_matches)
+            keep_stored_venues(cached, fresh_matches)
             merged = merge_league_matches(cached, fresh_matches, detect_reschedules=not full_season)
             if full_season and fresh_matches:
                 # This source returns the WHOLE season every fetch, so an
@@ -8608,6 +8847,10 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
             update_matrix_league_standings(data, cfg)
         update_matrix_playoffs(data, matrix_key, cfg, now, force=force)
 
+    try:
+        fill_scores365_venues(data["matches"], now)
+    except Exception as e:
+        print(f"  !! 365Scores venues failed: {e}", file=sys.stderr)
     data["matches"] = drop_manual_removed_matches(data["matches"])
     apply_manual_match_status(data["matches"])
     clean_stored_standings(data)
