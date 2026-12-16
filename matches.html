@@ -1298,13 +1298,20 @@ function liveLabel(m, now) {
 
 // ---- Live polling ----
 // fixtures.json is only rebuilt every ~10 minutes, far too slow for a game
-// clock, so while a game is on (and the tab is visible) the page asks
-// 365Scores directly, matching by m.source_id. SofaScore refuses requests
-// from other websites (403), so its games show the last fixtures.json
-// reading, as do 365Scores' if it can't be reached.
+// clock, so while a game is on (and the tab is visible) the page asks the
+// source directly, matching by m.source_id: 365Scores' games endpoint for
+// 365scores:* matches, and SofaScore's web API (www.sofascore.com/api/v1,
+// which allows cross-origin reads) for sofascore:* matches.
 const LIVE_POLL_MS = 20 * 1000;
 const LIVE_POLL_MAX_AGE_MS = 12 * 60 * 60 * 1000; // stop asking about a game this long after kickoff
 const MINUTE_CLOCK_SPORTS = new Set(['rugby', 'rugby-league', 'football']);
+const SOFASCORE_API = 'https://www.sofascore.com/api/v1';
+const SOFASCORE_SPORT_SLUGS = {
+  hockey: 'ice-hockey',
+  basketball: 'basketball',
+  rugby: 'rugby',
+  'rugby-league': 'rugby',
+};
 // Games 365Scores lists with home and away the wrong way round - same ids as
 // fetch_fixtures.py's "scores365_corrections".
 const SCORES365_SWAPPED_GAMES = new Set([4865122, 4865131]);
@@ -1372,24 +1379,176 @@ async function pollScores365(byId) {
   }
 }
 
+// Mirrors fetch_fixtures.py's sofascore_game_clock().
+function sofascoreClock(e, sport, sevens) {
+  const t = e.time || {};
+  const played = t.played;
+  const desc = (((e.status || {}).description) || '').toLowerCase();
+  if (played === null || played === undefined) return '';
+  const nth = desc.match(/^(\d)(?:st|nd|rd|th)\s+(?:quarter|period|half)$/);
+  if (MINUTE_CLOCK_SPORTS.has(sport)) {
+    if (!nth && !desc.includes('extra')) return '';
+    let total = Number(played);
+    if (t.playedLastUpdatedTimestamp) {
+      total += Math.max(0, Math.floor(Date.now() / 1000) - t.playedLastUpdatedTimestamp);
+    }
+    let minute = Math.floor(total / 60) + 1;
+    if (nth) minute = Math.min(minute, Number(nth[1]) * (sevens ? 7 : 40));
+    return `${minute}'`;
+  }
+  const periodLength = t.periodLength;
+  if (!periodLength) return '';
+  let length = periodLength, elapsed;
+  if (nth) {
+    elapsed = played - (Number(nth[1]) - 1) * periodLength;
+  } else if (desc.includes('overtime') && t.overtimeLength) {
+    elapsed = played - (t.totalPeriodCount || 0) * periodLength;
+    length = t.overtimeLength;
+    if (elapsed > length) elapsed %= length;
+  } else {
+    return '';
+  }
+  const left = Math.floor(Math.max(0, Math.min(length, length - elapsed)));
+  return `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
+}
+
+// Turn one SofaScore event into the same update shape pollScores365 stores.
+// Finished codes 110 (after overtime/extra time) and 120 (after penalties/
+// shootout) match fetch_fixtures.py's SOFASCORE_OT_STATUS_CODES.
+function sofascoreUpdate(e, sport, sevens) {
+  const status = e.status || {};
+  if (status.type === 'inprogress') {
+    const hs = (e.homeScore || {}).current;
+    const as = (e.awayScore || {}).current;
+    if (!(hs >= 0) || !(as >= 0)) return null;
+    return {
+      at: Date.now(), score: `${hs}-${as}`, final: false,
+      ot: false, so: false,
+      period: shortPeriodLabel(status.description),
+      clock: sofascoreClock(e, sport, sevens),
+    };
+  }
+  if (status.type === 'finished') {
+    const home = e.homeScore || {}, away = e.awayScore || {};
+    if (home.display === null || home.display === undefined
+        || away.display === null || away.display === undefined) return null;
+    let hs = Number(home.display), as = Number(away.display);
+    // Mirror parse_sofascore_matches(): a tied shootout score with a
+    // winnerCode still needs the deciding goal credited to the winner.
+    if (hs === as && e.winnerCode === 1) hs += 1;
+    else if (hs === as && e.winnerCode === 2) as += 1;
+    const code = status.code;
+    return {
+      at: Date.now(), score: `${hs}-${as}`, final: true,
+      ot: code === 110 || code === 120,
+      so: sport === 'hockey' && code === 120,
+      period: '', clock: '',
+    };
+  }
+  return null;
+}
+
+function recordSofascoreEvent(m, e) {
+  if (!m || !e) return;
+  const sport = (leagues[m.league] || {}).sport;
+  const sevens = (m.league || '').startsWith('svns');
+  const update = sofascoreUpdate(e, sport, sevens);
+  if (update) liveUpdates[m.source_id] = update;
+}
+
+async function fetchSofascoreJson(path) {
+  const r = await fetch(SOFASCORE_API + path, { cache: 'no-store' });
+  if (!r.ok) throw new Error(`SofaScore: HTTP ${r.status}`);
+  return r.json();
+}
+
+async function pollSofascore(byId, sports) {
+  const slugs = Array.from(new Set(Array.from(sports)
+    .map(s => SOFASCORE_SPORT_SLUGS[s])
+    .filter(Boolean)));
+  const liveEvents = {};
+  const results = await Promise.allSettled(slugs.map(async slug => {
+    const data = await fetchSofascoreJson(`/sport/${slug}/events/live`);
+    return data.events || [];
+  }));
+  let anyOk = false;
+  for (const res of results) {
+    if (res.status !== 'fulfilled') {
+      console.warn('SofaScore live poll failed:', res.reason);
+      continue;
+    }
+    anyOk = true;
+    for (const e of res.value) liveEvents[String(e.id)] = e;
+  }
+  if (!anyOk) throw new Error('SofaScore live endpoints unreachable');
+
+  for (const [id, e] of Object.entries(liveEvents)) {
+    if (byId[id]) recordSofascoreEvent(byId[id], e);
+  }
+
+  // A game that just dropped off the live feed (or was already flagged
+  // live in fixtures.json) needs its event detail to find the final score,
+  // overtime/shootout code and winnerCode.
+  const detailIds = Object.keys(byId).filter(id => {
+    if (liveEvents[id]) return false;
+    const m = byId[id];
+    return m.status === 'live' || m._polledAt;
+  });
+  if (!detailIds.length) return;
+  const details = await Promise.allSettled(detailIds.map(async id => {
+    const data = await fetchSofascoreJson(`/event/${id}`);
+    return [id, data.event];
+  }));
+  for (const res of details) {
+    if (res.status !== 'fulfilled') {
+      console.warn('SofaScore event poll failed:', res.reason);
+      continue;
+    }
+    const [id, e] = res.value;
+    if (byId[id]) recordSofascoreEvent(byId[id], e);
+  }
+}
+
 let livePollRunning = false;
 async function pollLiveGames() {
   if (livePollRunning || document.hidden) return;
   const now = new Date();
-  const byId = {};
+  const byId365 = {};
+  const sofaById = {};
+  const sofaSports = new Set();
   for (const m of allMatches) {
-    if (!m.source_id || !m.source_id.startsWith('365scores:')) continue;
+    if (!m.source_id) continue;
     if (!m.utc || now - new Date(m.utc) > LIVE_POLL_MAX_AGE_MS) continue;
-    if (['live', 'pending'].includes(getMatchStatus(m, now))) byId[m.source_id.split(':')[1]] = m;
+    if (m.source_id.startsWith('365scores:')) {
+      if (['live', 'pending'].includes(getMatchStatus(m, now))) {
+        byId365[m.source_id.split(':')[1]] = m;
+      }
+      continue;
+    }
+    if (!m.source_id.startsWith('sofascore:')) continue;
+    const status = getMatchStatus(m, now);
+    if (status === 'final' || status === 'postponed') continue;
+    // Ask about games from an hour before kickoff (the live feed may
+    // already list them) through 12 hours after; not the whole schedule.
+    if (status !== 'live' && status !== 'pending'
+        && now - new Date(m.utc) < -60 * 60 * 1000) continue;
+    const sport = (leagues[m.league] || {}).sport;
+    if (!SOFASCORE_SPORT_SLUGS[sport]) continue;
+    sofaById[m.source_id.split(':')[1]] = m;
+    sofaSports.add(sport);
   }
-  if (!Object.keys(byId).length) return;
+  if (!Object.keys(byId365).length && !Object.keys(sofaById).length) return;
   livePollRunning = true;
   try {
-    await pollScores365(byId);
+    const tasks = [];
+    if (Object.keys(byId365).length) tasks.push(pollScores365(byId365));
+    if (Object.keys(sofaById).length) tasks.push(pollSofascore(sofaById, sofaSports));
+    const results = await Promise.allSettled(tasks);
+    for (const res of results) {
+      if (res.status === 'rejected') console.warn('Live poll failed:', res.reason);
+    }
     allMatches.forEach(applyLiveUpdate);
     render();
-  } catch (err) {
-    console.warn('Live poll failed:', err);
   } finally {
     livePollRunning = false;
   }

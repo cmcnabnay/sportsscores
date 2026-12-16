@@ -429,6 +429,10 @@ LEAGUES = {
         "parser": "sofascore",
         "sofascore_tournament_id": 420,
         "sofascore_season_id": 98426,
+        # SofaScore event pages don't expose a venue for rugby, but each
+        # club's /team/{id} record carries its home stadium - fill venues
+        # from those (see fill_team_venues).
+        "team_venues_from_sofascore": True,
         "standings": {
             "sofascore_tournament_id": 420,
             "sofascore_season_id": 98426,
@@ -448,6 +452,7 @@ LEAGUES = {
         "parser": "sofascore",
         "sofascore_tournament_id": 1147,  # "France - Pro D2" on SofaScore
         "sofascore_season_id": 98440,
+        "team_venues_from_sofascore": True,
         "standings": {
             "sofascore_tournament_id": 1147,
             "sofascore_season_id": 98440,
@@ -474,6 +479,39 @@ LEAGUES = {
         "parser": "sofascore",
         "sofascore_tournament_id": 1323,  # "Champ Rugby"/"RFU Championship" on SofaScore
         "sofascore_season_id": 99546,
+        "team_venues_from_sofascore": True,
+        # Wikipedia's match boxes carry venues (and attendances) for the
+        # rounds played so far; the source's own season feed has no venue.
+        "attendance_page": {
+            "page": "2026–27 Champ Rugby",
+            "parser": "rugbybox3",
+            "name_map": {
+                "Ampthill": "Ampthill RUFC",
+                "Amphilll": "Ampthill RUFC",  # page typo
+                "Blackheath": "Blackheath Rugby",
+                "Caldy": "Caldy RFC",
+                "Cadly": "Caldy RFC",  # page typo
+                "Chinnor": "Chinnor",
+                "Cornish Pirates": "Cornish Pirates",
+                "Coventry": "Coventry Rugby",
+                "Doncaster": "Doncaster Knights",
+                "Doncaster Knights": "Doncaster Knights",
+                "Ealing Trailfinders": "Ealing Trailfinders",
+                "Hartpury": "Hartpury College",
+                "Nottingham": "Nottingham",
+                "Richmond": "Richmond",
+                "Rotherham Titans": "Rotherham Titans",
+                "Worcester Warriors": "Worcester Warriors",
+            },
+        },
+        # SofaScore has no venue record for four Championship clubs;
+        # these are their home grounds from the season article's table.
+        "team_venues": {
+            "Blackheath Rugby": "Well Hall",
+            "Caldy RFC": "Paton Field",
+            "Chinnor": "Kingsey Road",
+            "Nottingham": "Lady Bay Sports Ground",
+        },
         "standings": {
             "sofascore_tournament_id": 1323,
             "sofascore_season_id": 99546,
@@ -1140,6 +1178,17 @@ LEAGUES = {
         # only ever grows as the season goes on, it doesn't matter that
         # any single fetch only sees a few weeks at a time.
         "scores365_season_num": 14,
+        # 365Scores' KHL game detail has no venue, so take each club's home
+        # arena from its SofaScore team record (SofaScore also covers the
+        # KHL, tournament 268).
+        "team_venues_from_sofascore": True,
+        "venue_sofascore_tournament_id": 268,
+        "venue_sofascore_season_id": 96550,
+        "team_venue_aliases": {
+            "AK Bars": "Ak Bars Kazan",
+            "HC Sochi": "Sochi",
+            "Salavat Yulayev Ufa": "Salavat Yulaev Ufa",
+        },
         "standings": {
             "scores365_competition_id": 636,
         },
@@ -2042,10 +2091,10 @@ LIVE_SCORE_MAX_AGE = timedelta(hours=12)
 # Shown in place of "LIVE" on a running game: "period" ("Q4", "P2", "HT")
 # plus "game_clock", ready to display: time left in the period ("8:13") for
 # hockey/basketball, the match minute ("64'") for rugby/soccer. These are a
-# reading taken at fetch time; for 365Scores games matches.html also polls
-# the source itself and mirrors scores365_game_clock() (see its
-# pollLiveGames()). Both are dropped the moment a game stops being live (apply_live_state / the final
-# merge).
+# reading taken at fetch time; matches.html also polls both sources itself
+# and mirrors scores365_game_clock() / sofascore_game_clock() (see its
+# pollLiveGames()). They are dropped the moment a game stops being live
+# (apply_live_state / the final merge).
 MINUTE_CLOCK_SPORTS = {"rugby", "rugby-league", "football"}
 _PERIOD_ORD_RE = re.compile(r"^(\d)(?:st|nd|rd|th)\s+(quarter|period|half|inning)$", re.IGNORECASE)
 _PERIOD_LETTER = {"quarter": "Q", "period": "P", "half": "H", "inning": "I"}
@@ -6306,18 +6355,37 @@ def scores365_venue(game):
     return (venue.get("name") or "").strip() or None
 
 
+def _league_cfg_any(league_key):
+    """The league config whether the league lives in LEAGUES or is one of
+    the MATRIX_TEAMS entries (which share fixtures.json with normal
+    leagues)."""
+    if league_key in LEAGUES:
+        return LEAGUES[league_key]
+    for cfg in MATRIX_TEAMS.values():
+        if cfg.get("league_key") == league_key:
+            return cfg
+    return {}
+
+
 def fill_scores365_venues(matches, now):
-    """Fill in missing venues (in place) for basketball leagues fetched from
-    365Scores, nearest games first."""
+    """Fill in missing venues (in place) for leagues 365Scores gives a
+    venue for in its single-game detail: the basketball leagues (nearest
+    games first, over time) and team leagues flagged scores365_venues (e.g.
+    Torpedo Moscow's Russian First League fixtures)."""
     due = []
     for m in matches:
-        cfg = LEAGUES.get(m.get("league")) or {}
-        if m.get("venue") or cfg.get("parser") != "scores365" or cfg.get("sport") != "basketball":
+        cfg = _league_cfg_any(m.get("league"))
+        wants = (
+            (cfg.get("parser") == "scores365" and cfg.get("sport") == "basketball")
+            or cfg.get("scores365_venues")
+        )
+        if m.get("venue") or not wants:
             continue
         instant = _match_instant(m)
         if not (m.get("source_id") or "").startswith("365scores:") or instant is None:
             continue
-        if -SCORES365_VENUE_LOOKBACK <= instant - now <= SCORES365_VENUE_LOOKAHEAD:
+        if cfg.get("scores365_venue_all") or (
+                -SCORES365_VENUE_LOOKBACK <= instant - now <= SCORES365_VENUE_LOOKAHEAD):
             due.append((abs(instant - now), m))
     due.sort(key=lambda d: d[0])
     filled = 0
@@ -6329,7 +6397,84 @@ def fill_scores365_venues(matches, now):
             filled += 1
         time.sleep(0.1)
     if due:
-        print(f"365Scores venues: filled {filled} of {len(due)} nearby game(s) without one")
+        print(f"365Scores venues: filled {filled} of {len(due)} game(s) without one")
+
+
+def fetch_sofascore_team_venues(tournament_id, season_id, wanted=None):
+    """{canonical team name: home venue} for a SofaScore tournament season,
+    read from each team's /team/{id} record (event rows carry no venue for
+    rugby, and 365Scores' KHL detail doesn't either). Only fetches the
+    teams in `wanted` when given, and skips clubs with no venue on file."""
+    data = fetch_sofascore_json(
+        f"/unique-tournament/{tournament_id}/season/{season_id}/teams") or {}
+    venues = {}
+    for t in data.get("teams", []):
+        name = canonicalize_team_name(t.get("name"))
+        if not name or (wanted is not None and name not in wanted):
+            continue
+        detail = fetch_sofascore_json(f"/team/{t.get('id')}") or {}
+        venue = ((detail.get("team") or {}).get("venue") or {})
+        venue_name = (venue.get("name") or "").strip()
+        if venue_name:
+            venues[name] = venue_name
+        time.sleep(0.1)
+    return venues
+
+
+def fill_team_venues(matches):
+    """Fill missing venues (in place) from home-team records.
+
+    First uses a venue the same home team already has stored for another
+    game (most recent first - e.g. Torpedo Moscow's mid-season move, or
+    Wikipedia's per-match stadiums), then any explicit cfg["team_venues"]
+    fallbacks, then each league's SofaScore tournament team records
+    (cfg["team_venues_from_sofascore"])."""
+    by_league = {}
+    for m in matches:
+        if not m.get("venue"):
+            by_league.setdefault(m.get("league"), []).append(m)
+    for key, missing in by_league.items():
+        cfg = _league_cfg_any(key)
+        if not cfg.get("team_venues_from_sofascore"):
+            continue
+        league_matches = [m for m in matches if m.get("league") == key]
+
+        # Latest known venue per home team, from matches already filled
+        # (365Scores detail / Wikipedia boxes / previous runs).
+        latest = {}
+        for m in sorted(league_matches,
+                        key=lambda x: (x.get("date") or "", x.get("time") or "")):
+            if m.get("venue") and m.get("home"):
+                latest[m["home"]] = m["venue"]
+        for m in missing:
+            if m.get("home") in latest:
+                m["venue"] = latest[m["home"]]
+
+        fallback = cfg.get("team_venues") or {}
+        for m in missing:
+            if not m.get("venue") and fallback.get(m.get("home")):
+                m["venue"] = fallback[m["home"]]
+
+        still_missing = [m for m in missing if not m.get("venue")]
+        if not still_missing:
+            continue
+        tid = cfg.get("venue_sofascore_tournament_id") or cfg.get("sofascore_tournament_id")
+        sid = cfg.get("venue_sofascore_season_id") or cfg.get("sofascore_season_id")
+        if not tid or not sid:
+            continue
+        aliases = cfg.get("team_venue_aliases") or {}
+        def target(home):
+            return canonicalize_team_name(aliases.get(home, home))
+        wanted = {target(m.get("home")) for m in still_missing}
+        venues = fetch_sofascore_team_venues(tid, sid, wanted)
+        filled = 0
+        for m in still_missing:
+            venue = venues.get(target(m.get("home")))
+            if venue:
+                m["venue"] = venue
+                filled += 1
+        print(f"SofaScore team venues for {key}: filled {filled} of "
+              f"{len(still_missing)} remaining game(s)")
 
 
 def relink_changed_source(existing_matches, fresh_matches):
@@ -6360,18 +6505,19 @@ def relink_changed_source(existing_matches, fresh_matches):
 
 
 def keep_stored_venues(existing_matches, fresh_matches):
-    """365Scores never supplies a venue, and a fresh match replaces its
-    stored copy outright - so carry over a venue already known from
-    elsewhere (the league's previous source, Wikipedia). The stored one
-    wins over one just filled in from Wikipedia, so a ground keeps a single
-    spelling."""
+    """365Scores never supplies a venue (and SofaScore's rugby events don't
+    either), and a fresh match replaces its stored copy outright - so carry
+    over a venue already known from elsewhere (365Scores detail, a team's
+    home record, Wikipedia). Never overwrite a venue the fresh parse itself
+    gave."""
     by_source = {m["source_id"]: m for m in existing_matches if m.get("source_id")}
     by_ident = {(m.get("home"), m.get("away"), m.get("date")): m for m in existing_matches}
     for m in fresh_matches:
-        if not (m.get("source_id") or "").startswith("365scores:"):
+        sid = m.get("source_id") or ""
+        if not (sid.startswith("365scores:") or sid.startswith("sofascore:")):
             continue
-        stored = by_source.get(m["source_id"]) or by_ident.get((m.get("home"), m.get("away"), m.get("date")))
-        if stored and stored.get("venue"):
+        stored = by_source.get(sid) or by_ident.get((m.get("home"), m.get("away"), m.get("date")))
+        if stored and stored.get("venue") and not m.get("venue"):
             m["venue"] = stored["venue"]
 
 
@@ -7427,6 +7573,26 @@ MATRIX_TEAMS = {
         # an away game's displayed kickoff is Moscow-time-equivalent, not
         # necessarily the true local time at the away ground.
         "scores365_utc_offset": 3,
+        # 365Scores' single-game detail carries each fixture's venue (the
+        # game list itself doesn't), unlike its KHL pages. Look all of
+        # Torpedo's games up once rather than only a short date window,
+        # because the team only has its own 34 fixtures stored.
+        "scores365_venues": True,
+        "scores365_venue_all": True,
+        # Future games not yet populated with a venue on 365Scores (and
+        # home venues of opponents Torpedo hasn't visited yet) come from
+        # SofaScore's Russian First League (tournament 204) team records.
+        "team_venues_from_sofascore": True,
+        "venue_sofascore_tournament_id": 204,
+        "venue_sofascore_season_id": 97577,
+        "team_venue_aliases": {
+            "FC Nizhny Novgorod": "FC Nizhniy Novgorod",
+            "Neftekhimik": "Neftekhimik Nizhnekamsk",
+            "Sochi": "FC Sochi",
+            "Ufa": "FC Ufa",
+            "Ural": "Ural Yekaterinburg",
+            "Yenisey Krasnoyarsk": "Enisey Krasnoyarsk",
+        },
         # A team request also returns the end of the 2025-26 season.
         "scores365_min_date": "2026-07-01",
         # Single flat table (no Apertura/Clausura-style split), so this
@@ -8223,6 +8389,7 @@ _EXTRA_PAGE_PARSERS = {
     "rugbyleaguebox": parse_rugbyleaguebox_matches,
     "rugbybox": parse_rugbybox_matches,
     "rugbybox2": parse_rugbybox2_matches,
+    "rugbybox3": parse_rugbybox3_matches,
     "rugbybox_club": parse_rugbybox_club_matches,
     "basketballbox_club": parse_basketballbox_club_matches,
 }
@@ -8851,6 +9018,10 @@ def run(league_keys, force=False, debug_matrix=None, matrix_keys=None):
         fill_scores365_venues(data["matches"], now)
     except Exception as e:
         print(f"  !! 365Scores venues failed: {e}", file=sys.stderr)
+    try:
+        fill_team_venues(data["matches"])
+    except Exception as e:
+        print(f"  !! team venues failed: {e}", file=sys.stderr)
     data["matches"] = drop_manual_removed_matches(data["matches"])
     apply_manual_match_status(data["matches"])
     clean_stored_standings(data)
