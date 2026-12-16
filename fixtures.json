@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-16T07:51:11+00:00",
+  "updated": "2026-12-16T15:23:15+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4468,14 +4468,26 @@
           },
           {
             "team": "Neftekhimik Nizhnekamsk",
-            "played": 35,
+            "played": 36,
             "win": 18,
             "draw": null,
-            "loss": 11,
-            "for": 95,
-            "against": 95,
-            "diff": 0,
+            "loss": 12,
+            "for": 96,
+            "against": 98,
+            "diff": -2,
             "points": 42,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Avtomobilist Yekaterinburg",
+            "played": 34,
+            "win": 18,
+            "draw": null,
+            "loss": 12,
+            "for": 88,
+            "against": 79,
+            "diff": 9,
+            "points": 40,
             "highlight": "#BBF3FF"
           },
           {
@@ -4488,7 +4500,7 @@
             "against": 82,
             "diff": 7,
             "points": 40,
-            "highlight": "#BBF3FF"
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Amur Khabarovsk",
@@ -4499,18 +4511,6 @@
             "for": 70,
             "against": 62,
             "diff": 8,
-            "points": 38,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Avtomobilist Yekaterinburg",
-            "played": 33,
-            "win": 17,
-            "draw": null,
-            "loss": 12,
-            "for": 85,
-            "against": 78,
-            "diff": 7,
             "points": 38,
             "highlight": "#BBF3BB"
           },
@@ -7622,7 +7622,7 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "KK Crvena zvezda",
+            "team": "KK Crvena Zvezda Meridianbet",
             "played": 16,
             "win": 9,
             "draw": null,
@@ -50950,13 +50950,13 @@
     {
       "league": "euroleague-2026-27",
       "home": "Olimpia Milano",
-      "away": "KK Crvena zvezda",
+      "away": "KK Crvena Zvezda Meridianbet",
       "score": "91-77",
       "date": "2026-11-17",
       "time": "19:30",
       "utc": "2026-11-17T19:30:00+00:00",
       "venue": "Unipol Forum",
-      "attendance": "6252",
+      "attendance": null,
       "source_id": "sofascore:16665364"
     },
     {
@@ -52096,13 +52096,13 @@
     {
       "league": "euroleague-2026-27",
       "home": "Barcelona",
-      "away": "KK Crvena zvezda",
+      "away": "KK Crvena Zvezda Meridianbet",
       "score": "100-103",
       "date": "2026-11-20",
       "time": "19:30",
       "utc": "2026-11-20T19:30:00+00:00",
       "venue": "Palau Blaugrana",
-      "attendance": "4915",
+      "attendance": null,
       "ot": true,
       "source_id": "sofascore:16665379"
     },
@@ -53211,14 +53211,14 @@
     },
     {
       "league": "euroleague-2026-27",
-      "home": "KK Crvena zvezda",
+      "home": "KK Crvena Zvezda Meridianbet",
       "away": "Virtus Bologna",
       "score": "84-108",
       "date": "2026-11-24",
       "time": "18:00",
       "utc": "2026-11-24T18:00:00+00:00",
       "venue": "Belgrade Arena",
-      "attendance": "14529",
+      "attendance": null,
       "source_id": "sofascore:16670602"
     },
     {
@@ -55589,13 +55589,13 @@
     {
       "league": "euroleague-2026-27",
       "home": "Fenerbahçe Tarfin",
-      "away": "KK Crvena zvezda",
+      "away": "KK Crvena Zvezda Meridianbet",
       "score": "95-85",
       "date": "2026-12-03",
       "time": "17:45",
       "utc": "2026-12-03T17:45:00+00:00",
       "venue": "Ulker Sports Arena",
-      "attendance": "8073",
+      "attendance": null,
       "source_id": "sofascore:16670614"
     },
     {
@@ -58645,13 +58645,13 @@
     {
       "league": "euroleague-2026-27",
       "home": "Valencia Basket",
-      "away": "KK Crvena zvezda",
+      "away": "KK Crvena Zvezda Meridianbet",
       "score": "104-117",
       "date": "2026-12-10",
       "time": "19:30",
       "utc": "2026-12-10T19:30:00+00:00",
       "venue": "Roig Arena",
-      "attendance": "12230",
+      "attendance": null,
       "source_id": "sofascore:16670624"
     },
     {
@@ -60029,7 +60029,7 @@
       "date": "2026-12-15",
       "time": "17:00",
       "utc": "2026-12-15T17:00:00+00:00",
-      "venue": "Menora Mivtachim Arena",
+      "venue": "Spyros Kyprianou Athletic Center",
       "attendance": null,
       "source_id": "sofascore:16670628"
     },
@@ -60313,13 +60313,15 @@
       "league": "khl-2026-27",
       "home": "Avtomobilist Yekaterinburg",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": null,
+      "score": "3-1",
       "date": "2026-12-16",
       "time": "14:00",
       "utc": "2026-12-16T14:00:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4918998"
+      "source_id": "365scores:4918998",
+      "status": "live",
+      "period": "P2"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -60744,7 +60746,7 @@
     {
       "league": "euroleague-2026-27",
       "home": "Panathinaikos BC",
-      "away": "KK Crvena zvezda",
+      "away": "KK Crvena Zvezda Meridianbet",
       "score": null,
       "date": "2026-12-16",
       "time": "19:15",
@@ -60863,18 +60865,6 @@
     },
     {
       "league": "khl-2026-27",
-      "home": "Shanghai Dragons",
-      "away": "Spartak Moscow",
-      "score": null,
-      "date": "2026-12-17",
-      "time": "16:30",
-      "utc": "2026-12-17T16:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4922016"
-    },
-    {
-      "league": "khl-2026-27",
       "home": "Torpedo Nizhny Novgorod",
       "away": "CSKA Moscow",
       "score": null,
@@ -60917,7 +60907,7 @@
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
-      "venue": "Shlomo Group Arena",
+      "venue": "Arena Armeets Sofia",
       "attendance": null,
       "source_id": "sofascore:16670640"
     },
@@ -61367,18 +61357,6 @@
     },
     {
       "league": "euroleague-2026-27",
-      "home": "KK Crvena zvezda",
-      "away": "Beşiktaş JK",
-      "score": null,
-      "date": "2026-12-18",
-      "time": "19:30",
-      "utc": "2026-12-18T19:30:00+00:00",
-      "venue": "Belgrade Arena",
-      "attendance": null,
-      "source_id": "sofascore:16670644"
-    },
-    {
-      "league": "euroleague-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Paris Basketball",
       "score": null,
@@ -61388,6 +61366,18 @@
       "venue": "Fernando Buesa Arena",
       "attendance": null,
       "source_id": "sofascore:16670645"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "KK Crvena Zvezda Meridianbet",
+      "away": "Beşiktaş JK",
+      "score": null,
+      "date": "2026-12-18",
+      "time": "19:30",
+      "utc": "2026-12-18T19:30:00+00:00",
+      "venue": "Belgrade Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670644"
     },
     {
       "league": "premiership-2026",
@@ -61498,6 +61488,42 @@
       "source_id": "sofascore:16535155"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Avangard Omsk",
+      "away": "Traktor Chelyabinsk",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "11:00",
+      "utc": "2026-12-19T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4923415"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Salavat Yulayev Ufa",
+      "away": "Admiral Vladivostok",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "11:30",
+      "utc": "2026-12-19T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4923411"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Barys Astana",
+      "away": "Amur Khabarovsk",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "12:00",
+      "utc": "2026-12-19T12:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4923413"
+    },
+    {
       "league": "top14-2026",
       "home": "Lyon",
       "away": "Toulon",
@@ -61532,6 +61558,42 @@
       "venue": "DHL Stadium",
       "attendance": null,
       "source_id": "sofascore:16527507"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Torpedo Nizhny Novgorod",
+      "away": "Lokomotiv Yaroslavl",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "14:00",
+      "utc": "2026-12-19T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4923412"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "14:00",
+      "utc": "2026-12-19T14:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4923414"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dinamo Minsk",
+      "away": "CSKA Moscow",
+      "score": null,
+      "date": "2026-12-19",
+      "time": "14:10",
+      "utc": "2026-12-19T14:10:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4923410"
     },
     {
       "league": "shl-2026-27",
@@ -63167,7 +63229,7 @@
     },
     {
       "league": "euroleague-2026-27",
-      "home": "KK Crvena zvezda",
+      "home": "KK Crvena Zvezda Meridianbet",
       "away": "Baskonia Vitoria",
       "score": null,
       "date": "2026-12-23",
@@ -63233,7 +63295,7 @@
       "date": "2026-12-23",
       "time": "19:05",
       "utc": "2026-12-23T19:05:00+00:00",
-      "venue": "Menora Mivtachim Arena",
+      "venue": "Aleksandar Nikolic Hall",
       "attendance": null,
       "source_id": "sofascore:16670658"
     },
@@ -65256,7 +65318,7 @@
     {
       "league": "euroleague-2026-27",
       "home": "Paris Basketball",
-      "away": "KK Crvena zvezda",
+      "away": "KK Crvena Zvezda Meridianbet",
       "score": null,
       "date": "2026-12-30",
       "time": "19:45",
@@ -67223,7 +67285,7 @@
     },
     {
       "league": "euroleague-2026-27",
-      "home": "KK Crvena zvezda",
+      "home": "KK Crvena Zvezda Meridianbet",
       "away": "ASVEL Villeurbanne",
       "score": null,
       "date": "2027-01-08",
@@ -68351,18 +68413,6 @@
     },
     {
       "league": "euroleague-2026-27",
-      "home": "KK Crvena zvezda",
-      "away": "Real Madrid",
-      "score": null,
-      "date": "2027-01-12",
-      "time": "19:00",
-      "utc": "2027-01-12T19:00:00+00:00",
-      "venue": "Belgrade Arena",
-      "attendance": null,
-      "source_id": "sofascore:16670683"
-    },
-    {
-      "league": "euroleague-2026-27",
       "home": "ASVEL Villeurbanne",
       "away": "Kauno Žalgiris",
       "score": null,
@@ -68372,6 +68422,18 @@
       "venue": "LDLC Arena",
       "attendance": null,
       "source_id": "sofascore:16670682"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "KK Crvena Zvezda Meridianbet",
+      "away": "Real Madrid",
+      "score": null,
+      "date": "2027-01-12",
+      "time": "19:00",
+      "utc": "2027-01-12T19:00:00+00:00",
+      "venue": "Belgrade Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670683"
     },
     {
       "league": "eurocup-2026-27",
@@ -68820,7 +68882,7 @@
     {
       "league": "euroleague-2026-27",
       "home": "Kauno Žalgiris",
-      "away": "KK Crvena zvezda",
+      "away": "KK Crvena Zvezda Meridianbet",
       "score": null,
       "date": "2027-01-14",
       "time": "18:00",
@@ -75178,6 +75240,18 @@
       "source_id": "365scores:4809165"
     },
     {
+      "league": "euroleague-2026-27",
+      "home": "Olympiacos BC",
+      "away": "Panathinaikos BC",
+      "score": null,
+      "date": "2027-02-12",
+      "time": "19:15",
+      "utc": "2027-02-12T19:15:00+00:00",
+      "venue": "Peace And Friendship Stadium",
+      "attendance": null,
+      "source_id": "sofascore:16670750"
+    },
+    {
       "league": "championship-2026",
       "home": "Bedford Blues",
       "away": "Nottingham",
@@ -78986,6 +79060,78 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809182"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Panathinaikos BC",
+      "away": "Beşiktaş JK",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "19:15",
+      "utc": "2027-03-04T19:15:00+00:00",
+      "venue": "Telekom Center Athens",
+      "attendance": null,
+      "source_id": "sofascore:16670751"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Valencia Basket",
+      "away": "Kauno Žalgiris",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "19:30",
+      "utc": "2027-03-04T19:30:00+00:00",
+      "venue": "Roig Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670749"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Virtus Bologna",
+      "away": "Hapoel Tel-Aviv",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "19:30",
+      "utc": "2027-03-04T19:30:00+00:00",
+      "venue": "Virtus Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670752"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Baskonia Vitoria",
+      "away": "KK Partizan Mozzart Bet",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "19:45",
+      "utc": "2027-03-04T19:45:00+00:00",
+      "venue": "Fernando Buesa Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670754"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "Paris Basketball",
+      "away": "Maccabi Tel Aviv",
+      "score": null,
+      "date": "2027-03-04",
+      "time": "19:45",
+      "utc": "2027-03-04T19:45:00+00:00",
+      "venue": "Porte de La Chapelle Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670753"
+    },
+    {
+      "league": "euroleague-2026-27",
+      "home": "BC Dubai",
+      "away": "Olympiacos BC",
+      "score": null,
+      "date": "2027-03-05",
+      "time": "16:00",
+      "utc": "2027-03-05T16:00:00+00:00",
+      "venue": "Coca-Cola Arena",
+      "attendance": null,
+      "source_id": "sofascore:16670755"
     },
     {
       "league": "liiga-2026-27",
