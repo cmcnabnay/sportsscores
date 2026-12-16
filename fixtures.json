@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-16T16:47:00+00:00",
+  "updated": "2026-12-16T16:57:43+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5640,9 +5640,9 @@
             "win": 6,
             "draw": null,
             "loss": 4,
-            "for": 825,
-            "against": 744,
-            "diff": 81,
+            "for": 835,
+            "against": 752,
+            "diff": 83,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -5700,9 +5700,9 @@
             "win": 3,
             "draw": null,
             "loss": 7,
-            "for": 737,
-            "against": 768,
-            "diff": -31,
+            "for": 745,
+            "against": 778,
+            "diff": -33,
             "points": 13,
             "highlight": null
           }
@@ -60347,8 +60347,7 @@
       "attendance": null,
       "source_id": "365scores:4918999",
       "status": "live",
-      "period": "P1",
-      "game_clock": "1:27"
+      "period": "P1"
     },
     {
       "league": "khl-2026-27",
@@ -60363,13 +60362,13 @@
       "source_id": "365scores:4918997",
       "status": "live",
       "period": "P1",
-      "game_clock": "12:28"
+      "game_clock": "5:49"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "Reyer Venezia",
-      "score": "9-14",
+      "score": "17-24",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
@@ -60378,13 +60377,13 @@
       "source_id": "365scores:4770090",
       "status": "live",
       "period": "Q1",
-      "game_clock": "5:10"
+      "game_clock": "2:15"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Biotekno Körfez Basket",
       "away": "Valmiera Glass VIA",
-      "score": "21-22",
+      "score": "30-35",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
@@ -60392,8 +60391,8 @@
       "attendance": null,
       "source_id": "365scores:4867569",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "1:58"
+      "period": "Q2",
+      "game_clock": "8:04"
     },
     {
       "league": "liiga-2026-27",
@@ -60408,13 +60407,13 @@
       "source_id": "sofascore:16337515",
       "status": "live",
       "period": "P1",
-      "game_clock": "13:15"
+      "game_clock": "7:24"
     },
     {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "Rauman Lukko",
-      "score": "0-1",
+      "score": "0-2",
       "date": "2026-12-16",
       "time": "16:30",
       "utc": "2026-12-16T16:30:00+00:00",
@@ -60423,7 +60422,7 @@
       "source_id": "sofascore:16337517",
       "status": "live",
       "period": "P1",
-      "game_clock": "11:36"
+      "game_clock": "5:42"
     },
     {
       "league": "liiga-2026-27",
@@ -60438,7 +60437,7 @@
       "source_id": "sofascore:16337513",
       "status": "live",
       "period": "P1",
-      "game_clock": "12:58"
+      "game_clock": "5:25"
     },
     {
       "league": "bcl-2026-27",
@@ -60895,6 +60894,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4922018"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2026-12-17",
+      "time": "16:30",
+      "utc": "2026-12-17T16:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4922016"
     },
     {
       "league": "liiga-2026-27",
