@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-17T18:37:39+00:00",
+  "updated": "2026-12-17T18:48:55+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4319,9 +4319,9 @@
             "win": 24,
             "draw": null,
             "loss": 9,
-            "for": 95,
+            "for": 96,
             "against": 59,
-            "diff": 36,
+            "diff": 37,
             "points": 50,
             "highlight": "#BBF3FF"
           },
@@ -4344,8 +4344,8 @@
             "draw": null,
             "loss": 12,
             "for": 80,
-            "against": 78,
-            "diff": 2,
+            "against": 79,
+            "diff": 1,
             "points": 45,
             "highlight": "#BBF3FF"
           },
@@ -4356,8 +4356,8 @@
             "draw": null,
             "loss": 13,
             "for": 94,
-            "against": 80,
-            "diff": 14,
+            "against": 81,
+            "diff": 13,
             "points": 43,
             "highlight": "#BBF3BB"
           },
@@ -4403,9 +4403,9 @@
             "win": 16,
             "draw": null,
             "loss": 14,
-            "for": 86,
+            "for": 87,
             "against": 93,
-            "diff": -7,
+            "diff": -6,
             "points": 34,
             "highlight": null
           },
@@ -4416,8 +4416,8 @@
             "draw": null,
             "loss": 25,
             "for": 62,
-            "against": 126,
-            "diff": -64,
+            "against": 127,
+            "diff": -65,
             "points": 22,
             "highlight": null
           },
@@ -4448,9 +4448,9 @@
             "win": 23,
             "draw": null,
             "loss": 9,
-            "for": 125,
+            "for": 126,
             "against": 93,
-            "diff": 32,
+            "diff": 33,
             "points": 50,
             "highlight": "#D6F9FF"
           },
@@ -4993,13 +4993,13 @@
           },
           {
             "team": "Tampereen Ilves",
-            "played": 33,
+            "played": 34,
             "win": 23,
             "draw": null,
-            "loss": 10,
+            "loss": 11,
             "for": 97,
-            "against": 66,
-            "diff": 31,
+            "against": 69,
+            "diff": 28,
             "points": 66,
             "highlight": "#BBF3BB"
           },
@@ -5173,14 +5173,14 @@
           },
           {
             "team": "KooKoo Kouvola",
-            "played": 32,
-            "win": 6,
+            "played": 33,
+            "win": 7,
             "draw": null,
             "loss": 26,
-            "for": 71,
+            "for": 74,
             "against": 128,
-            "diff": -57,
-            "points": 19,
+            "diff": -54,
+            "points": 22,
             "highlight": "#FFBBBB"
           }
         ],
@@ -7634,6 +7634,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Kauno Žalgiris",
+            "played": 18,
+            "win": 10,
+            "draw": null,
+            "loss": 8,
+            "for": 1563,
+            "against": 1569,
+            "diff": -6,
+            "points": 2,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Real Madrid",
             "played": 17,
             "win": 9,
@@ -7644,30 +7656,6 @@
             "diff": 93,
             "points": 0,
             "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Hapoel Tel-Aviv",
-            "played": 18,
-            "win": 9,
-            "draw": null,
-            "loss": 9,
-            "for": 1556,
-            "against": 1533,
-            "diff": 23,
-            "points": 2,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Kauno Žalgiris",
-            "played": 18,
-            "win": 9,
-            "draw": null,
-            "loss": 9,
-            "for": 1552,
-            "against": 1561,
-            "diff": -9,
-            "points": 1,
-            "highlight": null
           },
           {
             "team": "Virtus Bologna",
@@ -7691,6 +7679,18 @@
             "against": 1486,
             "diff": -12,
             "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Hapoel Tel-Aviv",
+            "played": 18,
+            "win": 8,
+            "draw": null,
+            "loss": 10,
+            "for": 1564,
+            "against": 1544,
+            "diff": 20,
+            "points": 1,
             "highlight": null
           },
           {
@@ -60843,7 +60843,7 @@
       "league": "khl-2026-27",
       "home": "Dynamo Moscow",
       "away": "Metallurg Magnitogorsk",
-      "score": "3-1",
+      "score": "3-2",
       "date": "2026-12-17",
       "time": "16:30",
       "utc": "2026-12-17T16:30:00+00:00",
@@ -60852,7 +60852,7 @@
       "source_id": "365scores:4922014",
       "status": "live",
       "period": "P3",
-      "game_clock": "6:09"
+      "game_clock": "1:21"
     },
     {
       "league": "khl-2026-27",
@@ -60867,7 +60867,7 @@
       "source_id": "365scores:4922015",
       "status": "live",
       "period": "P3",
-      "game_clock": "6:07"
+      "game_clock": "0:25"
     },
     {
       "league": "khl-2026-27",
@@ -60888,7 +60888,7 @@
       "league": "khl-2026-27",
       "home": "Shanghai Dragons",
       "away": "Spartak Moscow",
-      "score": "2-0",
+      "score": "3-0",
       "date": "2026-12-17",
       "time": "16:30",
       "utc": "2026-12-17T16:30:00+00:00",
@@ -60897,7 +60897,7 @@
       "source_id": "365scores:4922016",
       "status": "live",
       "period": "P3",
-      "game_clock": "7:12"
+      "game_clock": "1:01"
     },
     {
       "league": "liiga-2026-27",
@@ -60912,28 +60912,25 @@
       "source_id": "sofascore:16337518",
       "status": "live",
       "period": "P3",
-      "game_clock": "11:53"
+      "game_clock": "7:06"
     },
     {
       "league": "liiga-2026-27",
       "home": "Tampereen Ilves",
       "away": "KooKoo Kouvola",
-      "score": "0-2",
+      "score": "0-3",
       "date": "2026-12-17",
       "time": "16:30",
       "utc": "2026-12-17T16:30:00+00:00",
       "venue": "Nokia Arena",
       "attendance": null,
-      "source_id": "sofascore:16337516",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "1:37"
+      "source_id": "sofascore:16337516"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "Kauno Žalgiris",
-      "score": "52-52",
+      "score": "61-63",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
@@ -60941,14 +60938,13 @@
       "attendance": null,
       "source_id": "365scores:4798513",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "2:51"
+      "period": "HT"
     },
     {
       "league": "shl-2026-27",
       "home": "Färjestad BK",
       "away": "Örebro HK",
-      "score": "2-1",
+      "score": "3-1",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
@@ -60956,8 +60952,7 @@
       "attendance": null,
       "source_id": "sofascore:16230862",
       "status": "live",
-      "period": "P1",
-      "game_clock": "3:11"
+      "period": "Break"
     },
     {
       "league": "shl-2026-27",
@@ -60971,7 +60966,8 @@
       "attendance": null,
       "source_id": "sofascore:16230858",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "20:00"
     },
     {
       "league": "shl-2026-27",
@@ -60985,8 +60981,7 @@
       "attendance": null,
       "source_id": "sofascore:16230859",
       "status": "live",
-      "period": "P1",
-      "game_clock": "0:21"
+      "period": "Break"
     },
     {
       "league": "shl-2026-27",
@@ -61057,7 +61052,7 @@
       "source_id": "sofascore:16422647",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:36"
+      "game_clock": "11:38"
     },
     {
       "league": "euroleague-2026-27",
