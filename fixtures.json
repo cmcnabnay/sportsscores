@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-17T17:01:57+00:00",
+  "updated": "2026-12-17T17:11:19+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4316,13 +4316,13 @@
           {
             "team": "Lokomotiv Yaroslavl",
             "played": 35,
-            "win": 23,
+            "win": 24,
             "draw": null,
             "loss": 9,
-            "for": 93,
+            "for": 94,
             "against": 58,
-            "diff": 35,
-            "points": 48,
+            "diff": 36,
+            "points": 50,
             "highlight": "#BBF3FF"
           },
           {
@@ -4354,10 +4354,10 @@
             "played": 37,
             "win": 19,
             "draw": null,
-            "loss": 13,
-            "for": 77,
+            "loss": 12,
+            "for": 78,
             "against": 78,
-            "diff": -1,
+            "diff": 0,
             "points": 43,
             "highlight": "#BBF3BB"
           },
@@ -4414,10 +4414,10 @@
             "played": 37,
             "win": 10,
             "draw": null,
-            "loss": 24,
+            "loss": 25,
             "for": 61,
-            "against": 124,
-            "diff": -63,
+            "against": 125,
+            "diff": -64,
             "points": 22,
             "highlight": null
           },
@@ -4445,13 +4445,13 @@
           {
             "team": "Metallurg Magnitogorsk",
             "played": 36,
-            "win": 24,
+            "win": 23,
             "draw": null,
             "loss": 8,
             "for": 125,
-            "against": 90,
-            "diff": 35,
-            "points": 52,
+            "against": 91,
+            "diff": 34,
+            "points": 50,
             "highlight": "#D6F9FF"
           },
           {
@@ -4472,9 +4472,9 @@
             "win": 18,
             "draw": null,
             "loss": 12,
-            "for": 94,
+            "for": 95,
             "against": 84,
-            "diff": 10,
+            "diff": 11,
             "points": 42,
             "highlight": "#BBF3FF"
           },
@@ -4533,8 +4533,8 @@
             "draw": null,
             "loss": 18,
             "for": 109,
-            "against": 108,
-            "diff": 1,
+            "against": 109,
+            "diff": 0,
             "points": 35,
             "highlight": "#BBF3BB"
           },
@@ -60831,22 +60831,19 @@
       "league": "khl-2026-27",
       "home": "Barys Astana",
       "away": "Traktor Chelyabinsk",
-      "score": "2-4",
+      "score": "2-6",
       "date": "2026-12-17",
       "time": "14:30",
       "utc": "2026-12-17T14:30:00+00:00",
       "venue": "Barys Arena",
       "attendance": null,
-      "source_id": "365scores:4922020",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "1:54"
+      "source_id": "365scores:4922020"
     },
     {
       "league": "khl-2026-27",
       "home": "Dynamo Moscow",
       "away": "Metallurg Magnitogorsk",
-      "score": "0-1",
+      "score": "1-1",
       "date": "2026-12-17",
       "time": "16:30",
       "utc": "2026-12-17T16:30:00+00:00",
@@ -60854,14 +60851,13 @@
       "attendance": null,
       "source_id": "365scores:4922014",
       "status": "live",
-      "period": "P1",
-      "game_clock": "2:48"
+      "period": "P1"
     },
     {
       "league": "khl-2026-27",
       "home": "HC Sochi",
       "away": "Lokomotiv Yaroslavl",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-17",
       "time": "16:30",
       "utc": "2026-12-17T16:30:00+00:00",
@@ -60869,8 +60865,7 @@
       "attendance": null,
       "source_id": "365scores:4922015",
       "status": "live",
-      "period": "P1",
-      "game_clock": "4:34"
+      "period": "P1"
     },
     {
       "league": "khl-2026-27",
@@ -60884,8 +60879,7 @@
       "attendance": null,
       "source_id": "365scores:4922018",
       "status": "live",
-      "period": "P1",
-      "game_clock": "4:13"
+      "period": "P1"
     },
     {
       "league": "khl-2026-27",
@@ -60899,8 +60893,7 @@
       "attendance": null,
       "source_id": "365scores:4922016",
       "status": "live",
-      "period": "P1",
-      "game_clock": "1:40"
+      "period": "P1"
     },
     {
       "league": "liiga-2026-27",
@@ -60914,8 +60907,7 @@
       "attendance": null,
       "source_id": "sofascore:16337518",
       "status": "live",
-      "period": "P1",
-      "game_clock": "5:30"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -60929,8 +60921,7 @@
       "attendance": null,
       "source_id": "sofascore:16337516",
       "status": "live",
-      "period": "P1",
-      "game_clock": "3:09"
+      "period": "Break"
     },
     {
       "league": "euroleague-2026-27",
