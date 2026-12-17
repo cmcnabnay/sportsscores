@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-17T16:39:21+00:00",
+  "updated": "2026-12-17T16:50:50+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4342,10 +4342,10 @@
             "played": 37,
             "win": 19,
             "draw": null,
-            "loss": 12,
+            "loss": 13,
             "for": 94,
-            "against": 78,
-            "diff": 16,
+            "against": 79,
+            "diff": 15,
             "points": 43,
             "highlight": "#BBF3FF"
           },
@@ -4354,10 +4354,10 @@
             "played": 37,
             "win": 19,
             "draw": null,
-            "loss": 12,
+            "loss": 13,
             "for": 77,
-            "against": 77,
-            "diff": 0,
+            "against": 78,
+            "diff": -1,
             "points": 43,
             "highlight": "#BBF3BB"
           },
@@ -4400,13 +4400,13 @@
           {
             "team": "Shanghai Dragons",
             "played": 33,
-            "win": 15,
+            "win": 16,
             "draw": null,
             "loss": 14,
-            "for": 84,
+            "for": 85,
             "against": 93,
-            "diff": -9,
-            "points": 32,
+            "diff": -8,
+            "points": 34,
             "highlight": null
           },
           {
@@ -4445,13 +4445,13 @@
           {
             "team": "Metallurg Magnitogorsk",
             "played": 36,
-            "win": 23,
+            "win": 24,
             "draw": null,
             "loss": 8,
-            "for": 124,
+            "for": 125,
             "against": 90,
-            "diff": 34,
-            "points": 50,
+            "diff": 35,
+            "points": 52,
             "highlight": "#D6F9FF"
           },
           {
@@ -60840,13 +60840,13 @@
       "source_id": "365scores:4922020",
       "status": "live",
       "period": "P3",
-      "game_clock": "11:55"
+      "game_clock": "5:43"
     },
     {
       "league": "khl-2026-27",
       "home": "Dynamo Moscow",
       "away": "Metallurg Magnitogorsk",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-17",
       "time": "16:30",
       "utc": "2026-12-17T16:30:00+00:00",
@@ -60855,7 +60855,7 @@
       "source_id": "365scores:4922014",
       "status": "live",
       "period": "P1",
-      "game_clock": "15:28"
+      "game_clock": "9:28"
     },
     {
       "league": "khl-2026-27",
@@ -60870,7 +60870,7 @@
       "source_id": "365scores:4922015",
       "status": "live",
       "period": "P1",
-      "game_clock": "15:37"
+      "game_clock": "10:40"
     },
     {
       "league": "khl-2026-27",
@@ -60885,34 +60885,37 @@
       "source_id": "365scores:4922018",
       "status": "live",
       "period": "P1",
-      "game_clock": "15:39"
+      "game_clock": "10:04"
     },
     {
       "league": "khl-2026-27",
       "home": "Shanghai Dragons",
       "away": "Spartak Moscow",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-17",
       "time": "16:30",
       "utc": "2026-12-17T16:30:00+00:00",
       "venue": "SKA Arena",
       "attendance": null,
+      "source_id": "365scores:4922016",
       "status": "live",
       "period": "P1",
-      "game_clock": "15:31",
-      "source_id": "365scores:4922016"
+      "game_clock": "8:51"
     },
     {
       "league": "liiga-2026-27",
       "home": "Oulun Kärpät",
       "away": "Kiekko-Espoo",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-17",
       "time": "16:30",
       "utc": "2026-12-17T16:30:00+00:00",
       "venue": "Oulun Energia Areena",
       "attendance": null,
-      "source_id": "sofascore:16337518"
+      "source_id": "sofascore:16337518",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "10:47"
     },
     {
       "league": "liiga-2026-27",
@@ -60927,7 +60930,7 @@
       "source_id": "sofascore:16337516",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:15"
+      "game_clock": "11:11"
     },
     {
       "league": "euroleague-2026-27",
