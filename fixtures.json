@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-17T06:55:21+00:00",
+  "updated": "2026-12-17T16:28:17+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4387,14 +4387,14 @@
           },
           {
             "team": "SKA St. Petersburg",
-            "played": 34,
-            "win": 16,
+            "played": 35,
+            "win": 17,
             "draw": null,
             "loss": 16,
-            "for": 103,
-            "against": 103,
-            "diff": 0,
-            "points": 34,
+            "for": 107,
+            "against": 106,
+            "diff": 1,
+            "points": 36,
             "highlight": "#BBF3BB"
           },
           {
@@ -4456,14 +4456,26 @@
           },
           {
             "team": "Avangard Omsk",
-            "played": 33,
+            "played": 34,
             "win": 21,
             "draw": null,
             "loss": 10,
-            "for": 79,
-            "against": 76,
-            "diff": 3,
-            "points": 44,
+            "for": 82,
+            "against": 80,
+            "diff": 2,
+            "points": 45,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Traktor Chelyabinsk",
+            "played": 36,
+            "win": 18,
+            "draw": null,
+            "loss": 12,
+            "for": 92,
+            "against": 84,
+            "diff": 8,
+            "points": 42,
             "highlight": "#BBF3FF"
           },
           {
@@ -4488,30 +4500,18 @@
             "against": 81,
             "diff": 10,
             "points": 40,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Traktor Chelyabinsk",
-            "played": 35,
-            "win": 17,
-            "draw": null,
-            "loss": 12,
-            "for": 89,
-            "against": 82,
-            "diff": 7,
-            "points": 40,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Amur Khabarovsk",
-            "played": 34,
-            "win": 17,
+            "played": 35,
+            "win": 18,
             "draw": null,
             "loss": 13,
-            "for": 70,
+            "for": 72,
             "against": 62,
-            "diff": 8,
-            "points": 38,
+            "diff": 10,
+            "points": 40,
             "highlight": "#BBF3BB"
           },
           {
@@ -4528,13 +4528,13 @@
           },
           {
             "team": "Barys Astana",
-            "played": 35,
+            "played": 36,
             "win": 17,
             "draw": null,
-            "loss": 17,
-            "for": 107,
-            "against": 103,
-            "diff": 4,
+            "loss": 18,
+            "for": 109,
+            "against": 106,
+            "diff": 3,
             "points": 35,
             "highlight": "#BBF3BB"
           },
@@ -4564,13 +4564,13 @@
           },
           {
             "team": "Sibir Novosibirsk",
-            "played": 35,
+            "played": 36,
             "win": 13,
             "draw": null,
-            "loss": 18,
+            "loss": 19,
             "for": 78,
-            "against": 96,
-            "diff": -18,
+            "against": 98,
+            "diff": -20,
             "points": 30,
             "highlight": null
           }
@@ -60806,7 +60806,7 @@
       "league": "khl-2026-27",
       "home": "Sibir Novosibirsk",
       "away": "Amur Khabarovsk",
-      "score": null,
+      "score": "0-2",
       "date": "2026-12-17",
       "time": "12:30",
       "utc": "2026-12-17T12:30:00+00:00",
@@ -60818,25 +60818,29 @@
       "league": "khl-2026-27",
       "home": "Avangard Omsk",
       "away": "SKA St. Petersburg",
-      "score": null,
+      "score": "3-4",
       "date": "2026-12-17",
       "time": "13:30",
       "utc": "2026-12-17T13:30:00+00:00",
       "venue": "G-Drive Arena",
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4922017"
     },
     {
       "league": "khl-2026-27",
       "home": "Barys Astana",
       "away": "Traktor Chelyabinsk",
-      "score": null,
+      "score": "2-3",
       "date": "2026-12-17",
       "time": "14:30",
       "utc": "2026-12-17T14:30:00+00:00",
       "venue": "Barys Arena",
       "attendance": null,
-      "source_id": "365scores:4922020"
+      "source_id": "365scores:4922020",
+      "status": "live",
+      "period": "P3",
+      "game_clock": "19:45"
     },
     {
       "league": "khl-2026-27",
@@ -60873,6 +60877,18 @@
       "venue": "VOLGA Arena",
       "attendance": null,
       "source_id": "365scores:4922018"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2026-12-17",
+      "time": "16:30",
+      "utc": "2026-12-17T16:30:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4922016"
     },
     {
       "league": "liiga-2026-27",
@@ -62099,6 +62115,18 @@
       "source_id": "365scores:4819987"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Lada Togliatti",
+      "away": "Neftekhimik Nizhnekamsk",
+      "score": null,
+      "date": "2026-12-20",
+      "time": "11:00",
+      "utc": "2026-12-20T11:00:00+00:00",
+      "venue": "Lada Arena",
+      "attendance": null,
+      "source_id": "365scores:4924640"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Monbus Obradoiro",
       "away": "Leyma Coruña",
@@ -62133,6 +62161,18 @@
       "venue": "Pala Tiziano",
       "attendance": null,
       "source_id": "365scores:4810634"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Metallurg Magnitogorsk",
+      "away": "Avtomobilist Yekaterinburg",
+      "score": null,
+      "date": "2026-12-20",
+      "time": "11:30",
+      "utc": "2026-12-20T11:30:00+00:00",
+      "venue": "Arena Metallurg",
+      "attendance": null,
+      "source_id": "365scores:4924641"
     },
     {
       "league": "liga-acb-2026-27",
@@ -62241,6 +62281,18 @@
       "venue": "Arena Trier",
       "attendance": null,
       "source_id": "365scores:4809093"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "SKA St. Petersburg",
+      "score": null,
+      "date": "2026-12-20",
+      "time": "14:00",
+      "utc": "2026-12-20T14:00:00+00:00",
+      "venue": "Ice Palace",
+      "attendance": null,
+      "source_id": "365scores:4924639"
     },
     {
       "league": "premiership-2026",
@@ -62574,7 +62626,7 @@
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
-      "venue": null,
+      "venue": "University of Tartu Sports Hall",
       "attendance": null,
       "source_id": "365scores:4865129"
     },
@@ -62790,7 +62842,7 @@
       "date": "2026-12-22",
       "time": "19:00",
       "utc": "2026-12-22T19:00:00+00:00",
-      "venue": null,
+      "venue": "Palais des Sports",
       "attendance": null,
       "source_id": "365scores:4846990"
     },
