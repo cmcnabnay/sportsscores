@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-17T22:21:55+00:00",
+  "updated": "2026-12-17T22:31:37+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6439,31 +6439,31 @@
             "for": 1183,
             "against": 1031,
             "diff": 152,
-            "points": 2,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Le Mans",
-            "played": 11,
-            "win": 9,
-            "draw": null,
-            "loss": 2,
-            "for": 1083,
-            "against": 978,
-            "diff": 105,
-            "points": 0,
+            "points": null,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Nanterre",
-            "played": 11,
-            "win": 8,
+            "played": 12,
+            "win": 9,
             "draw": null,
             "loss": 3,
-            "for": 987,
-            "against": 884,
-            "diff": 103,
-            "points": 0,
+            "for": 1083,
+            "against": 973,
+            "diff": 110,
+            "points": null,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Le Mans",
+            "played": 12,
+            "win": 9,
+            "draw": null,
+            "loss": 3,
+            "for": 1172,
+            "against": 1074,
+            "diff": 98,
+            "points": null,
             "highlight": "#BBF3BB"
           },
           {
@@ -6475,7 +6475,7 @@
             "for": 1022,
             "against": 935,
             "diff": 87,
-            "points": 2,
+            "points": null,
             "highlight": "#BBF3BB"
           },
           {
@@ -6487,7 +6487,7 @@
             "for": 1001,
             "against": 996,
             "diff": 5,
-            "points": 1,
+            "points": null,
             "highlight": "#BBF3BB"
           },
           {
@@ -6499,7 +6499,7 @@
             "for": 896,
             "against": 878,
             "diff": 18,
-            "points": 0,
+            "points": null,
             "highlight": "#BBF3BB"
           },
           {
@@ -6511,7 +6511,7 @@
             "for": 1032,
             "against": 949,
             "diff": 83,
-            "points": 0,
+            "points": null,
             "highlight": "#FFFFBB"
           },
           {
@@ -6523,7 +6523,7 @@
             "for": 1006,
             "against": 1052,
             "diff": -46,
-            "points": 0,
+            "points": null,
             "highlight": "#FFFFBB"
           },
           {
@@ -6535,7 +6535,7 @@
             "for": 977,
             "against": 1030,
             "diff": -53,
-            "points": 0,
+            "points": null,
             "highlight": "#FFFFBB"
           },
           {
@@ -6547,7 +6547,7 @@
             "for": 969,
             "against": 1002,
             "diff": -33,
-            "points": 0,
+            "points": null,
             "highlight": "#FFFFBB"
           },
           {
@@ -6559,7 +6559,7 @@
             "for": 904,
             "against": 920,
             "diff": -16,
-            "points": 0,
+            "points": null,
             "highlight": null
           },
           {
@@ -6571,7 +6571,7 @@
             "for": 889,
             "against": 950,
             "diff": -61,
-            "points": 1,
+            "points": null,
             "highlight": null
           },
           {
@@ -6583,7 +6583,7 @@
             "for": 942,
             "against": 975,
             "diff": -33,
-            "points": 0,
+            "points": null,
             "highlight": null
           },
           {
@@ -6595,7 +6595,7 @@
             "for": 910,
             "against": 1010,
             "diff": -100,
-            "points": 0,
+            "points": null,
             "highlight": null
           },
           {
@@ -6607,7 +6607,7 @@
             "for": 1035,
             "against": 1150,
             "diff": -115,
-            "points": 0,
+            "points": null,
             "highlight": "#FFCCCC"
           },
           {
@@ -6619,7 +6619,7 @@
             "for": 877,
             "against": 973,
             "diff": -96,
-            "points": 0,
+            "points": null,
             "highlight": "#FFBBBB"
           }
         ],
@@ -7579,9 +7579,9 @@
             "win": 12,
             "draw": null,
             "loss": 6,
-            "for": 1662,
-            "against": 1573,
-            "diff": 89,
+            "for": 1689,
+            "against": 1594,
+            "diff": 95,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -7639,9 +7639,9 @@
             "win": 10,
             "draw": null,
             "loss": 8,
-            "for": 1695,
-            "against": 1590,
-            "diff": 105,
+            "for": 1716,
+            "against": 1617,
+            "diff": 99,
             "points": 2,
             "highlight": "#BBF3FF"
           },
@@ -12962,13 +12962,13 @@
           },
           {
             "team": "FC Grenoble Rugby",
-            "played": 14,
+            "played": 15,
             "win": 10,
             "draw": null,
-            "loss": 4,
-            "for": 411,
-            "against": 373,
-            "diff": 38,
+            "loss": 5,
+            "for": 428,
+            "against": 397,
+            "diff": 31,
             "points": 44,
             "highlight": "#CCCCFF"
           },
@@ -13045,6 +13045,18 @@
             "highlight": null
           },
           {
+            "team": "US Dax",
+            "played": 15,
+            "win": 7,
+            "draw": 1,
+            "loss": 7,
+            "for": 420,
+            "against": 521,
+            "diff": -101,
+            "points": 34,
+            "highlight": null
+          },
+          {
             "team": "Biarritz Olympique",
             "played": 14,
             "win": 7,
@@ -13054,18 +13066,6 @@
             "against": 433,
             "diff": -56,
             "points": 33,
-            "highlight": null
-          },
-          {
-            "team": "US Dax",
-            "played": 14,
-            "win": 6,
-            "draw": 1,
-            "loss": 7,
-            "for": 396,
-            "against": 504,
-            "diff": -108,
-            "points": 30,
             "highlight": null
           },
           {
@@ -61048,7 +61048,7 @@
       "league": "lnb-elite-2026-27",
       "home": "Nanterre",
       "away": "Le Mans",
-      "score": null,
+      "score": "96-89",
       "date": "2026-12-17",
       "time": "19:00",
       "utc": "2026-12-17T19:00:00+00:00",
@@ -61060,31 +61060,25 @@
       "league": "euroleague-2026-27",
       "home": "Real Madrid",
       "away": "Valencia Basket",
-      "score": "86-72",
+      "score": "107-101",
       "date": "2026-12-17",
       "time": "19:45",
       "utc": "2026-12-17T19:45:00+00:00",
       "venue": "Movistar Arena, Madrid",
       "attendance": null,
-      "source_id": "365scores:4798514",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "9:28"
+      "source_id": "365scores:4798514"
     },
     {
       "league": "prod2-2026",
       "home": "US Dax",
       "away": "FC Grenoble Rugby",
-      "score": "17-12",
+      "score": "24-17",
       "date": "2026-12-17",
       "time": "20:00",
       "utc": "2026-12-17T20:00:00+00:00",
       "venue": "Stade Maurice Boyau",
       "attendance": null,
-      "source_id": "sofascore:16535156",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "62'"
+      "source_id": "sofascore:16535156"
     },
     {
       "league": "khl-2026-27",
@@ -67363,6 +67357,18 @@
       "source_id": "365scores:4820022"
     },
     {
+      "league": "lnb-elite-2026-27",
+      "home": "Dijon",
+      "away": "Chalon-sur-Saône",
+      "score": null,
+      "date": "2027-01-08",
+      "time": "19:00",
+      "utc": "2027-01-08T19:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4847002"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Virtus Bologna",
@@ -67663,6 +67669,30 @@
       "source_id": "sofascore:16527946"
     },
     {
+      "league": "lnb-elite-2026-27",
+      "home": "Saint Quentin",
+      "away": "Gravelines",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "17:00",
+      "utc": "2027-01-09T17:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4847003"
+    },
+    {
+      "league": "lnb-elite-2026-27",
+      "home": "Limoges",
+      "away": "Strasbourg",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "17:00",
+      "utc": "2027-01-09T17:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4847004"
+    },
+    {
       "league": "shl-2026-27",
       "home": "Örebro HK",
       "away": "Färjestad BK",
@@ -67747,6 +67777,30 @@
       "source_id": "365scores:4809121"
     },
     {
+      "league": "lnb-elite-2026-27",
+      "home": "Nancy",
+      "away": "Le Mans",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "17:30",
+      "utc": "2027-01-09T17:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4847005"
+    },
+    {
+      "league": "lnb-elite-2026-27",
+      "home": "Pau-orthez",
+      "away": "JL Bourg",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "17:30",
+      "utc": "2027-01-09T17:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4847006"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Joventut de Badalona",
       "away": "Forca Lleida",
@@ -67795,102 +67849,6 @@
       "source_id": "365scores:4810695"
     },
     {
-      "league": "lnb-elite-2026-27",
-      "home": "Nancy",
-      "away": "Le Mans",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "19:00",
-      "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4847005"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Nanterre",
-      "away": "Paris Basketball",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "19:00",
-      "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4847007"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Saint Quentin",
-      "away": "Gravelines",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "19:00",
-      "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4847003"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Dijon",
-      "away": "Chalon-sur-Saône",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "19:00",
-      "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4847002"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Pau-orthez",
-      "away": "JL Bourg",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "19:00",
-      "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4847006"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Boulazac",
-      "away": "ASVEL Villeurbanne",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "19:00",
-      "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4847000"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Limoges",
-      "away": "Strasbourg",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "19:00",
-      "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4847004"
-    },
-    {
-      "league": "lnb-elite-2026-27",
-      "home": "Cholet",
-      "away": "Chorale de Roanne",
-      "score": null,
-      "date": "2027-01-09",
-      "time": "19:00",
-      "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4847001"
-    },
-    {
       "league": "lega-a-2026-27",
       "home": "Scaligera Basket Verona",
       "away": "Maxima Roma",
@@ -67913,6 +67871,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810696"
+    },
+    {
+      "league": "lnb-elite-2026-27",
+      "home": "Cholet",
+      "away": "Chorale de Roanne",
+      "score": null,
+      "date": "2027-01-09",
+      "time": "19:30",
+      "utc": "2027-01-09T19:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4847001"
     },
     {
       "league": "champions-cup-2026",
@@ -68179,6 +68149,18 @@
       "source_id": "365scores:4820033"
     },
     {
+      "league": "lnb-elite-2026-27",
+      "home": "Boulazac",
+      "away": "ASVEL Villeurbanne",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "15:30",
+      "utc": "2027-01-10T15:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4847000"
+    },
+    {
       "league": "del-2026-27",
       "home": "Grizzlys Wolfsburg",
       "away": "Kölner Haie",
@@ -68321,6 +68303,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4810690"
+    },
+    {
+      "league": "lnb-elite-2026-27",
+      "home": "Nanterre",
+      "away": "Paris Basketball",
+      "score": null,
+      "date": "2027-01-10",
+      "time": "18:00",
+      "utc": "2027-01-10T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4847007"
     },
     {
       "league": "del-2026-27",
