@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-17T17:55:20+00:00",
+  "updated": "2026-12-17T18:06:06+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -7546,7 +7546,7 @@
             "for": 1510,
             "against": 1366,
             "diff": 144,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -7558,7 +7558,7 @@
             "for": 1460,
             "against": 1353,
             "diff": 107,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -7570,7 +7570,7 @@
             "for": 1436,
             "against": 1330,
             "diff": 106,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -7582,7 +7582,7 @@
             "for": 1588,
             "against": 1487,
             "diff": 101,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -7594,7 +7594,7 @@
             "for": 1472,
             "against": 1441,
             "diff": 31,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -7606,7 +7606,7 @@
             "for": 1485,
             "against": 1444,
             "diff": 41,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -7618,7 +7618,7 @@
             "for": 1361,
             "against": 1337,
             "diff": 24,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3FF"
           },
           {
@@ -7630,7 +7630,7 @@
             "for": 1506,
             "against": 1516,
             "diff": -10,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3FF"
           },
           {
@@ -7642,32 +7642,20 @@
             "for": 1609,
             "against": 1516,
             "diff": 93,
-            "points": null,
+            "points": 0,
             "highlight": "#BBF3FF"
           },
           {
             "team": "Kauno Žalgiris",
-            "played": 17,
+            "played": 18,
             "win": 9,
             "draw": null,
             "loss": 8,
-            "for": 1500,
-            "against": 1508,
+            "for": 1510,
+            "against": 1518,
             "diff": -8,
-            "points": null,
+            "points": 1,
             "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Hapoel Tel-Aviv",
-            "played": 17,
-            "win": 8,
-            "draw": null,
-            "loss": 9,
-            "for": 1503,
-            "against": 1481,
-            "diff": 22,
-            "points": null,
-            "highlight": null
           },
           {
             "team": "Virtus Bologna",
@@ -7678,7 +7666,7 @@
             "for": 1505,
             "against": 1512,
             "diff": -7,
-            "points": null,
+            "points": 0,
             "highlight": null
           },
           {
@@ -7690,7 +7678,19 @@
             "for": 1474,
             "against": 1486,
             "diff": -12,
-            "points": null,
+            "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Hapoel Tel-Aviv",
+            "played": 18,
+            "win": 8,
+            "draw": null,
+            "loss": 9,
+            "for": 1513,
+            "against": 1491,
+            "diff": 22,
+            "points": 1,
             "highlight": null
           },
           {
@@ -7702,7 +7702,7 @@
             "for": 1454,
             "against": 1450,
             "diff": 4,
-            "points": null,
+            "points": 0,
             "highlight": null
           },
           {
@@ -7714,7 +7714,7 @@
             "for": 1406,
             "against": 1437,
             "diff": -31,
-            "points": null,
+            "points": 0,
             "highlight": null
           },
           {
@@ -7726,7 +7726,7 @@
             "for": 1449,
             "against": 1529,
             "diff": -80,
-            "points": null,
+            "points": 0,
             "highlight": null
           },
           {
@@ -7738,7 +7738,7 @@
             "for": 1402,
             "against": 1506,
             "diff": -104,
-            "points": null,
+            "points": 0,
             "highlight": null
           },
           {
@@ -7750,7 +7750,7 @@
             "for": 1491,
             "against": 1599,
             "diff": -108,
-            "points": null,
+            "points": 0,
             "highlight": null
           },
           {
@@ -7762,7 +7762,7 @@
             "for": 1411,
             "against": 1551,
             "diff": -140,
-            "points": null,
+            "points": 0,
             "highlight": null
           },
           {
@@ -7774,7 +7774,7 @@
             "for": 1472,
             "against": 1645,
             "diff": -173,
-            "points": null,
+            "points": 0,
             "highlight": null
           }
         ],
@@ -60851,8 +60851,7 @@
       "attendance": null,
       "source_id": "365scores:4922014",
       "status": "live",
-      "period": "P2",
-      "game_clock": "0:54"
+      "period": "P2"
     },
     {
       "league": "khl-2026-27",
@@ -60866,8 +60865,7 @@
       "attendance": null,
       "source_id": "365scores:4922015",
       "status": "live",
-      "period": "P2",
-      "game_clock": "3:12"
+      "period": "P2"
     },
     {
       "league": "khl-2026-27",
@@ -60895,8 +60893,7 @@
       "attendance": null,
       "source_id": "365scores:4922016",
       "status": "live",
-      "period": "P2",
-      "game_clock": "4:46"
+      "period": "P2"
     },
     {
       "league": "liiga-2026-27",
@@ -60910,8 +60907,7 @@
       "attendance": null,
       "source_id": "sofascore:16337518",
       "status": "live",
-      "period": "P2",
-      "game_clock": "5:04"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -60931,97 +60927,121 @@
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "Kauno Žalgiris",
-      "score": null,
+      "score": "6-10",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
       "venue": "Arena Sofia, Sofia",
       "attendance": null,
-      "source_id": "365scores:4798513"
+      "source_id": "365scores:4798513",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "7:12"
     },
     {
       "league": "shl-2026-27",
       "home": "Färjestad BK",
       "away": "Örebro HK",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
       "venue": "Löfbergs Arena",
       "attendance": null,
-      "source_id": "sofascore:16230862"
+      "source_id": "sofascore:16230862",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:29"
     },
     {
       "league": "shl-2026-27",
       "home": "Skellefteå AIK",
       "away": "Växjö Lakers HC",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
       "venue": "Skellefteå Kraft Arena",
       "attendance": null,
-      "source_id": "sofascore:16230858"
+      "source_id": "sofascore:16230858",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:02"
     },
     {
       "league": "shl-2026-27",
       "home": "IF Björklöven",
       "away": "Rögle BK",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
       "venue": "Winpos arena",
       "attendance": null,
-      "source_id": "sofascore:16230859"
+      "source_id": "sofascore:16230859",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:35"
     },
     {
       "league": "shl-2026-27",
       "home": "Linköping HC",
       "away": "Djurgårdens IF",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
       "venue": "Saab Arena",
       "attendance": null,
-      "source_id": "sofascore:16230861"
+      "source_id": "sofascore:16230861",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:08"
     },
     {
       "league": "shl-2026-27",
       "home": "Timrå IK",
       "away": "Malmö Redhawks",
-      "score": null,
+      "score": "1-1",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
       "venue": "SCA Arena",
       "attendance": null,
-      "source_id": "sofascore:16230865"
+      "source_id": "sofascore:16230865",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:47"
     },
     {
       "league": "shl-2026-27",
       "home": "HV71",
       "away": "Brynäs IF",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
       "venue": "Husqvarna Garden",
       "attendance": null,
-      "source_id": "sofascore:16230856"
+      "source_id": "sofascore:16230856",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:32"
     },
     {
       "league": "shl-2026-27",
       "home": "Luleå Hockey",
       "away": "Frölunda HC",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
       "venue": "Coop Norrbotten Arena",
       "attendance": null,
-      "source_id": "sofascore:16230860"
+      "source_id": "sofascore:16230860",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:56"
     },
     {
       "league": "del-2026-27",
