@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-17T18:06:06+00:00",
+  "updated": "2026-12-17T18:16:19+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -7634,6 +7634,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Kauno Žalgiris",
+            "played": 18,
+            "win": 10,
+            "draw": null,
+            "loss": 8,
+            "for": 1525,
+            "against": 1531,
+            "diff": -6,
+            "points": 2,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Real Madrid",
             "played": 17,
             "win": 9,
@@ -7643,18 +7655,6 @@
             "against": 1516,
             "diff": 93,
             "points": 0,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Kauno Žalgiris",
-            "played": 18,
-            "win": 9,
-            "draw": null,
-            "loss": 8,
-            "for": 1510,
-            "against": 1518,
-            "diff": -8,
-            "points": 1,
             "highlight": "#BBF3FF"
           },
           {
@@ -7686,10 +7686,10 @@
             "played": 18,
             "win": 8,
             "draw": null,
-            "loss": 9,
-            "for": 1513,
-            "against": 1491,
-            "diff": 22,
+            "loss": 10,
+            "for": 1526,
+            "against": 1506,
+            "diff": 20,
             "points": 1,
             "highlight": null
           },
@@ -60851,7 +60851,8 @@
       "attendance": null,
       "source_id": "365scores:4922014",
       "status": "live",
-      "period": "P2"
+      "period": "P3",
+      "game_clock": "18:16"
     },
     {
       "league": "khl-2026-27",
@@ -60879,7 +60880,8 @@
       "attendance": null,
       "source_id": "365scores:4922018",
       "status": "live",
-      "period": "P2"
+      "period": "P3",
+      "game_clock": "15:58"
     },
     {
       "league": "khl-2026-27",
@@ -60921,13 +60923,14 @@
       "attendance": null,
       "source_id": "sofascore:16337516",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "17:29"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "Kauno Žalgiris",
-      "score": "6-10",
+      "score": "23-25",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
@@ -60936,7 +60939,7 @@
       "source_id": "365scores:4798513",
       "status": "live",
       "period": "Q1",
-      "game_clock": "7:12"
+      "game_clock": "1:45"
     },
     {
       "league": "shl-2026-27",
@@ -60951,7 +60954,7 @@
       "source_id": "sofascore:16230862",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:29"
+      "game_clock": "12:40"
     },
     {
       "league": "shl-2026-27",
@@ -60966,13 +60969,13 @@
       "source_id": "sofascore:16230858",
       "status": "live",
       "period": "P1",
-      "game_clock": "19:02"
+      "game_clock": "9:14"
     },
     {
       "league": "shl-2026-27",
       "home": "IF Björklöven",
       "away": "Rögle BK",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
@@ -60981,7 +60984,7 @@
       "source_id": "sofascore:16230859",
       "status": "live",
       "period": "P1",
-      "game_clock": "19:35"
+      "game_clock": "11:20"
     },
     {
       "league": "shl-2026-27",
@@ -60996,13 +60999,13 @@
       "source_id": "sofascore:16230861",
       "status": "live",
       "period": "P1",
-      "game_clock": "19:08"
+      "game_clock": "10:17"
     },
     {
       "league": "shl-2026-27",
       "home": "Timrå IK",
       "away": "Malmö Redhawks",
-      "score": "1-1",
+      "score": "2-1",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
@@ -61011,13 +61014,13 @@
       "source_id": "sofascore:16230865",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:47"
+      "game_clock": "11:32"
     },
     {
       "league": "shl-2026-27",
       "home": "HV71",
       "away": "Brynäs IF",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-17",
       "time": "18:00",
       "utc": "2026-12-17T18:00:00+00:00",
@@ -61026,7 +61029,7 @@
       "source_id": "sofascore:16230856",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:32"
+      "game_clock": "11:30"
     },
     {
       "league": "shl-2026-27",
@@ -61041,7 +61044,7 @@
       "source_id": "sofascore:16230860",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:56"
+      "game_clock": "11:01"
     },
     {
       "league": "del-2026-27",
