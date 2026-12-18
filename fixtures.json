@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T17:31:46+00:00",
+  "updated": "2026-12-18T17:42:44+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -7696,13 +7696,13 @@
           {
             "team": "Anadolu Efes",
             "played": 18,
-            "win": 7,
+            "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1454,
-            "against": 1450,
-            "diff": 4,
-            "points": 1,
+            "for": 1470,
+            "against": 1464,
+            "diff": 6,
+            "points": 2,
             "highlight": null
           },
           {
@@ -7710,10 +7710,10 @@
             "played": 18,
             "win": 7,
             "draw": null,
-            "loss": 10,
-            "for": 1406,
-            "against": 1437,
-            "diff": -31,
+            "loss": 11,
+            "for": 1420,
+            "against": 1453,
+            "diff": -33,
             "points": 1,
             "highlight": null
           },
@@ -61096,7 +61096,7 @@
       "league": "khl-2026-27",
       "home": "AK Bars",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": "2-1",
+      "score": "2-2",
       "date": "2026-12-18",
       "time": "16:00",
       "utc": "2026-12-18T16:00:00+00:00",
@@ -61105,7 +61105,7 @@
       "source_id": "365scores:4922909",
       "status": "live",
       "period": "P2",
-      "game_clock": "0:45"
+      "game_clock": "0:04"
     },
     {
       "league": "liiga-2026-27",
@@ -61120,7 +61120,7 @@
       "source_id": "sofascore:16337519",
       "status": "live",
       "period": "P2",
-      "game_clock": "14:21"
+      "game_clock": "7:27"
     },
     {
       "league": "liiga-2026-27",
@@ -61135,7 +61135,7 @@
       "source_id": "sofascore:16337521",
       "status": "live",
       "period": "P2",
-      "game_clock": "15:55"
+      "game_clock": "10:28"
     },
     {
       "league": "liiga-2026-27",
@@ -61150,13 +61150,13 @@
       "source_id": "sofascore:16337522",
       "status": "live",
       "period": "P2",
-      "game_clock": "15:28"
+      "game_clock": "8:41"
     },
     {
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "Jokerit Helsinki",
-      "score": "1-5",
+      "score": "2-5",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61165,13 +61165,13 @@
       "source_id": "sofascore:16337520",
       "status": "live",
       "period": "P2",
-      "game_clock": "16:36"
+      "game_clock": "9:32"
     },
     {
       "league": "liiga-2026-27",
       "home": "SaiPa Lappeenranta",
       "away": "HPK Hämeenlinna",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61180,31 +61180,37 @@
       "source_id": "sofascore:16337523",
       "status": "live",
       "period": "P2",
-      "game_clock": "17:54"
+      "game_clock": "13:02"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Anadolu Efes",
       "away": "Olimpia Milano",
-      "score": null,
+      "score": "13-12",
       "date": "2026-12-18",
       "time": "17:30",
       "utc": "2026-12-18T17:30:00+00:00",
       "venue": "Basketball Development Center, Istanbul",
       "attendance": null,
-      "source_id": "365scores:4798522"
+      "source_id": "365scores:4798522",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "3:36"
     },
     {
       "league": "liiga-2026-27",
       "home": "Tappara Tampere",
       "away": "KalPa Kuopio",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-18",
       "time": "17:30",
       "utc": "2026-12-18T17:30:00+00:00",
       "venue": "Nokia Arena",
       "attendance": null,
-      "source_id": "sofascore:16337524"
+      "source_id": "sofascore:16337524",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "13:31"
     },
     {
       "league": "prod2-2026",
