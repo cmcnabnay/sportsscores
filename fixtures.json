@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T21:47:27+00:00",
+  "updated": "2026-12-18T21:58:13+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -7663,9 +7663,9 @@
             "win": 9,
             "draw": null,
             "loss": 9,
-            "for": 1608,
-            "against": 1607,
-            "diff": 1,
+            "for": 1611,
+            "against": 1609,
+            "diff": 2,
             "points": 2,
             "highlight": null
           },
@@ -7687,9 +7687,9 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1569,
-            "against": 1589,
-            "diff": -20,
+            "for": 1571,
+            "against": 1592,
+            "diff": -21,
             "points": 1,
             "highlight": null
           },
@@ -13033,6 +13033,18 @@
             "highlight": null
           },
           {
+            "team": "Biarritz Olympique",
+            "played": 15,
+            "win": 8,
+            "draw": 1,
+            "loss": 6,
+            "for": 405,
+            "against": 455,
+            "diff": -50,
+            "points": 37,
+            "highlight": null
+          },
+          {
             "team": "US Montauban",
             "played": 15,
             "win": 9,
@@ -13054,18 +13066,6 @@
             "against": 521,
             "diff": -101,
             "points": 34,
-            "highlight": null
-          },
-          {
-            "team": "Biarritz Olympique",
-            "played": 14,
-            "win": 7,
-            "draw": 1,
-            "loss": 6,
-            "for": 377,
-            "against": 433,
-            "diff": -56,
-            "points": 33,
             "highlight": null
           },
           {
@@ -13118,13 +13118,13 @@
           },
           {
             "team": "AS Béziers Hérault",
-            "played": 14,
+            "played": 15,
             "win": 2,
             "draw": null,
-            "loss": 12,
-            "for": 242,
-            "against": 508,
-            "diff": -266,
+            "loss": 13,
+            "for": 264,
+            "against": 536,
+            "diff": -272,
             "points": 11,
             "highlight": "#FFBBBB"
           }
@@ -13177,6 +13177,18 @@
             "highlight": "#DDFCDD"
           },
           {
+            "team": "Cornish Pirates",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 444,
+            "against": 343,
+            "diff": 101,
+            "points": 37,
+            "highlight": "#DDFCDD"
+          },
+          {
             "team": "Rotherham Titans",
             "played": 11,
             "win": 8,
@@ -13186,18 +13198,6 @@
             "against": 350,
             "diff": -16,
             "points": 35,
-            "highlight": "#DDFCDD"
-          },
-          {
-            "team": "Cornish Pirates",
-            "played": 11,
-            "win": 7,
-            "draw": null,
-            "loss": 4,
-            "for": 394,
-            "against": 336,
-            "diff": 58,
-            "points": 33,
             "highlight": "#DDFCDD"
           },
           {
@@ -13225,6 +13225,18 @@
             "highlight": null
           },
           {
+            "team": "Hartpury College",
+            "played": 12,
+            "win": 6,
+            "draw": null,
+            "loss": 6,
+            "for": 305,
+            "against": 401,
+            "diff": -96,
+            "points": 26,
+            "highlight": null
+          },
+          {
             "team": "Doncaster Knights",
             "played": 11,
             "win": 5,
@@ -13237,26 +13249,14 @@
             "highlight": null
           },
           {
-            "team": "Hartpury College",
-            "played": 11,
-            "win": 5,
-            "draw": null,
-            "loss": 6,
-            "for": 281,
-            "against": 380,
-            "diff": -99,
-            "points": 22,
-            "highlight": null
-          },
-          {
             "team": "Ampthill RUFC",
-            "played": 11,
+            "played": 12,
             "win": 4,
             "draw": null,
-            "loss": 7,
-            "for": 319,
-            "against": 449,
-            "diff": -130,
+            "loss": 8,
+            "for": 326,
+            "against": 499,
+            "diff": -173,
             "points": 17,
             "highlight": null
           },
@@ -13286,13 +13286,13 @@
           },
           {
             "team": "Blackheath Rugby",
-            "played": 11,
+            "played": 12,
             "win": 1,
             "draw": 1,
-            "loss": 9,
-            "for": 289,
-            "against": 392,
-            "diff": -103,
+            "loss": 10,
+            "for": 310,
+            "against": 416,
+            "diff": -106,
             "points": 10,
             "highlight": "#FFDDDD"
           },
@@ -61470,16 +61470,13 @@
       "league": "euroleague-2026-27",
       "home": "Barcelona",
       "away": "Virtus Bologna",
-      "score": "92-103",
+      "score": "97-106",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Palau Blaugrana, Barcelona",
       "attendance": null,
-      "source_id": "365scores:4798521",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "1:33"
+      "source_id": "365scores:4798521"
     },
     {
       "league": "prod2-2026",
@@ -61503,10 +61500,7 @@
       "utc": "2026-12-18T20:00:00+00:00",
       "venue": "Stade de la Mediterranee",
       "attendance": null,
-      "source_id": "sofascore:16535155",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "80'"
+      "source_id": "sofascore:16535155"
     },
     {
       "league": "khl-2026-27",
