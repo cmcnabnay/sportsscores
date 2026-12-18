@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T21:05:53+00:00",
+  "updated": "2026-12-18T21:16:13+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6479,6 +6479,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Chorale de Roanne",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 989,
+            "against": 965,
+            "diff": 24,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "ASVEL Villeurbanne",
             "played": 11,
             "win": 7,
@@ -6488,18 +6500,6 @@
             "against": 996,
             "diff": 5,
             "points": 0,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Chorale de Roanne",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 977,
-            "against": 962,
-            "diff": 15,
-            "points": 1,
             "highlight": "#BBF3BB"
           },
           {
@@ -6539,18 +6539,6 @@
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Nancy",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 988,
-            "against": 1001,
-            "diff": -13,
-            "points": 2,
-            "highlight": "#FFFFBB"
-          },
-          {
             "team": "JL Bourg",
             "played": 11,
             "win": 4,
@@ -6560,6 +6548,18 @@
             "against": 1002,
             "diff": -33,
             "points": 0,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Nancy",
+            "played": 12,
+            "win": 4,
+            "draw": null,
+            "loss": 8,
+            "for": 991,
+            "against": 1013,
+            "diff": -22,
+            "points": 1,
             "highlight": null
           },
           {
@@ -7603,9 +7603,9 @@
             "win": 11,
             "draw": null,
             "loss": 7,
-            "for": 1582,
-            "against": 1508,
-            "diff": 74,
+            "for": 1598,
+            "against": 1517,
+            "diff": 81,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7651,9 +7651,9 @@
             "win": 10,
             "draw": null,
             "loss": 8,
-            "for": 1580,
-            "against": 1607,
-            "diff": -27,
+            "for": 1586,
+            "against": 1612,
+            "diff": -26,
             "points": 1,
             "highlight": "#BBF3FF"
           },
@@ -7663,9 +7663,9 @@
             "win": 9,
             "draw": null,
             "loss": 9,
-            "for": 1565,
-            "against": 1566,
-            "diff": -1,
+            "for": 1580,
+            "against": 1576,
+            "diff": 4,
             "points": 2,
             "highlight": null
           },
@@ -7687,9 +7687,9 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1528,
-            "against": 1546,
-            "diff": -18,
+            "for": 1538,
+            "against": 1561,
+            "diff": -23,
             "points": 1,
             "highlight": null
           },
@@ -7723,9 +7723,9 @@
             "win": 6,
             "draw": null,
             "loss": 12,
-            "for": 1493,
-            "against": 1580,
-            "diff": -87,
+            "for": 1498,
+            "against": 1586,
+            "diff": -88,
             "points": 2,
             "highlight": null
           },
@@ -7735,9 +7735,9 @@
             "win": 6,
             "draw": null,
             "loss": 12,
-            "for": 1513,
-            "against": 1626,
-            "diff": -113,
+            "for": 1522,
+            "against": 1642,
+            "diff": -120,
             "points": 1,
             "highlight": null
           },
@@ -61362,22 +61362,19 @@
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Nancy",
-      "score": "79-84",
+      "score": "93-87",
       "date": "2026-12-18",
       "time": "19:00",
       "utc": "2026-12-18T19:00:00+00:00",
       "venue": "Halle André-Vacheresse",
       "attendance": null,
-      "source_id": "365scores:4846981",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "2:30"
+      "source_id": "365scores:4846981"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Paris Basketball",
-      "score": "91-72",
+      "score": "96-80",
       "date": "2026-12-18",
       "time": "19:30",
       "utc": "2026-12-18T19:30:00+00:00",
@@ -61386,7 +61383,7 @@
       "source_id": "365scores:4798520",
       "status": "live",
       "period": "Q4",
-      "game_clock": "7:31"
+      "game_clock": "3:45"
     },
     {
       "league": "euroleague-2026-27",
@@ -61407,7 +61404,7 @@
       "league": "premiership-2026",
       "home": "Newcastle Red Bulls",
       "away": "Bath Rugby",
-      "score": "12-28",
+      "score": "17-35",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61416,13 +61413,13 @@
       "source_id": "sofascore:16662746",
       "status": "live",
       "period": "2H",
-      "game_clock": "52'"
+      "game_clock": "58'"
     },
     {
       "league": "championship-2026",
       "home": "Nottingham",
       "away": "Doncaster Knights",
-      "score": "10-21",
+      "score": "10-33",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61436,7 +61433,7 @@
       "league": "championship-2026",
       "home": "Cornish Pirates",
       "away": "Ampthill RUFC",
-      "score": "38-7",
+      "score": "45-7",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61450,7 +61447,7 @@
       "league": "championship-2026",
       "home": "Hartpury College",
       "away": "Blackheath Rugby",
-      "score": "12-21",
+      "score": "24-21",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61473,13 +61470,13 @@
       "source_id": "sofascore:16527503",
       "status": "live",
       "period": "2H",
-      "game_clock": "53'"
+      "game_clock": "63'"
     },
     {
       "league": "urc-2026",
       "home": "Ulster",
       "away": "Ospreys",
-      "score": "38-7",
+      "score": "48-7",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61488,13 +61485,13 @@
       "source_id": "sofascore:16527513",
       "status": "live",
       "period": "2H",
-      "game_clock": "59'"
+      "game_clock": "68'"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Barcelona",
       "away": "Virtus Bologna",
-      "score": "54-60",
+      "score": "64-74",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61503,13 +61500,13 @@
       "source_id": "365scores:4798521",
       "status": "live",
       "period": "Q3",
-      "game_clock": "6:30"
+      "game_clock": "2:37"
     },
     {
       "league": "prod2-2026",
       "home": "CA Brive",
       "away": "SA XV Charente",
-      "score": "3-17",
+      "score": "8-17",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
@@ -61518,13 +61515,13 @@
       "source_id": "sofascore:16535153",
       "status": "live",
       "period": "2H",
-      "game_clock": "47'"
+      "game_clock": "56'"
     },
     {
       "league": "prod2-2026",
       "home": "AS Béziers Hérault",
       "away": "Biarritz Olympique",
-      "score": "12-14",
+      "score": "12-17",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
@@ -61533,7 +61530,7 @@
       "source_id": "sofascore:16535155",
       "status": "live",
       "period": "2H",
-      "game_clock": "44'"
+      "game_clock": "53'"
     },
     {
       "league": "khl-2026-27",
