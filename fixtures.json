@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T16:37:42+00:00",
+  "updated": "2026-12-18T16:48:45+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4366,10 +4366,10 @@
             "played": 37,
             "win": 20,
             "draw": null,
-            "loss": 14,
+            "loss": 15,
             "for": 86,
-            "against": 83,
-            "diff": 3,
+            "against": 84,
+            "diff": 2,
             "points": 42,
             "highlight": "#BBF3BB"
           },
@@ -4424,13 +4424,13 @@
           {
             "team": "Lada Togliatti",
             "played": 36,
-            "win": 7,
+            "win": 8,
             "draw": null,
             "loss": 23,
-            "for": 54,
+            "for": 55,
             "against": 114,
-            "diff": -60,
-            "points": 19,
+            "diff": -59,
+            "points": 21,
             "highlight": null
           }
         ],
@@ -61092,7 +61092,8 @@
       "attendance": null,
       "source_id": "365scores:4922910",
       "status": "live",
-      "period": "P2"
+      "period": "P3",
+      "game_clock": "14:40"
     },
     {
       "league": "khl-2026-27",
@@ -61107,13 +61108,13 @@
       "source_id": "365scores:4922909",
       "status": "live",
       "period": "P1",
-      "game_clock": "0:21"
+      "game_clock": "0:03"
     },
     {
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "Rauman Lukko",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61122,7 +61123,7 @@
       "source_id": "sofascore:16337519",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:03"
+      "game_clock": "12:24"
     },
     {
       "league": "liiga-2026-27",
@@ -61137,7 +61138,7 @@
       "source_id": "sofascore:16337521",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:23"
+      "game_clock": "13:11"
     },
     {
       "league": "liiga-2026-27",
@@ -61152,13 +61153,13 @@
       "source_id": "sofascore:16337522",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:22"
+      "game_clock": "11:01"
     },
     {
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "Jokerit Helsinki",
-      "score": "0-0",
+      "score": "0-3",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61167,13 +61168,13 @@
       "source_id": "sofascore:16337520",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:33"
+      "game_clock": "13:15"
     },
     {
       "league": "liiga-2026-27",
       "home": "SaiPa Lappeenranta",
       "away": "HPK Hämeenlinna",
-      "score": "1-0",
+      "score": "0-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61182,7 +61183,7 @@
       "source_id": "sofascore:16337523",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:46"
+      "game_clock": "13:30"
     },
     {
       "league": "euroleague-2026-27",
