@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T16:05:29+00:00",
+  "updated": "2026-12-18T16:16:34+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4363,12 +4363,12 @@
           },
           {
             "team": "Severstal Cherepovets",
-            "played": 36,
+            "played": 37,
             "win": 20,
             "draw": null,
             "loss": 14,
-            "for": 85,
-            "against": 82,
+            "for": 86,
+            "against": 83,
             "diff": 3,
             "points": 42,
             "highlight": "#BBF3BB"
@@ -4423,12 +4423,12 @@
           },
           {
             "team": "Lada Togliatti",
-            "played": 35,
+            "played": 36,
             "win": 7,
             "draw": null,
             "loss": 23,
-            "for": 53,
-            "against": 113,
+            "for": 54,
+            "against": 114,
             "diff": -60,
             "points": 19,
             "highlight": null
@@ -4480,7 +4480,7 @@
           },
           {
             "team": "Neftekhimik Nizhnekamsk",
-            "played": 36,
+            "played": 37,
             "win": 18,
             "draw": null,
             "loss": 12,
@@ -4540,7 +4540,7 @@
           },
           {
             "team": "AK Bars",
-            "played": 36,
+            "played": 37,
             "win": 14,
             "draw": null,
             "loss": 17,
@@ -61084,25 +61084,31 @@
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "Severstal Cherepovets",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-18",
       "time": "15:00",
       "utc": "2026-12-18T15:00:00+00:00",
       "venue": "Lada Arena",
       "attendance": null,
-      "source_id": "365scores:4922910"
+      "source_id": "365scores:4922910",
+      "status": "live",
+      "period": "P2",
+      "game_clock": "4:55"
     },
     {
       "league": "khl-2026-27",
       "home": "AK Bars",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-18",
       "time": "16:00",
       "utc": "2026-12-18T16:00:00+00:00",
       "venue": "Tatneft Arena",
       "attendance": null,
-      "source_id": "365scores:4922909"
+      "source_id": "365scores:4922909",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "11:43"
     },
     {
       "league": "liiga-2026-27",
@@ -62497,6 +62503,18 @@
       "source_id": "sofascore:16534997"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Sibir Novosibirsk",
+      "away": "Admiral Vladivostok",
+      "score": null,
+      "date": "2026-12-21",
+      "time": "12:30",
+      "utc": "2026-12-21T12:30:00+00:00",
+      "venue": "Ice Sports Palace Sibir",
+      "attendance": null,
+      "source_id": "365scores:4925084"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "TPS Turku",
       "away": "Oulun Kärpät",
@@ -62507,6 +62525,30 @@
       "venue": "Gatorade Center",
       "attendance": null,
       "source_id": "sofascore:16337514"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dinamo Minsk",
+      "away": "Salavat Yulayev Ufa",
+      "score": null,
+      "date": "2026-12-21",
+      "time": "16:10",
+      "utc": "2026-12-21T16:10:00+00:00",
+      "venue": "Minsk-Arena",
+      "attendance": null,
+      "source_id": "365scores:4925103"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "HC Sochi",
+      "score": null,
+      "date": "2026-12-21",
+      "time": "16:30",
+      "utc": "2026-12-21T16:30:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4925104"
     },
     {
       "league": "liiga-2026-27",
