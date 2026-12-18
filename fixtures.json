@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T21:26:54+00:00",
+  "updated": "2026-12-18T21:37:15+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -7663,8 +7663,8 @@
             "win": 9,
             "draw": null,
             "loss": 9,
-            "for": 1587,
-            "against": 1588,
+            "for": 1596,
+            "against": 1597,
             "diff": -1,
             "points": 2,
             "highlight": null
@@ -7687,8 +7687,8 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1550,
-            "against": 1568,
+            "for": 1559,
+            "against": 1577,
             "diff": -18,
             "points": 1,
             "highlight": null
@@ -61398,7 +61398,7 @@
       "league": "premiership-2026",
       "home": "Newcastle Red Bulls",
       "away": "Bath Rugby",
-      "score": "17-49",
+      "score": "17-70",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61407,7 +61407,7 @@
       "source_id": "sofascore:16662746",
       "status": "live",
       "period": "2H",
-      "game_clock": "70'"
+      "game_clock": "80'"
     },
     {
       "league": "championship-2026",
@@ -61433,9 +61433,7 @@
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Mennaye Field",
       "attendance": null,
-      "source_id": "sofascore:16662838",
-      "status": "live",
-      "period": "2H"
+      "source_id": "sofascore:16662838"
     },
     {
       "league": "championship-2026",
@@ -61455,37 +61453,31 @@
       "league": "urc-2026",
       "home": "Munster",
       "away": "Scarlets",
-      "score": "7-0",
+      "score": "10-0",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Thomond Park",
       "attendance": null,
-      "source_id": "sofascore:16527503",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "70'"
+      "source_id": "sofascore:16527503"
     },
     {
       "league": "urc-2026",
       "home": "Ulster",
       "away": "Ospreys",
-      "score": "50-7",
+      "score": "50-14",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Ravenhill",
       "attendance": null,
-      "source_id": "sofascore:16527513",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "77'"
+      "source_id": "sofascore:16527513"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Barcelona",
       "away": "Virtus Bologna",
-      "score": "76-82",
+      "score": "85-89",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61493,13 +61485,14 @@
       "attendance": null,
       "source_id": "365scores:4798521",
       "status": "live",
-      "period": "Q4"
+      "period": "Q4",
+      "game_clock": "5:22"
     },
     {
       "league": "prod2-2026",
       "home": "CA Brive",
       "away": "SA XV Charente",
-      "score": "8-17",
+      "score": "13-17",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
@@ -61508,13 +61501,13 @@
       "source_id": "sofascore:16535153",
       "status": "live",
       "period": "2H",
-      "game_clock": "62'"
+      "game_clock": "76'"
     },
     {
       "league": "prod2-2026",
       "home": "AS Béziers Hérault",
       "away": "Biarritz Olympique",
-      "score": "12-20",
+      "score": "17-28",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
@@ -61523,7 +61516,7 @@
       "source_id": "sofascore:16535155",
       "status": "live",
       "period": "2H",
-      "game_clock": "62'"
+      "game_clock": "75'"
     },
     {
       "league": "khl-2026-27",
