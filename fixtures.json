@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T19:18:55+00:00",
+  "updated": "2026-12-18T19:29:51+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3487,9 +3487,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 978,
-            "against": 945,
-            "diff": 33,
+            "for": 986,
+            "against": 955,
+            "diff": 31,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -3607,9 +3607,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 959,
-            "against": 1040,
-            "diff": -81,
+            "for": 969,
+            "against": 1048,
+            "diff": -79,
             "points": 8,
             "highlight": null
           },
@@ -5029,13 +5029,13 @@
           },
           {
             "team": "Mikkelin Jukurit",
-            "played": 34,
+            "played": 35,
             "win": 20,
             "draw": null,
-            "loss": 14,
-            "for": 84,
-            "against": 77,
-            "diff": 7,
+            "loss": 15,
+            "for": 88,
+            "against": 82,
+            "diff": 6,
             "points": 56,
             "highlight": "#BBF3FF"
           },
@@ -5161,14 +5161,14 @@
           },
           {
             "team": "Jokerit Helsinki",
-            "played": 32,
-            "win": 10,
+            "played": 33,
+            "win": 11,
             "draw": null,
             "loss": 22,
-            "for": 78,
-            "against": 101,
-            "diff": -23,
-            "points": 32,
+            "for": 83,
+            "against": 105,
+            "diff": -22,
+            "points": 35,
             "highlight": "#FFBBBB"
           },
           {
@@ -6495,10 +6495,10 @@
             "played": 12,
             "win": 7,
             "draw": null,
-            "loss": 4,
-            "for": 910,
-            "against": 892,
-            "diff": 18,
+            "loss": 5,
+            "for": 917,
+            "against": 900,
+            "diff": 17,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -6539,6 +6539,18 @@
             "highlight": "#FFFFBB"
           },
           {
+            "team": "Nancy",
+            "played": 12,
+            "win": 5,
+            "draw": null,
+            "loss": 7,
+            "for": 926,
+            "against": 941,
+            "diff": -15,
+            "points": 2,
+            "highlight": "#FFFFBB"
+          },
+          {
             "team": "JL Bourg",
             "played": 11,
             "win": 4,
@@ -6548,18 +6560,6 @@
             "against": 1002,
             "diff": -33,
             "points": 0,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Nancy",
-            "played": 12,
-            "win": 4,
-            "draw": null,
-            "loss": 7,
-            "for": 918,
-            "against": 934,
-            "diff": -16,
-            "points": 1,
             "highlight": null
           },
           {
@@ -7550,6 +7550,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Panathinaikos BC",
+            "played": 18,
+            "win": 13,
+            "draw": null,
+            "loss": 5,
+            "for": 1493,
+            "against": 1372,
+            "diff": 121,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Fenerbahçe Tarfin",
             "played": 18,
             "win": 13,
@@ -7559,18 +7571,6 @@
             "against": 1415,
             "diff": 119,
             "points": 0,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Panathinaikos BC",
-            "played": 18,
-            "win": 13,
-            "draw": null,
-            "loss": 5,
-            "for": 1482,
-            "against": 1365,
-            "diff": 117,
-            "points": 2,
             "highlight": "#BBF3BB"
           },
           {
@@ -7699,8 +7699,8 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1475,
-            "against": 1500,
+            "for": 1479,
+            "against": 1504,
             "diff": -25,
             "points": 2,
             "highlight": null
@@ -7711,8 +7711,8 @@
             "win": 7,
             "draw": null,
             "loss": 11,
-            "for": 1517,
-            "against": 1519,
+            "for": 1521,
+            "against": 1523,
             "diff": -2,
             "points": 1,
             "highlight": null
@@ -7747,9 +7747,9 @@
             "win": 5,
             "draw": null,
             "loss": 13,
-            "for": 1503,
-            "against": 1621,
-            "diff": -118,
+            "for": 1510,
+            "against": 1632,
+            "diff": -122,
             "points": 1,
             "highlight": null
           },
@@ -61150,10 +61150,7 @@
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "Kalevankankaan jäähalli",
       "attendance": null,
-      "source_id": "sofascore:16337520",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "0:22"
+      "source_id": "sofascore:16337520"
     },
     {
       "league": "liiga-2026-27",
@@ -61171,7 +61168,7 @@
       "league": "euroleague-2026-27",
       "home": "Anadolu Efes",
       "away": "Olimpia Milano",
-      "score": "63-69",
+      "score": "67-73",
       "date": "2026-12-18",
       "time": "17:30",
       "utc": "2026-12-18T17:30:00+00:00",
@@ -61180,13 +61177,13 @@
       "source_id": "365scores:4798522",
       "status": "live",
       "period": "Q4",
-      "game_clock": "5:54"
+      "game_clock": "1:28"
     },
     {
       "league": "liiga-2026-27",
       "home": "Tappara Tampere",
       "away": "KalPa Kuopio",
-      "score": "0-1",
+      "score": "1-1",
       "date": "2026-12-18",
       "time": "17:30",
       "utc": "2026-12-18T17:30:00+00:00",
@@ -61194,13 +61191,14 @@
       "attendance": null,
       "source_id": "sofascore:16337524",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "14:43"
     },
     {
       "league": "prod2-2026",
       "home": "USON Nevers",
       "away": "Provence Rugby",
-      "score": "19-28",
+      "score": "22-28",
       "date": "2026-12-18",
       "time": "18:00",
       "utc": "2026-12-18T18:00:00+00:00",
@@ -61209,7 +61207,7 @@
       "source_id": "sofascore:16535159",
       "status": "live",
       "period": "2H",
-      "game_clock": "58'"
+      "game_clock": "66'"
     },
     {
       "league": "prod2-2026",
@@ -61223,8 +61221,7 @@
       "attendance": null,
       "source_id": "sofascore:16535160",
       "status": "live",
-      "period": "1H",
-      "game_clock": "39'"
+      "period": "HT"
     },
     {
       "league": "prod2-2026",
@@ -61266,7 +61263,8 @@
       "attendance": null,
       "source_id": "sofascore:16535157",
       "status": "live",
-      "period": "HT"
+      "period": "2H",
+      "game_clock": "41'"
     },
     {
       "league": "euroleague-2026-27",
@@ -61286,7 +61284,7 @@
       "league": "del-2026-27",
       "home": "Adler Mannheim",
       "away": "Löwen Frankfurt",
-      "score": "0-2",
+      "score": "1-2",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61294,7 +61292,8 @@
       "attendance": null,
       "source_id": "sofascore:16422653",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "16:05"
     },
     {
       "league": "del-2026-27",
@@ -61308,13 +61307,14 @@
       "attendance": null,
       "source_id": "sofascore:16422652",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "15:54"
     },
     {
       "league": "del-2026-27",
       "home": "Augsburger Panther",
       "away": "Krefeld Pinguine",
-      "score": "0-0",
+      "score": "1-1",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61323,7 +61323,7 @@
       "source_id": "sofascore:16422651",
       "status": "live",
       "period": "P2",
-      "game_clock": "19:25"
+      "game_clock": "11:31"
     },
     {
       "league": "del-2026-27",
@@ -61337,13 +61337,14 @@
       "attendance": null,
       "source_id": "sofascore:16422656",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "14:43"
     },
     {
       "league": "del-2026-27",
       "home": "Straubing Tigers",
       "away": "Pinguins Bremerhaven",
-      "score": "0-2",
+      "score": "1-2",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61351,7 +61352,8 @@
       "attendance": null,
       "source_id": "sofascore:16422655",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "14:10"
     },
     {
       "league": "del-2026-27",
@@ -61365,13 +61367,14 @@
       "attendance": null,
       "source_id": "sofascore:16422654",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "19:59"
     },
     {
       "league": "bbl-2026-27",
       "home": "Hamburg Towers",
       "away": "N.R. Ludwigsburg",
-      "score": "8-19",
+      "score": "20-27",
       "date": "2026-12-18",
       "time": "19:00",
       "utc": "2026-12-18T19:00:00+00:00",
@@ -61380,13 +61383,13 @@
       "source_id": "365scores:4809090",
       "status": "live",
       "period": "Q1",
-      "game_clock": "3:25"
+      "game_clock": "0:03"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Bayern Munich",
       "away": "Panathinaikos BC",
-      "score": "12-22",
+      "score": "17-33",
       "date": "2026-12-18",
       "time": "19:00",
       "utc": "2026-12-18T19:00:00+00:00",
@@ -61394,14 +61397,14 @@
       "attendance": null,
       "source_id": "365scores:4798518",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "2:07"
+      "period": "Q2",
+      "game_clock": "8:25"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Nancy",
-      "score": "12-14",
+      "score": "21-22",
       "date": "2026-12-18",
       "time": "19:00",
       "utc": "2026-12-18T19:00:00+00:00",
@@ -61409,8 +61412,8 @@
       "attendance": null,
       "source_id": "365scores:4846981",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "4:51"
+      "period": "Q2",
+      "game_clock": "9:52"
     },
     {
       "league": "euroleague-2026-27",
