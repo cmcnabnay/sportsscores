@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T16:59:42+00:00",
+  "updated": "2026-12-18T17:10:40+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4350,6 +4350,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Severstal Cherepovets",
+            "played": 37,
+            "win": 21,
+            "draw": null,
+            "loss": 14,
+            "for": 88,
+            "against": 84,
+            "diff": 4,
+            "points": 44,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Spartak Moscow",
             "played": 37,
             "win": 19,
@@ -4359,18 +4371,6 @@
             "against": 81,
             "diff": 13,
             "points": 43,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Severstal Cherepovets",
-            "played": 37,
-            "win": 20,
-            "draw": null,
-            "loss": 15,
-            "for": 86,
-            "against": 84,
-            "diff": 2,
-            "points": 42,
             "highlight": "#BBF3BB"
           },
           {
@@ -4424,13 +4424,13 @@
           {
             "team": "Lada Togliatti",
             "played": 36,
-            "win": 8,
+            "win": 7,
             "draw": null,
-            "loss": 23,
+            "loss": 24,
             "for": 55,
-            "against": 114,
-            "diff": -59,
-            "points": 21,
+            "against": 116,
+            "diff": -61,
+            "points": 19,
             "highlight": null
           }
         ],
@@ -61084,7 +61084,7 @@
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "Severstal Cherepovets",
-      "score": "2-1",
+      "score": "2-3",
       "date": "2026-12-18",
       "time": "15:00",
       "utc": "2026-12-18T15:00:00+00:00",
@@ -61093,7 +61093,7 @@
       "source_id": "365scores:4922910",
       "status": "live",
       "period": "P3",
-      "game_clock": "8:49"
+      "game_clock": "1:01"
     },
     {
       "league": "khl-2026-27",
@@ -61108,7 +61108,7 @@
       "source_id": "365scores:4922909",
       "status": "live",
       "period": "P2",
-      "game_clock": "17:39"
+      "game_clock": "10:57"
     },
     {
       "league": "liiga-2026-27",
@@ -61122,8 +61122,7 @@
       "attendance": null,
       "source_id": "sofascore:16337519",
       "status": "live",
-      "period": "P1",
-      "game_clock": "4:37"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -61137,14 +61136,13 @@
       "attendance": null,
       "source_id": "sofascore:16337521",
       "status": "live",
-      "period": "P1",
-      "game_clock": "5:22"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
       "home": "Lahti Pelicans",
       "away": "TPS Turku",
-      "score": "1-0",
+      "score": "2-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61152,8 +61150,7 @@
       "attendance": null,
       "source_id": "sofascore:16337522",
       "status": "live",
-      "period": "P1",
-      "game_clock": "4:48"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -61167,8 +61164,7 @@
       "attendance": null,
       "source_id": "sofascore:16337520",
       "status": "live",
-      "period": "P1",
-      "game_clock": "6:04"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -61183,7 +61179,7 @@
       "source_id": "sofascore:16337523",
       "status": "live",
       "period": "P1",
-      "game_clock": "7:34"
+      "game_clock": "0:59"
     },
     {
       "league": "euroleague-2026-27",
