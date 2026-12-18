@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T16:26:48+00:00",
+  "updated": "2026-12-18T16:37:42+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4483,10 +4483,10 @@
             "played": 37,
             "win": 18,
             "draw": null,
-            "loss": 12,
+            "loss": 13,
             "for": 98,
-            "against": 101,
-            "diff": -3,
+            "against": 102,
+            "diff": -4,
             "points": 42,
             "highlight": "#BBF3FF"
           },
@@ -4541,13 +4541,13 @@
           {
             "team": "AK Bars",
             "played": 37,
-            "win": 14,
+            "win": 15,
             "draw": null,
             "loss": 17,
-            "for": 80,
+            "for": 81,
             "against": 87,
-            "diff": -7,
-            "points": 31,
+            "diff": -6,
+            "points": 33,
             "highlight": null
           },
           {
@@ -61098,7 +61098,7 @@
       "league": "khl-2026-27",
       "home": "AK Bars",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-18",
       "time": "16:00",
       "utc": "2026-12-18T16:00:00+00:00",
@@ -61107,67 +61107,82 @@
       "source_id": "365scores:4922909",
       "status": "live",
       "period": "P1",
-      "game_clock": "6:22"
+      "game_clock": "0:21"
     },
     {
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "Rauman Lukko",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "Helsingin jäähalli",
       "attendance": null,
-      "source_id": "sofascore:16337519"
+      "source_id": "sofascore:16337519",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:03"
     },
     {
       "league": "liiga-2026-27",
       "home": "JYP Jyväskylä",
       "away": "Porin Ässät",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "LahiTapiola Areena",
       "attendance": null,
-      "source_id": "sofascore:16337521"
+      "source_id": "sofascore:16337521",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:23"
     },
     {
       "league": "liiga-2026-27",
       "home": "Lahti Pelicans",
       "away": "TPS Turku",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "Isku Areena",
       "attendance": null,
-      "source_id": "sofascore:16337522"
+      "source_id": "sofascore:16337522",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "17:22"
     },
     {
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "Jokerit Helsinki",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "Kalevankankaan jäähalli",
       "attendance": null,
-      "source_id": "sofascore:16337520"
+      "source_id": "sofascore:16337520",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "17:33"
     },
     {
       "league": "liiga-2026-27",
       "home": "SaiPa Lappeenranta",
       "away": "HPK Hämeenlinna",
-      "score": null,
+      "score": "1-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "Kisapuisto",
       "attendance": null,
-      "source_id": "sofascore:16337523"
+      "source_id": "sofascore:16337523",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "17:46"
     },
     {
       "league": "euroleague-2026-27",
