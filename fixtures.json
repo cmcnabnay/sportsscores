@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T18:46:15+00:00",
+  "updated": "2026-12-18T18:57:15+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4981,13 +4981,13 @@
         "rows": [
           {
             "team": "Rauman Lukko",
-            "played": 32,
+            "played": 33,
             "win": 24,
             "draw": null,
-            "loss": 8,
-            "for": 102,
-            "against": 67,
-            "diff": 35,
+            "loss": 9,
+            "for": 106,
+            "against": 72,
+            "diff": 34,
             "points": 69,
             "highlight": "#BBF3BB"
           },
@@ -5005,14 +5005,26 @@
           },
           {
             "team": "JYP Jyväskylä",
-            "played": 31,
-            "win": 19,
+            "played": 32,
+            "win": 20,
             "draw": null,
             "loss": 12,
-            "for": 94,
+            "for": 97,
             "against": 78,
-            "diff": 16,
-            "points": 57,
+            "diff": 19,
+            "points": 60,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "SaiPa Lappeenranta",
+            "played": 30,
+            "win": 20,
+            "draw": null,
+            "loss": 10,
+            "for": 98,
+            "against": 65,
+            "diff": 33,
+            "points": 58,
             "highlight": "#BBF3BB"
           },
           {
@@ -5025,29 +5037,17 @@
             "against": 77,
             "diff": 7,
             "points": 56,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "SaiPa Lappeenranta",
-            "played": 29,
-            "win": 19,
-            "draw": null,
-            "loss": 10,
-            "for": 94,
-            "against": 65,
-            "diff": 29,
-            "points": 55,
             "highlight": "#BBF3FF"
           },
           {
             "team": "TPS Turku",
-            "played": 32,
+            "played": 33,
             "win": 18,
             "draw": null,
-            "loss": 14,
-            "for": 90,
-            "against": 91,
-            "diff": -1,
+            "loss": 15,
+            "for": 91,
+            "against": 93,
+            "diff": -2,
             "points": 52,
             "highlight": "#BBF3FF"
           },
@@ -5065,13 +5065,25 @@
           },
           {
             "team": "Porin Ässät",
-            "played": 33,
+            "played": 34,
             "win": 16,
             "draw": null,
-            "loss": 17,
+            "loss": 18,
             "for": 77,
-            "against": 86,
-            "diff": -9,
+            "against": 89,
+            "diff": -12,
+            "points": 49,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "HIFK Helsinki",
+            "played": 32,
+            "win": 16,
+            "draw": null,
+            "loss": 16,
+            "for": 92,
+            "against": 89,
+            "diff": 3,
             "points": 49,
             "highlight": "#BBF3FF"
           },
@@ -5089,26 +5101,14 @@
           },
           {
             "team": "HPK Hämeenlinna",
-            "played": 32,
+            "played": 33,
             "win": 17,
             "draw": null,
-            "loss": 15,
-            "for": 78,
-            "against": 80,
-            "diff": -2,
-            "points": 47,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "HIFK Helsinki",
-            "played": 31,
-            "win": 15,
-            "draw": null,
             "loss": 16,
-            "for": 87,
-            "against": 85,
-            "diff": 2,
-            "points": 46,
+            "for": 78,
+            "against": 84,
+            "diff": -6,
+            "points": 47,
             "highlight": "#BBF3FF"
           },
           {
@@ -5124,6 +5124,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Lahti Pelicans",
+            "played": 32,
+            "win": 14,
+            "draw": null,
+            "loss": 18,
+            "for": 81,
+            "against": 79,
+            "diff": 2,
+            "points": 44,
+            "highlight": null
+          },
+          {
             "team": "KalPa Kuopio",
             "played": 32,
             "win": 13,
@@ -5133,18 +5145,6 @@
             "against": 87,
             "diff": -7,
             "points": 42,
-            "highlight": null
-          },
-          {
-            "team": "Lahti Pelicans",
-            "played": 31,
-            "win": 13,
-            "draw": null,
-            "loss": 18,
-            "for": 79,
-            "against": 78,
-            "diff": 1,
-            "points": 41,
             "highlight": null
           },
           {
@@ -7540,13 +7540,13 @@
           {
             "team": "Olympiacos BC",
             "played": 18,
-            "win": 13,
+            "win": 14,
             "draw": null,
-            "loss": 5,
-            "for": 1527,
-            "against": 1384,
-            "diff": 143,
-            "points": 1,
+            "loss": 4,
+            "for": 1538,
+            "against": 1391,
+            "diff": 147,
+            "points": 2,
             "highlight": "#BBF3BB"
           },
           {
@@ -7598,18 +7598,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "KK Partizan Mozzart Bet",
-            "played": 18,
-            "win": 11,
-            "draw": null,
-            "loss": 7,
-            "for": 1379,
-            "against": 1354,
-            "diff": 25,
-            "points": 2,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "KK Crvena zvezda",
             "played": 17,
             "win": 10,
@@ -7619,7 +7607,7 @@
             "against": 1444,
             "diff": 41,
             "points": 0,
-            "highlight": "#BBF3FF"
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Paris Basketball",
@@ -7643,6 +7631,18 @@
             "against": 1617,
             "diff": 99,
             "points": 0,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "KK Partizan Mozzart Bet",
+            "played": 18,
+            "win": 10,
+            "draw": null,
+            "loss": 8,
+            "for": 1386,
+            "against": 1365,
+            "diff": 21,
+            "points": 1,
             "highlight": "#BBF3FF"
           },
           {
@@ -7699,9 +7699,9 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1460,
-            "against": 1482,
-            "diff": -22,
+            "for": 1465,
+            "against": 1486,
+            "diff": -21,
             "points": 2,
             "highlight": null
           },
@@ -7711,9 +7711,9 @@
             "win": 7,
             "draw": null,
             "loss": 11,
-            "for": 1499,
-            "against": 1504,
-            "diff": -5,
+            "for": 1503,
+            "against": 1509,
+            "diff": -6,
             "points": 1,
             "highlight": null
           },
@@ -61114,25 +61114,19 @@
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "Helsingin jäähalli",
       "attendance": null,
-      "source_id": "sofascore:16337519",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "3:45"
+      "source_id": "sofascore:16337519"
     },
     {
       "league": "liiga-2026-27",
       "home": "JYP Jyväskylä",
       "away": "Porin Ässät",
-      "score": "2-0",
+      "score": "3-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "LahiTapiola Areena",
       "attendance": null,
-      "source_id": "sofascore:16337521",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "3:14"
+      "source_id": "sofascore:16337521"
     },
     {
       "league": "liiga-2026-27",
@@ -61150,7 +61144,7 @@
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "Jokerit Helsinki",
-      "score": "2-5",
+      "score": "3-5",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61159,7 +61153,7 @@
       "source_id": "sofascore:16337520",
       "status": "live",
       "period": "P3",
-      "game_clock": "20:00"
+      "game_clock": "13:46"
     },
     {
       "league": "liiga-2026-27",
@@ -61171,16 +61165,13 @@
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "Kisapuisto",
       "attendance": null,
-      "source_id": "sofascore:16337523",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "4:15"
+      "source_id": "sofascore:16337523"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Anadolu Efes",
       "away": "Olimpia Milano",
-      "score": "45-54",
+      "score": "49-58",
       "date": "2026-12-18",
       "time": "17:30",
       "utc": "2026-12-18T17:30:00+00:00",
@@ -61189,7 +61180,7 @@
       "source_id": "365scores:4798522",
       "status": "live",
       "period": "Q3",
-      "game_clock": "6:22"
+      "game_clock": "3:37"
     },
     {
       "league": "liiga-2026-27",
@@ -61204,7 +61195,7 @@
       "source_id": "sofascore:16337524",
       "status": "live",
       "period": "P2",
-      "game_clock": "8:39"
+      "game_clock": "4:19"
     },
     {
       "league": "prod2-2026",
@@ -61224,7 +61215,7 @@
       "league": "prod2-2026",
       "home": "US Oyonnax",
       "away": "Colomiers Rugby",
-      "score": "0-3",
+      "score": "5-3",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61233,13 +61224,13 @@
       "source_id": "sofascore:16535160",
       "status": "live",
       "period": "1H",
-      "game_clock": "12'"
+      "game_clock": "24'"
     },
     {
       "league": "prod2-2026",
       "home": "US Montauban",
       "away": "Nissa Rugby",
-      "score": "0-5",
+      "score": "0-12",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61248,13 +61239,13 @@
       "source_id": "sofascore:16535158",
       "status": "live",
       "period": "1H",
-      "game_clock": "13'"
+      "game_clock": "22'"
     },
     {
       "league": "prod2-2026",
       "home": "Valence Romans Drôme",
       "away": "SU Agen",
-      "score": "10-0",
+      "score": "17-0",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61263,7 +61254,7 @@
       "source_id": "sofascore:16535166",
       "status": "live",
       "period": "1H",
-      "game_clock": "14'"
+      "game_clock": "24'"
     },
     {
       "league": "prod2-2026",
@@ -61278,13 +61269,13 @@
       "source_id": "sofascore:16535157",
       "status": "live",
       "period": "1H",
-      "game_clock": "14'"
+      "game_clock": "26'"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Olympiacos BC",
       "away": "KK Partizan Mozzart Bet",
-      "score": "17-18",
+      "score": "27-25",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61292,14 +61283,14 @@
       "attendance": null,
       "source_id": "365scores:4798517",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "1:00"
+      "period": "Q2",
+      "game_clock": "7:28"
     },
     {
       "league": "del-2026-27",
       "home": "Adler Mannheim",
       "away": "Löwen Frankfurt",
-      "score": "0-1",
+      "score": "0-2",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61308,7 +61299,7 @@
       "source_id": "sofascore:16422653",
       "status": "live",
       "period": "P1",
-      "game_clock": "11:15"
+      "game_clock": "5:49"
     },
     {
       "league": "del-2026-27",
@@ -61323,7 +61314,7 @@
       "source_id": "sofascore:16422652",
       "status": "live",
       "period": "P1",
-      "game_clock": "12:58"
+      "game_clock": "6:11"
     },
     {
       "league": "del-2026-27",
@@ -61338,13 +61329,13 @@
       "source_id": "sofascore:16422651",
       "status": "live",
       "period": "P1",
-      "game_clock": "10:12"
+      "game_clock": "2:33"
     },
     {
       "league": "del-2026-27",
       "home": "Grizzlys Wolfsburg",
       "away": "Schwenningen Wild Wings",
-      "score": "1-0",
+      "score": "1-1",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61353,13 +61344,13 @@
       "source_id": "sofascore:16422656",
       "status": "live",
       "period": "P1",
-      "game_clock": "10:14"
+      "game_clock": "4:56"
     },
     {
       "league": "del-2026-27",
       "home": "Straubing Tigers",
       "away": "Pinguins Bremerhaven",
-      "score": "0-1",
+      "score": "0-2",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61368,13 +61359,13 @@
       "source_id": "sofascore:16422655",
       "status": "live",
       "period": "P1",
-      "game_clock": "11:16"
+      "game_clock": "4:51"
     },
     {
       "league": "del-2026-27",
       "home": "Iserlohn Roosters",
       "away": "EHC Red Bull München",
-      "score": "1-0",
+      "score": "3-1",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61383,7 +61374,7 @@
       "source_id": "sofascore:16422654",
       "status": "live",
       "period": "P1",
-      "game_clock": "13:34"
+      "game_clock": "8:31"
     },
     {
       "league": "bbl-2026-27",
