@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T20:23:00+00:00",
+  "updated": "2026-12-18T20:33:55+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3487,9 +3487,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1011,
-            "against": 983,
-            "diff": 28,
+            "for": 1022,
+            "against": 986,
+            "diff": 36,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -3607,9 +3607,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 997,
-            "against": 1073,
-            "diff": -76,
+            "for": 1000,
+            "against": 1084,
+            "diff": -84,
             "points": 8,
             "highlight": null
           },
@@ -6496,9 +6496,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 944,
-            "against": 937,
-            "diff": 7,
+            "for": 951,
+            "against": 941,
+            "diff": 10,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -6544,9 +6544,9 @@
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 963,
-            "against": 968,
-            "diff": -5,
+            "for": 967,
+            "against": 975,
+            "diff": -8,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -7543,9 +7543,21 @@
             "win": 14,
             "draw": null,
             "loss": 4,
-            "for": 1583,
-            "against": 1435,
-            "diff": 148,
+            "for": 1590,
+            "against": 1437,
+            "diff": 153,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Panathinaikos BC",
+            "played": 18,
+            "win": 13,
+            "draw": null,
+            "loss": 5,
+            "for": 1525,
+            "against": 1403,
+            "diff": 122,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7559,18 +7571,6 @@
             "against": 1415,
             "diff": 119,
             "points": 0,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Panathinaikos BC",
-            "played": 18,
-            "win": 13,
-            "draw": null,
-            "loss": 5,
-            "for": 1515,
-            "against": 1401,
-            "diff": 114,
-            "points": 2,
             "highlight": "#BBF3BB"
           },
           {
@@ -7604,8 +7604,8 @@
             "draw": null,
             "loss": 7,
             "for": 1543,
-            "against": 1481,
-            "diff": 62,
+            "against": 1484,
+            "diff": 59,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7627,9 +7627,9 @@
             "win": 10,
             "draw": null,
             "loss": 8,
-            "for": 1430,
-            "against": 1410,
-            "diff": 20,
+            "for": 1432,
+            "against": 1417,
+            "diff": 15,
             "points": 1,
             "highlight": "#BBF3FF"
           },
@@ -7663,9 +7663,9 @@
             "win": 9,
             "draw": null,
             "loss": 9,
-            "for": 1541,
-            "against": 1534,
-            "diff": 7,
+            "for": 1553,
+            "against": 1549,
+            "diff": 4,
             "points": 2,
             "highlight": null
           },
@@ -7687,9 +7687,9 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1496,
-            "against": 1522,
-            "diff": -26,
+            "for": 1511,
+            "against": 1534,
+            "diff": -23,
             "points": 1,
             "highlight": null
           },
@@ -7735,9 +7735,9 @@
             "win": 6,
             "draw": null,
             "loss": 12,
-            "for": 1486,
+            "for": 1489,
             "against": 1587,
-            "diff": -101,
+            "diff": -98,
             "points": 1,
             "highlight": null
           },
@@ -7747,9 +7747,9 @@
             "win": 5,
             "draw": null,
             "loss": 13,
-            "for": 1539,
-            "against": 1654,
-            "diff": -115,
+            "for": 1541,
+            "against": 1664,
+            "diff": -123,
             "points": 1,
             "highlight": null
           },
@@ -12938,14 +12938,14 @@
         "rows": [
           {
             "team": "US Oyonnax",
-            "played": 14,
-            "win": 12,
+            "played": 15,
+            "win": 13,
             "draw": null,
             "loss": 2,
-            "for": 546,
-            "against": 272,
-            "diff": 274,
-            "points": 57,
+            "for": 579,
+            "against": 282,
+            "diff": 297,
+            "points": 61,
             "highlight": "#D9FFEB"
           },
           {
@@ -13022,13 +13022,13 @@
           },
           {
             "team": "US Montauban",
-            "played": 14,
+            "played": 15,
             "win": 9,
             "draw": null,
-            "loss": 5,
-            "for": 347,
-            "against": 442,
-            "diff": -95,
+            "loss": 6,
+            "for": 366,
+            "against": 476,
+            "diff": -110,
             "points": 37,
             "highlight": null
           },
@@ -13069,27 +13069,27 @@
             "highlight": null
           },
           {
-            "team": "Colomiers Rugby",
-            "played": 14,
-            "win": 5,
+            "team": "Nissa Rugby",
+            "played": 15,
+            "win": 6,
             "draw": null,
             "loss": 9,
-            "for": 449,
-            "against": 412,
-            "diff": 37,
+            "for": 398,
+            "against": 456,
+            "diff": -58,
             "points": 29,
             "highlight": null
           },
           {
-            "team": "Nissa Rugby",
-            "played": 14,
+            "team": "Colomiers Rugby",
+            "played": 15,
             "win": 5,
             "draw": null,
-            "loss": 9,
-            "for": 364,
-            "against": 437,
-            "diff": -73,
-            "points": 25,
+            "loss": 10,
+            "for": 459,
+            "against": 445,
+            "diff": 14,
+            "points": 29,
             "highlight": null
           },
           {
@@ -61205,31 +61205,25 @@
       "league": "prod2-2026",
       "home": "US Oyonnax",
       "away": "Colomiers Rugby",
-      "score": "26-10",
+      "score": "33-10",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
       "venue": "Stade Charles-Mathon",
       "attendance": null,
-      "source_id": "sofascore:16535160",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "77'"
+      "source_id": "sofascore:16535160"
     },
     {
       "league": "prod2-2026",
       "home": "US Montauban",
       "away": "Nissa Rugby",
-      "score": "14-34",
+      "score": "19-34",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
       "venue": "Stade Sapiac",
       "attendance": null,
-      "source_id": "sofascore:16535158",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "74'"
+      "source_id": "sofascore:16535158"
     },
     {
       "league": "prod2-2026",
@@ -61259,16 +61253,13 @@
       "league": "euroleague-2026-27",
       "home": "Olympiacos BC",
       "away": "KK Partizan Mozzart Bet",
-      "score": "73-69",
+      "score": "80-71",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
       "venue": "SUNEL Arena, Ano Liosia",
       "attendance": null,
-      "source_id": "365scores:4798517",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "1:40"
+      "source_id": "365scores:4798517"
     },
     {
       "league": "del-2026-27",
@@ -61283,7 +61274,7 @@
       "source_id": "sofascore:16422653",
       "status": "live",
       "period": "P3",
-      "game_clock": "15:14"
+      "game_clock": "7:37"
     },
     {
       "league": "del-2026-27",
@@ -61298,7 +61289,7 @@
       "source_id": "sofascore:16422652",
       "status": "live",
       "period": "P3",
-      "game_clock": "10:32"
+      "game_clock": "3:04"
     },
     {
       "league": "del-2026-27",
@@ -61313,13 +61304,13 @@
       "source_id": "sofascore:16422651",
       "status": "live",
       "period": "P3",
-      "game_clock": "12:47"
+      "game_clock": "6:31"
     },
     {
       "league": "del-2026-27",
       "home": "Grizzlys Wolfsburg",
       "away": "Schwenningen Wild Wings",
-      "score": "3-1",
+      "score": "4-1",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61328,7 +61319,7 @@
       "source_id": "sofascore:16422656",
       "status": "live",
       "period": "P3",
-      "game_clock": "15:05"
+      "game_clock": "8:45"
     },
     {
       "league": "del-2026-27",
@@ -61343,7 +61334,7 @@
       "source_id": "sofascore:16422655",
       "status": "live",
       "period": "P3",
-      "game_clock": "13:32"
+      "game_clock": "7:09"
     },
     {
       "league": "del-2026-27",
@@ -61358,13 +61349,13 @@
       "source_id": "sofascore:16422654",
       "status": "live",
       "period": "P3",
-      "game_clock": "17:04"
+      "game_clock": "10:01"
     },
     {
       "league": "bbl-2026-27",
       "home": "Hamburg Towers",
       "away": "N.R. Ludwigsburg",
-      "score": "46-49",
+      "score": "51-61",
       "date": "2026-12-18",
       "time": "19:00",
       "utc": "2026-12-18T19:00:00+00:00",
@@ -61373,13 +61364,13 @@
       "source_id": "365scores:4809090",
       "status": "live",
       "period": "Q3",
-      "game_clock": "4:45"
+      "game_clock": "1:01"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Bayern Munich",
       "away": "Panathinaikos BC",
-      "score": "47-55",
+      "score": "50-62",
       "date": "2026-12-18",
       "time": "19:00",
       "utc": "2026-12-18T19:00:00+00:00",
@@ -61387,14 +61378,14 @@
       "attendance": null,
       "source_id": "365scores:4798518",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "1:46"
+      "period": "Q4",
+      "game_clock": "7:39"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Nancy",
-      "score": "48-55",
+      "score": "54-63",
       "date": "2026-12-18",
       "time": "19:00",
       "utc": "2026-12-18T19:00:00+00:00",
@@ -61403,7 +61394,7 @@
       "source_id": "365scores:4846981",
       "status": "live",
       "period": "Q3",
-      "game_clock": "6:46"
+      "game_clock": "4:31"
     },
     {
       "league": "euroleague-2026-27",
@@ -61437,7 +61428,7 @@
       "league": "premiership-2026",
       "home": "Newcastle Red Bulls",
       "away": "Bath Rugby",
-      "score": "7-7",
+      "score": "12-14",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61446,7 +61437,7 @@
       "source_id": "sofascore:16662746",
       "status": "live",
       "period": "1H",
-      "game_clock": "27'"
+      "game_clock": "40'"
     },
     {
       "league": "championship-2026",
@@ -61466,7 +61457,7 @@
       "league": "championship-2026",
       "home": "Cornish Pirates",
       "away": "Ampthill RUFC",
-      "score": "21-7",
+      "score": "33-7",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61480,7 +61471,7 @@
       "league": "championship-2026",
       "home": "Hartpury College",
       "away": "Blackheath Rugby",
-      "score": "12-7",
+      "score": "12-14",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61503,13 +61494,13 @@
       "source_id": "sofascore:16527503",
       "status": "live",
       "period": "1H",
-      "game_clock": "28'"
+      "game_clock": "36'"
     },
     {
       "league": "urc-2026",
       "home": "Ulster",
       "away": "Ospreys",
-      "score": "12-7",
+      "score": "19-7",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61518,13 +61509,13 @@
       "source_id": "sofascore:16527513",
       "status": "live",
       "period": "1H",
-      "game_clock": "34'"
+      "game_clock": "40'"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Barcelona",
       "away": "Virtus Bologna",
-      "score": "22-34",
+      "score": "37-48",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61533,13 +61524,13 @@
       "source_id": "365scores:4798521",
       "status": "live",
       "period": "Q2",
-      "game_clock": "8:00"
+      "game_clock": "3:06"
     },
     {
       "league": "prod2-2026",
       "home": "CA Brive",
       "away": "SA XV Charente",
-      "score": "3-7",
+      "score": "3-10",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
@@ -61548,13 +61539,13 @@
       "source_id": "sofascore:16535153",
       "status": "live",
       "period": "1H",
-      "game_clock": "17'"
+      "game_clock": "29'"
     },
     {
       "league": "prod2-2026",
       "home": "AS Béziers Hérault",
       "away": "Biarritz Olympique",
-      "score": "5-7",
+      "score": "5-14",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
@@ -61563,7 +61554,7 @@
       "source_id": "sofascore:16535155",
       "status": "live",
       "period": "1H",
-      "game_clock": "20'"
+      "game_clock": "28'"
     },
     {
       "league": "khl-2026-27",
