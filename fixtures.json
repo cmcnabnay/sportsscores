@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T20:01:28+00:00",
+  "updated": "2026-12-18T20:11:55+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -7543,9 +7543,9 @@
             "win": 14,
             "draw": null,
             "loss": 4,
-            "for": 1566,
-            "against": 1420,
-            "diff": 146,
+            "for": 1575,
+            "against": 1428,
+            "diff": 147,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7567,8 +7567,8 @@
             "win": 13,
             "draw": null,
             "loss": 5,
-            "for": 1506,
-            "against": 1388,
+            "for": 1512,
+            "against": 1394,
             "diff": 118,
             "points": 2,
             "highlight": "#BBF3BB"
@@ -7603,8 +7603,8 @@
             "win": 11,
             "draw": null,
             "loss": 7,
-            "for": 1524,
-            "against": 1466,
+            "for": 1534,
+            "against": 1476,
             "diff": 58,
             "points": 2,
             "highlight": "#BBF3BB"
@@ -7627,9 +7627,9 @@
             "win": 10,
             "draw": null,
             "loss": 8,
-            "for": 1415,
-            "against": 1393,
-            "diff": 22,
+            "for": 1423,
+            "against": 1402,
+            "diff": 21,
             "points": 1,
             "highlight": "#BBF3FF"
           },
@@ -7651,9 +7651,9 @@
             "win": 10,
             "draw": null,
             "loss": 8,
-            "for": 1533,
-            "against": 1556,
-            "diff": -23,
+            "for": 1540,
+            "against": 1569,
+            "diff": -29,
             "points": 1,
             "highlight": "#BBF3FF"
           },
@@ -7663,9 +7663,9 @@
             "win": 9,
             "draw": null,
             "loss": 9,
-            "for": 1515,
-            "against": 1520,
-            "diff": -5,
+            "for": 1531,
+            "against": 1529,
+            "diff": 2,
             "points": 2,
             "highlight": null
           },
@@ -7687,9 +7687,9 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1482,
-            "against": 1496,
-            "diff": -14,
+            "for": 1491,
+            "against": 1512,
+            "diff": -21,
             "points": 1,
             "highlight": null
           },
@@ -7723,9 +7723,9 @@
             "win": 6,
             "draw": null,
             "loss": 12,
-            "for": 1442,
-            "against": 1533,
-            "diff": -91,
+            "for": 1455,
+            "against": 1540,
+            "diff": -85,
             "points": 2,
             "highlight": null
           },
@@ -7735,8 +7735,8 @@
             "win": 6,
             "draw": null,
             "loss": 12,
-            "for": 1471,
-            "against": 1568,
+            "for": 1481,
+            "against": 1578,
             "diff": -97,
             "points": 1,
             "highlight": null
@@ -7747,8 +7747,8 @@
             "win": 5,
             "draw": null,
             "loss": 13,
-            "for": 1526,
-            "against": 1645,
+            "for": 1532,
+            "against": 1651,
             "diff": -119,
             "points": 1,
             "highlight": null
@@ -61214,7 +61214,7 @@
       "source_id": "sofascore:16535160",
       "status": "live",
       "period": "2H",
-      "game_clock": "59'"
+      "game_clock": "68'"
     },
     {
       "league": "prod2-2026",
@@ -61229,13 +61229,13 @@
       "source_id": "sofascore:16535158",
       "status": "live",
       "period": "2H",
-      "game_clock": "60'"
+      "game_clock": "68'"
     },
     {
       "league": "prod2-2026",
       "home": "Valence Romans Drôme",
       "away": "SU Agen",
-      "score": "45-3",
+      "score": "52-3",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61244,13 +61244,13 @@
       "source_id": "sofascore:16535166",
       "status": "live",
       "period": "2H",
-      "game_clock": "63'"
+      "game_clock": "71'"
     },
     {
       "league": "prod2-2026",
       "home": "Stade Aurillacois",
       "away": "RC Narbonne",
-      "score": "43-28",
+      "score": "50-35",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61259,13 +61259,13 @@
       "source_id": "sofascore:16535157",
       "status": "live",
       "period": "2H",
-      "game_clock": "60'"
+      "game_clock": "75'"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Olympiacos BC",
       "away": "KK Partizan Mozzart Bet",
-      "score": "53-54",
+      "score": "63-58",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61274,7 +61274,7 @@
       "source_id": "365scores:4798517",
       "status": "live",
       "period": "Q4",
-      "game_clock": "9:45"
+      "game_clock": "6:16"
     },
     {
       "league": "del-2026-27",
@@ -61302,7 +61302,8 @@
       "attendance": null,
       "source_id": "sofascore:16422652",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "19:12"
     },
     {
       "league": "del-2026-27",
@@ -61316,7 +61317,8 @@
       "attendance": null,
       "source_id": "sofascore:16422651",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "19:59"
     },
     {
       "league": "del-2026-27",
@@ -61378,7 +61380,7 @@
       "league": "euroleague-2026-27",
       "home": "Bayern Munich",
       "away": "Panathinaikos BC",
-      "score": "35-46",
+      "score": "41-52",
       "date": "2026-12-18",
       "time": "19:00",
       "utc": "2026-12-18T19:00:00+00:00",
@@ -61386,7 +61388,8 @@
       "attendance": null,
       "source_id": "365scores:4798518",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "6:01"
     },
     {
       "league": "lnb-elite-2026-27",
@@ -61406,7 +61409,7 @@
       "league": "euroleague-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Paris Basketball",
-      "score": "40-25",
+      "score": "51-34",
       "date": "2026-12-18",
       "time": "19:30",
       "utc": "2026-12-18T19:30:00+00:00",
@@ -61415,13 +61418,13 @@
       "source_id": "365scores:4798520",
       "status": "live",
       "period": "Q2",
-      "game_clock": "7:00"
+      "game_clock": "3:30"
     },
     {
       "league": "euroleague-2026-27",
       "home": "KK Crvena zvezda",
       "away": "Beşiktaş JK",
-      "score": "38-22",
+      "score": "49-32",
       "date": "2026-12-18",
       "time": "19:30",
       "utc": "2026-12-18T19:30:00+00:00",
@@ -61430,7 +61433,7 @@
       "source_id": "365scores:4798519",
       "status": "live",
       "period": "Q2",
-      "game_clock": "6:00"
+      "game_clock": "2:04"
     },
     {
       "league": "premiership-2026",
@@ -61445,7 +61448,7 @@
       "source_id": "sofascore:16662746",
       "status": "live",
       "period": "1H",
-      "game_clock": "7'"
+      "game_clock": "16'"
     },
     {
       "league": "championship-2026",
@@ -61465,7 +61468,7 @@
       "league": "championship-2026",
       "home": "Cornish Pirates",
       "away": "Ampthill RUFC",
-      "score": "0-0",
+      "score": "7-7",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61479,7 +61482,7 @@
       "league": "championship-2026",
       "home": "Hartpury College",
       "away": "Blackheath Rugby",
-      "score": "0-0",
+      "score": "5-0",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61502,7 +61505,7 @@
       "source_id": "sofascore:16527503",
       "status": "live",
       "period": "1H",
-      "game_clock": "11'"
+      "game_clock": "17'"
     },
     {
       "league": "urc-2026",
@@ -61517,13 +61520,13 @@
       "source_id": "sofascore:16527513",
       "status": "live",
       "period": "1H",
-      "game_clock": "15'"
+      "game_clock": "24'"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Barcelona",
       "away": "Virtus Bologna",
-      "score": "8-10",
+      "score": "17-24",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61532,31 +61535,37 @@
       "source_id": "365scores:4798521",
       "status": "live",
       "period": "Q1",
-      "game_clock": "4:49"
+      "game_clock": "1:00"
     },
     {
       "league": "prod2-2026",
       "home": "CA Brive",
       "away": "SA XV Charente",
-      "score": null,
+      "score": "3-0",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
       "venue": "Stade Amedée-Domenech",
       "attendance": null,
-      "source_id": "sofascore:16535153"
+      "source_id": "sofascore:16535153",
+      "status": "live",
+      "period": "1H",
+      "game_clock": "9'"
     },
     {
       "league": "prod2-2026",
       "home": "AS Béziers Hérault",
       "away": "Biarritz Olympique",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
       "venue": "Stade de la Mediterranee",
       "attendance": null,
-      "source_id": "sofascore:16535155"
+      "source_id": "sofascore:16535155",
+      "status": "live",
+      "period": "1H",
+      "game_clock": "8'"
     },
     {
       "league": "khl-2026-27",
