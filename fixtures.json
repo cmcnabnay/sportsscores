@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T18:36:15+00:00",
+  "updated": "2026-12-18T18:46:15+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -7543,8 +7543,8 @@
             "win": 13,
             "draw": null,
             "loss": 5,
-            "for": 1517,
-            "against": 1374,
+            "for": 1527,
+            "against": 1384,
             "diff": 143,
             "points": 1,
             "highlight": "#BBF3BB"
@@ -7603,8 +7603,8 @@
             "win": 11,
             "draw": null,
             "loss": 7,
-            "for": 1369,
-            "against": 1344,
+            "for": 1379,
+            "against": 1354,
             "diff": 25,
             "points": 2,
             "highlight": "#BBF3BB"
@@ -7699,9 +7699,9 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1451,
-            "against": 1475,
-            "diff": -24,
+            "for": 1460,
+            "against": 1482,
+            "diff": -22,
             "points": 2,
             "highlight": null
           },
@@ -7711,9 +7711,9 @@
             "win": 7,
             "draw": null,
             "loss": 11,
-            "for": 1492,
-            "against": 1495,
-            "diff": -3,
+            "for": 1499,
+            "against": 1504,
+            "diff": -5,
             "points": 1,
             "highlight": null
           },
@@ -61108,7 +61108,7 @@
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "Rauman Lukko",
-      "score": "5-3",
+      "score": "5-4",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61117,7 +61117,7 @@
       "source_id": "sofascore:16337519",
       "status": "live",
       "period": "P3",
-      "game_clock": "9:25"
+      "game_clock": "3:45"
     },
     {
       "league": "liiga-2026-27",
@@ -61132,7 +61132,7 @@
       "source_id": "sofascore:16337521",
       "status": "live",
       "period": "P3",
-      "game_clock": "8:30"
+      "game_clock": "3:14"
     },
     {
       "league": "liiga-2026-27",
@@ -61144,10 +61144,7 @@
       "utc": "2026-12-18T16:30:00+00:00",
       "venue": "Isku Areena",
       "attendance": null,
-      "source_id": "sofascore:16337522",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "6:35"
+      "source_id": "sofascore:16337522"
     },
     {
       "league": "liiga-2026-27",
@@ -61161,13 +61158,14 @@
       "attendance": null,
       "source_id": "sofascore:16337520",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "20:00"
     },
     {
       "league": "liiga-2026-27",
       "home": "SaiPa Lappeenranta",
       "away": "HPK Hämeenlinna",
-      "score": "3-0",
+      "score": "4-0",
       "date": "2026-12-18",
       "time": "16:30",
       "utc": "2026-12-18T16:30:00+00:00",
@@ -61176,13 +61174,13 @@
       "source_id": "sofascore:16337523",
       "status": "live",
       "period": "P3",
-      "game_clock": "10:25"
+      "game_clock": "4:15"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Anadolu Efes",
       "away": "Olimpia Milano",
-      "score": "38-45",
+      "score": "45-54",
       "date": "2026-12-18",
       "time": "17:30",
       "utc": "2026-12-18T17:30:00+00:00",
@@ -61190,7 +61188,8 @@
       "attendance": null,
       "source_id": "365scores:4798522",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "6:22"
     },
     {
       "league": "liiga-2026-27",
@@ -61205,13 +61204,13 @@
       "source_id": "sofascore:16337524",
       "status": "live",
       "period": "P2",
-      "game_clock": "14:20"
+      "game_clock": "8:39"
     },
     {
       "league": "prod2-2026",
       "home": "USON Nevers",
       "away": "Provence Rugby",
-      "score": "7-15",
+      "score": "12-20",
       "date": "2026-12-18",
       "time": "18:00",
       "utc": "2026-12-18T18:00:00+00:00",
@@ -61219,14 +61218,13 @@
       "attendance": null,
       "source_id": "sofascore:16535159",
       "status": "live",
-      "period": "1H",
-      "game_clock": "30'"
+      "period": "HT"
     },
     {
       "league": "prod2-2026",
       "home": "US Oyonnax",
       "away": "Colomiers Rugby",
-      "score": "0-0",
+      "score": "0-3",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61235,13 +61233,13 @@
       "source_id": "sofascore:16535160",
       "status": "live",
       "period": "1H",
-      "game_clock": "2'"
+      "game_clock": "12'"
     },
     {
       "league": "prod2-2026",
       "home": "US Montauban",
       "away": "Nissa Rugby",
-      "score": "0-0",
+      "score": "0-5",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61250,13 +61248,13 @@
       "source_id": "sofascore:16535158",
       "status": "live",
       "period": "1H",
-      "game_clock": "4'"
+      "game_clock": "13'"
     },
     {
       "league": "prod2-2026",
       "home": "Valence Romans Drôme",
       "away": "SU Agen",
-      "score": "0-0",
+      "score": "10-0",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61265,13 +61263,13 @@
       "source_id": "sofascore:16535166",
       "status": "live",
       "period": "1H",
-      "game_clock": "3'"
+      "game_clock": "14'"
     },
     {
       "league": "prod2-2026",
       "home": "Stade Aurillacois",
       "away": "RC Narbonne",
-      "score": "0-0",
+      "score": "7-7",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61280,13 +61278,13 @@
       "source_id": "sofascore:16535157",
       "status": "live",
       "period": "1H",
-      "game_clock": "3'"
+      "game_clock": "14'"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Olympiacos BC",
       "away": "KK Partizan Mozzart Bet",
-      "score": "7-6",
+      "score": "17-18",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61295,13 +61293,13 @@
       "source_id": "365scores:4798517",
       "status": "live",
       "period": "Q1",
-      "game_clock": "6:51"
+      "game_clock": "1:00"
     },
     {
       "league": "del-2026-27",
       "home": "Adler Mannheim",
       "away": "Löwen Frankfurt",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61310,13 +61308,13 @@
       "source_id": "sofascore:16422653",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:57"
+      "game_clock": "11:15"
     },
     {
       "league": "del-2026-27",
       "home": "Eisbären Berlin",
       "away": "Nürnberg Ice Tigers",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61325,7 +61323,7 @@
       "source_id": "sofascore:16422652",
       "status": "live",
       "period": "P1",
-      "game_clock": "19:15"
+      "game_clock": "12:58"
     },
     {
       "league": "del-2026-27",
@@ -61340,13 +61338,13 @@
       "source_id": "sofascore:16422651",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:17"
+      "game_clock": "10:12"
     },
     {
       "league": "del-2026-27",
       "home": "Grizzlys Wolfsburg",
       "away": "Schwenningen Wild Wings",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61355,13 +61353,13 @@
       "source_id": "sofascore:16422656",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:40"
+      "game_clock": "10:14"
     },
     {
       "league": "del-2026-27",
       "home": "Straubing Tigers",
       "away": "Pinguins Bremerhaven",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61370,13 +61368,13 @@
       "source_id": "sofascore:16422655",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:31"
+      "game_clock": "11:16"
     },
     {
       "league": "del-2026-27",
       "home": "Iserlohn Roosters",
       "away": "EHC Red Bull München",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-18",
       "time": "18:30",
       "utc": "2026-12-18T18:30:00+00:00",
@@ -61385,7 +61383,7 @@
       "source_id": "sofascore:16422654",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:32"
+      "game_clock": "13:34"
     },
     {
       "league": "bbl-2026-27",
