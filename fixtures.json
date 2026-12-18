@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-18T21:37:15+00:00",
+  "updated": "2026-12-18T21:47:27+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6328,6 +6328,18 @@
             "highlight": null
           },
           {
+            "team": "Bath Rugby",
+            "played": 7,
+            "win": 4,
+            "draw": null,
+            "loss": 3,
+            "for": 265,
+            "against": 228,
+            "diff": 37,
+            "points": 21,
+            "highlight": null
+          },
+          {
             "team": "Saracens",
             "played": 6,
             "win": 4,
@@ -6361,18 +6373,6 @@
             "against": 188,
             "diff": 31,
             "points": 18,
-            "highlight": null
-          },
-          {
-            "team": "Bath Rugby",
-            "played": 6,
-            "win": 3,
-            "draw": null,
-            "loss": 3,
-            "for": 188,
-            "against": 211,
-            "diff": -23,
-            "points": 17,
             "highlight": null
           },
           {
@@ -6413,13 +6413,13 @@
           },
           {
             "team": "Newcastle Red Bulls",
-            "played": 6,
+            "played": 7,
             "win": 1,
             "draw": null,
-            "loss": 5,
-            "for": 142,
-            "against": 212,
-            "diff": -70,
+            "loss": 6,
+            "for": 159,
+            "against": 289,
+            "diff": -130,
             "points": 9,
             "highlight": null
           }
@@ -7663,9 +7663,9 @@
             "win": 9,
             "draw": null,
             "loss": 9,
-            "for": 1596,
-            "against": 1597,
-            "diff": -1,
+            "for": 1608,
+            "against": 1607,
+            "diff": 1,
             "points": 2,
             "highlight": null
           },
@@ -7687,9 +7687,9 @@
             "win": 8,
             "draw": null,
             "loss": 10,
-            "for": 1559,
-            "against": 1577,
-            "diff": -18,
+            "for": 1569,
+            "against": 1589,
+            "diff": -20,
             "points": 1,
             "highlight": null
           },
@@ -12986,13 +12986,13 @@
           },
           {
             "team": "CA Brive",
-            "played": 14,
+            "played": 15,
             "win": 9,
             "draw": null,
-            "loss": 5,
-            "for": 459,
-            "against": 352,
-            "diff": 107,
+            "loss": 6,
+            "for": 472,
+            "against": 369,
+            "diff": 103,
             "points": 40,
             "highlight": "#CCCCFF"
           },
@@ -13007,6 +13007,18 @@
             "diff": 86,
             "points": 40,
             "highlight": "#CCCCFF"
+          },
+          {
+            "team": "SA XV Charente",
+            "played": 15,
+            "win": 8,
+            "draw": 1,
+            "loss": 6,
+            "for": 445,
+            "against": 362,
+            "diff": 83,
+            "points": 39,
+            "highlight": null
           },
           {
             "team": "SU Agen",
@@ -13030,18 +13042,6 @@
             "against": 476,
             "diff": -110,
             "points": 37,
-            "highlight": null
-          },
-          {
-            "team": "SA XV Charente",
-            "played": 14,
-            "win": 7,
-            "draw": 1,
-            "loss": 6,
-            "for": 428,
-            "against": 349,
-            "diff": 79,
-            "points": 35,
             "highlight": null
           },
           {
@@ -61398,30 +61398,25 @@
       "league": "premiership-2026",
       "home": "Newcastle Red Bulls",
       "away": "Bath Rugby",
-      "score": "17-70",
+      "score": "17-77",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Kingston Park",
       "attendance": null,
-      "source_id": "sofascore:16662746",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "80'"
+      "source_id": "sofascore:16662746"
     },
     {
       "league": "championship-2026",
       "home": "Nottingham",
       "away": "Doncaster Knights",
-      "score": "17-45",
+      "score": "24-45",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Lady Bay",
       "attendance": null,
-      "source_id": "sofascore:16662839",
-      "status": "live",
-      "period": "2H"
+      "source_id": "sofascore:16662839"
     },
     {
       "league": "championship-2026",
@@ -61445,9 +61440,7 @@
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Hartpury Stadium",
       "attendance": null,
-      "source_id": "sofascore:16662840",
-      "status": "live",
-      "period": "2H"
+      "source_id": "sofascore:16662840"
     },
     {
       "league": "urc-2026",
@@ -61477,7 +61470,7 @@
       "league": "euroleague-2026-27",
       "home": "Barcelona",
       "away": "Virtus Bologna",
-      "score": "85-89",
+      "score": "92-103",
       "date": "2026-12-18",
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
@@ -61486,7 +61479,7 @@
       "source_id": "365scores:4798521",
       "status": "live",
       "period": "Q4",
-      "game_clock": "5:22"
+      "game_clock": "1:33"
     },
     {
       "league": "prod2-2026",
@@ -61498,16 +61491,13 @@
       "utc": "2026-12-18T20:00:00+00:00",
       "venue": "Stade Amedée-Domenech",
       "attendance": null,
-      "source_id": "sofascore:16535153",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "76'"
+      "source_id": "sofascore:16535153"
     },
     {
       "league": "prod2-2026",
       "home": "AS Béziers Hérault",
       "away": "Biarritz Olympique",
-      "score": "17-28",
+      "score": "22-28",
       "date": "2026-12-18",
       "time": "20:00",
       "utc": "2026-12-18T20:00:00+00:00",
@@ -61516,7 +61506,7 @@
       "source_id": "sofascore:16535155",
       "status": "live",
       "period": "2H",
-      "game_clock": "75'"
+      "game_clock": "80'"
     },
     {
       "league": "khl-2026-27",
