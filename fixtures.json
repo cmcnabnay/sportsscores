@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T17:07:13+00:00",
+  "updated": "2026-12-19T17:21:31+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5207,27 +5207,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Pallacanestro Varese",
-            "played": 12,
-            "win": 9,
-            "draw": null,
-            "loss": 3,
-            "for": 1065,
-            "against": 983,
-            "diff": 82,
-            "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Napoli Basket",
             "played": 12,
-            "win": 9,
+            "win": 10,
             "draw": null,
-            "loss": 3,
-            "for": 1051,
-            "against": 1005,
-            "diff": 46,
-            "points": 18,
+            "loss": 2,
+            "for": 1066,
+            "against": 1012,
+            "diff": 54,
+            "points": 20,
             "highlight": "#BBF3BB"
           },
           {
@@ -5239,6 +5227,18 @@
             "for": 973,
             "against": 873,
             "diff": 100,
+            "points": 16,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Pallacanestro Varese",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 1072,
+            "against": 998,
+            "diff": 74,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -5978,7 +5978,7 @@
             "for": 1051,
             "against": 989,
             "diff": 62,
-            "points": 17,
+            "points": 16,
             "highlight": "#FFFFBB"
           },
           {
@@ -6019,14 +6019,14 @@
           },
           {
             "team": "UCAM Murcia",
-            "played": 12,
-            "win": 6,
+            "played": 13,
+            "win": 7,
             "draw": null,
             "loss": 6,
-            "for": 1080,
-            "against": 1069,
-            "diff": 11,
-            "points": 12,
+            "for": 1105,
+            "against": 1089,
+            "diff": 16,
+            "points": 14,
             "highlight": null
           },
           {
@@ -6074,7 +6074,7 @@
             "for": 1071,
             "against": 1174,
             "diff": -103,
-            "points": 11,
+            "points": 10,
             "highlight": null
           },
           {
@@ -6103,13 +6103,13 @@
           },
           {
             "team": "San Pablo Burgos",
-            "played": 12,
+            "played": 13,
             "win": 3,
             "draw": null,
-            "loss": 9,
-            "for": 1069,
-            "against": 1129,
-            "diff": -60,
+            "loss": 10,
+            "for": 1089,
+            "against": 1154,
+            "diff": -65,
             "points": 7,
             "highlight": null
           },
@@ -6134,7 +6134,7 @@
             "for": 1051,
             "against": 1203,
             "diff": -152,
-            "points": 3,
+            "points": 2,
             "highlight": "#FFBBBB"
           }
         ],
@@ -6305,13 +6305,13 @@
         "rows": [
           {
             "team": "Leicester Tigers",
-            "played": 6,
+            "played": 7,
             "win": 5,
             "draw": null,
-            "loss": 1,
-            "for": 182,
-            "against": 141,
-            "diff": 41,
+            "loss": 2,
+            "for": 206,
+            "against": 172,
+            "diff": 34,
             "points": 26,
             "highlight": null
           },
@@ -6376,6 +6376,18 @@
             "highlight": null
           },
           {
+            "team": "Sale Sharks",
+            "played": 7,
+            "win": 3,
+            "draw": 1,
+            "loss": 3,
+            "for": 166,
+            "against": 183,
+            "diff": -17,
+            "points": 17,
+            "highlight": null
+          },
+          {
             "team": "Harlequins",
             "played": 6,
             "win": 2,
@@ -6385,18 +6397,6 @@
             "against": 184,
             "diff": -51,
             "points": 14,
-            "highlight": null
-          },
-          {
-            "team": "Sale Sharks",
-            "played": 6,
-            "win": 2,
-            "draw": 1,
-            "loss": 3,
-            "for": 135,
-            "against": 159,
-            "diff": -24,
-            "points": 13,
             "highlight": null
           },
           {
@@ -6487,7 +6487,7 @@
             "for": 989,
             "against": 965,
             "diff": 24,
-            "points": 2,
+            "points": 0,
             "highlight": "#BBF3BB"
           },
           {
@@ -6504,14 +6504,14 @@
           },
           {
             "team": "Chalon-sur-Saône",
-            "played": 11,
-            "win": 6,
+            "played": 12,
+            "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 1032,
-            "against": 949,
-            "diff": 83,
-            "points": 0,
+            "for": 1053,
+            "against": 964,
+            "diff": 89,
+            "points": 2,
             "highlight": "#FFFFBB"
           },
           {
@@ -6559,19 +6559,19 @@
             "for": 991,
             "against": 1013,
             "diff": -22,
-            "points": 1,
+            "points": 0,
             "highlight": null
           },
           {
-            "team": "Boulazac",
-            "played": 11,
-            "win": 3,
+            "team": "Saint Quentin",
+            "played": 13,
+            "win": 4,
             "draw": null,
-            "loss": 8,
-            "for": 889,
-            "against": 950,
-            "diff": -61,
-            "points": 0,
+            "loss": 9,
+            "for": 1053,
+            "against": 1164,
+            "diff": -111,
+            "points": 2,
             "highlight": null
           },
           {
@@ -6599,27 +6599,27 @@
             "highlight": null
           },
           {
-            "team": "Saint Quentin",
+            "team": "Boulazac",
             "played": 12,
             "win": 3,
             "draw": null,
             "loss": 9,
-            "for": 1035,
-            "against": 1150,
-            "diff": -115,
-            "points": 0,
+            "for": 903,
+            "against": 968,
+            "diff": -65,
+            "points": 1,
             "highlight": "#FFCCCC"
           },
           {
             "team": "Pau-orthez",
-            "played": 11,
+            "played": 12,
             "win": 2,
             "draw": null,
-            "loss": 9,
-            "for": 877,
-            "against": 973,
-            "diff": -96,
-            "points": 0,
+            "loss": 10,
+            "for": 892,
+            "against": 994,
+            "diff": -102,
+            "points": 1,
             "highlight": "#FFBBBB"
           }
         ],
@@ -13142,13 +13142,13 @@
         "rows": [
           {
             "team": "Ealing Trailfinders",
-            "played": 11,
+            "played": 12,
             "win": 10,
             "draw": null,
-            "loss": 1,
-            "for": 489,
-            "against": 280,
-            "diff": 209,
+            "loss": 2,
+            "for": 506,
+            "against": 302,
+            "diff": 204,
             "points": 48,
             "highlight": "#BBF3BB"
           },
@@ -13177,6 +13177,18 @@
             "highlight": "#DDFCDD"
           },
           {
+            "team": "Rotherham Titans",
+            "played": 12,
+            "win": 9,
+            "draw": null,
+            "loss": 3,
+            "for": 356,
+            "against": 367,
+            "diff": -11,
+            "points": 39,
+            "highlight": "#DDFCDD"
+          },
+          {
             "team": "Cornish Pirates",
             "played": 12,
             "win": 8,
@@ -13186,18 +13198,6 @@
             "against": 343,
             "diff": 101,
             "points": 37,
-            "highlight": "#DDFCDD"
-          },
-          {
-            "team": "Rotherham Titans",
-            "played": 11,
-            "win": 8,
-            "draw": null,
-            "loss": 3,
-            "for": 334,
-            "against": 350,
-            "diff": -16,
-            "points": 35,
             "highlight": "#DDFCDD"
           },
           {
@@ -61716,22 +61716,19 @@
       "league": "urc-2026",
       "home": "Cardiff Rugby",
       "away": "Dragons",
-      "score": "26-13",
+      "score": "26-15",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Cardiff Arms Park",
       "attendance": null,
-      "source_id": "sofascore:16527502",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "80'"
+      "source_id": "sofascore:16527502"
     },
     {
       "league": "liiga-2026-27",
       "home": "Rauman Lukko",
       "away": "Tampereen Ilves",
-      "score": "2-1",
+      "score": "3-1",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61739,7 +61736,8 @@
       "attendance": null,
       "source_id": "sofascore:16337528",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "16:19"
     },
     {
       "league": "liiga-2026-27",
@@ -61754,7 +61752,7 @@
       "source_id": "sofascore:16337526",
       "status": "live",
       "period": "P3",
-      "game_clock": "16:05"
+      "game_clock": "10:18"
     },
     {
       "league": "liiga-2026-27",
@@ -61769,7 +61767,7 @@
       "source_id": "sofascore:16337529",
       "status": "live",
       "period": "P3",
-      "game_clock": "18:04"
+      "game_clock": "12:48"
     },
     {
       "league": "liiga-2026-27",
@@ -61784,7 +61782,7 @@
       "source_id": "sofascore:16337525",
       "status": "live",
       "period": "P3",
-      "game_clock": "15:02"
+      "game_clock": "12:09"
     },
     {
       "league": "liiga-2026-27",
@@ -61798,13 +61796,14 @@
       "attendance": null,
       "source_id": "sofascore:16337530",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "14:56"
     },
     {
       "league": "liiga-2026-27",
       "home": "KooKoo Kouvola",
       "away": "Lahti Pelicans",
-      "score": "1-1",
+      "score": "2-2",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61813,28 +61812,25 @@
       "source_id": "sofascore:16337527",
       "status": "live",
       "period": "P3",
-      "game_clock": "18:18"
+      "game_clock": "13:13"
     },
     {
       "league": "premiership-2026",
       "home": "Leicester Tigers",
       "away": "Sale Sharks",
-      "score": "17-31",
+      "score": "24-31",
       "date": "2026-12-19",
       "time": "15:05",
       "utc": "2026-12-19T15:05:00+00:00",
       "venue": "Welford Road Stadium",
       "attendance": null,
-      "source_id": "sofascore:16662737",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "77'"
+      "source_id": "sofascore:16662737"
     },
     {
       "league": "top14-2026",
       "home": "La Rochelle",
       "away": "Castres Olympique",
-      "score": "0-20",
+      "score": "0-25",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
@@ -61843,13 +61839,13 @@
       "source_id": "sofascore:16534999",
       "status": "live",
       "period": "2H",
-      "game_clock": "61'"
+      "game_clock": "72'"
     },
     {
       "league": "top14-2026",
       "home": "Clermont Auvergne",
       "away": "Montpellier Herault",
-      "score": "10-9",
+      "score": "20-9",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
@@ -61858,7 +61854,7 @@
       "source_id": "sofascore:16534996",
       "status": "live",
       "period": "2H",
-      "game_clock": "60'"
+      "game_clock": "68'"
     },
     {
       "league": "top14-2026",
@@ -61873,13 +61869,13 @@
       "source_id": "sofascore:16535002",
       "status": "live",
       "period": "2H",
-      "game_clock": "62'"
+      "game_clock": "73'"
     },
     {
       "league": "top14-2026",
       "home": "Bayonne",
       "away": "Perpignan",
-      "score": "47-20",
+      "score": "61-27",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
@@ -61888,13 +61884,13 @@
       "source_id": "sofascore:16534994",
       "status": "live",
       "period": "2H",
-      "game_clock": "59'"
+      "game_clock": "73'"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Napoli Basket",
       "away": "Pallacanestro Varese",
-      "score": "47-51",
+      "score": "52-55",
       "date": "2026-12-19",
       "time": "16:00",
       "utc": "2026-12-19T16:00:00+00:00",
@@ -61902,7 +61898,8 @@
       "attendance": null,
       "source_id": "365scores:4810633",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "6:48"
     },
     {
       "league": "urc-2026",
@@ -61920,73 +61917,91 @@
       "league": "liga-acb-2026-27",
       "home": "UCAM Murcia",
       "away": "San Pablo Burgos",
-      "score": null,
+      "score": "13-15",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
       "venue": "Palacio de Deportes de Murcia",
       "attendance": null,
-      "source_id": "365scores:4819986"
+      "source_id": "365scores:4819986",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "4:46"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Pau-orthez",
       "away": "Chalon-sur-Saône",
-      "score": null,
+      "score": "4-9",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
       "venue": "Palais des Sports",
       "attendance": null,
-      "source_id": "365scores:4846980"
+      "source_id": "365scores:4846980",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "6:54"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Boulazac",
       "away": "Saint Quentin",
-      "score": null,
+      "score": "8-9",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
       "venue": "Le Palio",
       "attendance": null,
-      "source_id": "365scores:4846975"
+      "source_id": "365scores:4846975",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "6:15"
     },
     {
       "league": "shl-2026-27",
       "home": "Timrå IK",
       "away": "IF Björklöven",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
       "venue": "SCA Arena",
       "attendance": null,
-      "source_id": "sofascore:16230871"
+      "source_id": "sofascore:16230871",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:50"
     },
     {
       "league": "shl-2026-27",
       "home": "Malmö Redhawks",
       "away": "Skellefteå AIK",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
       "venue": "Malmö Arena",
       "attendance": null,
-      "source_id": "sofascore:16230868"
+      "source_id": "sofascore:16230868",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "13:44"
     },
     {
       "league": "shl-2026-27",
       "home": "Linköping HC",
       "away": "Örebro HK",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
       "venue": "Saab Arena",
       "attendance": null,
-      "source_id": "sofascore:16230869"
+      "source_id": "sofascore:16230869",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:31"
     },
     {
       "league": "premiership-2026",
@@ -65968,7 +65983,7 @@
       "date": "2027-01-02",
       "time": "17:00",
       "utc": "2027-01-02T17:00:00+00:00",
-      "venue": null,
+      "venue": "Multiusos Fontes do Sar",
       "attendance": null,
       "source_id": "365scores:4820729"
     },
