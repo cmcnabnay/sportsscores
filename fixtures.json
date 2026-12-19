@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T18:39:26+00:00",
+  "updated": "2026-12-19T18:50:31+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3518,6 +3518,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Brose Bamberg",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1027,
+            "against": 998,
+            "diff": 29,
+            "points": 14,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Alba Berlin",
             "played": 12,
             "win": 7,
@@ -3542,18 +3554,6 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Brose Bamberg",
-            "played": 12,
-            "win": 6,
-            "draw": null,
-            "loss": 6,
-            "for": 1011,
-            "against": 991,
-            "diff": 20,
-            "points": 12,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "SC Rasta Vechta",
             "played": 11,
             "win": 5,
@@ -3571,8 +3571,8 @@
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 1034,
-            "against": 1002,
+            "for": 1046,
+            "against": 1014,
             "diff": 32,
             "points": 10,
             "highlight": null
@@ -3602,18 +3602,6 @@
             "highlight": null
           },
           {
-            "team": "Phoenix Hagen",
-            "played": 12,
-            "win": 4,
-            "draw": null,
-            "loss": 8,
-            "for": 982,
-            "against": 1057,
-            "diff": -75,
-            "points": 8,
-            "highlight": null
-          },
-          {
             "team": "Hamburg Towers",
             "played": 12,
             "win": 4,
@@ -3631,10 +3619,22 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 858,
-            "against": 984,
+            "for": 870,
+            "against": 996,
             "diff": -126,
             "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "Phoenix Hagen",
+            "played": 12,
+            "win": 3,
+            "draw": null,
+            "loss": 9,
+            "for": 989,
+            "against": 1073,
+            "diff": -84,
+            "points": 6,
             "highlight": null
           },
           {
@@ -6023,9 +6023,9 @@
             "win": 7,
             "draw": null,
             "loss": 6,
-            "for": 1162,
-            "against": 1142,
-            "diff": 20,
+            "for": 1172,
+            "against": 1146,
+            "diff": 26,
             "points": 14,
             "highlight": null
           },
@@ -6047,9 +6047,9 @@
             "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 1056,
-            "against": 1026,
-            "diff": 30,
+            "for": 1074,
+            "against": 1043,
+            "diff": 31,
             "points": 12,
             "highlight": null
           },
@@ -6095,9 +6095,9 @@
             "win": 4,
             "draw": null,
             "loss": 9,
-            "for": 1062,
-            "against": 1072,
-            "diff": -10,
+            "for": 1079,
+            "against": 1090,
+            "diff": -11,
             "points": 9,
             "highlight": null
           },
@@ -6107,9 +6107,9 @@
             "win": 3,
             "draw": null,
             "loss": 10,
-            "for": 1142,
-            "against": 1211,
-            "diff": -69,
+            "for": 1146,
+            "against": 1221,
+            "diff": -75,
             "points": 7,
             "highlight": null
           },
@@ -6508,9 +6508,9 @@
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 1103,
-            "against": 1029,
-            "diff": 74,
+            "for": 1107,
+            "against": 1039,
+            "diff": 68,
             "points": 1,
             "highlight": "#FFFFBB"
           },
@@ -6532,8 +6532,8 @@
             "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 1018,
-            "against": 1079,
+            "for": 1021,
+            "against": 1082,
             "diff": -61,
             "points": 1,
             "highlight": "#FFFFBB"
@@ -6568,9 +6568,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 971,
-            "against": 1024,
-            "diff": -53,
+            "for": 984,
+            "against": 1034,
+            "diff": -50,
             "points": 2,
             "highlight": null
           },
@@ -6580,8 +6580,8 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 959,
-            "against": 1051,
+            "for": 962,
+            "against": 1054,
             "diff": -92,
             "points": 2,
             "highlight": null
@@ -6604,9 +6604,9 @@
             "win": 3,
             "draw": null,
             "loss": 9,
-            "for": 957,
-            "against": 1044,
-            "diff": -87,
+            "for": 967,
+            "against": 1048,
+            "diff": -81,
             "points": 2,
             "highlight": "#FFCCCC"
           },
@@ -6616,9 +6616,9 @@
             "win": 3,
             "draw": null,
             "loss": 10,
-            "for": 1109,
-            "against": 1232,
-            "diff": -123,
+            "for": 1119,
+            "against": 1245,
+            "diff": -126,
             "points": 1,
             "highlight": "#FFBBBB"
           }
@@ -61888,7 +61888,7 @@
       "league": "liga-acb-2026-27",
       "home": "UCAM Murcia",
       "away": "San Pablo Burgos",
-      "score": "79-70",
+      "score": "92-77",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
@@ -61897,13 +61897,13 @@
       "source_id": "365scores:4819986",
       "status": "live",
       "period": "Q4",
-      "game_clock": "7:07"
+      "game_clock": "3:46"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Pau-orthez",
       "away": "Chalon-sur-Saône",
-      "score": "78-67",
+      "score": "88-73",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
@@ -61912,13 +61912,13 @@
       "source_id": "365scores:4846980",
       "status": "live",
       "period": "Q4",
-      "game_clock": "9:49"
+      "game_clock": "6:15"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Boulazac",
       "away": "Saint Quentin",
-      "score": "79-72",
+      "score": "95-84",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
@@ -61927,7 +61927,7 @@
       "source_id": "365scores:4846975",
       "status": "live",
       "period": "Q4",
-      "game_clock": "5:21"
+      "game_clock": "0:57"
     },
     {
       "league": "shl-2026-27",
@@ -61941,7 +61941,8 @@
       "attendance": null,
       "source_id": "sofascore:16230871",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "17:31"
     },
     {
       "league": "shl-2026-27",
@@ -61955,7 +61956,8 @@
       "attendance": null,
       "source_id": "sofascore:16230868",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "18:12"
     },
     {
       "league": "shl-2026-27",
@@ -61984,13 +61986,13 @@
       "source_id": "sofascore:16662738",
       "status": "live",
       "period": "2H",
-      "game_clock": "43'"
+      "game_clock": "53'"
     },
     {
       "league": "urc-2026",
       "home": "Leinster",
       "away": "Glasgow Warriors",
-      "score": "22-7",
+      "score": "32-7",
       "date": "2026-12-19",
       "time": "17:30",
       "utc": "2026-12-19T17:30:00+00:00",
@@ -61999,13 +62001,13 @@
       "source_id": "sofascore:16527506",
       "status": "live",
       "period": "2H",
-      "game_clock": "49'"
+      "game_clock": "60'"
     },
     {
       "league": "bbl-2026-27",
       "home": "Bv Chemnitz 99",
       "away": "Baskets Oldenburg",
-      "score": "46-35",
+      "score": "58-46",
       "date": "2026-12-19",
       "time": "17:30",
       "utc": "2026-12-19T17:30:00+00:00",
@@ -62014,13 +62016,13 @@
       "source_id": "365scores:4809091",
       "status": "live",
       "period": "Q3",
-      "game_clock": "8:25"
+      "game_clock": "3:16"
     },
     {
       "league": "bbl-2026-27",
       "home": "Brose Bamberg",
       "away": "Phoenix Hagen",
-      "score": "58-61",
+      "score": "74-68",
       "date": "2026-12-19",
       "time": "17:30",
       "utc": "2026-12-19T17:30:00+00:00",
@@ -62028,14 +62030,13 @@
       "attendance": null,
       "source_id": "365scores:4811134",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "4:21"
+      "period": "Q3"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Gravelines",
       "away": "Cholet",
-      "score": "49-41",
+      "score": "52-42",
       "date": "2026-12-19",
       "time": "17:30",
       "utc": "2026-12-19T17:30:00+00:00",
@@ -62043,13 +62044,14 @@
       "attendance": null,
       "source_id": "365scores:4846977",
       "status": "live",
-      "period": "Q2"
+      "period": "Q3",
+      "game_clock": "8:10"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Unicaja Málaga",
       "away": "Joventut de Badalona",
-      "score": "11-6",
+      "score": "29-23",
       "date": "2026-12-19",
       "time": "18:30",
       "utc": "2026-12-19T18:30:00+00:00",
@@ -62058,7 +62060,7 @@
       "source_id": "365scores:4819985",
       "status": "live",
       "period": "Q1",
-      "game_clock": "6:45"
+      "game_clock": "0:10"
     },
     {
       "league": "bbl-2026-27",
