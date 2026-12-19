@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T21:10:26+00:00",
+  "updated": "2026-12-19T21:21:22+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3547,9 +3547,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 1008,
+            "for": 1010,
             "against": 1002,
-            "diff": 6,
+            "diff": 8,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -3584,8 +3584,8 @@
             "draw": null,
             "loss": 8,
             "for": 1005,
-            "against": 1037,
-            "diff": -32,
+            "against": 1039,
+            "diff": -34,
             "points": 8,
             "highlight": null
           },
@@ -5308,9 +5308,9 @@
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 1011,
-            "against": 1025,
-            "diff": -14,
+            "for": 1018,
+            "against": 1039,
+            "diff": -21,
             "points": 12,
             "highlight": null
           },
@@ -5380,9 +5380,9 @@
             "win": 0,
             "draw": null,
             "loss": 12,
-            "for": 933,
-            "against": 1079,
-            "diff": -146,
+            "for": 947,
+            "against": 1086,
+            "diff": -139,
             "points": 0,
             "highlight": "#FFBBBB"
           }
@@ -6030,18 +6030,6 @@
             "highlight": null
           },
           {
-            "team": "Breogán",
-            "played": 13,
-            "win": 7,
-            "draw": null,
-            "loss": 6,
-            "for": 1292,
-            "against": 1293,
-            "diff": -1,
-            "points": 14,
-            "highlight": null
-          },
-          {
             "team": "Unicaja Málaga",
             "played": 13,
             "win": 6,
@@ -6051,6 +6039,18 @@
             "against": 1118,
             "diff": 42,
             "points": 12,
+            "highlight": null
+          },
+          {
+            "team": "Breogán",
+            "played": 13,
+            "win": 6,
+            "draw": null,
+            "loss": 7,
+            "for": 1301,
+            "against": 1312,
+            "diff": -11,
+            "points": 13,
             "highlight": null
           },
           {
@@ -6116,13 +6116,13 @@
           {
             "team": "Forca Lleida",
             "played": 13,
-            "win": 2,
+            "win": 3,
             "draw": null,
-            "loss": 11,
-            "for": 1128,
-            "against": 1275,
-            "diff": -147,
-            "points": 5,
+            "loss": 10,
+            "for": 1147,
+            "against": 1284,
+            "diff": -137,
+            "points": 6,
             "highlight": "#FFBBBB"
           },
           {
@@ -6508,9 +6508,9 @@
             "win": 7,
             "draw": null,
             "loss": 6,
-            "for": 1080,
-            "against": 1119,
-            "diff": -39,
+            "for": 1089,
+            "against": 1131,
+            "diff": -42,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6544,9 +6544,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 1036,
-            "against": 1076,
-            "diff": -40,
+            "for": 1048,
+            "against": 1085,
+            "diff": -37,
             "points": 1,
             "highlight": "#FFFFBB"
           },
@@ -62021,16 +62021,13 @@
       "league": "bbl-2026-27",
       "home": "Wurzburg Baskets",
       "away": "Mitteldeutscher",
-      "score": "95-96",
+      "score": "95-98",
       "date": "2026-12-19",
       "time": "19:00",
       "utc": "2026-12-19T19:00:00+00:00",
       "venue": "Tectake Arena",
       "attendance": null,
-      "source_id": "365scores:4809092",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:03"
+      "source_id": "365scores:4809092"
     },
     {
       "league": "lega-a-2026-27",
@@ -62072,7 +62069,7 @@
       "league": "lega-a-2026-27",
       "home": "Pallacanestro Cantù",
       "away": "Dolomiti Energia Trento",
-      "score": "73-82",
+      "score": "85-89",
       "date": "2026-12-19",
       "time": "19:30",
       "utc": "2026-12-19T19:30:00+00:00",
@@ -62081,13 +62078,13 @@
       "source_id": "365scores:4810636",
       "status": "live",
       "period": "Q4",
-      "game_clock": "3:45"
+      "game_clock": "1:15"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "JL Bourg",
       "away": "Strasbourg",
-      "score": "64-74",
+      "score": "79-83",
       "date": "2026-12-19",
       "time": "19:30",
       "utc": "2026-12-19T19:30:00+00:00",
@@ -62096,13 +62093,13 @@
       "source_id": "365scores:4846976",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:31"
+      "game_clock": "1:37"
     },
     {
       "league": "urc-2026",
       "home": "Connacht",
       "away": "Edinburgh",
-      "score": "24-28",
+      "score": "31-28",
       "date": "2026-12-19",
       "time": "19:45",
       "utc": "2026-12-19T19:45:00+00:00",
@@ -62111,13 +62108,13 @@
       "source_id": "sofascore:16527512",
       "status": "live",
       "period": "2H",
-      "game_clock": "64'"
+      "game_clock": "74'"
     },
     {
       "league": "top14-2026",
       "home": "Stade Francais Paris",
       "away": "Stade Toulousain",
-      "score": "24-14",
+      "score": "29-14",
       "date": "2026-12-19",
       "time": "20:00",
       "utc": "2026-12-19T20:00:00+00:00",
@@ -62126,13 +62123,13 @@
       "source_id": "sofascore:16534998",
       "status": "live",
       "period": "2H",
-      "game_clock": "44'"
+      "game_clock": "54'"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Forca Lleida",
       "away": "Breogán",
-      "score": "43-42",
+      "score": "59-53",
       "date": "2026-12-19",
       "time": "20:00",
       "utc": "2026-12-19T20:00:00+00:00",
@@ -62141,7 +62138,7 @@
       "source_id": "365scores:4819987",
       "status": "live",
       "period": "Q3",
-      "game_clock": "9:52"
+      "game_clock": "5:09"
     },
     {
       "league": "khl-2026-27",
