@@ -1457,7 +1457,9 @@ function recordSofascoreEvent(m, e) {
 }
 
 async function fetchSofascoreJson(path) {
-  const r = await fetch(SOFASCORE_API + path, { cache: 'no-store' });
+  // SofaScore answers 403 to any request whose Referer is another site, so
+  // send none - otherwise every live poll from this page is refused.
+  const r = await fetch(SOFASCORE_API + path, { cache: 'no-store', referrerPolicy: 'no-referrer' });
   if (!r.ok) throw new Error(`SofaScore: HTTP ${r.status}`);
   return r.json();
 }
