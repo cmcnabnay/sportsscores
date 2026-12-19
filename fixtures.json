@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T20:26:32+00:00",
+  "updated": "2026-12-19T20:37:29+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3547,9 +3547,9 @@
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 980,
-            "against": 976,
-            "diff": 4,
+            "for": 984,
+            "against": 983,
+            "diff": 1,
             "points": 12,
             "highlight": "#BBF3FF"
           },
@@ -3571,9 +3571,9 @@
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 979,
-            "against": 1009,
-            "diff": -30,
+            "for": 986,
+            "against": 1013,
+            "diff": -27,
             "points": 10,
             "highlight": null
           },
@@ -5291,39 +5291,27 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Amici Pallacanestro Udinese",
+            "played": 12,
+            "win": 6,
+            "draw": null,
+            "loss": 6,
+            "for": 950,
+            "against": 960,
+            "diff": -10,
+            "points": 12,
+            "highlight": null
+          },
+          {
             "team": "Dolomiti Energia Trento",
             "played": 12,
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 973,
-            "against": 993,
+            "for": 981,
+            "against": 1001,
             "diff": -20,
             "points": 12,
-            "highlight": null
-          },
-          {
-            "team": "Amici Pallacanestro Udinese",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 937,
-            "against": 955,
-            "diff": -18,
-            "points": 10,
-            "highlight": null
-          },
-          {
-            "team": "Derthona Basket Tortona",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 1003,
-            "against": 1053,
-            "diff": -50,
-            "points": 10,
             "highlight": null
           },
           {
@@ -5339,15 +5327,39 @@
             "highlight": null
           },
           {
-            "team": "BC Roma SPQR",
+            "team": "Derthona Basket Tortona",
             "played": 12,
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 1127,
-            "against": 1132,
-            "diff": -5,
+            "for": 1008,
+            "against": 1066,
+            "diff": -58,
             "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "Scafati",
+            "played": 12,
+            "win": 4,
+            "draw": null,
+            "loss": 8,
+            "for": 985,
+            "against": 1065,
+            "diff": -80,
+            "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "BC Roma SPQR",
+            "played": 12,
+            "win": 3,
+            "draw": null,
+            "loss": 9,
+            "for": 1132,
+            "against": 1145,
+            "diff": -13,
+            "points": 6,
             "highlight": null
           },
           {
@@ -5360,18 +5372,6 @@
             "against": 943,
             "diff": -40,
             "points": 6,
-            "highlight": null
-          },
-          {
-            "team": "Scafati",
-            "played": 12,
-            "win": 3,
-            "draw": null,
-            "loss": 9,
-            "for": 972,
-            "against": 1060,
-            "diff": -88,
-            "points": 6,
             "highlight": "#FFBBBB"
           },
           {
@@ -5380,8 +5380,8 @@
             "win": 0,
             "draw": null,
             "loss": 12,
-            "for": 901,
-            "against": 1041,
+            "for": 909,
+            "against": 1049,
             "diff": -140,
             "points": 0,
             "highlight": "#FFBBBB"
@@ -6047,9 +6047,9 @@
             "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 1276,
-            "against": 1281,
-            "diff": -5,
+            "for": 1282,
+            "against": 1285,
+            "diff": -3,
             "points": 13,
             "highlight": null
           },
@@ -6119,9 +6119,9 @@
             "win": 3,
             "draw": null,
             "loss": 10,
-            "for": 1116,
-            "against": 1259,
-            "diff": -143,
+            "for": 1120,
+            "against": 1265,
+            "diff": -145,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -6508,9 +6508,9 @@
             "win": 7,
             "draw": null,
             "loss": 6,
-            "for": 1052,
-            "against": 1090,
-            "diff": -38,
+            "for": 1054,
+            "against": 1095,
+            "diff": -41,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6544,9 +6544,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 1007,
-            "against": 1048,
-            "diff": -41,
+            "for": 1012,
+            "against": 1050,
+            "diff": -38,
             "points": 1,
             "highlight": "#FFFFBB"
           },
@@ -62021,7 +62021,7 @@
       "league": "bbl-2026-27",
       "home": "Wurzburg Baskets",
       "away": "Mitteldeutscher",
-      "score": "66-68",
+      "score": "76-72",
       "date": "2026-12-19",
       "time": "19:00",
       "utc": "2026-12-19T19:00:00+00:00",
@@ -62029,14 +62029,14 @@
       "attendance": null,
       "source_id": "365scores:4809092",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "1:01"
+      "period": "Q4",
+      "game_clock": "8:00"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Amici Pallacanestro Udinese",
       "away": "BC Roma SPQR",
-      "score": "50-53",
+      "score": "60-58",
       "date": "2026-12-19",
       "time": "19:00",
       "utc": "2026-12-19T19:00:00+00:00",
@@ -62044,14 +62044,14 @@
       "attendance": null,
       "source_id": "365scores:4810637",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "1:13"
+      "period": "Q4",
+      "game_clock": "7:34"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Derthona Basket Tortona",
       "away": "Scafati",
-      "score": "69-63",
+      "score": "74-76",
       "date": "2026-12-19",
       "time": "19:00",
       "utc": "2026-12-19T19:00:00+00:00",
@@ -62059,13 +62059,14 @@
       "attendance": null,
       "source_id": "365scores:4814663",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "4:30"
     },
     {
       "league": "urc-2026",
       "home": "Sharks",
       "away": "Bulls",
-      "score": "0-20",
+      "score": "14-20",
       "date": "2026-12-19",
       "time": "19:05",
       "utc": "2026-12-19T19:05:00+00:00",
@@ -62074,13 +62075,13 @@
       "source_id": "sofascore:16527517",
       "status": "live",
       "period": "2H",
-      "game_clock": "55'"
+      "game_clock": "64'"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Pallacanestro Cantù",
       "away": "Dolomiti Energia Trento",
-      "score": "42-44",
+      "score": "49-52",
       "date": "2026-12-19",
       "time": "19:30",
       "utc": "2026-12-19T19:30:00+00:00",
@@ -62088,13 +62089,14 @@
       "attendance": null,
       "source_id": "365scores:4810636",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "7:10"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "JL Bourg",
       "away": "Strasbourg",
-      "score": "38-46",
+      "score": "42-46",
       "date": "2026-12-19",
       "time": "19:30",
       "utc": "2026-12-19T19:30:00+00:00",
@@ -62102,13 +62104,14 @@
       "attendance": null,
       "source_id": "365scores:4846976",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "8:39"
     },
     {
       "league": "urc-2026",
       "home": "Connacht",
       "away": "Edinburgh",
-      "score": "17-7",
+      "score": "17-14",
       "date": "2026-12-19",
       "time": "19:45",
       "utc": "2026-12-19T19:45:00+00:00",
@@ -62116,8 +62119,7 @@
       "attendance": null,
       "source_id": "sofascore:16527512",
       "status": "live",
-      "period": "1H",
-      "game_clock": "35'"
+      "period": "HT"
     },
     {
       "league": "top14-2026",
@@ -62132,13 +62134,13 @@
       "source_id": "sofascore:16534998",
       "status": "live",
       "period": "1H",
-      "game_clock": "18'"
+      "game_clock": "28'"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Forca Lleida",
       "away": "Breogán",
-      "score": "28-25",
+      "score": "35-34",
       "date": "2026-12-19",
       "time": "20:00",
       "utc": "2026-12-19T20:00:00+00:00",
@@ -62147,7 +62149,7 @@
       "source_id": "365scores:4819987",
       "status": "live",
       "period": "Q2",
-      "game_clock": "9:43"
+      "game_clock": "5:34"
     },
     {
       "league": "khl-2026-27",
