@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T19:44:34+00:00",
+  "updated": "2026-12-19T19:55:12+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3547,9 +3547,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 949,
-            "against": 936,
-            "diff": 13,
+            "for": 958,
+            "against": 949,
+            "diff": 9,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -3583,9 +3583,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 939,
-            "against": 978,
-            "diff": -39,
+            "for": 952,
+            "against": 987,
+            "diff": -35,
             "points": 8,
             "highlight": null
           },
@@ -5267,6 +5267,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Amici Pallacanestro Udinese",
+            "played": 12,
+            "win": 6,
+            "draw": null,
+            "loss": 6,
+            "for": 930,
+            "against": 933,
+            "diff": -3,
+            "points": 12,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Reyer Venezia",
             "played": 11,
             "win": 6,
@@ -5274,18 +5286,6 @@
             "loss": 5,
             "for": 960,
             "against": 967,
-            "diff": -7,
-            "points": 12,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Amici Pallacanestro Udinese",
-            "played": 12,
-            "win": 6,
-            "draw": null,
-            "loss": 6,
-            "for": 926,
-            "against": 933,
             "diff": -7,
             "points": 12,
             "highlight": "#BBF3BB"
@@ -5308,9 +5308,9 @@
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 941,
-            "against": 962,
-            "diff": -21,
+            "for": 955,
+            "against": 971,
+            "diff": -16,
             "points": 12,
             "highlight": null
           },
@@ -5320,8 +5320,8 @@
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 977,
-            "against": 1027,
+            "for": 979,
+            "against": 1029,
             "diff": -50,
             "points": 10,
             "highlight": null
@@ -5345,8 +5345,8 @@
             "draw": null,
             "loss": 9,
             "for": 1105,
-            "against": 1121,
-            "diff": -16,
+            "against": 1125,
+            "diff": -20,
             "points": 6,
             "highlight": null
           },
@@ -5368,8 +5368,8 @@
             "win": 3,
             "draw": null,
             "loss": 9,
-            "for": 946,
-            "against": 1034,
+            "for": 948,
+            "against": 1036,
             "diff": -88,
             "points": 6,
             "highlight": "#FFBBBB"
@@ -5380,9 +5380,9 @@
             "win": 0,
             "draw": null,
             "loss": 12,
-            "for": 870,
-            "against": 1009,
-            "diff": -139,
+            "for": 879,
+            "against": 1023,
+            "diff": -144,
             "points": 0,
             "highlight": "#FFBBBB"
           }
@@ -6047,9 +6047,9 @@
             "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 1116,
-            "against": 1080,
-            "diff": 36,
+            "for": 1128,
+            "against": 1088,
+            "diff": 40,
             "points": 12,
             "highlight": null
           },
@@ -6095,9 +6095,9 @@
             "win": 4,
             "draw": null,
             "loss": 9,
-            "for": 1116,
-            "against": 1132,
-            "diff": -16,
+            "for": 1124,
+            "against": 1144,
+            "diff": -20,
             "points": 9,
             "highlight": null
           },
@@ -6508,9 +6508,9 @@
             "win": 7,
             "draw": null,
             "loss": 6,
-            "for": 1024,
-            "against": 1060,
-            "diff": -36,
+            "for": 1033,
+            "against": 1070,
+            "diff": -37,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6544,9 +6544,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 977,
-            "against": 1020,
-            "diff": -43,
+            "for": 987,
+            "against": 1029,
+            "diff": -42,
             "points": 1,
             "highlight": "#FFFFBB"
           },
@@ -61721,7 +61721,7 @@
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Cardiff Arms Park",
-      "attendance": null,
+      "attendance": "9923",
       "source_id": "sofascore:16527502"
     },
     {
@@ -61966,7 +61966,7 @@
       "time": "17:30",
       "utc": "2026-12-19T17:30:00+00:00",
       "venue": "RDS arena",
-      "attendance": null,
+      "attendance": "19357",
       "source_id": "sofascore:16527506"
     },
     {
@@ -62009,7 +62009,7 @@
       "league": "liga-acb-2026-27",
       "home": "Unicaja Málaga",
       "away": "Joventut de Badalona",
-      "score": "67-58",
+      "score": "83-68",
       "date": "2026-12-19",
       "time": "18:30",
       "utc": "2026-12-19T18:30:00+00:00",
@@ -62017,14 +62017,13 @@
       "attendance": null,
       "source_id": "365scores:4819985",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "3:30"
+      "period": "Q3"
     },
     {
       "league": "bbl-2026-27",
       "home": "Wurzburg Baskets",
       "away": "Mitteldeutscher",
-      "score": "29-36",
+      "score": "42-46",
       "date": "2026-12-19",
       "time": "19:00",
       "utc": "2026-12-19T19:00:00+00:00",
@@ -62032,14 +62031,13 @@
       "attendance": null,
       "source_id": "365scores:4809092",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "3:01"
+      "period": "HT"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Amici Pallacanestro Udinese",
       "away": "BC Roma SPQR",
-      "score": "35-28",
+      "score": "43-31",
       "date": "2026-12-19",
       "time": "19:00",
       "utc": "2026-12-19T19:00:00+00:00",
@@ -62047,14 +62045,13 @@
       "attendance": null,
       "source_id": "365scores:4810637",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "2:15"
+      "period": "HT"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Derthona Basket Tortona",
       "away": "Scafati",
-      "score": "43-35",
+      "score": "45-39",
       "date": "2026-12-19",
       "time": "19:00",
       "utc": "2026-12-19T19:00:00+00:00",
@@ -62062,8 +62059,7 @@
       "attendance": null,
       "source_id": "365scores:4814663",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "1:07"
+      "period": "HT"
     },
     {
       "league": "urc-2026",
@@ -62078,13 +62074,13 @@
       "source_id": "sofascore:16527517",
       "status": "live",
       "period": "1H",
-      "game_clock": "34'"
+      "game_clock": "40'"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Pallacanestro Cantù",
       "away": "Dolomiti Energia Trento",
-      "score": "11-12",
+      "score": "20-26",
       "date": "2026-12-19",
       "time": "19:30",
       "utc": "2026-12-19T19:30:00+00:00",
@@ -62092,14 +62088,13 @@
       "attendance": null,
       "source_id": "365scores:4810636",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "5:06"
+      "period": "Q1"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "JL Bourg",
       "away": "Strasbourg",
-      "score": "3-18",
+      "score": "17-25",
       "date": "2026-12-19",
       "time": "19:30",
       "utc": "2026-12-19T19:30:00+00:00",
@@ -62107,20 +62102,23 @@
       "attendance": null,
       "source_id": "365scores:4846976",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "3:30"
+      "period": "Q2",
+      "game_clock": "9:30"
     },
     {
       "league": "urc-2026",
       "home": "Connacht",
       "away": "Edinburgh",
-      "score": null,
+      "score": "5-0",
       "date": "2026-12-19",
       "time": "19:45",
       "utc": "2026-12-19T19:45:00+00:00",
       "venue": "Galway Sportsgrounds",
       "attendance": null,
-      "source_id": "sofascore:16527512"
+      "source_id": "sofascore:16527512",
+      "status": "live",
+      "period": "1H",
+      "game_clock": "6'"
     },
     {
       "league": "top14-2026",
