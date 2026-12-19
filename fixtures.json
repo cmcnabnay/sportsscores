@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T16:50:10+00:00",
+  "updated": "2026-12-19T17:07:13+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -2417,6 +2417,21 @@
       "League table · Table": {
         "rows": [
           {
+            "team": "Stormers",
+            "played": 7,
+            "win": 5,
+            "draw": 0,
+            "loss": 2,
+            "for": 247,
+            "against": 154,
+            "diff": 93,
+            "points": 27,
+            "try_bonus": 6,
+            "losing_bonus": 1,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
             "team": "Glasgow Warriors",
             "played": 6,
             "win": 4,
@@ -2492,21 +2507,6 @@
             "status": null
           },
           {
-            "team": "Stormers",
-            "played": 6,
-            "win": 4,
-            "draw": 0,
-            "loss": 2,
-            "for": 190,
-            "against": 139,
-            "diff": 51,
-            "points": 22,
-            "try_bonus": 5,
-            "losing_bonus": 1,
-            "highlight": "#BBF3BB",
-            "status": null
-          },
-          {
             "team": "Ulster",
             "played": 7,
             "win": 2,
@@ -2534,6 +2534,21 @@
             "try_bonus": 2,
             "losing_bonus": 2,
             "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
+            "team": "Benetton Treviso",
+            "played": 7,
+            "win": 2,
+            "draw": 2,
+            "loss": 3,
+            "for": 146,
+            "against": 131,
+            "diff": 15,
+            "points": 17,
+            "try_bonus": 2,
+            "losing_bonus": 3,
+            "highlight": "white",
             "status": null
           },
           {
@@ -2583,31 +2598,16 @@
           },
           {
             "team": "Lions",
-            "played": 6,
+            "played": 7,
             "win": 3,
             "draw": 0,
-            "loss": 3,
-            "for": 146,
-            "against": 192,
-            "diff": -46,
+            "loss": 4,
+            "for": 161,
+            "against": 249,
+            "diff": -88,
             "points": 14,
             "try_bonus": 2,
             "losing_bonus": 0,
-            "highlight": "white",
-            "status": null
-          },
-          {
-            "team": "Benetton Treviso",
-            "played": 6,
-            "win": 1,
-            "draw": 2,
-            "loss": 3,
-            "for": 125,
-            "against": 114,
-            "diff": 11,
-            "points": 13,
-            "try_bonus": 2,
-            "losing_bonus": 3,
             "highlight": "white",
             "status": null
           },
@@ -2643,16 +2643,16 @@
           },
           {
             "team": "Zebre",
-            "played": 6,
+            "played": 7,
             "win": 0,
             "draw": 0,
-            "loss": 6,
-            "for": 98,
-            "against": 225,
-            "diff": -127,
-            "points": 2,
+            "loss": 7,
+            "for": 115,
+            "against": 246,
+            "diff": -131,
+            "points": 3,
             "try_bonus": 2,
-            "losing_bonus": 0,
+            "losing_bonus": 1,
             "highlight": "white",
             "status": null
           }
@@ -4587,26 +4587,26 @@
         "rows": [
           {
             "team": "Färjestad BK",
-            "played": 23,
+            "played": 24,
             "win": 20,
             "draw": null,
-            "loss": 3,
-            "for": 90,
-            "against": 39,
-            "diff": 51,
+            "loss": 4,
+            "for": 92,
+            "against": 43,
+            "diff": 49,
             "points": 58,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Frölunda HC",
-            "played": 26,
+            "played": 27,
             "win": 16,
             "draw": null,
-            "loss": 10,
+            "loss": 11,
             "for": 82,
-            "against": 58,
-            "diff": 24,
-            "points": 48,
+            "against": 59,
+            "diff": 23,
+            "points": 49,
             "highlight": "#BBF3BB"
           },
           {
@@ -4635,14 +4635,14 @@
           },
           {
             "team": "Brynäs IF",
-            "played": 23,
-            "win": 12,
+            "played": 24,
+            "win": 13,
             "draw": null,
             "loss": 11,
-            "for": 72,
-            "against": 55,
-            "diff": 17,
-            "points": 35,
+            "for": 76,
+            "against": 57,
+            "diff": 19,
+            "points": 38,
             "highlight": "#CCF9CC"
           },
           {
@@ -4730,6 +4730,18 @@
             "highlight": null
           },
           {
+            "team": "HV71",
+            "played": 24,
+            "win": 7,
+            "draw": null,
+            "loss": 17,
+            "for": 53,
+            "against": 77,
+            "diff": -24,
+            "points": 23,
+            "highlight": "#FFBBBB"
+          },
+          {
             "team": "Linköping HC",
             "played": 23,
             "win": 7,
@@ -4739,18 +4751,6 @@
             "against": 81,
             "diff": -29,
             "points": 23,
-            "highlight": "#FFBBBB"
-          },
-          {
-            "team": "HV71",
-            "played": 23,
-            "win": 6,
-            "draw": null,
-            "loss": 17,
-            "for": 52,
-            "against": 77,
-            "diff": -25,
-            "points": 21,
             "highlight": "#FFBBBB"
           }
         ],
@@ -5213,8 +5213,8 @@
             "draw": null,
             "loss": 3,
             "for": 1065,
-            "against": 980,
-            "diff": 85,
+            "against": 983,
+            "diff": 82,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -5224,9 +5224,9 @@
             "win": 9,
             "draw": null,
             "loss": 3,
-            "for": 1048,
+            "for": 1051,
             "against": 1005,
-            "diff": 43,
+            "diff": 46,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -6316,15 +6316,15 @@
             "highlight": null
           },
           {
-            "team": "Gloucester Rugby",
-            "played": 6,
-            "win": 4,
+            "team": "Saracens",
+            "played": 7,
+            "win": 5,
             "draw": null,
             "loss": 2,
-            "for": 214,
-            "against": 116,
-            "diff": 98,
-            "points": 21,
+            "for": 209,
+            "against": 182,
+            "diff": 27,
+            "points": 25,
             "highlight": null
           },
           {
@@ -6336,18 +6336,18 @@
             "for": 265,
             "against": 228,
             "diff": 37,
-            "points": 21,
+            "points": 22,
             "highlight": null
           },
           {
-            "team": "Saracens",
-            "played": 6,
+            "team": "Gloucester Rugby",
+            "played": 7,
             "win": 4,
             "draw": null,
-            "loss": 2,
-            "for": 172,
-            "against": 158,
-            "diff": 14,
+            "loss": 3,
+            "for": 238,
+            "against": 153,
+            "diff": 85,
             "points": 21,
             "highlight": null
           },
@@ -13153,6 +13153,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Worcester Warriors",
+            "played": 12,
+            "win": 9,
+            "draw": null,
+            "loss": 3,
+            "for": 505,
+            "against": 302,
+            "diff": 203,
+            "points": 43,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Coventry Rugby",
             "played": 11,
             "win": 9,
@@ -13162,18 +13174,6 @@
             "against": 351,
             "diff": 176,
             "points": 42,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Worcester Warriors",
-            "played": 11,
-            "win": 8,
-            "draw": null,
-            "loss": 3,
-            "for": 479,
-            "against": 288,
-            "diff": 191,
-            "points": 39,
             "highlight": "#DDFCDD"
           },
           {
@@ -13214,13 +13214,13 @@
           },
           {
             "team": "Chinnor",
-            "played": 11,
+            "played": 12,
             "win": 7,
             "draw": null,
-            "loss": 4,
-            "for": 346,
-            "against": 335,
-            "diff": 11,
+            "loss": 5,
+            "for": 360,
+            "against": 361,
+            "diff": -1,
             "points": 30,
             "highlight": null
           },
@@ -13293,7 +13293,7 @@
             "for": 310,
             "against": 416,
             "diff": -106,
-            "points": 10,
+            "points": 11,
             "highlight": "#FFDDDD"
           },
           {
@@ -61576,7 +61576,7 @@
       "time": "14:00",
       "utc": "2026-12-19T14:00:00+00:00",
       "venue": "DHL Stadium",
-      "attendance": null,
+      "attendance": "32182",
       "source_id": "sofascore:16527507"
     },
     {
@@ -61632,16 +61632,13 @@
       "league": "shl-2026-27",
       "home": "Brynäs IF",
       "away": "Färjestad BK",
-      "score": "4-1",
+      "score": "4-2",
       "date": "2026-12-19",
       "time": "14:15",
       "utc": "2026-12-19T14:15:00+00:00",
       "venue": "Monitor ERP Arena",
       "attendance": null,
-      "source_id": "sofascore:16230863",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "4:13"
+      "source_id": "sofascore:16230863"
     },
     {
       "league": "shl-2026-27",
@@ -61677,10 +61674,7 @@
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Kingsholm Stadium",
       "attendance": null,
-      "source_id": "sofascore:16662731",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "78'"
+      "source_id": "sofascore:16662731"
     },
     {
       "league": "championship-2026",
@@ -61692,43 +61686,37 @@
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Kingsey Road",
       "attendance": null,
-      "source_id": "sofascore:16662845",
-      "status": "live",
-      "period": "2H"
+      "source_id": "sofascore:16662845"
     },
     {
       "league": "championship-2026",
       "home": "Rotherham Titans",
       "away": "Ealing Trailfinders",
-      "score": "22-12",
+      "score": "22-17",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Clifton Lane",
       "attendance": null,
-      "source_id": "sofascore:16662841",
-      "status": "live",
-      "period": "2H"
+      "source_id": "sofascore:16662841"
     },
     {
       "league": "championship-2026",
       "home": "Richmond",
       "away": "Coventry Rugby",
-      "score": "19-52",
+      "score": "19-50",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Athletic Ground",
       "attendance": null,
-      "source_id": "sofascore:16662837",
-      "status": "live",
-      "period": "2H"
+      "source_id": "sofascore:16662837"
     },
     {
       "league": "urc-2026",
       "home": "Cardiff Rugby",
       "away": "Dragons",
-      "score": "26-8",
+      "score": "26-13",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61737,7 +61725,7 @@
       "source_id": "sofascore:16527502",
       "status": "live",
       "period": "2H",
-      "game_clock": "70'"
+      "game_clock": "80'"
     },
     {
       "league": "liiga-2026-27",
@@ -61765,13 +61753,14 @@
       "attendance": null,
       "source_id": "sofascore:16337526",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "16:05"
     },
     {
       "league": "liiga-2026-27",
       "home": "Vaasan Sport",
       "away": "Oulun Kärpät",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61779,7 +61768,8 @@
       "attendance": null,
       "source_id": "sofascore:16337529",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "18:04"
     },
     {
       "league": "liiga-2026-27",
@@ -61793,7 +61783,8 @@
       "attendance": null,
       "source_id": "sofascore:16337525",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "15:02"
     },
     {
       "league": "liiga-2026-27",
@@ -61821,13 +61812,14 @@
       "attendance": null,
       "source_id": "sofascore:16337527",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "18:18"
     },
     {
       "league": "premiership-2026",
       "home": "Leicester Tigers",
       "away": "Sale Sharks",
-      "score": "17-26",
+      "score": "17-31",
       "date": "2026-12-19",
       "time": "15:05",
       "utc": "2026-12-19T15:05:00+00:00",
@@ -61835,7 +61827,8 @@
       "attendance": null,
       "source_id": "sofascore:16662737",
       "status": "live",
-      "period": "HT"
+      "period": "2H",
+      "game_clock": "77'"
     },
     {
       "league": "top14-2026",
@@ -61850,7 +61843,7 @@
       "source_id": "sofascore:16534999",
       "status": "live",
       "period": "2H",
-      "game_clock": "52'"
+      "game_clock": "61'"
     },
     {
       "league": "top14-2026",
@@ -61865,13 +61858,13 @@
       "source_id": "sofascore:16534996",
       "status": "live",
       "period": "2H",
-      "game_clock": "52'"
+      "game_clock": "60'"
     },
     {
       "league": "top14-2026",
       "home": "Racing 92",
       "away": "Vannes",
-      "score": "27-29",
+      "score": "44-29",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
@@ -61880,7 +61873,7 @@
       "source_id": "sofascore:16535002",
       "status": "live",
       "period": "2H",
-      "game_clock": "53'"
+      "game_clock": "62'"
     },
     {
       "league": "top14-2026",
@@ -61895,13 +61888,13 @@
       "source_id": "sofascore:16534994",
       "status": "live",
       "period": "2H",
-      "game_clock": "54'"
+      "game_clock": "59'"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Napoli Basket",
       "away": "Pallacanestro Varese",
-      "score": "41-51",
+      "score": "47-51",
       "date": "2026-12-19",
       "time": "16:00",
       "utc": "2026-12-19T16:00:00+00:00",
@@ -61909,8 +61902,7 @@
       "attendance": null,
       "source_id": "365scores:4810633",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "1:19"
+      "period": "HT"
     },
     {
       "league": "urc-2026",
