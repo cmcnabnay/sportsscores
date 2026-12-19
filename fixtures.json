@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T21:21:22+00:00",
+  "updated": "2026-12-19T21:31:58+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5305,13 +5305,13 @@
           {
             "team": "Dolomiti Energia Trento",
             "played": 12,
-            "win": 6,
+            "win": 5,
             "draw": null,
-            "loss": 6,
-            "for": 1018,
-            "against": 1039,
-            "diff": -21,
-            "points": 12,
+            "loss": 7,
+            "for": 1019,
+            "against": 1042,
+            "diff": -23,
+            "points": 10,
             "highlight": null
           },
           {
@@ -5377,13 +5377,13 @@
           {
             "team": "Pallacanestro Cantù",
             "played": 12,
-            "win": 0,
+            "win": 1,
             "draw": null,
-            "loss": 12,
-            "for": 947,
-            "against": 1086,
-            "diff": -139,
-            "points": 0,
+            "loss": 11,
+            "for": 950,
+            "against": 1087,
+            "diff": -137,
+            "points": 2,
             "highlight": "#FFBBBB"
           }
         ],
@@ -6047,9 +6047,9 @@
             "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 1301,
-            "against": 1312,
-            "diff": -11,
+            "for": 1307,
+            "against": 1322,
+            "diff": -15,
             "points": 13,
             "highlight": null
           },
@@ -6119,9 +6119,9 @@
             "win": 3,
             "draw": null,
             "loss": 10,
-            "for": 1147,
-            "against": 1284,
-            "diff": -137,
+            "for": 1157,
+            "against": 1290,
+            "diff": -133,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -6508,9 +6508,9 @@
             "win": 7,
             "draw": null,
             "loss": 6,
-            "for": 1089,
-            "against": 1131,
-            "diff": -42,
+            "for": 1094,
+            "against": 1138,
+            "diff": -44,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6544,9 +6544,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 1048,
-            "against": 1085,
-            "diff": -37,
+            "for": 1055,
+            "against": 1090,
+            "diff": -35,
             "points": 1,
             "highlight": "#FFFFBB"
           },
@@ -62051,6 +62051,7 @@
       "utc": "2026-12-19T19:00:00+00:00",
       "venue": "Nova Arena",
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4814663"
     },
     {
@@ -62069,22 +62070,19 @@
       "league": "lega-a-2026-27",
       "home": "Pallacanestro Cantù",
       "away": "Dolomiti Energia Trento",
-      "score": "85-89",
+      "score": "91-90",
       "date": "2026-12-19",
       "time": "19:30",
       "utc": "2026-12-19T19:30:00+00:00",
       "venue": "PalaDesio",
       "attendance": null,
-      "source_id": "365scores:4810636",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "1:15"
+      "source_id": "365scores:4810636"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "JL Bourg",
       "away": "Strasbourg",
-      "score": "79-83",
+      "score": "83-88",
       "date": "2026-12-19",
       "time": "19:30",
       "utc": "2026-12-19T19:30:00+00:00",
@@ -62093,7 +62091,7 @@
       "source_id": "365scores:4846976",
       "status": "live",
       "period": "Q4",
-      "game_clock": "1:37"
+      "game_clock": "0:07"
     },
     {
       "league": "urc-2026",
@@ -62105,16 +62103,13 @@
       "utc": "2026-12-19T19:45:00+00:00",
       "venue": "Galway Sportsgrounds",
       "attendance": null,
-      "source_id": "sofascore:16527512",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "74'"
+      "source_id": "sofascore:16527512"
     },
     {
       "league": "top14-2026",
       "home": "Stade Francais Paris",
       "away": "Stade Toulousain",
-      "score": "29-14",
+      "score": "29-21",
       "date": "2026-12-19",
       "time": "20:00",
       "utc": "2026-12-19T20:00:00+00:00",
@@ -62123,13 +62118,13 @@
       "source_id": "sofascore:16534998",
       "status": "live",
       "period": "2H",
-      "game_clock": "54'"
+      "game_clock": "62'"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Forca Lleida",
       "away": "Breogán",
-      "score": "59-53",
+      "score": "70-55",
       "date": "2026-12-19",
       "time": "20:00",
       "utc": "2026-12-19T20:00:00+00:00",
@@ -62138,7 +62133,7 @@
       "source_id": "365scores:4819987",
       "status": "live",
       "period": "Q3",
-      "game_clock": "5:09"
+      "game_clock": "1:12"
     },
     {
       "league": "khl-2026-27",
