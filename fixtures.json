@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T21:52:49+00:00",
+  "updated": "2026-12-19T22:03:29+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3277,13 +3277,13 @@
           },
           {
             "team": "Stade Toulousain",
-            "played": 11,
+            "played": 12,
             "win": 8,
             "draw": null,
-            "loss": 3,
-            "for": 328,
-            "against": 256,
-            "diff": 72,
+            "loss": 4,
+            "for": 356,
+            "against": 288,
+            "diff": 68,
             "points": 37,
             "highlight": "#BBF3BB"
           },
@@ -3372,6 +3372,18 @@
             "highlight": "#F8F9FA"
           },
           {
+            "team": "Stade Francais Paris",
+            "played": 12,
+            "win": 5,
+            "draw": 1,
+            "loss": 6,
+            "for": 290,
+            "against": 342,
+            "diff": -52,
+            "points": 25,
+            "highlight": "#F8F9FA"
+          },
+          {
             "team": "Racing 92",
             "played": 12,
             "win": 5,
@@ -3381,18 +3393,6 @@
             "against": 371,
             "diff": -66,
             "points": 23,
-            "highlight": "#F8F9FA"
-          },
-          {
-            "team": "Stade Francais Paris",
-            "played": 11,
-            "win": 4,
-            "draw": 1,
-            "loss": 6,
-            "for": 258,
-            "against": 314,
-            "diff": -56,
-            "points": 21,
             "highlight": "#F8F9FA"
           },
           {
@@ -6047,9 +6047,9 @@
             "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 1329,
-            "against": 1339,
-            "diff": -10,
+            "for": 1339,
+            "against": 1345,
+            "diff": -6,
             "points": 13,
             "highlight": null
           },
@@ -6119,9 +6119,9 @@
             "win": 3,
             "draw": null,
             "loss": 10,
-            "for": 1174,
-            "against": 1312,
-            "diff": -138,
+            "for": 1180,
+            "against": 1322,
+            "diff": -142,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -62106,22 +62106,19 @@
       "league": "top14-2026",
       "home": "Stade Francais Paris",
       "away": "Stade Toulousain",
-      "score": "29-28",
+      "score": "32-28",
       "date": "2026-12-19",
       "time": "20:00",
       "utc": "2026-12-19T20:00:00+00:00",
       "venue": "Stade Jean Bouin",
       "attendance": null,
-      "source_id": "sofascore:16534998",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "73'"
+      "source_id": "sofascore:16534998"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Forca Lleida",
       "away": "Breogán",
-      "score": "87-81",
+      "score": "95-91",
       "date": "2026-12-19",
       "time": "20:00",
       "utc": "2026-12-19T20:00:00+00:00",
@@ -62130,7 +62127,7 @@
       "source_id": "365scores:4819987",
       "status": "live",
       "period": "Q4",
-      "game_clock": "3:43"
+      "game_clock": "0:22"
     },
     {
       "league": "khl-2026-27",
