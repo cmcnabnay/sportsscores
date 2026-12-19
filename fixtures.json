@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T16:19:55+00:00",
+  "updated": "2026-12-19T16:32:29+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5212,9 +5212,9 @@
             "win": 9,
             "draw": null,
             "loss": 3,
-            "for": 1038,
-            "against": 949,
-            "diff": 89,
+            "for": 1048,
+            "against": 962,
+            "diff": 86,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -5224,9 +5224,9 @@
             "win": 9,
             "draw": null,
             "loss": 3,
-            "for": 1017,
-            "against": 978,
-            "diff": 39,
+            "for": 1030,
+            "against": 988,
+            "diff": 42,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -61589,9 +61589,7 @@
       "utc": "2026-12-19T14:00:00+00:00",
       "venue": "VOLGA Arena",
       "attendance": null,
-      "source_id": "365scores:4923412",
-      "status": "live",
-      "period": "P3"
+      "source_id": "365scores:4923412"
     },
     {
       "league": "khl-2026-27",
@@ -61603,10 +61601,7 @@
       "utc": "2026-12-19T14:00:00+00:00",
       "venue": "SKA Arena",
       "attendance": null,
-      "source_id": "365scores:4923414",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "2:12"
+      "source_id": "365scores:4923414"
     },
     {
       "league": "khl-2026-27",
@@ -61621,7 +61616,7 @@
       "source_id": "365scores:4923410",
       "status": "live",
       "period": "P3",
-      "game_clock": "11:00"
+      "game_clock": "4:31"
     },
     {
       "league": "shl-2026-27",
@@ -61636,7 +61631,7 @@
       "source_id": "sofascore:16230866",
       "status": "live",
       "period": "P3",
-      "game_clock": "7:32"
+      "game_clock": "1:03"
     },
     {
       "league": "shl-2026-27",
@@ -61650,13 +61645,14 @@
       "attendance": null,
       "source_id": "sofascore:16230863",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "16:22"
     },
     {
       "league": "shl-2026-27",
       "home": "Djurgårdens IF",
       "away": "Rögle BK",
-      "score": "2-2",
+      "score": "3-2",
       "date": "2026-12-19",
       "time": "14:15",
       "utc": "2026-12-19T14:15:00+00:00",
@@ -61665,7 +61661,7 @@
       "source_id": "sofascore:16230867",
       "status": "live",
       "period": "P3",
-      "game_clock": "13:37"
+      "game_clock": "5:09"
     },
     {
       "league": "shl-2026-27",
@@ -61680,7 +61676,7 @@
       "source_id": "sofascore:16230864",
       "status": "live",
       "period": "P3",
-      "game_clock": "11:01"
+      "game_clock": "3:35"
     },
     {
       "league": "premiership-2026",
@@ -61695,7 +61691,7 @@
       "source_id": "sofascore:16662731",
       "status": "live",
       "period": "2H",
-      "game_clock": "53'"
+      "game_clock": "60'"
     },
     {
       "league": "championship-2026",
@@ -61729,7 +61725,7 @@
       "league": "championship-2026",
       "home": "Richmond",
       "away": "Coventry Rugby",
-      "score": "7-38",
+      "score": "12-45",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61743,7 +61739,7 @@
       "league": "urc-2026",
       "home": "Cardiff Rugby",
       "away": "Dragons",
-      "score": "21-8",
+      "score": "26-8",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61752,7 +61748,7 @@
       "source_id": "sofascore:16527502",
       "status": "live",
       "period": "2H",
-      "game_clock": "46'"
+      "game_clock": "55'"
     },
     {
       "league": "liiga-2026-27",
@@ -61767,13 +61763,13 @@
       "source_id": "sofascore:16337528",
       "status": "live",
       "period": "P2",
-      "game_clock": "12:19"
+      "game_clock": "7:30"
     },
     {
       "league": "liiga-2026-27",
       "home": "KalPa Kuopio",
       "away": "Tappara Tampere",
-      "score": "1-2",
+      "score": "1-3",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61782,7 +61778,7 @@
       "source_id": "sofascore:16337526",
       "status": "live",
       "period": "P2",
-      "game_clock": "10:47"
+      "game_clock": "5:00"
     },
     {
       "league": "liiga-2026-27",
@@ -61797,7 +61793,7 @@
       "source_id": "sofascore:16337529",
       "status": "live",
       "period": "P2",
-      "game_clock": "11:52"
+      "game_clock": "3:52"
     },
     {
       "league": "liiga-2026-27",
@@ -61812,7 +61808,7 @@
       "source_id": "sofascore:16337525",
       "status": "live",
       "period": "P2",
-      "game_clock": "9:21"
+      "game_clock": "3:11"
     },
     {
       "league": "liiga-2026-27",
@@ -61827,7 +61823,7 @@
       "source_id": "sofascore:16337530",
       "status": "live",
       "period": "P2",
-      "game_clock": "14:50"
+      "game_clock": "9:21"
     },
     {
       "league": "liiga-2026-27",
@@ -61842,7 +61838,7 @@
       "source_id": "sofascore:16337527",
       "status": "live",
       "period": "P2",
-      "game_clock": "13:29"
+      "game_clock": "7:08"
     },
     {
       "league": "premiership-2026",
@@ -61862,7 +61858,7 @@
       "league": "top14-2026",
       "home": "La Rochelle",
       "away": "Castres Olympique",
-      "score": "0-17",
+      "score": "0-20",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
@@ -61870,8 +61866,7 @@
       "attendance": null,
       "source_id": "sofascore:16534999",
       "status": "live",
-      "period": "1H",
-      "game_clock": "35'"
+      "period": "HT"
     },
     {
       "league": "top14-2026",
@@ -61885,14 +61880,13 @@
       "attendance": null,
       "source_id": "sofascore:16534996",
       "status": "live",
-      "period": "1H",
-      "game_clock": "37'"
+      "period": "HT"
     },
     {
       "league": "top14-2026",
       "home": "Racing 92",
       "away": "Vannes",
-      "score": "27-24",
+      "score": "27-29",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
@@ -61900,14 +61894,13 @@
       "attendance": null,
       "source_id": "sofascore:16535002",
       "status": "live",
-      "period": "1H",
-      "game_clock": "38'"
+      "period": "HT"
     },
     {
       "league": "top14-2026",
       "home": "Bayonne",
       "away": "Perpignan",
-      "score": "40-3",
+      "score": "40-8",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
@@ -61915,14 +61908,13 @@
       "attendance": null,
       "source_id": "sofascore:16534994",
       "status": "live",
-      "period": "1H",
-      "game_clock": "37'"
+      "period": "HT"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Napoli Basket",
       "away": "Pallacanestro Varese",
-      "score": "9-21",
+      "score": "25-34",
       "date": "2026-12-19",
       "time": "16:00",
       "utc": "2026-12-19T16:00:00+00:00",
@@ -61930,8 +61922,8 @@
       "attendance": null,
       "source_id": "365scores:4810633",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "2:34"
+      "period": "Q2",
+      "game_clock": "8:30"
     },
     {
       "league": "urc-2026",
