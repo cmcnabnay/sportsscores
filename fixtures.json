@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-19T17:21:31+00:00",
+  "updated": "2026-12-19T17:27:26+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3372,6 +3372,18 @@
             "highlight": "#F8F9FA"
           },
           {
+            "team": "Racing 92",
+            "played": 12,
+            "win": 5,
+            "draw": null,
+            "loss": 7,
+            "for": 305,
+            "against": 371,
+            "diff": -66,
+            "points": 23,
+            "highlight": "#F8F9FA"
+          },
+          {
             "team": "Stade Francais Paris",
             "played": 11,
             "win": 4,
@@ -3381,18 +3393,6 @@
             "against": 314,
             "diff": -56,
             "points": 21,
-            "highlight": "#F8F9FA"
-          },
-          {
-            "team": "Racing 92",
-            "played": 11,
-            "win": 4,
-            "draw": null,
-            "loss": 7,
-            "for": 261,
-            "against": 337,
-            "diff": -76,
-            "points": 19,
             "highlight": "#F8F9FA"
           },
           {
@@ -3409,13 +3409,13 @@
           },
           {
             "team": "Vannes",
-            "played": 11,
+            "played": 12,
             "win": 3,
             "draw": 1,
-            "loss": 7,
-            "for": 258,
-            "against": 314,
-            "diff": -56,
+            "loss": 8,
+            "for": 292,
+            "against": 358,
+            "diff": -66,
             "points": 16,
             "highlight": "#FFCCCC"
           },
@@ -5088,6 +5088,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Tappara Tampere",
+            "played": 32,
+            "win": 15,
+            "draw": null,
+            "loss": 17,
+            "for": 81,
+            "against": 79,
+            "diff": 2,
+            "points": 49,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Oulun Kärpät",
             "played": 33,
             "win": 15,
@@ -5112,18 +5124,6 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Tappara Tampere",
-            "played": 31,
-            "win": 14,
-            "draw": null,
-            "loss": 17,
-            "for": 78,
-            "against": 77,
-            "diff": 1,
-            "points": 46,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Lahti Pelicans",
             "played": 32,
             "win": 14,
@@ -5137,13 +5137,13 @@
           },
           {
             "team": "KalPa Kuopio",
-            "played": 33,
+            "played": 34,
             "win": 14,
             "draw": null,
-            "loss": 19,
-            "for": 82,
-            "against": 88,
-            "diff": -6,
+            "loss": 20,
+            "for": 84,
+            "against": 91,
+            "diff": -7,
             "points": 44,
             "highlight": null
           },
@@ -5212,9 +5212,9 @@
             "win": 10,
             "draw": null,
             "loss": 2,
-            "for": 1066,
-            "against": 1012,
-            "diff": 54,
+            "for": 1072,
+            "against": 1017,
+            "diff": 55,
             "points": 20,
             "highlight": "#BBF3BB"
           },
@@ -5236,9 +5236,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1072,
-            "against": 998,
-            "diff": 74,
+            "for": 1077,
+            "against": 1004,
+            "diff": 73,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -6023,9 +6023,9 @@
             "win": 7,
             "draw": null,
             "loss": 6,
-            "for": 1105,
-            "against": 1089,
-            "diff": 16,
+            "for": 1108,
+            "against": 1095,
+            "diff": 13,
             "points": 14,
             "highlight": null
           },
@@ -6107,9 +6107,9 @@
             "win": 3,
             "draw": null,
             "loss": 10,
-            "for": 1089,
-            "against": 1154,
-            "diff": -65,
+            "for": 1095,
+            "against": 1157,
+            "diff": -62,
             "points": 7,
             "highlight": null
           },
@@ -6508,9 +6508,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 1053,
-            "against": 964,
-            "diff": 89,
+            "for": 1055,
+            "against": 971,
+            "diff": 84,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6568,9 +6568,9 @@
             "win": 4,
             "draw": null,
             "loss": 9,
-            "for": 1053,
-            "against": 1164,
-            "diff": -111,
+            "for": 1056,
+            "against": 1169,
+            "diff": -113,
             "points": 2,
             "highlight": null
           },
@@ -6604,9 +6604,9 @@
             "win": 3,
             "draw": null,
             "loss": 9,
-            "for": 903,
-            "against": 968,
-            "diff": -65,
+            "for": 908,
+            "against": 971,
+            "diff": -63,
             "points": 1,
             "highlight": "#FFCCCC"
           },
@@ -6616,9 +6616,9 @@
             "win": 2,
             "draw": null,
             "loss": 10,
-            "for": 892,
-            "against": 994,
-            "diff": -102,
+            "for": 899,
+            "against": 996,
+            "diff": -97,
             "points": 1,
             "highlight": "#FFBBBB"
           }
@@ -61737,7 +61737,7 @@
       "source_id": "sofascore:16337528",
       "status": "live",
       "period": "P3",
-      "game_clock": "16:19"
+      "game_clock": "9:34"
     },
     {
       "league": "liiga-2026-27",
@@ -61752,13 +61752,13 @@
       "source_id": "sofascore:16337526",
       "status": "live",
       "period": "P3",
-      "game_clock": "10:18"
+      "game_clock": "1:26"
     },
     {
       "league": "liiga-2026-27",
       "home": "Vaasan Sport",
       "away": "Oulun Kärpät",
-      "score": "0-1",
+      "score": "1-1",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61767,7 +61767,7 @@
       "source_id": "sofascore:16337529",
       "status": "live",
       "period": "P3",
-      "game_clock": "12:48"
+      "game_clock": "6:56"
     },
     {
       "league": "liiga-2026-27",
@@ -61782,13 +61782,13 @@
       "source_id": "sofascore:16337525",
       "status": "live",
       "period": "P3",
-      "game_clock": "12:09"
+      "game_clock": "5:23"
     },
     {
       "league": "liiga-2026-27",
       "home": "Porin Ässät",
       "away": "Kiekko-Espoo",
-      "score": "1-1",
+      "score": "1-2",
       "date": "2026-12-19",
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
@@ -61797,7 +61797,7 @@
       "source_id": "sofascore:16337530",
       "status": "live",
       "period": "P3",
-      "game_clock": "14:56"
+      "game_clock": "10:02"
     },
     {
       "league": "liiga-2026-27",
@@ -61812,7 +61812,7 @@
       "source_id": "sofascore:16337527",
       "status": "live",
       "period": "P3",
-      "game_clock": "13:13"
+      "game_clock": "6:53"
     },
     {
       "league": "premiership-2026",
@@ -61830,7 +61830,7 @@
       "league": "top14-2026",
       "home": "La Rochelle",
       "away": "Castres Olympique",
-      "score": "0-25",
+      "score": "12-25",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
@@ -61839,7 +61839,7 @@
       "source_id": "sofascore:16534999",
       "status": "live",
       "period": "2H",
-      "game_clock": "72'"
+      "game_clock": "71'"
     },
     {
       "league": "top14-2026",
@@ -61854,43 +61854,37 @@
       "source_id": "sofascore:16534996",
       "status": "live",
       "period": "2H",
-      "game_clock": "68'"
+      "game_clock": "78'"
     },
     {
       "league": "top14-2026",
       "home": "Racing 92",
       "away": "Vannes",
-      "score": "44-29",
+      "score": "44-34",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
       "venue": "Paris La Defense Arena",
       "attendance": null,
-      "source_id": "sofascore:16535002",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "73'"
+      "source_id": "sofascore:16535002"
     },
     {
       "league": "top14-2026",
       "home": "Bayonne",
       "away": "Perpignan",
-      "score": "61-27",
+      "score": "68-27",
       "date": "2026-12-19",
       "time": "15:35",
       "utc": "2026-12-19T15:35:00+00:00",
       "venue": "Stade Jean Dauger",
       "attendance": null,
-      "source_id": "sofascore:16534994",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "73'"
+      "source_id": "sofascore:16534994"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Napoli Basket",
       "away": "Pallacanestro Varese",
-      "score": "52-55",
+      "score": "66-60",
       "date": "2026-12-19",
       "time": "16:00",
       "utc": "2026-12-19T16:00:00+00:00",
@@ -61899,7 +61893,7 @@
       "source_id": "365scores:4810633",
       "status": "live",
       "period": "Q3",
-      "game_clock": "6:48"
+      "game_clock": "3:00"
     },
     {
       "league": "urc-2026",
@@ -61917,7 +61911,7 @@
       "league": "liga-acb-2026-27",
       "home": "UCAM Murcia",
       "away": "San Pablo Burgos",
-      "score": "13-15",
+      "score": "26-24",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
@@ -61925,14 +61919,14 @@
       "attendance": null,
       "source_id": "365scores:4819986",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "4:46"
+      "period": "Q2",
+      "game_clock": "10:00"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Pau-orthez",
       "away": "Chalon-sur-Saône",
-      "score": "4-9",
+      "score": "18-21",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
@@ -61941,13 +61935,13 @@
       "source_id": "365scores:4846980",
       "status": "live",
       "period": "Q1",
-      "game_clock": "6:54"
+      "game_clock": "1:58"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Boulazac",
       "away": "Saint Quentin",
-      "score": "8-9",
+      "score": "14-18",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
@@ -61956,13 +61950,13 @@
       "source_id": "365scores:4846975",
       "status": "live",
       "period": "Q1",
-      "game_clock": "6:15"
+      "game_clock": "2:01"
     },
     {
       "league": "shl-2026-27",
       "home": "Timrå IK",
       "away": "IF Björklöven",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
@@ -61971,7 +61965,7 @@
       "source_id": "sofascore:16230871",
       "status": "live",
       "period": "P1",
-      "game_clock": "14:50"
+      "game_clock": "7:23"
     },
     {
       "league": "shl-2026-27",
@@ -61986,13 +61980,13 @@
       "source_id": "sofascore:16230868",
       "status": "live",
       "period": "P1",
-      "game_clock": "13:44"
+      "game_clock": "7:05"
     },
     {
       "league": "shl-2026-27",
       "home": "Linköping HC",
       "away": "Örebro HK",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-19",
       "time": "17:00",
       "utc": "2026-12-19T17:00:00+00:00",
@@ -62001,7 +61995,7 @@
       "source_id": "sofascore:16230869",
       "status": "live",
       "period": "P1",
-      "game_clock": "14:31"
+      "game_clock": "7:57"
     },
     {
       "league": "premiership-2026",
