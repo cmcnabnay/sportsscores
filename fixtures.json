@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-20T18:01:08+00:00",
+  "updated": "2026-12-20T18:12:07+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3566,6 +3566,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Ratiopharm Ulm",
+            "played": 12,
+            "win": 5,
+            "draw": null,
+            "loss": 7,
+            "for": 957,
+            "against": 1001,
+            "diff": -44,
+            "points": 10,
+            "highlight": null
+          },
+          {
             "team": "SC Rasta Vechta",
             "played": 12,
             "win": 5,
@@ -3573,18 +3585,6 @@
             "loss": 7,
             "for": 1060,
             "against": 1107,
-            "diff": -47,
-            "points": 10,
-            "highlight": null
-          },
-          {
-            "team": "Ratiopharm Ulm",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 948,
-            "against": 995,
             "diff": -47,
             "points": 10,
             "highlight": null
@@ -3643,9 +3643,9 @@
             "win": 3,
             "draw": null,
             "loss": 10,
-            "for": 1049,
-            "against": 1203,
-            "diff": -154,
+            "for": 1055,
+            "against": 1212,
+            "diff": -157,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -4148,14 +4148,14 @@
           },
           {
             "team": "Nürnberg Ice Tigers",
-            "played": 28,
-            "win": 16,
+            "played": 29,
+            "win": 17,
             "draw": null,
             "loss": 12,
-            "for": 92,
-            "against": 69,
-            "diff": 23,
-            "points": 50,
+            "for": 96,
+            "against": 71,
+            "diff": 25,
+            "points": 53,
             "highlight": "#BBF3BB"
           },
           {
@@ -4184,13 +4184,13 @@
           },
           {
             "team": "Straubing Tigers",
-            "played": 27,
+            "played": 28,
             "win": 15,
             "draw": null,
-            "loss": 12,
-            "for": 82,
-            "against": 75,
-            "diff": 7,
+            "loss": 13,
+            "for": 84,
+            "against": 79,
+            "diff": 5,
             "points": 44,
             "highlight": "#BBF3BB"
           },
@@ -5260,9 +5260,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1056,
-            "against": 1058,
-            "diff": -2,
+            "for": 1060,
+            "against": 1059,
+            "diff": 1,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -5284,9 +5284,9 @@
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 1021,
-            "against": 1030,
-            "diff": -9,
+            "for": 1022,
+            "against": 1034,
+            "diff": -12,
             "points": 12,
             "highlight": "#BBF3BB"
           },
@@ -5923,14 +5923,14 @@
         "rows": [
           {
             "team": "Real Madrid",
-            "played": 12,
-            "win": 12,
+            "played": 13,
+            "win": 13,
             "draw": null,
             "loss": 0,
-            "for": 1279,
-            "against": 1034,
-            "diff": 245,
-            "points": 24,
+            "for": 1287,
+            "against": 1041,
+            "diff": 246,
+            "points": 26,
             "highlight": "#FFFFBB"
           },
           {
@@ -5958,18 +5958,6 @@
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Barcelona",
-            "played": 13,
-            "win": 9,
-            "draw": null,
-            "loss": 4,
-            "for": 1250,
-            "against": 1161,
-            "diff": 89,
-            "points": 18,
-            "highlight": "#FFFFBB"
-          },
-          {
             "team": "La Laguna Tenerife",
             "played": 13,
             "win": 9,
@@ -5978,6 +5966,18 @@
             "for": 1148,
             "against": 1080,
             "diff": 68,
+            "points": 18,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Bilbao Basket",
+            "played": 13,
+            "win": 9,
+            "draw": null,
+            "loss": 4,
+            "for": 1191,
+            "against": 1173,
+            "diff": 18,
             "points": 18,
             "highlight": "#FFFFBB"
           },
@@ -5994,27 +5994,27 @@
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Bilbao Basket",
+            "team": "Barcelona",
             "played": 13,
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1182,
-            "against": 1171,
-            "diff": 11,
+            "for": 1252,
+            "against": 1170,
+            "diff": 82,
             "points": 17,
             "highlight": "#FFFFBB"
           },
           {
             "team": "Casademont Zaragoza",
-            "played": 12,
+            "played": 13,
             "win": 7,
             "draw": null,
-            "loss": 5,
-            "for": 1108,
-            "against": 1078,
-            "diff": 30,
-            "points": 14,
+            "loss": 6,
+            "for": 1115,
+            "against": 1086,
+            "diff": 29,
+            "points": 15,
             "highlight": "#FFFFBB"
           },
           {
@@ -6433,13 +6433,13 @@
           {
             "team": "Paris Basketball",
             "played": 13,
-            "win": 11,
+            "win": 12,
             "draw": null,
             "loss": 1,
-            "for": 1183,
-            "against": 1031,
-            "diff": 152,
-            "points": 1,
+            "for": 1198,
+            "against": 1037,
+            "diff": 161,
+            "points": 2,
             "highlight": "#BBF3BB"
           },
           {
@@ -6471,10 +6471,10 @@
             "played": 12,
             "win": 8,
             "draw": null,
-            "loss": 3,
-            "for": 1022,
-            "against": 935,
-            "diff": 87,
+            "loss": 4,
+            "for": 1028,
+            "against": 950,
+            "diff": 78,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -62374,16 +62374,13 @@
       "league": "del-2026-27",
       "home": "Nürnberg Ice Tigers",
       "away": "Straubing Tigers",
-      "score": "4-1",
+      "score": "4-2",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "Arena Nuernberger Versicherung",
       "attendance": null,
-      "source_id": "sofascore:16422661",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "3:17"
+      "source_id": "sofascore:16422661"
     },
     {
       "league": "del-2026-27",
@@ -62425,7 +62422,7 @@
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "Barcelona",
-      "score": "73-78",
+      "score": "81-80",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62434,13 +62431,13 @@
       "source_id": "365scores:4819990",
       "status": "live",
       "period": "Q4",
-      "game_clock": "7:06"
+      "game_clock": "3:34"
     },
     {
       "league": "bbl-2026-27",
       "home": "Basketball Lowen Braunschweig",
       "away": "Ratiopharm Ulm",
-      "score": "32-35",
+      "score": "38-39",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
@@ -62448,7 +62445,8 @@
       "attendance": null,
       "source_id": "365scores:4809097",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "6:15"
     },
     {
       "league": "lega-a-2026-27",
@@ -62462,43 +62460,53 @@
       "attendance": null,
       "source_id": "365scores:4810631",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "9:42"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Casademont Zaragoza",
       "away": "Real Madrid",
-      "score": null,
+      "score": "5-8",
       "date": "2026-12-20",
       "time": "18:00",
       "utc": "2026-12-20T18:00:00+00:00",
       "venue": "Pabellón Príncipe Felipe",
       "attendance": null,
-      "source_id": "365scores:4819992"
+      "source_id": "365scores:4819992",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "5:22"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Paris Basketball",
       "away": "Dijon",
-      "score": null,
+      "score": "13-6",
       "date": "2026-12-20",
       "time": "18:00",
       "utc": "2026-12-20T18:00:00+00:00",
       "venue": "Adidas Arena",
       "attendance": null,
-      "source_id": "365scores:4846979"
+      "source_id": "365scores:4846979",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "5:15"
     },
     {
       "league": "del-2026-27",
       "home": "Löwen Frankfurt",
       "away": "Grizzlys Wolfsburg",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-20",
       "time": "18:00",
       "utc": "2026-12-20T18:00:00+00:00",
       "venue": "Eissporthalle Frankfurt",
       "attendance": null,
-      "source_id": "sofascore:16422664"
+      "source_id": "sofascore:16422664",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:51"
     },
     {
       "league": "lega-a-2026-27",
@@ -66480,7 +66488,7 @@
       "date": "2027-01-03",
       "time": "17:00",
       "utc": "2027-01-03T17:00:00+00:00",
-      "venue": null,
+      "venue": "Sparekassen Thy Arena",
       "attendance": null,
       "source_id": "365scores:4809119"
     },
@@ -66516,7 +66524,7 @@
       "date": "2027-01-03",
       "time": "18:00",
       "utc": "2027-01-03T18:00:00+00:00",
-      "venue": null,
+      "venue": "Palau Blaugrana",
       "attendance": null,
       "source_id": "365scores:4820019"
     },
