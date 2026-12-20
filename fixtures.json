@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-20T07:22:38+00:00",
+  "updated": "2026-12-20T16:47:09+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3447,37 +3447,49 @@
         "rows": [
           {
             "team": "Bayern Munich",
-            "played": 11,
-            "win": 10,
+            "played": 12,
+            "win": 11,
             "draw": null,
             "loss": 1,
-            "for": 1027,
-            "against": 773,
-            "diff": 254,
-            "points": 20,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Gladiators Trier",
-            "played": 10,
-            "win": 8,
-            "draw": null,
-            "loss": 2,
-            "for": 969,
-            "against": 858,
-            "diff": 111,
-            "points": 16,
+            "for": 1124,
+            "against": 838,
+            "diff": 286,
+            "points": 22,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Rostock Seawolves",
+            "played": 12,
+            "win": 9,
+            "draw": null,
+            "loss": 3,
+            "for": 1072,
+            "against": 961,
+            "diff": 111,
+            "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Gladiators Trier",
             "played": 11,
             "win": 8,
             "draw": null,
             "loss": 3,
-            "for": 978,
-            "against": 888,
+            "for": 1042,
+            "against": 952,
             "diff": 90,
+            "points": 16,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Telekom Baskets Bonn",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 1040,
+            "against": 967,
+            "diff": 73,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -3494,28 +3506,28 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Telekom Baskets Bonn",
-            "played": 11,
-            "win": 7,
+            "team": "Alba Berlin",
+            "played": 13,
+            "win": 8,
             "draw": null,
-            "loss": 4,
-            "for": 950,
-            "against": 881,
-            "diff": 69,
-            "points": 14,
+            "loss": 5,
+            "for": 1115,
+            "against": 1084,
+            "diff": 31,
+            "points": 16,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Skyliners Frankfurt",
-            "played": 10,
+            "played": 11,
             "win": 7,
             "draw": null,
-            "loss": 3,
-            "for": 885,
-            "against": 844,
-            "diff": 41,
+            "loss": 4,
+            "for": 971,
+            "against": 934,
+            "diff": 37,
             "points": 14,
-            "highlight": "#BBF3BB"
+            "highlight": "#BBF3FF"
           },
           {
             "team": "Brose Bamberg",
@@ -3526,18 +3538,6 @@
             "for": 1051,
             "against": 1014,
             "diff": 37,
-            "points": 14,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Alba Berlin",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 1046,
-            "against": 1028,
-            "diff": 18,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -3555,13 +3555,13 @@
           },
           {
             "team": "SC Rasta Vechta",
-            "played": 11,
+            "played": 12,
             "win": 5,
             "draw": null,
-            "loss": 6,
-            "for": 972,
-            "against": 1005,
-            "diff": -33,
+            "loss": 7,
+            "for": 1028,
+            "against": 1074,
+            "diff": -46,
             "points": 10,
             "highlight": "#BBF3FF"
           },
@@ -3651,13 +3651,13 @@
           },
           {
             "team": "Science City Jena",
-            "played": 11,
+            "played": 12,
             "win": 2,
             "draw": null,
-            "loss": 9,
-            "for": 842,
-            "against": 968,
-            "diff": -126,
+            "loss": 10,
+            "for": 907,
+            "against": 1065,
+            "diff": -158,
             "points": 4,
             "highlight": "#FFBBBB"
           }
@@ -4136,13 +4136,13 @@
           },
           {
             "team": "Eisbären Berlin",
-            "played": 27,
+            "played": 28,
             "win": 19,
             "draw": null,
-            "loss": 8,
-            "for": 96,
-            "against": 60,
-            "diff": 36,
+            "loss": 9,
+            "for": 99,
+            "against": 64,
+            "diff": 35,
             "points": 55,
             "highlight": "#BBF3BB"
           },
@@ -4160,14 +4160,26 @@
           },
           {
             "team": "Adler Mannheim",
+            "played": 29,
+            "win": 16,
+            "draw": null,
+            "loss": 13,
+            "for": 95,
+            "against": 83,
+            "diff": 12,
+            "points": 50,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Augsburger Panther",
             "played": 28,
             "win": 16,
             "draw": null,
             "loss": 12,
-            "for": 94,
-            "against": 81,
-            "diff": 13,
-            "points": 49,
+            "for": 92,
+            "against": 89,
+            "diff": 3,
+            "points": 45,
             "highlight": "#BBF3BB"
           },
           {
@@ -4183,51 +4195,39 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Augsburger Panther",
-            "played": 27,
+            "team": "ERC Ingolstadt",
+            "played": 29,
             "win": 15,
             "draw": null,
-            "loss": 12,
-            "for": 89,
-            "against": 87,
-            "diff": 2,
-            "points": 43,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "ERC Ingolstadt",
-            "played": 28,
-            "win": 14,
-            "draw": null,
             "loss": 14,
-            "for": 89,
-            "against": 90,
-            "diff": -1,
-            "points": 41,
+            "for": 93,
+            "against": 93,
+            "diff": 0,
+            "points": 44,
             "highlight": "#BBF3FF"
           },
           {
             "team": "Pinguins Bremerhaven",
-            "played": 27,
+            "played": 28,
             "win": 12,
             "draw": null,
-            "loss": 15,
-            "for": 70,
-            "against": 71,
-            "diff": -1,
-            "points": 40,
+            "loss": 16,
+            "for": 72,
+            "against": 74,
+            "diff": -2,
+            "points": 41,
             "highlight": "#BBF3FF"
           },
           {
             "team": "Kölner Haie",
-            "played": 28,
-            "win": 13,
+            "played": 29,
+            "win": 14,
             "draw": null,
             "loss": 15,
-            "for": 92,
-            "against": 96,
-            "diff": -4,
-            "points": 39,
+            "for": 94,
+            "against": 97,
+            "diff": -3,
+            "points": 41,
             "highlight": "#BBF3FF"
           },
           {
@@ -4338,6 +4338,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Severstal Cherepovets",
+            "played": 38,
+            "win": 22,
+            "draw": null,
+            "loss": 14,
+            "for": 95,
+            "against": 89,
+            "diff": 6,
+            "points": 46,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Spartak Moscow",
             "played": 38,
             "win": 20,
@@ -4347,7 +4359,7 @@
             "against": 82,
             "diff": 15,
             "points": 45,
-            "highlight": "#BBF3FF"
+            "highlight": "#BBF3BB"
           },
           {
             "team": "Dynamo Moscow",
@@ -4359,18 +4371,6 @@
             "against": 79,
             "diff": 1,
             "points": 45,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Severstal Cherepovets",
-            "played": 37,
-            "win": 21,
-            "draw": null,
-            "loss": 14,
-            "for": 89,
-            "against": 84,
-            "diff": 5,
-            "points": 44,
             "highlight": "#BBF3BB"
           },
           {
@@ -4387,14 +4387,14 @@
           },
           {
             "team": "SKA St. Petersburg",
-            "played": 35,
+            "played": 36,
             "win": 17,
             "draw": null,
             "loss": 16,
-            "for": 107,
-            "against": 106,
-            "diff": 1,
-            "points": 36,
+            "for": 112,
+            "against": 112,
+            "diff": 0,
+            "points": 37,
             "highlight": "#BBF3BB"
           },
           {
@@ -4423,13 +4423,13 @@
           },
           {
             "team": "Lada Togliatti",
-            "played": 36,
+            "played": 37,
             "win": 7,
             "draw": null,
-            "loss": 24,
-            "for": 55,
-            "against": 117,
-            "diff": -62,
+            "loss": 25,
+            "for": 57,
+            "against": 120,
+            "diff": -63,
             "points": 19,
             "highlight": null
           }
@@ -4444,13 +4444,13 @@
         "rows": [
           {
             "team": "Metallurg Magnitogorsk",
-            "played": 36,
+            "played": 37,
             "win": 23,
             "draw": null,
-            "loss": 9,
-            "for": 126,
-            "against": 93,
-            "diff": 33,
+            "loss": 10,
+            "for": 128,
+            "against": 99,
+            "diff": 29,
             "points": 50,
             "highlight": "#D6F9FF"
           },
@@ -4467,6 +4467,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Neftekhimik Nizhnekamsk",
+            "played": 38,
+            "win": 19,
+            "draw": null,
+            "loss": 12,
+            "for": 103,
+            "against": 106,
+            "diff": -3,
+            "points": 45,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Traktor Chelyabinsk",
             "played": 37,
             "win": 19,
@@ -4479,27 +4491,15 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Neftekhimik Nizhnekamsk",
-            "played": 37,
-            "win": 18,
-            "draw": null,
-            "loss": 12,
-            "for": 100,
-            "against": 104,
-            "diff": -4,
-            "points": 43,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Avtomobilist Yekaterinburg",
-            "played": 34,
-            "win": 18,
+            "played": 35,
+            "win": 19,
             "draw": null,
             "loss": 12,
-            "for": 91,
-            "against": 81,
-            "diff": 10,
-            "points": 40,
+            "for": 97,
+            "against": 83,
+            "diff": 14,
+            "points": 42,
             "highlight": "#BBF3BB"
           },
           {
@@ -5004,6 +5004,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "SaiPa Lappeenranta",
+            "played": 31,
+            "win": 21,
+            "draw": null,
+            "loss": 10,
+            "for": 105,
+            "against": 69,
+            "diff": 36,
+            "points": 61,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "JYP Jyväskylä",
             "played": 32,
             "win": 20,
@@ -5013,18 +5025,6 @@
             "against": 78,
             "diff": 19,
             "points": 60,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "SaiPa Lappeenranta",
-            "played": 30,
-            "win": 20,
-            "draw": null,
-            "loss": 10,
-            "for": 98,
-            "against": 65,
-            "diff": 33,
-            "points": 58,
             "highlight": "#BBF3BB"
           },
           {
@@ -5161,13 +5161,13 @@
           },
           {
             "team": "Jokerit Helsinki",
-            "played": 33,
+            "played": 34,
             "win": 11,
             "draw": null,
-            "loss": 22,
-            "for": 83,
-            "against": 105,
-            "diff": -22,
+            "loss": 23,
+            "for": 87,
+            "against": 112,
+            "diff": -25,
             "points": 35,
             "highlight": "#FFBBBB"
           },
@@ -5232,26 +5232,26 @@
           },
           {
             "team": "Olimpia Milano",
-            "played": 11,
+            "played": 12,
             "win": 8,
             "draw": null,
-            "loss": 3,
-            "for": 973,
-            "against": 873,
-            "diff": 100,
+            "loss": 4,
+            "for": 1047,
+            "against": 949,
+            "diff": 98,
             "points": 16,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Maxima Roma",
-            "played": 11,
-            "win": 7,
+            "played": 12,
+            "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 978,
-            "against": 968,
-            "diff": 10,
-            "points": 14,
+            "for": 1085,
+            "against": 1071,
+            "diff": 14,
+            "points": 16,
             "highlight": "#BBF3BB"
           },
           {
@@ -5267,27 +5267,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Amici Pallacanestro Udinese",
-            "played": 12,
-            "win": 6,
-            "draw": null,
-            "loss": 6,
-            "for": 971,
-            "against": 972,
-            "diff": -1,
-            "points": 12,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Reyer Venezia",
-            "played": 11,
-            "win": 6,
+            "played": 12,
+            "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 960,
-            "against": 967,
-            "diff": -7,
-            "points": 12,
+            "for": 1036,
+            "against": 1041,
+            "diff": -5,
+            "points": 14,
             "highlight": "#BBF3BB"
           },
           {
@@ -5299,6 +5287,18 @@
             "for": 976,
             "against": 984,
             "diff": -8,
+            "points": 12,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Amici Pallacanestro Udinese",
+            "played": 12,
+            "win": 6,
+            "draw": null,
+            "loss": 6,
+            "for": 971,
+            "against": 972,
+            "diff": -1,
             "points": 12,
             "highlight": null
           },
@@ -5328,13 +5328,13 @@
           },
           {
             "team": "Pallacanestro Trieste",
-            "played": 11,
+            "played": 12,
             "win": 4,
             "draw": null,
-            "loss": 7,
-            "for": 1013,
-            "against": 997,
-            "diff": 16,
+            "loss": 8,
+            "for": 1116,
+            "against": 1104,
+            "diff": 12,
             "points": 8,
             "highlight": null
           },
@@ -5935,62 +5935,74 @@
           },
           {
             "team": "Valencia Basket",
-            "played": 12,
+            "played": 13,
             "win": 9,
             "draw": null,
-            "loss": 3,
-            "for": 1225,
-            "against": 1079,
-            "diff": 146,
+            "loss": 4,
+            "for": 1316,
+            "against": 1176,
+            "diff": 140,
             "points": 18,
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Barcelona",
-            "played": 12,
-            "win": 8,
-            "draw": null,
-            "loss": 4,
-            "for": 1172,
-            "against": 1086,
-            "diff": 86,
-            "points": 16,
-            "highlight": "#FFFFBB"
-          },
-          {
             "team": "Baskonia Vitoria",
-            "played": 12,
-            "win": 8,
+            "played": 13,
+            "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1113,
-            "against": 1037,
-            "diff": 76,
-            "points": 16,
+            "for": 1213,
+            "against": 1118,
+            "diff": 95,
+            "points": 18,
             "highlight": "#FFFFBB"
           },
           {
             "team": "La Laguna Tenerife",
-            "played": 12,
-            "win": 8,
+            "played": 13,
+            "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1051,
-            "against": 989,
-            "diff": 62,
-            "points": 16,
+            "for": 1148,
+            "against": 1080,
+            "diff": 68,
+            "points": 18,
             "highlight": "#FFFFBB"
           },
           {
             "team": "Bilbao Basket",
-            "played": 12,
-            "win": 8,
+            "played": 13,
+            "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1107,
-            "against": 1093,
-            "diff": 14,
+            "for": 1130,
+            "against": 1112,
+            "diff": 18,
+            "points": 18,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Basquet Girona",
+            "played": 13,
+            "win": 8,
+            "draw": null,
+            "loss": 5,
+            "for": 1165,
+            "against": 1205,
+            "diff": -40,
             "points": 16,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Barcelona",
+            "played": 13,
+            "win": 8,
+            "draw": null,
+            "loss": 5,
+            "for": 1191,
+            "against": 1109,
+            "diff": 82,
+            "points": 17,
             "highlight": "#FFFFBB"
           },
           {
@@ -6002,18 +6014,6 @@
             "for": 1108,
             "against": 1078,
             "diff": 30,
-            "points": 14,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Basquet Girona",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 1073,
-            "against": 1114,
-            "diff": -41,
             "points": 14,
             "highlight": "#FFFFBB"
           },
@@ -6050,43 +6050,31 @@
             "for": 1339,
             "against": 1345,
             "diff": -6,
-            "points": 13,
-            "highlight": null
-          },
-          {
-            "team": "Baxi Manresa",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 1071,
-            "against": 1174,
-            "diff": -103,
-            "points": 10,
+            "points": 12,
             "highlight": null
           },
           {
             "team": "Monbus Obradoiro",
-            "played": 12,
-            "win": 5,
+            "played": 13,
+            "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 1062,
-            "against": 1141,
-            "diff": -79,
-            "points": 10,
+            "for": 1153,
+            "against": 1220,
+            "diff": -67,
+            "points": 12,
             "highlight": null
           },
           {
-            "team": "Leyma Coruña",
-            "played": 12,
-            "win": 4,
+            "team": "Baxi Manresa",
+            "played": 13,
+            "win": 5,
             "draw": null,
             "loss": 8,
-            "for": 1110,
-            "against": 1217,
-            "diff": -107,
-            "points": 8,
+            "for": 1162,
+            "against": 1266,
+            "diff": -104,
+            "points": 10,
             "highlight": null
           },
           {
@@ -6098,7 +6086,19 @@
             "for": 1154,
             "against": 1176,
             "diff": -22,
-            "points": 9,
+            "points": 8,
+            "highlight": null
+          },
+          {
+            "team": "Leyma Coruña",
+            "played": 13,
+            "win": 4,
+            "draw": null,
+            "loss": 9,
+            "for": 1189,
+            "against": 1308,
+            "diff": -119,
+            "points": 8,
             "highlight": null
           },
           {
@@ -6110,7 +6110,7 @@
             "for": 1149,
             "against": 1233,
             "diff": -84,
-            "points": 7,
+            "points": 6,
             "highlight": null
           },
           {
@@ -6127,13 +6127,13 @@
           },
           {
             "team": "MoraBanc Andorra",
-            "played": 12,
+            "played": 13,
             "win": 1,
             "draw": null,
-            "loss": 11,
-            "for": 1051,
-            "against": 1203,
-            "diff": -152,
+            "loss": 12,
+            "for": 1132,
+            "against": 1303,
+            "diff": -171,
             "points": 2,
             "highlight": "#FFBBBB"
           }
@@ -6443,27 +6443,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Nanterre",
-            "played": 12,
-            "win": 9,
-            "draw": null,
-            "loss": 3,
-            "for": 1083,
-            "against": 973,
-            "diff": 110,
-            "points": 0,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Le Mans",
-            "played": 12,
-            "win": 9,
+            "played": 13,
+            "win": 10,
             "draw": null,
             "loss": 3,
-            "for": 1172,
-            "against": 1074,
-            "diff": 98,
-            "points": 0,
+            "for": 1275,
+            "against": 1157,
+            "diff": 118,
+            "points": 2,
             "highlight": "#BBF3BB"
           },
           {
@@ -6479,6 +6467,30 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Nanterre",
+            "played": 13,
+            "win": 9,
+            "draw": null,
+            "loss": 4,
+            "for": 1144,
+            "against": 1039,
+            "diff": 105,
+            "points": 1,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "ASVEL Villeurbanne",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 1067,
+            "against": 1057,
+            "diff": 10,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Chorale de Roanne",
             "played": 12,
             "win": 8,
@@ -6491,18 +6503,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "ASVEL Villeurbanne",
-            "played": 11,
-            "win": 7,
-            "draw": null,
-            "loss": 4,
-            "for": 1001,
-            "against": 996,
-            "diff": 5,
-            "points": 0,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Strasbourg",
             "played": 13,
             "win": 7,
@@ -6511,7 +6511,7 @@
             "for": 1096,
             "against": 1138,
             "diff": -42,
-            "points": 2,
+            "points": 0,
             "highlight": "#FFFFBB"
           },
           {
@@ -6523,7 +6523,7 @@
             "for": 1070,
             "against": 1113,
             "diff": -43,
-            "points": 2,
+            "points": 0,
             "highlight": "#FFFFBB"
           },
           {
@@ -6535,19 +6535,7 @@
             "for": 1117,
             "against": 1054,
             "diff": 63,
-            "points": 1,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "JL Bourg",
-            "played": 12,
-            "win": 4,
-            "draw": null,
-            "loss": 8,
-            "for": 1055,
-            "against": 1092,
-            "diff": -37,
-            "points": 1,
+            "points": 0,
             "highlight": "#FFFFBB"
           },
           {
@@ -6560,7 +6548,7 @@
             "against": 1013,
             "diff": -22,
             "points": 0,
-            "highlight": null
+            "highlight": "#FFFFBB"
           },
           {
             "team": "Boulazac",
@@ -6571,31 +6559,19 @@
             "for": 988,
             "against": 1044,
             "diff": -56,
-            "points": 2,
-            "highlight": null
-          },
-          {
-            "team": "Limoges",
-            "played": 11,
-            "win": 3,
-            "draw": null,
-            "loss": 8,
-            "for": 942,
-            "against": 975,
-            "diff": -33,
             "points": 0,
             "highlight": null
           },
           {
-            "team": "Gravelines",
+            "team": "JL Bourg",
             "played": 12,
-            "win": 3,
+            "win": 4,
             "draw": null,
-            "loss": 9,
-            "for": 993,
-            "against": 1103,
-            "diff": -110,
-            "points": 1,
+            "loss": 8,
+            "for": 1055,
+            "against": 1092,
+            "diff": -37,
+            "points": 0,
             "highlight": null
           },
           {
@@ -6607,7 +6583,31 @@
             "for": 982,
             "against": 1058,
             "diff": -76,
-            "points": 2,
+            "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Limoges",
+            "played": 12,
+            "win": 3,
+            "draw": null,
+            "loss": 9,
+            "for": 1025,
+            "against": 1078,
+            "diff": -53,
+            "points": 1,
+            "highlight": null
+          },
+          {
+            "team": "Gravelines",
+            "played": 12,
+            "win": 3,
+            "draw": null,
+            "loss": 9,
+            "for": 993,
+            "against": 1103,
+            "diff": -110,
+            "points": 0,
             "highlight": "#FFCCCC"
           },
           {
@@ -6619,7 +6619,7 @@
             "for": 1129,
             "against": 1249,
             "diff": -120,
-            "points": 1,
+            "points": 0,
             "highlight": "#FFBBBB"
           }
         ],
@@ -13153,6 +13153,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Coventry Rugby",
+            "played": 12,
+            "win": 10,
+            "draw": null,
+            "loss": 2,
+            "for": 577,
+            "against": 370,
+            "diff": 207,
+            "points": 46,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Worcester Warriors",
             "played": 12,
             "win": 9,
@@ -13162,18 +13174,6 @@
             "against": 302,
             "diff": 203,
             "points": 43,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Coventry Rugby",
-            "played": 11,
-            "win": 9,
-            "draw": null,
-            "loss": 2,
-            "for": 527,
-            "against": 351,
-            "diff": 176,
-            "points": 42,
             "highlight": "#DDFCDD"
           },
           {
@@ -13262,13 +13262,13 @@
           },
           {
             "team": "Richmond",
-            "played": 11,
+            "played": 12,
             "win": 3,
             "draw": 1,
-            "loss": 7,
-            "for": 264,
-            "against": 356,
-            "diff": -92,
+            "loss": 8,
+            "for": 283,
+            "against": 406,
+            "diff": -123,
             "points": 15,
             "highlight": null
           },
@@ -61417,7 +61417,7 @@
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Lady Bay",
-      "attendance": null,
+      "attendance": "1325",
       "source_id": "sofascore:16662839"
     },
     {
@@ -61429,7 +61429,7 @@
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Mennaye Field",
-      "attendance": null,
+      "attendance": "1850",
       "source_id": "sofascore:16662838"
     },
     {
@@ -61441,7 +61441,7 @@
       "time": "19:45",
       "utc": "2026-12-18T19:45:00+00:00",
       "venue": "Hartpury Stadium",
-      "attendance": null,
+      "attendance": "755",
       "source_id": "sofascore:16662840"
     },
     {
@@ -61685,7 +61685,7 @@
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Kingsey Road",
-      "attendance": null,
+      "attendance": "3250",
       "source_id": "sofascore:16662845"
     },
     {
@@ -61697,7 +61697,7 @@
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Clifton Lane",
-      "attendance": null,
+      "attendance": "827",
       "source_id": "sofascore:16662841"
     },
     {
@@ -61709,7 +61709,7 @@
       "time": "15:00",
       "utc": "2026-12-19T15:00:00+00:00",
       "venue": "Athletic Ground",
-      "attendance": null,
+      "attendance": "1110",
       "source_id": "sofascore:16662837"
     },
     {
@@ -62130,7 +62130,7 @@
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": null,
+      "score": "2-3",
       "date": "2026-12-20",
       "time": "11:00",
       "utc": "2026-12-20T11:00:00+00:00",
@@ -62142,7 +62142,7 @@
       "league": "liga-acb-2026-27",
       "home": "Monbus Obradoiro",
       "away": "Leyma Coruña",
-      "score": null,
+      "score": "91-79",
       "date": "2026-12-20",
       "time": "11:00",
       "utc": "2026-12-20T11:00:00+00:00",
@@ -62154,7 +62154,7 @@
       "league": "liga-acb-2026-27",
       "home": "Baxi Manresa",
       "away": "Basquet Girona",
-      "score": null,
+      "score": "91-92",
       "date": "2026-12-20",
       "time": "11:00",
       "utc": "2026-12-20T11:00:00+00:00",
@@ -62166,7 +62166,7 @@
       "league": "lega-a-2026-27",
       "home": "Maxima Roma",
       "away": "Pallacanestro Trieste",
-      "score": null,
+      "score": "107-103",
       "date": "2026-12-20",
       "time": "11:00",
       "utc": "2026-12-20T11:00:00+00:00",
@@ -62178,7 +62178,7 @@
       "league": "khl-2026-27",
       "home": "Metallurg Magnitogorsk",
       "away": "Avtomobilist Yekaterinburg",
-      "score": null,
+      "score": "2-6",
       "date": "2026-12-20",
       "time": "11:30",
       "utc": "2026-12-20T11:30:00+00:00",
@@ -62190,7 +62190,7 @@
       "league": "liga-acb-2026-27",
       "home": "Valencia Basket",
       "away": "La Laguna Tenerife",
-      "score": null,
+      "score": "91-97",
       "date": "2026-12-20",
       "time": "11:30",
       "utc": "2026-12-20T11:30:00+00:00",
@@ -62202,7 +62202,7 @@
       "league": "liga-acb-2026-27",
       "home": "Baskonia Vitoria",
       "away": "MoraBanc Andorra",
-      "score": null,
+      "score": "100-81",
       "date": "2026-12-20",
       "time": "11:30",
       "utc": "2026-12-20T11:30:00+00:00",
@@ -62214,7 +62214,7 @@
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "SaiPa Lappeenranta",
-      "score": null,
+      "score": "4-7",
       "date": "2026-12-20",
       "time": "13:00",
       "utc": "2026-12-20T13:00:00+00:00",
@@ -62226,31 +62226,33 @@
       "league": "del-2026-27",
       "home": "Augsburger Panther",
       "away": "Pinguins Bremerhaven",
-      "score": null,
+      "score": "3-2",
       "date": "2026-12-20",
       "time": "13:00",
       "utc": "2026-12-20T13:00:00+00:00",
       "venue": "Curt-Frenzel-Stadion",
       "attendance": null,
+      "ot": true,
       "source_id": "sofascore:16422659"
     },
     {
       "league": "del-2026-27",
       "home": "Kölner Haie",
       "away": "Adler Mannheim",
-      "score": null,
+      "score": "2-1",
       "date": "2026-12-20",
       "time": "13:00",
       "utc": "2026-12-20T13:00:00+00:00",
       "venue": "Lanxess Arena",
       "attendance": null,
+      "ot": true,
       "source_id": "sofascore:16422657"
     },
     {
       "league": "del-2026-27",
       "home": "Eisbären Berlin",
       "away": "ERC Ingolstadt",
-      "score": null,
+      "score": "3-4",
       "date": "2026-12-20",
       "time": "13:00",
       "utc": "2026-12-20T13:00:00+00:00",
@@ -62262,7 +62264,7 @@
       "league": "bbl-2026-27",
       "home": "Science City Jena",
       "away": "Bayern Munich",
-      "score": null,
+      "score": "65-97",
       "date": "2026-12-20",
       "time": "14:00",
       "utc": "2026-12-20T14:00:00+00:00",
@@ -62274,19 +62276,20 @@
       "league": "bbl-2026-27",
       "home": "Telekom Baskets Bonn",
       "away": "Skyliners Frankfurt",
-      "score": null,
+      "score": "90-86",
       "date": "2026-12-20",
       "time": "14:00",
       "utc": "2026-12-20T14:00:00+00:00",
       "venue": "Telekom Dome",
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4809094"
     },
     {
       "league": "bbl-2026-27",
       "home": "Gladiators Trier",
       "away": "Rostock Seawolves",
-      "score": null,
+      "score": "73-94",
       "date": "2026-12-20",
       "time": "14:00",
       "utc": "2026-12-20T14:00:00+00:00",
@@ -62298,43 +62301,50 @@
       "league": "khl-2026-27",
       "home": "Severstal Cherepovets",
       "away": "SKA St. Petersburg",
-      "score": null,
+      "score": "6-5",
       "date": "2026-12-20",
       "time": "14:00",
       "utc": "2026-12-20T14:00:00+00:00",
       "venue": "Ice Palace",
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4924639"
     },
     {
       "league": "premiership-2026",
       "home": "Bristol Bears",
       "away": "Harlequins",
-      "score": null,
+      "score": "20-12",
       "date": "2026-12-20",
       "time": "15:00",
       "utc": "2026-12-20T15:00:00+00:00",
       "venue": "Ashton Gate",
       "attendance": null,
-      "source_id": "sofascore:16662745"
+      "source_id": "sofascore:16662745",
+      "status": "live",
+      "period": "2H",
+      "game_clock": "75'"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Reyer Venezia",
       "away": "Olimpia Milano",
-      "score": null,
+      "score": "76-74",
       "date": "2026-12-20",
       "time": "15:00",
       "utc": "2026-12-20T15:00:00+00:00",
       "venue": "Palasport Giuseppe Taliercio",
       "attendance": null,
-      "source_id": "365scores:4810632"
+      "source_id": "365scores:4810632",
+      "status": "live",
+      "period": "Q4",
+      "game_clock": "5:45"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Le Mans",
       "away": "Limoges",
-      "score": null,
+      "score": "103-83",
       "date": "2026-12-20",
       "time": "15:00",
       "utc": "2026-12-20T15:00:00+00:00",
@@ -62346,85 +62356,105 @@
       "league": "bbl-2026-27",
       "home": "Alba Berlin",
       "away": "SC Rasta Vechta",
-      "score": null,
+      "score": "68-56",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "Max-Schmeling-Halle",
       "attendance": null,
-      "source_id": "365scores:4809096"
+      "source_id": "365scores:4809096",
+      "status": "live",
+      "period": "Q3",
+      "game_clock": "4:31"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "ASVEL Villeurbanne",
       "away": "Nanterre",
-      "score": null,
+      "score": "64-59",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "Astroballe",
       "attendance": null,
-      "source_id": "365scores:4846982"
+      "source_id": "365scores:4846982",
+      "status": "live",
+      "period": "Q3",
+      "game_clock": "0:30"
     },
     {
       "league": "del-2026-27",
       "home": "Nürnberg Ice Tigers",
       "away": "Straubing Tigers",
-      "score": null,
+      "score": "1-1",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "Arena Nuernberger Versicherung",
       "attendance": null,
-      "source_id": "sofascore:16422661"
+      "source_id": "sofascore:16422661",
+      "status": "live",
+      "period": "P2",
+      "game_clock": "15:36"
     },
     {
       "league": "del-2026-27",
       "home": "EHC Red Bull München",
       "away": "Krefeld Pinguine",
-      "score": null,
+      "score": "2-0",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "SAP Garden",
       "attendance": null,
-      "source_id": "sofascore:16422662"
+      "source_id": "sofascore:16422662",
+      "status": "live",
+      "period": "P2",
+      "game_clock": "6:58"
     },
     {
       "league": "del-2026-27",
       "home": "Schwenningen Wild Wings",
       "away": "Iserlohn Roosters",
-      "score": null,
+      "score": "1-1",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "Helios Arena",
       "attendance": null,
-      "source_id": "sofascore:16422663"
+      "source_id": "sofascore:16422663",
+      "status": "live",
+      "period": "P2",
+      "game_clock": "9:01"
     },
     {
       "league": "championship-2026",
       "home": "Bedford Blues",
       "away": "Caldy RFC",
-      "score": null,
+      "score": "12-12",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
       "venue": "Goldington Road",
       "attendance": null,
-      "source_id": "sofascore:16662846"
+      "source_id": "sofascore:16662846",
+      "status": "live",
+      "period": "1H"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "Barcelona",
-      "score": null,
+      "score": "21-19",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
       "venue": "Bilbao Arena",
       "attendance": null,
-      "source_id": "365scores:4819990"
+      "source_id": "365scores:4819990",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "1:45"
     },
     {
       "league": "bbl-2026-27",
@@ -62509,18 +62539,6 @@
       "venue": "Stade Chaban-Delmas",
       "attendance": null,
       "source_id": "sofascore:16534997"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "Sibir Novosibirsk",
-      "away": "Admiral Vladivostok",
-      "score": null,
-      "date": "2026-12-21",
-      "time": "12:30",
-      "utc": "2026-12-21T12:30:00+00:00",
-      "venue": "Ice Sports Palace Sibir",
-      "attendance": null,
-      "source_id": "365scores:4925084"
     },
     {
       "league": "liiga-2026-27",
@@ -62967,6 +62985,42 @@
       "source_id": "365scores:4776613"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Sibir Novosibirsk",
+      "away": "Admiral Vladivostok",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "12:30",
+      "utc": "2026-12-23T12:30:00+00:00",
+      "venue": "Ice Sports Palace Sibir",
+      "attendance": null,
+      "source_id": "365scores:4927008"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Barys Astana",
+      "away": "AK Bars",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "14:00",
+      "utc": "2026-12-23T14:00:00+00:00",
+      "venue": "Barys Arena",
+      "attendance": null,
+      "source_id": "365scores:4927006"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Metallurg Magnitogorsk",
+      "away": "Traktor Chelyabinsk",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "14:00",
+      "utc": "2026-12-23T14:00:00+00:00",
+      "venue": "Arena Metallurg",
+      "attendance": null,
+      "source_id": "365scores:4927007"
+    },
+    {
       "league": "fiba-europe-cup-2026-27",
       "home": "Neftchi BC",
       "away": "Lokomotiv Plovdiv 1926",
@@ -62991,6 +63045,18 @@
       "source_id": "365scores:4865136"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "Avangard Omsk",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "16:00",
+      "utc": "2026-12-23T16:00:00+00:00",
+      "venue": "Ice Palace",
+      "attendance": null,
+      "source_id": "365scores:4927009"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "Panathinaikos BC",
@@ -63013,6 +63079,30 @@
       "venue": "Hallmann Dome",
       "attendance": null,
       "source_id": "365scores:4865133"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dinamo Minsk",
+      "away": "HC Sochi",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "16:10",
+      "utc": "2026-12-23T16:10:00+00:00",
+      "venue": "Minsk-Arena",
+      "attendance": null,
+      "source_id": "365scores:4927004"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Neftekhimik Nizhnekamsk",
+      "away": "Salavat Yulayev Ufa",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "16:30",
+      "utc": "2026-12-23T16:30:00+00:00",
+      "venue": "Neftekhim Arena",
+      "attendance": null,
+      "source_id": "365scores:4927005"
     },
     {
       "league": "eurocup-2026-27",
@@ -66226,7 +66316,7 @@
       "date": "2027-01-03",
       "time": "11:00",
       "utc": "2027-01-03T11:00:00+00:00",
-      "venue": null,
+      "venue": "Pazo dos Deportes",
       "attendance": null,
       "source_id": "365scores:4820015"
     },
@@ -66238,7 +66328,7 @@
       "date": "2027-01-03",
       "time": "11:00",
       "utc": "2027-01-03T11:00:00+00:00",
-      "venue": null,
+      "venue": "Pavelló Barris Nord",
       "attendance": null,
       "source_id": "365scores:4820016"
     },
@@ -66250,7 +66340,7 @@
       "date": "2027-01-03",
       "time": "11:00",
       "utc": "2027-01-03T11:00:00+00:00",
-      "venue": null,
+      "venue": "PalaBarbuto",
       "attendance": null,
       "source_id": "365scores:4810680"
     },
@@ -66262,7 +66352,7 @@
       "date": "2027-01-03",
       "time": "11:30",
       "utc": "2027-01-03T11:30:00+00:00",
-      "venue": null,
+      "venue": "Poliesportiu d'Andorra",
       "attendance": null,
       "source_id": "365scores:4820017"
     },
@@ -66298,7 +66388,7 @@
       "date": "2027-01-03",
       "time": "14:00",
       "utc": "2027-01-03T14:00:00+00:00",
-      "venue": null,
+      "venue": "Stadthalle Weissenfels",
       "attendance": null,
       "source_id": "365scores:4811139"
     },
@@ -66322,7 +66412,7 @@
       "date": "2027-01-03",
       "time": "15:30",
       "utc": "2027-01-03T15:30:00+00:00",
-      "venue": null,
+      "venue": "EWE-Arena",
       "attendance": null,
       "source_id": "365scores:4809118"
     },
@@ -66358,7 +66448,7 @@
       "date": "2027-01-03",
       "time": "16:00",
       "utc": "2027-01-03T16:00:00+00:00",
-      "venue": null,
+      "venue": "Palau Municipal d'Esports de Badalona",
       "attendance": null,
       "source_id": "365scores:4820730"
     },
@@ -66370,7 +66460,7 @@
       "date": "2027-01-03",
       "time": "16:00",
       "utc": "2027-01-03T16:00:00+00:00",
-      "venue": null,
+      "venue": "Nova Arena",
       "attendance": null,
       "source_id": "365scores:4810678"
     },
@@ -66382,7 +66472,7 @@
       "date": "2027-01-03",
       "time": "16:00",
       "utc": "2027-01-03T16:00:00+00:00",
-      "venue": null,
+      "venue": "Palais des Sports Jean Weille",
       "attendance": null,
       "source_id": "365scores:4846989"
     },
@@ -66394,7 +66484,7 @@
       "date": "2027-01-03",
       "time": "16:30",
       "utc": "2027-01-03T16:30:00+00:00",
-      "venue": null,
+      "venue": "PalaDesio",
       "attendance": null,
       "source_id": "365scores:4810682"
     },
@@ -77527,6 +77617,78 @@
       "venue": "Oulun Energia Areena",
       "attendance": null,
       "source_id": "sofascore:16337707"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Tappara Tampere",
+      "away": "Vaasan Sport",
+      "score": null,
+      "date": "2027-02-26",
+      "time": "16:30",
+      "utc": "2027-02-26T16:30:00+00:00",
+      "venue": "Nokia Arena",
+      "attendance": null,
+      "source_id": "sofascore:16337709"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "HIFK Helsinki",
+      "away": "KooKoo Kouvola",
+      "score": null,
+      "date": "2027-02-26",
+      "time": "16:30",
+      "utc": "2027-02-26T16:30:00+00:00",
+      "venue": "Helsingin jäähalli",
+      "attendance": null,
+      "source_id": "sofascore:16337704"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "HPK Hämeenlinna",
+      "away": "KalPa Kuopio",
+      "score": null,
+      "date": "2027-02-26",
+      "time": "16:30",
+      "utc": "2027-02-26T16:30:00+00:00",
+      "venue": "Ritarihalli",
+      "attendance": null,
+      "source_id": "sofascore:16337705"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Lahti Pelicans",
+      "away": "Kiekko-Espoo",
+      "score": null,
+      "date": "2027-02-26",
+      "time": "16:30",
+      "utc": "2027-02-26T16:30:00+00:00",
+      "venue": "Isku Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337708"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "JYP Jyväskylä",
+      "away": "Mikkelin Jukurit",
+      "score": null,
+      "date": "2027-02-26",
+      "time": "16:30",
+      "utc": "2027-02-26T16:30:00+00:00",
+      "venue": "LahiTapiola Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337706"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "TPS Turku",
+      "away": "Jokerit Helsinki",
+      "score": null,
+      "date": "2027-02-26",
+      "time": "17:30",
+      "utc": "2027-02-26T17:30:00+00:00",
+      "venue": "Gatorade Center",
+      "attendance": null,
+      "source_id": "sofascore:16337711"
     },
     {
       "league": "del-2026-27",
