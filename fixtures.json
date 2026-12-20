@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-20T16:56:27+00:00",
+  "updated": "2026-12-20T17:07:59+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3511,9 +3511,9 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1124,
-            "against": 1093,
-            "diff": 31,
+            "for": 1132,
+            "against": 1099,
+            "diff": 33,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -3554,18 +3554,6 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "SC Rasta Vechta",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 1037,
-            "against": 1083,
-            "diff": -46,
-            "points": 10,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Bv Chemnitz 99",
             "played": 12,
             "win": 5,
@@ -3575,29 +3563,41 @@
             "against": 1040,
             "diff": 40,
             "points": 10,
-            "highlight": null
+            "highlight": "#BBF3FF"
           },
           {
-            "team": "Wurzburg Baskets",
+            "team": "SC Rasta Vechta",
             "played": 12,
-            "win": 4,
+            "win": 5,
             "draw": null,
-            "loss": 8,
-            "for": 1005,
-            "against": 1039,
-            "diff": -34,
-            "points": 8,
+            "loss": 7,
+            "for": 1043,
+            "against": 1091,
+            "diff": -48,
+            "points": 10,
             "highlight": null
           },
           {
             "team": "Ratiopharm Ulm",
-            "played": 11,
-            "win": 4,
+            "played": 12,
+            "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 913,
+            "for": 915,
             "against": 963,
-            "diff": -50,
+            "diff": -48,
+            "points": 10,
+            "highlight": null
+          },
+          {
+            "team": "Baskets Oldenburg",
+            "played": 12,
+            "win": 4,
+            "draw": null,
+            "loss": 8,
+            "for": 896,
+            "against": 1030,
+            "diff": -134,
             "points": 8,
             "highlight": null
           },
@@ -3614,14 +3614,14 @@
             "highlight": null
           },
           {
-            "team": "Baskets Oldenburg",
+            "team": "Wurzburg Baskets",
             "played": 12,
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 896,
-            "against": 1030,
-            "diff": -134,
+            "for": 1005,
+            "against": 1039,
+            "diff": -34,
             "points": 8,
             "highlight": null
           },
@@ -3639,13 +3639,13 @@
           },
           {
             "team": "Basketball Lowen Braunschweig",
-            "played": 12,
+            "played": 13,
             "win": 3,
             "draw": null,
-            "loss": 9,
+            "loss": 10,
             "for": 1017,
-            "against": 1168,
-            "diff": -151,
+            "against": 1170,
+            "diff": -153,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -5236,9 +5236,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1051,
-            "against": 957,
-            "diff": 94,
+            "for": 1058,
+            "against": 961,
+            "diff": 97,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -5255,39 +5255,39 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Treviso Basket",
-            "played": 11,
-            "win": 7,
-            "draw": null,
-            "loss": 4,
-            "for": 1010,
-            "against": 1013,
-            "diff": -3,
-            "points": 14,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Reyer Venezia",
             "played": 12,
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 1044,
-            "against": 1045,
-            "diff": -1,
+            "for": 1048,
+            "against": 1052,
+            "diff": -4,
+            "points": 14,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Treviso Basket",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1010,
+            "against": 1015,
+            "diff": -5,
             "points": 14,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Scaligera Basket Verona",
-            "played": 11,
-            "win": 6,
+            "played": 12,
+            "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 976,
+            "for": 978,
             "against": 984,
-            "diff": -8,
-            "points": 12,
+            "diff": -6,
+            "points": 14,
             "highlight": "#BBF3BB"
           },
           {
@@ -5958,6 +5958,18 @@
             "highlight": "#FFFFBB"
           },
           {
+            "team": "Barcelona",
+            "played": 13,
+            "win": 9,
+            "draw": null,
+            "loss": 4,
+            "for": 1214,
+            "against": 1127,
+            "diff": 87,
+            "points": 18,
+            "highlight": "#FFFFBB"
+          },
+          {
             "team": "La Laguna Tenerife",
             "played": 13,
             "win": 9,
@@ -5966,18 +5978,6 @@
             "for": 1148,
             "against": 1080,
             "diff": 68,
-            "points": 18,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Bilbao Basket",
-            "played": 13,
-            "win": 9,
-            "draw": null,
-            "loss": 4,
-            "for": 1138,
-            "against": 1121,
-            "diff": 17,
             "points": 18,
             "highlight": "#FFFFBB"
           },
@@ -5994,14 +5994,14 @@
             "highlight": "#FFFFBB"
           },
           {
-            "team": "Barcelona",
+            "team": "Bilbao Basket",
             "played": 13,
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1200,
-            "against": 1117,
-            "diff": 83,
+            "for": 1148,
+            "against": 1135,
+            "diff": 13,
             "points": 17,
             "highlight": "#FFFFBB"
           },
@@ -6328,6 +6328,18 @@
             "highlight": null
           },
           {
+            "team": "Bristol Bears",
+            "played": 7,
+            "win": 5,
+            "draw": null,
+            "loss": 2,
+            "for": 183,
+            "against": 150,
+            "diff": 33,
+            "points": 24,
+            "highlight": null
+          },
+          {
             "team": "Bath Rugby",
             "played": 7,
             "win": 4,
@@ -6349,18 +6361,6 @@
             "against": 153,
             "diff": 85,
             "points": 21,
-            "highlight": null
-          },
-          {
-            "team": "Bristol Bears",
-            "played": 6,
-            "win": 4,
-            "draw": null,
-            "loss": 2,
-            "for": 156,
-            "against": 135,
-            "diff": 21,
-            "points": 20,
             "highlight": null
           },
           {
@@ -6401,13 +6401,13 @@
           },
           {
             "team": "Harlequins",
-            "played": 6,
+            "played": 7,
             "win": 2,
             "draw": null,
-            "loss": 4,
-            "for": 133,
-            "against": 184,
-            "diff": -51,
+            "loss": 5,
+            "for": 148,
+            "against": 211,
+            "diff": -63,
             "points": 14,
             "highlight": null
           },
@@ -6472,9 +6472,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1146,
-            "against": 1045,
-            "diff": 101,
+            "for": 1153,
+            "against": 1051,
+            "diff": 102,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -6484,9 +6484,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1073,
-            "against": 1059,
-            "diff": 14,
+            "for": 1079,
+            "against": 1066,
+            "diff": 13,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -62326,7 +62326,7 @@
       "league": "lega-a-2026-27",
       "home": "Reyer Venezia",
       "away": "Olimpia Milano",
-      "score": "84-74",
+      "score": "87-85",
       "date": "2026-12-20",
       "time": "15:00",
       "utc": "2026-12-20T15:00:00+00:00",
@@ -62335,7 +62335,7 @@
       "source_id": "365scores:4810632",
       "status": "live",
       "period": "Q4",
-      "game_clock": "2:09"
+      "game_clock": "0:07"
     },
     {
       "league": "lnb-elite-2026-27",
@@ -62353,7 +62353,7 @@
       "league": "bbl-2026-27",
       "home": "Alba Berlin",
       "away": "SC Rasta Vechta",
-      "score": "78-63",
+      "score": "83-71",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62361,14 +62361,14 @@
       "attendance": null,
       "source_id": "365scores:4809096",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "0:57"
+      "period": "Q4",
+      "game_clock": "6:31"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "ASVEL Villeurbanne",
       "away": "Nanterre",
-      "score": "69-63",
+      "score": "76-68",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62377,13 +62377,13 @@
       "source_id": "365scores:4846982",
       "status": "live",
       "period": "Q4",
-      "game_clock": "8:04"
+      "game_clock": "4:58"
     },
     {
       "league": "del-2026-27",
       "home": "Nürnberg Ice Tigers",
       "away": "Straubing Tigers",
-      "score": "1-1",
+      "score": "2-1",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62392,7 +62392,7 @@
       "source_id": "sofascore:16422661",
       "status": "live",
       "period": "P2",
-      "game_clock": "10:13"
+      "game_clock": "2:11"
     },
     {
       "league": "del-2026-27",
@@ -62420,8 +62420,7 @@
       "attendance": null,
       "source_id": "sofascore:16422663",
       "status": "live",
-      "period": "P2",
-      "game_clock": "1:43"
+      "period": "Break"
     },
     {
       "league": "championship-2026",
@@ -62441,7 +62440,7 @@
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "Barcelona",
-      "score": "31-27",
+      "score": "39-36",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62450,31 +62449,37 @@
       "source_id": "365scores:4819990",
       "status": "live",
       "period": "Q2",
-      "game_clock": "8:15"
+      "game_clock": "4:15"
     },
     {
       "league": "bbl-2026-27",
       "home": "Basketball Lowen Braunschweig",
       "away": "Ratiopharm Ulm",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
       "venue": "Volkswagenhalle",
       "attendance": null,
-      "source_id": "365scores:4809097"
+      "source_id": "365scores:4809097",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "8:30"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Treviso Basket",
       "away": "Scaligera Basket Verona",
-      "score": null,
+      "score": "0-2",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
       "venue": "Palaverde Villorba",
       "attendance": null,
-      "source_id": "365scores:4810631"
+      "source_id": "365scores:4810631",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "9:45"
     },
     {
       "league": "liga-acb-2026-27",
@@ -66504,7 +66509,7 @@
       "date": "2027-01-03",
       "time": "17:00",
       "utc": "2027-01-03T17:00:00+00:00",
-      "venue": null,
+      "venue": "Pabellón Príncipe Felipe",
       "attendance": null,
       "source_id": "365scores:4820018"
     },
@@ -66516,7 +66521,7 @@
       "date": "2027-01-03",
       "time": "17:00",
       "utc": "2027-01-03T17:00:00+00:00",
-      "venue": null,
+      "venue": "Palasport Giuseppe Taliercio",
       "attendance": null,
       "source_id": "365scores:4810679"
     },
