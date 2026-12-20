@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-20T17:39:56+00:00",
+  "updated": "2026-12-20T17:49:55+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3583,9 +3583,9 @@
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 940,
-            "against": 988,
-            "diff": -48,
+            "for": 948,
+            "against": 995,
+            "diff": -47,
             "points": 10,
             "highlight": null
           },
@@ -3643,9 +3643,9 @@
             "win": 3,
             "draw": null,
             "loss": 10,
-            "for": 1042,
-            "against": 1195,
-            "diff": -153,
+            "for": 1049,
+            "against": 1203,
+            "diff": -154,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -4124,14 +4124,14 @@
         "rows": [
           {
             "team": "EHC Red Bull München",
-            "played": 27,
-            "win": 20,
+            "played": 28,
+            "win": 21,
             "draw": null,
             "loss": 7,
-            "for": 93,
+            "for": 95,
             "against": 72,
-            "diff": 21,
-            "points": 60,
+            "diff": 23,
+            "points": 63,
             "highlight": "#BBF3BB"
           },
           {
@@ -4256,13 +4256,13 @@
           },
           {
             "team": "Krefeld Pinguine",
-            "played": 28,
+            "played": 29,
             "win": 10,
             "draw": null,
-            "loss": 18,
+            "loss": 19,
             "for": 71,
-            "against": 83,
-            "diff": -12,
+            "against": 85,
+            "diff": -14,
             "points": 31,
             "highlight": null
           },
@@ -5255,18 +5255,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Treviso Basket",
-            "played": 12,
-            "win": 8,
-            "draw": null,
-            "loss": 4,
-            "for": 1045,
-            "against": 1046,
-            "diff": -1,
-            "points": 16,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Reyer Venezia",
             "played": 12,
             "win": 7,
@@ -5281,13 +5269,25 @@
           {
             "team": "Scaligera Basket Verona",
             "played": 12,
-            "win": 6,
+            "win": 7,
             "draw": null,
-            "loss": 6,
-            "for": 1009,
-            "against": 1019,
-            "diff": -10,
-            "points": 12,
+            "loss": 5,
+            "for": 1021,
+            "against": 1024,
+            "diff": -3,
+            "points": 14,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Treviso Basket",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1050,
+            "against": 1058,
+            "diff": -8,
+            "points": 14,
             "highlight": "#BBF3BB"
           },
           {
@@ -5963,9 +5963,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1233,
-            "against": 1142,
-            "diff": 91,
+            "for": 1246,
+            "against": 1151,
+            "diff": 95,
             "points": 18,
             "highlight": "#FFFFBB"
           },
@@ -5999,9 +5999,9 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1163,
-            "against": 1154,
-            "diff": 9,
+            "for": 1172,
+            "against": 1167,
+            "diff": 5,
             "points": 17,
             "highlight": "#FFFFBB"
           },
@@ -62383,7 +62383,7 @@
       "source_id": "sofascore:16422661",
       "status": "live",
       "period": "P3",
-      "game_clock": "13:00"
+      "game_clock": "6:50"
     },
     {
       "league": "del-2026-27",
@@ -62395,16 +62395,13 @@
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "SAP Garden",
       "attendance": null,
-      "source_id": "sofascore:16422662",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "3:58"
+      "source_id": "sofascore:16422662"
     },
     {
       "league": "del-2026-27",
       "home": "Schwenningen Wild Wings",
       "away": "Iserlohn Roosters",
-      "score": "2-2",
+      "score": "4-2",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62413,7 +62410,7 @@
       "source_id": "sofascore:16422663",
       "status": "live",
       "period": "P3",
-      "game_clock": "5:09"
+      "game_clock": "0:12"
     },
     {
       "league": "championship-2026",
@@ -62433,7 +62430,7 @@
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "Barcelona",
-      "score": "54-61",
+      "score": "65-74",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62441,14 +62438,14 @@
       "attendance": null,
       "source_id": "365scores:4819990",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "4:30"
+      "period": "Q4",
+      "game_clock": "10:00"
     },
     {
       "league": "bbl-2026-27",
       "home": "Basketball Lowen Braunschweig",
       "away": "Ratiopharm Ulm",
-      "score": "25-27",
+      "score": "32-35",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
@@ -62456,14 +62453,13 @@
       "attendance": null,
       "source_id": "365scores:4809097",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "3:06"
+      "period": "HT"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Treviso Basket",
       "away": "Scaligera Basket Verona",
-      "score": "32-31",
+      "score": "38-45",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
@@ -62472,7 +62468,7 @@
       "source_id": "365scores:4810631",
       "status": "live",
       "period": "Q2",
-      "game_clock": "6:34"
+      "game_clock": "2:15"
     },
     {
       "league": "liga-acb-2026-27",
@@ -82303,6 +82299,42 @@
       "venue": "Fisht Olympic Stadium",
       "attendance": null,
       "source_id": "365scores:4760323"
+    },
+    {
+      "league": "liga-acb-2026-27",
+      "home": "Forca Lleida",
+      "away": "Casademont Zaragoza",
+      "score": null,
+      "date": "2027-03-21",
+      "time": "11:00",
+      "utc": "2027-03-21T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4820124"
+    },
+    {
+      "league": "liga-acb-2026-27",
+      "home": "Bilbao Basket",
+      "away": "Breogán",
+      "score": null,
+      "date": "2027-03-21",
+      "time": "11:00",
+      "utc": "2027-03-21T11:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4820125"
+    },
+    {
+      "league": "liga-acb-2026-27",
+      "home": "Valencia Basket",
+      "away": "San Pablo Burgos",
+      "score": null,
+      "date": "2027-03-21",
+      "time": "11:30",
+      "utc": "2027-03-21T11:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4820126"
     },
     {
       "league": "liiga-2026-27",
