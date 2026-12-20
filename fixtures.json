@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-20T17:17:14+00:00",
+  "updated": "2026-12-20T17:28:11+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3511,9 +3511,9 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1143,
-            "against": 1107,
-            "diff": 36,
+            "for": 1148,
+            "against": 1116,
+            "diff": 32,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -3559,9 +3559,9 @@
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 1051,
-            "against": 1102,
-            "diff": -51,
+            "for": 1060,
+            "against": 1107,
+            "diff": -47,
             "points": 10,
             "highlight": "#BBF3FF"
           },
@@ -3594,10 +3594,10 @@
             "played": 12,
             "win": 4,
             "draw": null,
-            "loss": 8,
-            "for": 922,
-            "against": 976,
-            "diff": -54,
+            "loss": 7,
+            "for": 929,
+            "against": 979,
+            "diff": -50,
             "points": 8,
             "highlight": null
           },
@@ -3626,18 +3626,6 @@
             "highlight": null
           },
           {
-            "team": "Basketball Lowen Braunschweig",
-            "played": 13,
-            "win": 4,
-            "draw": null,
-            "loss": 9,
-            "for": 1030,
-            "against": 1177,
-            "diff": -147,
-            "points": 8,
-            "highlight": null
-          },
-          {
             "team": "Phoenix Hagen",
             "played": 12,
             "win": 3,
@@ -3646,6 +3634,18 @@
             "for": 1005,
             "against": 1097,
             "diff": -92,
+            "points": 6,
+            "highlight": null
+          },
+          {
+            "team": "Basketball Lowen Braunschweig",
+            "played": 13,
+            "win": 3,
+            "draw": null,
+            "loss": 9,
+            "for": 1033,
+            "against": 1184,
+            "diff": -151,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -5255,18 +5255,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Treviso Basket",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 4,
-            "for": 1022,
-            "against": 1025,
-            "diff": -3,
-            "points": 14,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Reyer Venezia",
             "played": 12,
             "win": 7,
@@ -5279,15 +5267,27 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Scaligera Basket Verona",
+            "team": "Treviso Basket",
             "played": 12,
-            "win": 6,
+            "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 988,
-            "against": 996,
-            "diff": -8,
-            "points": 12,
+            "for": 1035,
+            "against": 1040,
+            "diff": -5,
+            "points": 14,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Scaligera Basket Verona",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1003,
+            "against": 1009,
+            "diff": -6,
+            "points": 14,
             "highlight": "#BBF3BB"
           },
           {
@@ -62350,31 +62350,25 @@
       "league": "bbl-2026-27",
       "home": "Alba Berlin",
       "away": "SC Rasta Vechta",
-      "score": "97-77",
+      "score": "102-88",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "Max-Schmeling-Halle",
       "attendance": null,
-      "source_id": "365scores:4809096",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "2:30"
+      "source_id": "365scores:4809096"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "ASVEL Villeurbanne",
       "away": "Nanterre",
-      "score": "80-72",
+      "score": "80-74",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "Astroballe",
       "attendance": null,
-      "source_id": "365scores:4846982",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "1:45"
+      "source_id": "365scores:4846982"
     },
     {
       "league": "del-2026-27",
@@ -62388,7 +62382,8 @@
       "attendance": null,
       "source_id": "sofascore:16422661",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "20:00"
     },
     {
       "league": "del-2026-27",
@@ -62403,13 +62398,13 @@
       "source_id": "sofascore:16422662",
       "status": "live",
       "period": "P3",
-      "game_clock": "17:14"
+      "game_clock": "10:30"
     },
     {
       "league": "del-2026-27",
       "home": "Schwenningen Wild Wings",
       "away": "Iserlohn Roosters",
-      "score": "2-1",
+      "score": "2-2",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62418,13 +62413,13 @@
       "source_id": "sofascore:16422663",
       "status": "live",
       "period": "P3",
-      "game_clock": "18:33"
+      "game_clock": "11:29"
     },
     {
       "league": "championship-2026",
       "home": "Bedford Blues",
       "away": "Caldy RFC",
-      "score": "26-12",
+      "score": "33-12",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62453,7 +62448,7 @@
       "league": "bbl-2026-27",
       "home": "Basketball Lowen Braunschweig",
       "away": "Ratiopharm Ulm",
-      "score": "12-9",
+      "score": "16-16",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
@@ -62461,14 +62456,14 @@
       "attendance": null,
       "source_id": "365scores:4809097",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "3:01"
+      "period": "Q2",
+      "game_clock": "9:01"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Treviso Basket",
       "away": "Scaligera Basket Verona",
-      "score": "12-10",
+      "score": "25-26",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
@@ -62477,7 +62472,7 @@
       "source_id": "365scores:4810631",
       "status": "live",
       "period": "Q1",
-      "game_clock": "5:09"
+      "game_clock": "0:04"
     },
     {
       "league": "liga-acb-2026-27",
