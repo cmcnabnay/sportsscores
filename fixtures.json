@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-20T17:49:55+00:00",
+  "updated": "2026-12-20T18:01:08+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4231,27 +4231,27 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Iserlohn Roosters",
-            "played": 27,
-            "win": 12,
+            "team": "Schwenningen Wild Wings",
+            "played": 30,
+            "win": 13,
             "draw": null,
-            "loss": 15,
-            "for": 73,
-            "against": 92,
-            "diff": -19,
-            "points": 36,
+            "loss": 17,
+            "for": 78,
+            "against": 101,
+            "diff": -23,
+            "points": 37,
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Schwenningen Wild Wings",
-            "played": 29,
+            "team": "Iserlohn Roosters",
+            "played": 28,
             "win": 12,
             "draw": null,
-            "loss": 17,
-            "for": 74,
-            "against": 99,
-            "diff": -25,
-            "points": 34,
+            "loss": 16,
+            "for": 75,
+            "against": 96,
+            "diff": -21,
+            "points": 36,
             "highlight": null
           },
           {
@@ -5255,6 +5255,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Treviso Basket",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 1056,
+            "against": 1058,
+            "diff": -2,
+            "points": 16,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Reyer Venezia",
             "played": 12,
             "win": 7,
@@ -5269,25 +5281,13 @@
           {
             "team": "Scaligera Basket Verona",
             "played": 12,
-            "win": 7,
+            "win": 6,
             "draw": null,
-            "loss": 5,
+            "loss": 6,
             "for": 1021,
-            "against": 1024,
-            "diff": -3,
-            "points": 14,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Treviso Basket",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 1050,
-            "against": 1058,
-            "diff": -8,
-            "points": 14,
+            "against": 1030,
+            "diff": -9,
+            "points": 12,
             "highlight": "#BBF3BB"
           },
           {
@@ -5963,9 +5963,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1246,
-            "against": 1151,
-            "diff": 95,
+            "for": 1250,
+            "against": 1161,
+            "diff": 89,
             "points": 18,
             "highlight": "#FFFFBB"
           },
@@ -5999,9 +5999,9 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1172,
-            "against": 1167,
-            "diff": 5,
+            "for": 1182,
+            "against": 1171,
+            "diff": 11,
             "points": 17,
             "highlight": "#FFFFBB"
           },
@@ -6432,14 +6432,14 @@
         "rows": [
           {
             "team": "Paris Basketball",
-            "played": 12,
+            "played": 13,
             "win": 11,
             "draw": null,
             "loss": 1,
             "for": 1183,
             "against": 1031,
             "diff": 152,
-            "points": 0,
+            "points": 1,
             "highlight": "#BBF3BB"
           },
           {
@@ -6455,18 +6455,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Dijon",
-            "played": 11,
-            "win": 8,
-            "draw": null,
-            "loss": 3,
-            "for": 1022,
-            "against": 935,
-            "diff": 87,
-            "points": 0,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Nanterre",
             "played": 13,
             "win": 9,
@@ -6475,6 +6463,18 @@
             "for": 1157,
             "against": 1053,
             "diff": 104,
+            "points": 1,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Dijon",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 3,
+            "for": 1022,
+            "against": 935,
+            "diff": 87,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -13202,14 +13202,14 @@
           },
           {
             "team": "Bedford Blues",
-            "played": 11,
-            "win": 6,
+            "played": 12,
+            "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 382,
-            "against": 359,
-            "diff": 23,
-            "points": 31,
+            "for": 422,
+            "against": 376,
+            "diff": 46,
+            "points": 35,
             "highlight": "#DDFCDD"
           },
           {
@@ -13298,13 +13298,13 @@
           },
           {
             "team": "Caldy RFC",
-            "played": 11,
+            "played": 12,
             "win": 1,
             "draw": null,
-            "loss": 10,
-            "for": 306,
-            "against": 460,
-            "diff": -154,
+            "loss": 11,
+            "for": 323,
+            "against": 500,
+            "diff": -177,
             "points": 8,
             "highlight": "#FFBBBB"
           }
@@ -62374,7 +62374,7 @@
       "league": "del-2026-27",
       "home": "Nürnberg Ice Tigers",
       "away": "Straubing Tigers",
-      "score": "2-1",
+      "score": "4-1",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62383,7 +62383,7 @@
       "source_id": "sofascore:16422661",
       "status": "live",
       "period": "P3",
-      "game_clock": "6:50"
+      "game_clock": "3:17"
     },
     {
       "league": "del-2026-27",
@@ -62407,10 +62407,7 @@
       "utc": "2026-12-20T15:30:00+00:00",
       "venue": "Helios Arena",
       "attendance": null,
-      "source_id": "sofascore:16422663",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "0:12"
+      "source_id": "sofascore:16422663"
     },
     {
       "league": "championship-2026",
@@ -62422,15 +62419,13 @@
       "utc": "2026-12-20T16:00:00+00:00",
       "venue": "Goldington Road",
       "attendance": null,
-      "source_id": "sofascore:16662846",
-      "status": "live",
-      "period": "2H"
+      "source_id": "sofascore:16662846"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "Barcelona",
-      "score": "65-74",
+      "score": "73-78",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62439,7 +62434,7 @@
       "source_id": "365scores:4819990",
       "status": "live",
       "period": "Q4",
-      "game_clock": "10:00"
+      "game_clock": "7:06"
     },
     {
       "league": "bbl-2026-27",
@@ -62459,7 +62454,7 @@
       "league": "lega-a-2026-27",
       "home": "Treviso Basket",
       "away": "Scaligera Basket Verona",
-      "score": "38-45",
+      "score": "46-45",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
@@ -62467,8 +62462,7 @@
       "attendance": null,
       "source_id": "365scores:4810631",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "2:15"
+      "period": "HT"
     },
     {
       "league": "liga-acb-2026-27",
