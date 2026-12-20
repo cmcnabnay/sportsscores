@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-20T16:47:09+00:00",
+  "updated": "2026-12-20T16:56:27+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3511,8 +3511,8 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1115,
-            "against": 1084,
+            "for": 1124,
+            "against": 1093,
             "diff": 31,
             "points": 16,
             "highlight": "#BBF3BB"
@@ -3559,8 +3559,8 @@
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 1028,
-            "against": 1074,
+            "for": 1037,
+            "against": 1083,
             "diff": -46,
             "points": 10,
             "highlight": "#BBF3FF"
@@ -5236,9 +5236,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1047,
-            "against": 949,
-            "diff": 98,
+            "for": 1051,
+            "against": 957,
+            "diff": 94,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -5272,9 +5272,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 1036,
-            "against": 1041,
-            "diff": -5,
+            "for": 1044,
+            "against": 1045,
+            "diff": -1,
             "points": 14,
             "highlight": "#BBF3BB"
           },
@@ -5975,9 +5975,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1130,
-            "against": 1112,
-            "diff": 18,
+            "for": 1138,
+            "against": 1121,
+            "diff": 17,
             "points": 18,
             "highlight": "#FFFFBB"
           },
@@ -5999,9 +5999,9 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1191,
-            "against": 1109,
-            "diff": 82,
+            "for": 1200,
+            "against": 1117,
+            "diff": 83,
             "points": 17,
             "highlight": "#FFFFBB"
           },
@@ -6312,7 +6312,7 @@
             "for": 206,
             "against": 172,
             "diff": 34,
-            "points": 26,
+            "points": 27,
             "highlight": null
           },
           {
@@ -6324,7 +6324,7 @@
             "for": 209,
             "against": 182,
             "diff": 27,
-            "points": 25,
+            "points": 26,
             "highlight": null
           },
           {
@@ -6472,9 +6472,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1144,
-            "against": 1039,
-            "diff": 105,
+            "for": 1146,
+            "against": 1045,
+            "diff": 101,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -6484,9 +6484,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1067,
-            "against": 1057,
-            "diff": 10,
+            "for": 1073,
+            "against": 1059,
+            "diff": 14,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -13149,7 +13149,7 @@
             "for": 506,
             "against": 302,
             "diff": 204,
-            "points": 48,
+            "points": 49,
             "highlight": "#BBF3BB"
           },
           {
@@ -62314,22 +62314,19 @@
       "league": "premiership-2026",
       "home": "Bristol Bears",
       "away": "Harlequins",
-      "score": "20-12",
+      "score": "27-15",
       "date": "2026-12-20",
       "time": "15:00",
       "utc": "2026-12-20T15:00:00+00:00",
       "venue": "Ashton Gate",
       "attendance": null,
-      "source_id": "sofascore:16662745",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "75'"
+      "source_id": "sofascore:16662745"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Reyer Venezia",
       "away": "Olimpia Milano",
-      "score": "76-74",
+      "score": "84-74",
       "date": "2026-12-20",
       "time": "15:00",
       "utc": "2026-12-20T15:00:00+00:00",
@@ -62338,7 +62335,7 @@
       "source_id": "365scores:4810632",
       "status": "live",
       "period": "Q4",
-      "game_clock": "5:45"
+      "game_clock": "2:09"
     },
     {
       "league": "lnb-elite-2026-27",
@@ -62356,7 +62353,7 @@
       "league": "bbl-2026-27",
       "home": "Alba Berlin",
       "away": "SC Rasta Vechta",
-      "score": "68-56",
+      "score": "78-63",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62365,13 +62362,13 @@
       "source_id": "365scores:4809096",
       "status": "live",
       "period": "Q3",
-      "game_clock": "4:31"
+      "game_clock": "0:57"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "ASVEL Villeurbanne",
       "away": "Nanterre",
-      "score": "64-59",
+      "score": "69-63",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62379,8 +62376,8 @@
       "attendance": null,
       "source_id": "365scores:4846982",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "0:30"
+      "period": "Q4",
+      "game_clock": "8:04"
     },
     {
       "league": "del-2026-27",
@@ -62395,7 +62392,7 @@
       "source_id": "sofascore:16422661",
       "status": "live",
       "period": "P2",
-      "game_clock": "15:36"
+      "game_clock": "10:13"
     },
     {
       "league": "del-2026-27",
@@ -62409,14 +62406,13 @@
       "attendance": null,
       "source_id": "sofascore:16422662",
       "status": "live",
-      "period": "P2",
-      "game_clock": "6:58"
+      "period": "Break"
     },
     {
       "league": "del-2026-27",
       "home": "Schwenningen Wild Wings",
       "away": "Iserlohn Roosters",
-      "score": "1-1",
+      "score": "2-1",
       "date": "2026-12-20",
       "time": "15:30",
       "utc": "2026-12-20T15:30:00+00:00",
@@ -62425,13 +62421,13 @@
       "source_id": "sofascore:16422663",
       "status": "live",
       "period": "P2",
-      "game_clock": "9:01"
+      "game_clock": "1:43"
     },
     {
       "league": "championship-2026",
       "home": "Bedford Blues",
       "away": "Caldy RFC",
-      "score": "12-12",
+      "score": "26-12",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62439,13 +62435,13 @@
       "attendance": null,
       "source_id": "sofascore:16662846",
       "status": "live",
-      "period": "1H"
+      "period": "HT"
     },
     {
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "Barcelona",
-      "score": "21-19",
+      "score": "31-27",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62453,8 +62449,8 @@
       "attendance": null,
       "source_id": "365scores:4819990",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "1:45"
+      "period": "Q2",
+      "game_clock": "8:15"
     },
     {
       "league": "bbl-2026-27",
