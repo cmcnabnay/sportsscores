@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-20T17:28:11+00:00",
+  "updated": "2026-12-20T17:39:56+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3554,18 +3554,6 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "SC Rasta Vechta",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 1060,
-            "against": 1107,
-            "diff": -47,
-            "points": 10,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Bv Chemnitz 99",
             "played": 12,
             "win": 5,
@@ -3575,29 +3563,41 @@
             "against": 1040,
             "diff": 40,
             "points": 10,
-            "highlight": null
+            "highlight": "#BBF3FF"
           },
           {
-            "team": "Wurzburg Baskets",
+            "team": "SC Rasta Vechta",
             "played": 12,
-            "win": 4,
+            "win": 5,
             "draw": null,
-            "loss": 8,
-            "for": 1005,
-            "against": 1039,
-            "diff": -34,
-            "points": 8,
+            "loss": 7,
+            "for": 1060,
+            "against": 1107,
+            "diff": -47,
+            "points": 10,
             "highlight": null
           },
           {
             "team": "Ratiopharm Ulm",
             "played": 12,
-            "win": 4,
+            "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 929,
-            "against": 979,
-            "diff": -50,
+            "for": 940,
+            "against": 988,
+            "diff": -48,
+            "points": 10,
+            "highlight": null
+          },
+          {
+            "team": "Baskets Oldenburg",
+            "played": 12,
+            "win": 4,
+            "draw": null,
+            "loss": 8,
+            "for": 896,
+            "against": 1030,
+            "diff": -134,
             "points": 8,
             "highlight": null
           },
@@ -3614,14 +3614,14 @@
             "highlight": null
           },
           {
-            "team": "Baskets Oldenburg",
+            "team": "Wurzburg Baskets",
             "played": 12,
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 896,
-            "against": 1030,
-            "diff": -134,
+            "for": 1005,
+            "against": 1039,
+            "diff": -34,
             "points": 8,
             "highlight": null
           },
@@ -3642,10 +3642,10 @@
             "played": 13,
             "win": 3,
             "draw": null,
-            "loss": 9,
-            "for": 1033,
-            "against": 1184,
-            "diff": -151,
+            "loss": 10,
+            "for": 1042,
+            "against": 1195,
+            "diff": -153,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -5255,6 +5255,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Treviso Basket",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 1045,
+            "against": 1046,
+            "diff": -1,
+            "points": 16,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Reyer Venezia",
             "played": 12,
             "win": 7,
@@ -5267,27 +5279,15 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Treviso Basket",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 1035,
-            "against": 1040,
-            "diff": -5,
-            "points": 14,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Scaligera Basket Verona",
             "played": 12,
-            "win": 7,
+            "win": 6,
             "draw": null,
-            "loss": 5,
-            "for": 1003,
-            "against": 1009,
-            "diff": -6,
-            "points": 14,
+            "loss": 6,
+            "for": 1009,
+            "against": 1019,
+            "diff": -10,
+            "points": 12,
             "highlight": "#BBF3BB"
           },
           {
@@ -5963,9 +5963,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1218,
-            "against": 1129,
-            "diff": 89,
+            "for": 1233,
+            "against": 1142,
+            "diff": 91,
             "points": 18,
             "highlight": "#FFFFBB"
           },
@@ -5999,9 +5999,9 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1150,
-            "against": 1139,
-            "diff": 11,
+            "for": 1163,
+            "against": 1154,
+            "diff": 9,
             "points": 17,
             "highlight": "#FFFFBB"
           },
@@ -62383,7 +62383,7 @@
       "source_id": "sofascore:16422661",
       "status": "live",
       "period": "P3",
-      "game_clock": "20:00"
+      "game_clock": "13:00"
     },
     {
       "league": "del-2026-27",
@@ -62398,7 +62398,7 @@
       "source_id": "sofascore:16422662",
       "status": "live",
       "period": "P3",
-      "game_clock": "10:30"
+      "game_clock": "3:58"
     },
     {
       "league": "del-2026-27",
@@ -62413,13 +62413,13 @@
       "source_id": "sofascore:16422663",
       "status": "live",
       "period": "P3",
-      "game_clock": "11:29"
+      "game_clock": "5:09"
     },
     {
       "league": "championship-2026",
       "home": "Bedford Blues",
       "away": "Caldy RFC",
-      "score": "33-12",
+      "score": "40-17",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62433,7 +62433,7 @@
       "league": "liga-acb-2026-27",
       "home": "Bilbao Basket",
       "away": "Barcelona",
-      "score": "43-46",
+      "score": "54-61",
       "date": "2026-12-20",
       "time": "16:00",
       "utc": "2026-12-20T16:00:00+00:00",
@@ -62442,13 +62442,13 @@
       "source_id": "365scores:4819990",
       "status": "live",
       "period": "Q3",
-      "game_clock": "10:00"
+      "game_clock": "4:30"
     },
     {
       "league": "bbl-2026-27",
       "home": "Basketball Lowen Braunschweig",
       "away": "Ratiopharm Ulm",
-      "score": "16-16",
+      "score": "25-27",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
@@ -62457,13 +62457,13 @@
       "source_id": "365scores:4809097",
       "status": "live",
       "period": "Q2",
-      "game_clock": "9:01"
+      "game_clock": "3:06"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Treviso Basket",
       "away": "Scaligera Basket Verona",
-      "score": "25-26",
+      "score": "32-31",
       "date": "2026-12-20",
       "time": "17:00",
       "utc": "2026-12-20T17:00:00+00:00",
@@ -62471,8 +62471,8 @@
       "attendance": null,
       "source_id": "365scores:4810631",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "0:04"
+      "period": "Q2",
+      "game_clock": "6:34"
     },
     {
       "league": "liga-acb-2026-27",
@@ -82303,42 +82303,6 @@
       "venue": "Fisht Olympic Stadium",
       "attendance": null,
       "source_id": "365scores:4760323"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "Bilbao Basket",
-      "away": "Breogán",
-      "score": null,
-      "date": "2027-03-21",
-      "time": "11:00",
-      "utc": "2027-03-21T11:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4820125"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "Forca Lleida",
-      "away": "Casademont Zaragoza",
-      "score": null,
-      "date": "2027-03-21",
-      "time": "11:00",
-      "utc": "2027-03-21T11:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4820124"
-    },
-    {
-      "league": "liga-acb-2026-27",
-      "home": "Valencia Basket",
-      "away": "San Pablo Burgos",
-      "score": null,
-      "date": "2027-03-21",
-      "time": "11:30",
-      "utc": "2027-03-21T11:30:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4820126"
     },
     {
       "league": "liiga-2026-27",
