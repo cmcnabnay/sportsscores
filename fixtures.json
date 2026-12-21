@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-21T07:59:28+00:00",
+  "updated": "2026-12-21T16:46:00+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4375,14 +4375,14 @@
           },
           {
             "team": "Dinamo Minsk",
-            "played": 36,
-            "win": 17,
+            "played": 37,
+            "win": 18,
             "draw": null,
             "loss": 12,
-            "for": 89,
+            "for": 92,
             "against": 89,
-            "diff": 0,
-            "points": 41,
+            "diff": 3,
+            "points": 43,
             "highlight": "#BBF3BB"
           },
           {
@@ -4399,7 +4399,7 @@
           },
           {
             "team": "Shanghai Dragons",
-            "played": 34,
+            "played": 35,
             "win": 16,
             "draw": null,
             "loss": 15,
@@ -4411,7 +4411,7 @@
           },
           {
             "team": "HC Sochi",
-            "played": 37,
+            "played": 38,
             "win": 10,
             "draw": null,
             "loss": 25,
@@ -4516,13 +4516,13 @@
           },
           {
             "team": "Salavat Yulayev Ufa",
-            "played": 36,
+            "played": 37,
             "win": 19,
             "draw": null,
-            "loss": 14,
+            "loss": 15,
             "for": 106,
-            "against": 108,
-            "diff": -2,
+            "against": 111,
+            "diff": -5,
             "points": 40,
             "highlight": "#BBF3BB"
           },
@@ -4551,27 +4551,27 @@
             "highlight": null
           },
           {
-            "team": "Admiral Vladivostok",
-            "played": 35,
-            "win": 13,
+            "team": "Sibir Novosibirsk",
+            "played": 37,
+            "win": 14,
             "draw": null,
-            "loss": 17,
-            "for": 85,
-            "against": 103,
-            "diff": -18,
-            "points": 31,
+            "loss": 19,
+            "for": 83,
+            "against": 100,
+            "diff": -17,
+            "points": 32,
             "highlight": null
           },
           {
-            "team": "Sibir Novosibirsk",
+            "team": "Admiral Vladivostok",
             "played": 36,
             "win": 13,
             "draw": null,
-            "loss": 19,
-            "for": 78,
-            "against": 98,
-            "diff": -20,
-            "points": 30,
+            "loss": 18,
+            "for": 87,
+            "against": 108,
+            "diff": -21,
+            "points": 31,
             "highlight": null
           }
         ],
@@ -62517,52 +62517,75 @@
       "source_id": "sofascore:16534997"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Sibir Novosibirsk",
+      "away": "Admiral Vladivostok",
+      "score": "5-2",
+      "date": "2026-12-21",
+      "time": "12:30",
+      "utc": "2026-12-21T12:30:00+00:00",
+      "venue": "Ice Sports Palace Sibir",
+      "attendance": null,
+      "source_id": "365scores:4925084"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "TPS Turku",
       "away": "Oulun Kärpät",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-21",
       "time": "16:00",
       "utc": "2026-12-21T16:00:00+00:00",
       "venue": "Gatorade Center",
       "attendance": null,
-      "source_id": "sofascore:16337514"
+      "source_id": "sofascore:16337514",
+      "status": "live",
+      "period": "Break"
     },
     {
       "league": "khl-2026-27",
       "home": "Dinamo Minsk",
       "away": "Salavat Yulayev Ufa",
-      "score": null,
+      "score": "3-0",
       "date": "2026-12-21",
       "time": "16:10",
       "utc": "2026-12-21T16:10:00+00:00",
       "venue": "Minsk-Arena",
       "attendance": null,
-      "source_id": "365scores:4925103"
+      "source_id": "365scores:4925103",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "0:07"
     },
     {
       "league": "khl-2026-27",
       "home": "Shanghai Dragons",
       "away": "HC Sochi",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-21",
       "time": "16:30",
       "utc": "2026-12-21T16:30:00+00:00",
       "venue": "SKA Arena",
       "attendance": null,
-      "source_id": "365scores:4925104"
+      "source_id": "365scores:4925104",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "10:34"
     },
     {
       "league": "liiga-2026-27",
       "home": "Vaasan Sport",
       "away": "Tappara Tampere",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-21",
       "time": "16:30",
       "utc": "2026-12-21T16:30:00+00:00",
       "venue": "Vaasa Arena",
       "attendance": null,
-      "source_id": "sofascore:16337533"
+      "source_id": "sofascore:16337533",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "16:38"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -63583,6 +63606,42 @@
       "venue": "Pabellon Insular Santiago Martin",
       "attendance": null,
       "source_id": "365scores:4771495"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Lada Togliatti",
+      "away": "Avtomobilist Yekaterinburg",
+      "score": null,
+      "date": "2026-12-24",
+      "time": "15:00",
+      "utc": "2026-12-24T15:00:00+00:00",
+      "venue": "Lada Arena",
+      "attendance": null,
+      "source_id": "365scores:4927408"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Lokomotiv Yaroslavl",
+      "away": "CSKA Moscow",
+      "score": null,
+      "date": "2026-12-24",
+      "time": "16:30",
+      "utc": "2026-12-24T16:30:00+00:00",
+      "venue": "Arena 2000",
+      "attendance": null,
+      "source_id": "365scores:4927406"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Shanghai Dragons",
+      "away": "Dynamo Moscow",
+      "score": null,
+      "date": "2026-12-24",
+      "time": "16:30",
+      "utc": "2026-12-24T16:30:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4927407"
     },
     {
       "league": "championship-2026",
@@ -75230,8 +75289,8 @@
       "away": "Baskonia Vitoria",
       "score": null,
       "date": "2027-02-10",
-      "time": "18:00",
-      "utc": "2027-02-10T18:00:00+00:00",
+      "time": "18:45",
+      "utc": "2027-02-10T18:45:00+00:00",
       "venue": "Shlomo Group Arena",
       "attendance": null,
       "source_id": "365scores:4798614"
