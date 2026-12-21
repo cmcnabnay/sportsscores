@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-21T17:08:28+00:00",
+  "updated": "2026-12-21T17:18:48+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4379,9 +4379,9 @@
             "win": 18,
             "draw": null,
             "loss": 12,
-            "for": 92,
+            "for": 93,
             "against": 89,
-            "diff": 3,
+            "diff": 4,
             "points": 43,
             "highlight": "#BBF3BB"
           },
@@ -4521,8 +4521,8 @@
             "draw": null,
             "loss": 15,
             "for": 106,
-            "against": 111,
-            "diff": -5,
+            "against": 112,
+            "diff": -6,
             "points": 40,
             "highlight": "#BBF3BB"
           },
@@ -62532,7 +62532,7 @@
       "league": "liiga-2026-27",
       "home": "TPS Turku",
       "away": "Oulun Kärpät",
-      "score": "0-1",
+      "score": "1-1",
       "date": "2026-12-21",
       "time": "16:00",
       "utc": "2026-12-21T16:00:00+00:00",
@@ -62541,13 +62541,13 @@
       "source_id": "sofascore:16337514",
       "status": "live",
       "period": "P2",
-      "game_clock": "12:11"
+      "game_clock": "6:13"
     },
     {
       "league": "khl-2026-27",
       "home": "Dinamo Minsk",
       "away": "Salavat Yulayev Ufa",
-      "score": "3-0",
+      "score": "4-0",
       "date": "2026-12-21",
       "time": "16:10",
       "utc": "2026-12-21T16:10:00+00:00",
@@ -62556,7 +62556,7 @@
       "source_id": "365scores:4925103",
       "status": "live",
       "period": "P2",
-      "game_clock": "16:46"
+      "game_clock": "10:28"
     },
     {
       "league": "khl-2026-27",
@@ -62570,7 +62570,8 @@
       "attendance": null,
       "source_id": "365scores:4925104",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "19:43"
     },
     {
       "league": "liiga-2026-27",
@@ -62584,8 +62585,7 @@
       "attendance": null,
       "source_id": "sofascore:16337533",
       "status": "live",
-      "period": "P1",
-      "game_clock": "3:37"
+      "period": "Break"
     },
     {
       "league": "fiba-europe-cup-2026-27",
