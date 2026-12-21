@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-21T18:56:23+00:00",
+  "updated": "2026-12-21T19:06:18+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -62568,16 +62568,14 @@
       "league": "liiga-2026-27",
       "home": "Vaasan Sport",
       "away": "Tappara Tampere",
-      "score": "2-2",
+      "score": "3-2",
       "date": "2026-12-21",
       "time": "16:30",
       "utc": "2026-12-21T16:30:00+00:00",
       "venue": "Vaasa Arena",
       "attendance": null,
-      "source_id": "sofascore:16337533",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "0:59"
+      "ot": true,
+      "source_id": "sofascore:16337533"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -66607,7 +66605,7 @@
       "date": "2027-01-04",
       "time": "19:00",
       "utc": "2027-01-04T19:00:00+00:00",
-      "venue": null,
+      "venue": "Arena Trier",
       "attendance": null,
       "source_id": "365scores:4867573"
     },
@@ -66619,7 +66617,7 @@
       "date": "2027-01-04",
       "time": "19:00",
       "utc": "2027-01-04T19:00:00+00:00",
-      "venue": null,
+      "venue": "Roig Arena",
       "attendance": null,
       "source_id": "365scores:4820020"
     },
