@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-22T06:28:36+00:00",
+  "updated": "2026-12-22T16:46:02+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4315,7 +4315,7 @@
           },
           {
             "team": "CSKA Moscow",
-            "played": 36,
+            "played": 37,
             "win": 24,
             "draw": null,
             "loss": 8,
@@ -4327,13 +4327,13 @@
           },
           {
             "team": "Torpedo Nizhny Novgorod",
-            "played": 36,
+            "played": 37,
             "win": 21,
             "draw": null,
-            "loss": 11,
+            "loss": 12,
             "for": 90,
-            "against": 74,
-            "diff": 16,
+            "against": 75,
+            "diff": 15,
             "points": 46,
             "highlight": "#BBF3FF"
           },
@@ -4387,14 +4387,14 @@
           },
           {
             "team": "SKA St. Petersburg",
-            "played": 36,
-            "win": 17,
+            "played": 37,
+            "win": 18,
             "draw": null,
             "loss": 16,
-            "for": 112,
+            "for": 113,
             "against": 112,
-            "diff": 0,
-            "points": 37,
+            "diff": 1,
+            "points": 39,
             "highlight": "#BBF3BB"
           },
           {
@@ -4492,7 +4492,7 @@
           },
           {
             "team": "Avtomobilist Yekaterinburg",
-            "played": 35,
+            "played": 36,
             "win": 19,
             "draw": null,
             "loss": 12,
@@ -5818,14 +5818,14 @@
         "rows": [
           {
             "team": "Bahçeşehir Koleji",
-            "played": 10,
-            "win": 9,
+            "played": 11,
+            "win": 10,
             "draw": null,
             "loss": 1,
-            "for": 925,
-            "against": 739,
-            "diff": 186,
-            "points": 19,
+            "for": 974,
+            "against": 787,
+            "diff": 187,
+            "points": 21,
             "highlight": "#BBF3BB"
           },
           {
@@ -5890,14 +5890,14 @@
           },
           {
             "team": "KK Bosna",
-            "played": 10,
+            "played": 11,
             "win": 3,
             "draw": null,
-            "loss": 7,
-            "for": 805,
-            "against": 840,
-            "diff": -35,
-            "points": 13,
+            "loss": 8,
+            "for": 853,
+            "against": 889,
+            "diff": -36,
+            "points": 14,
             "highlight": null
           },
           {
@@ -10956,14 +10956,26 @@
           },
           {
             "team": "SCM Universitatea Craiova",
-            "played": 9,
+            "played": 10,
             "win": 3,
             "draw": null,
-            "loss": 6,
-            "for": 793,
-            "against": 863,
-            "diff": -70,
-            "points": 12,
+            "loss": 7,
+            "for": 873,
+            "against": 946,
+            "diff": -73,
+            "points": 13,
+            "highlight": null
+          },
+          {
+            "team": "Gence BK Ganja",
+            "played": 10,
+            "win": 3,
+            "draw": null,
+            "loss": 7,
+            "for": 668,
+            "against": 765,
+            "diff": -97,
+            "points": 13,
             "highlight": null
           },
           {
@@ -10976,18 +10988,6 @@
             "against": 726,
             "diff": -115,
             "points": 12,
-            "highlight": null
-          },
-          {
-            "team": "Gence BK Ganja",
-            "played": 9,
-            "win": 2,
-            "draw": null,
-            "loss": 7,
-            "for": 585,
-            "against": 685,
-            "diff": -100,
-            "points": 11,
             "highlight": null
           }
         ],
@@ -11247,6 +11247,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "SL Benfica",
+            "played": 9,
+            "win": 6,
+            "draw": null,
+            "loss": 3,
+            "for": 805,
+            "against": 751,
+            "diff": 54,
+            "points": 15,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Denizli Basket Spor Kulübü",
             "played": 9,
             "win": 5,
@@ -11256,17 +11268,17 @@
             "against": 712,
             "diff": 30,
             "points": 14,
-            "highlight": "#BBF3BB"
+            "highlight": null
           },
           {
-            "team": "SL Benfica",
-            "played": 8,
-            "win": 5,
+            "team": "Lions de Genève pwd by Grand-Saconnex",
+            "played": 9,
+            "win": 4,
             "draw": null,
-            "loss": 3,
-            "for": 718,
-            "against": 673,
-            "diff": 45,
+            "loss": 5,
+            "for": 742,
+            "against": 747,
+            "diff": -5,
             "points": 13,
             "highlight": null
           },
@@ -11280,18 +11292,6 @@
             "against": 787,
             "diff": -4,
             "points": 13,
-            "highlight": null
-          },
-          {
-            "team": "Lions de Genève pwd by Grand-Saconnex",
-            "played": 8,
-            "win": 4,
-            "draw": null,
-            "loss": 4,
-            "for": 664,
-            "against": 660,
-            "diff": 4,
-            "points": 12,
             "highlight": null
           },
           {
@@ -62581,7 +62581,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "Gence BK Ganja",
       "away": "SCM Universitatea Craiova",
-      "score": null,
+      "score": "83-80",
       "date": "2026-12-22",
       "time": "14:00",
       "utc": "2026-12-22T14:00:00+00:00",
@@ -62593,49 +62593,60 @@
       "league": "eurocup-2026-27",
       "home": "Bahçeşehir Koleji",
       "away": "KK Bosna",
-      "score": null,
+      "score": "49-48",
       "date": "2026-12-22",
       "time": "16:00",
       "utc": "2026-12-22T16:00:00+00:00",
       "venue": "Sinan Erdem Dom",
       "attendance": null,
-      "source_id": "365scores:4922842"
+      "source_id": "365scores:4922842",
+      "status": "live",
+      "period": "Q2",
+      "game_clock": "0:22"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Kolossos Rodou",
       "away": "BC Rilski Sportist",
-      "score": null,
+      "score": "43-42",
       "date": "2026-12-22",
       "time": "16:00",
       "utc": "2026-12-22T16:00:00+00:00",
       "venue": "Kallithea Palais des Sports",
       "attendance": null,
-      "source_id": "365scores:4865137"
+      "source_id": "365scores:4865137",
+      "status": "live",
+      "period": "HT"
     },
     {
       "league": "khl-2026-27",
       "home": "Torpedo Nizhny Novgorod",
       "away": "SKA St. Petersburg",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-22",
       "time": "16:30",
       "utc": "2026-12-22T16:30:00+00:00",
       "venue": "VOLGA Arena",
       "attendance": null,
-      "source_id": "365scores:4925766"
+      "source_id": "365scores:4925766",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "11:57"
     },
     {
       "league": "khl-2026-27",
       "home": "CSKA Moscow",
       "away": "Avtomobilist Yekaterinburg",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-22",
       "time": "16:30",
       "utc": "2026-12-22T16:30:00+00:00",
       "venue": "CSKA Arena",
       "attendance": null,
-      "source_id": "365scores:4925768"
+      "source_id": "365scores:4925768",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:01"
     },
     {
       "league": "khl-2026-27",
@@ -62681,7 +62692,7 @@
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
-      "venue": "Basketball Development Centre",
+      "venue": "Basketball Development Center, Istanbul",
       "attendance": null,
       "source_id": "365scores:4798523"
     },
@@ -62873,7 +62884,7 @@
       "date": "2026-12-22",
       "time": "18:45",
       "utc": "2026-12-22T18:45:00+00:00",
-      "venue": "Shlomo Group Arena",
+      "venue": "Arena Sofia, Sofia",
       "attendance": null,
       "source_id": "365scores:4798524"
     },
@@ -62909,7 +62920,7 @@
       "date": "2026-12-22",
       "time": "19:00",
       "utc": "2026-12-22T19:00:00+00:00",
-      "venue": "LDLC Arena",
+      "venue": "LDLC Arena, Décines-Charpieu",
       "attendance": null,
       "source_id": "365scores:4798525"
     },
@@ -62921,7 +62932,7 @@
       "date": "2026-12-22",
       "time": "19:00",
       "utc": "2026-12-22T19:00:00+00:00",
-      "venue": "BMW Park",
+      "venue": "SAP Garden, Munich",
       "attendance": null,
       "source_id": "365scores:4798526"
     },
@@ -62945,7 +62956,7 @@
       "date": "2026-12-22",
       "time": "19:30",
       "utc": "2026-12-22T19:30:00+00:00",
-      "venue": "Virtus Arena",
+      "venue": "Unipol Hall, Bologna",
       "attendance": null,
       "source_id": "365scores:4798527"
     },
@@ -62986,6 +62997,18 @@
       "source_id": "365scores:4927008"
     },
     {
+      "league": "fiba-europe-cup-2026-27",
+      "home": "Landau Lions",
+      "away": "SL Benfica",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "13:00",
+      "utc": "2026-12-23T13:00:00+00:00",
+      "venue": "Bakı İdman Sarayı",
+      "attendance": null,
+      "source_id": "365scores:4865136"
+    },
+    {
       "league": "khl-2026-27",
       "home": "Barys Astana",
       "away": "AK Bars",
@@ -63010,30 +63033,6 @@
       "source_id": "365scores:4927007"
     },
     {
-      "league": "fiba-europe-cup-2026-27",
-      "home": "Neftchi BC",
-      "away": "Lokomotiv Plovdiv 1926",
-      "score": null,
-      "date": "2026-12-23",
-      "time": "15:00",
-      "utc": "2026-12-23T15:00:00+00:00",
-      "venue": "Bakı İdman Sarayı",
-      "attendance": null,
-      "source_id": "365scores:4874161"
-    },
-    {
-      "league": "fiba-europe-cup-2026-27",
-      "home": "Landau Lions",
-      "away": "SL Benfica",
-      "score": null,
-      "date": "2026-12-23",
-      "time": "15:00",
-      "utc": "2026-12-23T15:00:00+00:00",
-      "venue": "Bakı İdman Sarayı",
-      "attendance": null,
-      "source_id": "365scores:4865136"
-    },
-    {
       "league": "khl-2026-27",
       "home": "Severstal Cherepovets",
       "away": "Avangard Omsk",
@@ -63053,7 +63052,7 @@
       "date": "2026-12-23",
       "time": "16:00",
       "utc": "2026-12-23T16:00:00+00:00",
-      "venue": "Coca-Cola Arena",
+      "venue": "Coca-Cola Arena, Dubai",
       "attendance": null,
       "source_id": "365scores:4798528"
     },
@@ -63106,6 +63105,18 @@
       "source_id": "365scores:4771498"
     },
     {
+      "league": "fiba-europe-cup-2026-27",
+      "home": "Neftchi BC",
+      "away": "Lokomotiv Plovdiv 1926",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "16:30",
+      "utc": "2026-12-23T16:30:00+00:00",
+      "venue": "Bakı İdman Sarayı",
+      "attendance": null,
+      "source_id": "365scores:4874161"
+    },
+    {
       "league": "bcl-2026-27",
       "home": "Galatasaray MCT Technic",
       "away": "KK Cibona",
@@ -63152,18 +63163,6 @@
       "venue": "Xiaomi Arena",
       "attendance": null,
       "source_id": "365scores:4771494"
-    },
-    {
-      "league": "fiba-europe-cup-2026-27",
-      "home": "BK Opava",
-      "away": "Promitheas Patras BC Vikos Cola",
-      "score": null,
-      "date": "2026-12-23",
-      "time": "17:00",
-      "utc": "2026-12-23T17:00:00+00:00",
-      "venue": "Víceúčelová hala Opava",
-      "attendance": null,
-      "source_id": "365scores:4865135"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -63227,6 +63226,18 @@
     },
     {
       "league": "fiba-europe-cup-2026-27",
+      "home": "BK Opava",
+      "away": "Promitheas Patras BC Vikos Cola",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "17:30",
+      "utc": "2026-12-23T17:30:00+00:00",
+      "venue": "Víceúčelová hala Opava",
+      "attendance": null,
+      "source_id": "365scores:4865135"
+    },
+    {
+      "league": "fiba-europe-cup-2026-27",
       "home": "KB Trepça",
       "away": "Gladiators Trier",
       "score": null,
@@ -63262,6 +63273,18 @@
       "source_id": "365scores:4865142"
     },
     {
+      "league": "fiba-europe-cup-2026-27",
+      "home": "KK Split",
+      "away": "BC Batumi 2010",
+      "score": null,
+      "date": "2026-12-23",
+      "time": "17:30",
+      "utc": "2026-12-23T17:30:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4865131"
+    },
+    {
       "league": "euroleague-2026-27",
       "home": "Kauno Žalgiris",
       "away": "Valencia Basket",
@@ -63269,7 +63292,7 @@
       "date": "2026-12-23",
       "time": "18:00",
       "utc": "2026-12-23T18:00:00+00:00",
-      "venue": "Žalgirio Arena",
+      "venue": "Žalgirio Arena, Kaunas",
       "attendance": null,
       "source_id": "365scores:4798529"
     },
@@ -63320,18 +63343,6 @@
       "venue": "Arena Szczecin",
       "attendance": null,
       "source_id": "365scores:4868526"
-    },
-    {
-      "league": "fiba-europe-cup-2026-27",
-      "home": "KK Split",
-      "away": "BC Batumi 2010",
-      "score": null,
-      "date": "2026-12-23",
-      "time": "18:00",
-      "utc": "2026-12-23T18:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4865131"
     },
     {
       "league": "del-2026-27",
@@ -63449,7 +63460,7 @@
       "date": "2026-12-23",
       "time": "19:00",
       "utc": "2026-12-23T19:00:00+00:00",
-      "venue": "Belgrade Arena",
+      "venue": "Belgrade Arena, Belgrade",
       "attendance": null,
       "source_id": "365scores:4798530"
     },
@@ -63509,7 +63520,7 @@
       "date": "2026-12-23",
       "time": "19:05",
       "utc": "2026-12-23T19:05:00+00:00",
-      "venue": "Aleksandar Nikolic Hall",
+      "venue": "Aleksandar Nikolić Hall, Belgrade",
       "attendance": null,
       "source_id": "365scores:4798531"
     },
@@ -63545,7 +63556,7 @@
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
-      "venue": "Unipol Forum",
+      "venue": "Unipol Forum, Assago",
       "attendance": null,
       "source_id": "365scores:4798532"
     },
@@ -63632,6 +63643,54 @@
       "venue": "SKA Arena",
       "attendance": null,
       "source_id": "365scores:4927407"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Amur Khabarovsk",
+      "away": "Admiral Vladivostok",
+      "score": null,
+      "date": "2026-12-25",
+      "time": "09:00",
+      "utc": "2026-12-25T09:00:00+00:00",
+      "venue": "Platinum Arena",
+      "attendance": null,
+      "source_id": "365scores:4928031"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Metallurg Magnitogorsk",
+      "away": "Avangard Omsk",
+      "score": null,
+      "date": "2026-12-25",
+      "time": "14:00",
+      "utc": "2026-12-25T14:00:00+00:00",
+      "venue": "Arena Metallurg",
+      "attendance": null,
+      "source_id": "365scores:4928029"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Barys Astana",
+      "away": "Traktor Chelyabinsk",
+      "score": null,
+      "date": "2026-12-25",
+      "time": "14:30",
+      "utc": "2026-12-25T14:30:00+00:00",
+      "venue": "Barys Arena",
+      "attendance": null,
+      "source_id": "365scores:4928030"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Neftekhimik Nizhnekamsk",
+      "away": "AK Bars",
+      "score": null,
+      "date": "2026-12-25",
+      "time": "16:00",
+      "utc": "2026-12-25T16:00:00+00:00",
+      "venue": "Neftekhim Arena",
+      "attendance": null,
+      "source_id": "365scores:4928028"
     },
     {
       "league": "championship-2026",
