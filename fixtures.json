@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-22T20:53:28+00:00",
+  "updated": "2026-12-22T21:03:55+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4009,26 +4009,26 @@
       "Group G": {
         "rows": [
           {
-            "team": "Bilbao Basket",
-            "played": 6,
-            "win": 5,
-            "draw": null,
-            "loss": 1,
-            "for": 552,
-            "against": 510,
-            "diff": 42,
-            "points": 11,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Alba Berlin",
             "played": 6,
             "win": 5,
             "draw": null,
             "loss": 1,
-            "for": 557,
-            "against": 509,
-            "diff": 48,
+            "for": 563,
+            "against": 511,
+            "diff": 52,
+            "points": 11,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Bilbao Basket",
+            "played": 6,
+            "win": 5,
+            "draw": null,
+            "loss": 1,
+            "for": 554,
+            "against": 513,
+            "diff": 41,
             "points": 11,
             "highlight": "#BBF3FF"
           },
@@ -4038,9 +4038,9 @@
             "win": 2,
             "draw": null,
             "loss": 4,
-            "for": 498,
-            "against": 529,
-            "diff": -31,
+            "for": 501,
+            "against": 531,
+            "diff": -30,
             "points": 8,
             "highlight": "#BBF3FF"
           },
@@ -4050,9 +4050,9 @@
             "win": 0,
             "draw": null,
             "loss": 6,
-            "for": 479,
-            "against": 538,
-            "diff": -59,
+            "for": 481,
+            "against": 544,
+            "diff": -63,
             "points": 6,
             "highlight": null
           }
@@ -5573,9 +5573,9 @@
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 851,
-            "against": 877,
-            "diff": -26,
+            "for": 858,
+            "against": 883,
+            "diff": -25,
             "points": 15,
             "highlight": null
           },
@@ -5597,9 +5597,9 @@
             "win": 3,
             "draw": null,
             "loss": 8,
-            "for": 840,
-            "against": 903,
-            "diff": -63,
+            "for": 846,
+            "against": 910,
+            "diff": -64,
             "points": 14,
             "highlight": null
           }
@@ -6569,8 +6569,8 @@
             "draw": null,
             "loss": 9,
             "for": 1060,
-            "against": 1116,
-            "diff": -56,
+            "against": 1117,
+            "diff": -57,
             "points": 2,
             "highlight": null
           },
@@ -6580,9 +6580,9 @@
             "win": 4,
             "draw": null,
             "loss": 9,
-            "for": 1046,
+            "for": 1047,
             "against": 1122,
-            "diff": -76,
+            "diff": -75,
             "points": 1,
             "highlight": null
           },
@@ -7639,10 +7639,22 @@
             "win": 10,
             "draw": null,
             "loss": 9,
-            "for": 1780,
-            "against": 1683,
-            "diff": 97,
+            "for": 1790,
+            "against": 1699,
+            "diff": 91,
             "points": 1,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Virtus Bologna",
+            "played": 19,
+            "win": 10,
+            "draw": null,
+            "loss": 9,
+            "for": 1693,
+            "against": 1683,
+            "diff": 10,
+            "points": 2,
             "highlight": "#BBF3FF"
           },
           {
@@ -7655,18 +7667,6 @@
             "against": 1518,
             "diff": 4,
             "points": 1,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Virtus Bologna",
-            "played": 19,
-            "win": 10,
-            "draw": null,
-            "loss": 9,
-            "for": 1677,
-            "against": 1673,
-            "diff": 4,
-            "points": 2,
             "highlight": null
           },
           {
@@ -7687,9 +7687,9 @@
             "win": 9,
             "draw": null,
             "loss": 10,
-            "for": 1662,
+            "for": 1664,
             "against": 1677,
-            "diff": -15,
+            "diff": -13,
             "points": 2,
             "highlight": null
           },
@@ -7772,8 +7772,8 @@
             "draw": null,
             "loss": 15,
             "for": 1642,
-            "against": 1837,
-            "diff": -195,
+            "against": 1839,
+            "diff": -197,
             "points": 1,
             "highlight": null
           }
@@ -62881,82 +62881,67 @@
       "league": "bcl-2026-27",
       "home": "Alba Berlin",
       "away": "SK Slavia Praha",
-      "score": "81-77",
+      "score": "87-79",
       "date": "2026-12-22",
       "time": "19:00",
       "utc": "2026-12-22T19:00:00+00:00",
       "venue": "Uber Arena",
       "attendance": null,
-      "source_id": "365scores:4773686",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:51"
+      "source_id": "365scores:4773686"
     },
     {
       "league": "bcl-2026-27",
       "home": "Bilbao Basket",
       "away": "Igokea m:tel",
-      "score": "96-90",
+      "score": "98-93",
       "date": "2026-12-22",
       "time": "19:00",
       "utc": "2026-12-22T19:00:00+00:00",
       "venue": "Bilbao Arena",
       "attendance": null,
-      "source_id": "365scores:4773687",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "1:30"
+      "source_id": "365scores:4773687"
     },
     {
       "league": "euroleague-2026-27",
       "home": "ASVEL Villeurbanne",
       "away": "Barcelona",
-      "score": "85-91",
+      "score": "85-93",
       "date": "2026-12-22",
       "time": "19:00",
       "utc": "2026-12-22T19:00:00+00:00",
       "venue": "LDLC Arena, Décines-Charpieu",
       "attendance": null,
-      "source_id": "365scores:4798525",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:22"
+      "source_id": "365scores:4798525"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Bayern Munich",
       "away": "Olympiacos BC",
-      "score": "65-92",
+      "score": "71-94",
       "date": "2026-12-22",
       "time": "19:00",
       "utc": "2026-12-22T19:00:00+00:00",
       "venue": "SAP Garden, Munich",
       "attendance": null,
-      "source_id": "365scores:4798526",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "1:15"
+      "source_id": "365scores:4798526"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Pau-orthez",
       "away": "Boulazac",
-      "score": "80-58",
+      "score": "78-59",
       "date": "2026-12-22",
       "time": "19:00",
       "utc": "2026-12-22T19:00:00+00:00",
       "venue": "Palais des Sports",
       "attendance": null,
-      "source_id": "365scores:4846990",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "1:19"
+      "source_id": "365scores:4846990"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Virtus Bologna",
       "away": "Real Madrid",
-      "score": "64-61",
+      "score": "80-66",
       "date": "2026-12-22",
       "time": "19:30",
       "utc": "2026-12-22T19:30:00+00:00",
@@ -62965,13 +62950,13 @@
       "source_id": "365scores:4798527",
       "status": "live",
       "period": "Q3",
-      "game_clock": "6:15"
+      "game_clock": "3:27"
     },
     {
       "league": "eurocup-2026-27",
       "home": "San Pablo Burgos",
       "away": "Derthona Basket Tortona",
-      "score": "59-57",
+      "score": "67-64",
       "date": "2026-12-22",
       "time": "19:30",
       "utc": "2026-12-22T19:30:00+00:00",
@@ -62979,14 +62964,14 @@
       "attendance": null,
       "source_id": "365scores:4771497",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "0:52"
+      "period": "Q4",
+      "game_clock": "7:15"
     },
     {
       "league": "eurocup-2026-27",
       "home": "BC Roma SPQR",
       "away": "Baxi Manresa",
-      "score": "52-32",
+      "score": "52-35",
       "date": "2026-12-22",
       "time": "20:00",
       "utc": "2026-12-22T20:00:00+00:00",
@@ -62994,8 +62979,7 @@
       "attendance": null,
       "source_id": "365scores:4776613",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "0:31"
+      "period": "HT"
     },
     {
       "league": "khl-2026-27",
