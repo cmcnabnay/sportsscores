@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-22T17:18:15+00:00",
+  "updated": "2026-12-22T17:29:40+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3678,9 +3678,9 @@
             "win": 4,
             "draw": null,
             "loss": 2,
-            "for": 442,
-            "against": 432,
-            "diff": 10,
+            "for": 458,
+            "against": 442,
+            "diff": 16,
             "points": 10,
             "highlight": "#BBF3BB"
           },
@@ -3690,33 +3690,33 @@
             "win": 3,
             "draw": null,
             "loss": 3,
-            "for": 437,
-            "against": 430,
-            "diff": 7,
-            "points": 9,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Nanterre",
-            "played": 6,
-            "win": 3,
-            "draw": null,
-            "loss": 3,
-            "for": 441,
+            "for": 447,
             "against": 446,
-            "diff": -5,
+            "diff": 1,
             "points": 9,
             "highlight": "#BBF3FF"
           },
           {
             "team": "Trabzonspor",
             "played": 6,
+            "win": 3,
+            "draw": null,
+            "loss": 3,
+            "for": 457,
+            "against": 467,
+            "diff": -10,
+            "points": 9,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Nanterre",
+            "played": 6,
             "win": 2,
             "draw": null,
             "loss": 4,
-            "for": 445,
-            "against": 457,
-            "diff": -12,
+            "for": 451,
+            "against": 458,
+            "diff": -7,
             "points": 8,
             "highlight": null
           }
@@ -4302,6 +4302,18 @@
       "Western Conference": {
         "rows": [
           {
+            "team": "CSKA Moscow",
+            "played": 37,
+            "win": 25,
+            "draw": null,
+            "loss": 8,
+            "for": 108,
+            "against": 67,
+            "diff": 41,
+            "points": 54,
+            "highlight": "#D6F9FF"
+          },
+          {
             "team": "Lokomotiv Yaroslavl",
             "played": 36,
             "win": 25,
@@ -4310,18 +4322,6 @@
             "for": 100,
             "against": 59,
             "diff": 41,
-            "points": 52,
-            "highlight": "#D6F9FF"
-          },
-          {
-            "team": "CSKA Moscow",
-            "played": 37,
-            "win": 24,
-            "draw": null,
-            "loss": 8,
-            "for": 107,
-            "against": 67,
-            "diff": 40,
             "points": 52,
             "highlight": "#BBF3FF"
           },
@@ -4495,10 +4495,10 @@
             "played": 36,
             "win": 19,
             "draw": null,
-            "loss": 12,
+            "loss": 13,
             "for": 97,
-            "against": 83,
-            "diff": 14,
+            "against": 84,
+            "diff": 13,
             "points": 42,
             "highlight": "#BBF3BB"
           },
@@ -5740,13 +5740,13 @@
           {
             "team": "KK Budućnost",
             "played": 11,
-            "win": 6,
+            "win": 7,
             "draw": null,
-            "loss": 5,
-            "for": 918,
-            "against": 891,
-            "diff": 27,
-            "points": 17,
+            "loss": 4,
+            "for": 930,
+            "against": 900,
+            "diff": 30,
+            "points": 18,
             "highlight": "#BBF3BB"
           },
           {
@@ -5788,13 +5788,13 @@
           {
             "team": "Neptūnas",
             "played": 11,
-            "win": 3,
+            "win": 2,
             "draw": null,
-            "loss": 8,
-            "for": 857,
-            "against": 918,
-            "diff": -61,
-            "points": 14,
+            "loss": 9,
+            "for": 866,
+            "against": 930,
+            "diff": -64,
+            "points": 13,
             "highlight": null
           },
           {
@@ -5819,13 +5819,13 @@
           {
             "team": "Bahçeşehir Koleji",
             "played": 11,
-            "win": 9,
+            "win": 10,
             "draw": null,
-            "loss": 2,
-            "for": 986,
-            "against": 801,
-            "diff": 185,
-            "points": 20,
+            "loss": 1,
+            "for": 996,
+            "against": 809,
+            "diff": 187,
+            "points": 21,
             "highlight": "#BBF3BB"
           },
           {
@@ -5877,26 +5877,14 @@
             "highlight": null
           },
           {
-            "team": "KK Bosna",
-            "played": 11,
-            "win": 4,
-            "draw": null,
-            "loss": 7,
-            "for": 867,
-            "against": 901,
-            "diff": -34,
-            "points": 15,
-            "highlight": null
-          },
-          {
             "team": "Lietkabelis",
             "played": 11,
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 788,
-            "against": 857,
-            "diff": -69,
+            "for": 795,
+            "against": 873,
+            "diff": -78,
             "points": 15,
             "highlight": null
           },
@@ -5906,9 +5894,21 @@
             "win": 3,
             "draw": null,
             "loss": 8,
-            "for": 703,
-            "against": 844,
-            "diff": -141,
+            "for": 719,
+            "against": 851,
+            "diff": -132,
+            "points": 14,
+            "highlight": null
+          },
+          {
+            "team": "KK Bosna",
+            "played": 11,
+            "win": 3,
+            "draw": null,
+            "loss": 8,
+            "for": 875,
+            "against": 911,
+            "diff": -36,
             "points": 14,
             "highlight": null
           }
@@ -7555,9 +7555,9 @@
             "win": 14,
             "draw": null,
             "loss": 5,
-            "for": 1555,
-            "against": 1431,
-            "diff": 124,
+            "for": 1565,
+            "against": 1440,
+            "diff": 125,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7735,9 +7735,9 @@
             "win": 6,
             "draw": null,
             "loss": 13,
-            "for": 1538,
-            "against": 1663,
-            "diff": -125,
+            "for": 1547,
+            "against": 1673,
+            "diff": -126,
             "points": 1,
             "highlight": null
           },
@@ -62593,7 +62593,7 @@
       "league": "eurocup-2026-27",
       "home": "Bahçeşehir Koleji",
       "away": "KK Bosna",
-      "score": "60-59",
+      "score": "70-70",
       "date": "2026-12-22",
       "time": "16:00",
       "utc": "2026-12-22T16:00:00+00:00",
@@ -62602,13 +62602,13 @@
       "source_id": "365scores:4922842",
       "status": "live",
       "period": "Q3",
-      "game_clock": "5:25"
+      "game_clock": "1:16"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Kolossos Rodou",
       "away": "BC Rilski Sportist",
-      "score": "64-68",
+      "score": "66-74",
       "date": "2026-12-22",
       "time": "16:00",
       "utc": "2026-12-22T16:00:00+00:00",
@@ -62616,7 +62616,8 @@
       "attendance": null,
       "source_id": "365scores:4865137",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "6:51"
     },
     {
       "league": "khl-2026-27",
@@ -62636,7 +62637,7 @@
       "league": "khl-2026-27",
       "home": "CSKA Moscow",
       "away": "Avtomobilist Yekaterinburg",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-22",
       "time": "16:30",
       "utc": "2026-12-22T16:30:00+00:00",
@@ -62644,7 +62645,8 @@
       "attendance": null,
       "source_id": "365scores:4925768",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "16:55"
     },
     {
       "league": "khl-2026-27",
@@ -62658,14 +62660,13 @@
       "attendance": null,
       "source_id": "365scores:4925767",
       "status": "live",
-      "period": "P1",
-      "game_clock": "2:06"
+      "period": "P1"
     },
     {
       "league": "bcl-2026-27",
       "home": "BC Sabah",
       "away": "Rytas Vilnius",
-      "score": "20-12",
+      "score": "32-28",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62673,14 +62674,14 @@
       "attendance": null,
       "source_id": "365scores:4772775",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "3:33"
+      "period": "Q2",
+      "game_clock": "9:22"
     },
     {
       "league": "bcl-2026-27",
       "home": "Nanterre",
       "away": "Trabzonspor",
-      "score": "19-18",
+      "score": "29-30",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62688,14 +62689,14 @@
       "attendance": null,
       "source_id": "365scores:4776610",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "1:01"
+      "period": "Q2",
+      "game_clock": "7:43"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Beşiktaş JK",
       "away": "Fenerbahçe Tarfin",
-      "score": "15-19",
+      "score": "22-31",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62703,14 +62704,14 @@
       "attendance": null,
       "source_id": "365scores:4798523",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "3:07"
+      "period": "Q2",
+      "game_clock": "8:58"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Neptūnas",
       "away": "KK Budućnost",
-      "score": "14-13",
+      "score": "29-26",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62718,14 +62719,14 @@
       "attendance": null,
       "source_id": "365scores:4770097",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "3:00"
+      "period": "Q2",
+      "game_clock": "8:28"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Lietkabelis",
       "away": "BC Balkan Botevgrad",
-      "score": "15-17",
+      "score": "22-31",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62733,14 +62734,14 @@
       "attendance": null,
       "source_id": "365scores:4771500",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "3:37"
+      "period": "Q2",
+      "game_clock": "9:42"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Tartu Ülikool Maks & Moorits",
       "away": "Wurzburg Baskets",
-      "score": "10-17",
+      "score": "20-26",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62748,14 +62749,14 @@
       "attendance": null,
       "source_id": "365scores:4865129",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "2:58"
+      "period": "Q2",
+      "game_clock": "8:45"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Keravnos Strovolou",
       "away": "Nancy",
-      "score": "14-20",
+      "score": "19-35",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62763,14 +62764,14 @@
       "attendance": null,
       "source_id": "365scores:4865139",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "0:45"
+      "period": "Q2",
+      "game_clock": "5:37"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "NHSZ-Szolnoki Olajbányász",
       "away": "BC Oostende",
-      "score": "15-23",
+      "score": "23-32",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62778,14 +62779,14 @@
       "attendance": null,
       "source_id": "365scores:4865138",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "0:25"
+      "period": "Q2",
+      "game_clock": "5:30"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "CS Dinamo București",
       "away": "Zastal Zielona Góra",
-      "score": "13-24",
+      "score": "26-32",
       "date": "2026-12-22",
       "time": "17:00",
       "utc": "2026-12-22T17:00:00+00:00",
@@ -62793,7 +62794,8 @@
       "attendance": null,
       "source_id": "365scores:4869353",
       "status": "live",
-      "period": "Q1"
+      "period": "Q2",
+      "game_clock": "5:15"
     },
     {
       "league": "bcl-2026-27",
