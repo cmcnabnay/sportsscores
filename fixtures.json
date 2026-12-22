@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-22T16:46:02+00:00",
+  "updated": "2026-12-22T16:57:17+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4326,13 +4326,25 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Dynamo Moscow",
+            "played": 38,
+            "win": 21,
+            "draw": null,
+            "loss": 12,
+            "for": 81,
+            "against": 79,
+            "diff": 2,
+            "points": 47,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Torpedo Nizhny Novgorod",
             "played": 37,
             "win": 21,
             "draw": null,
             "loss": 12,
-            "for": 90,
-            "against": 75,
+            "for": 91,
+            "against": 76,
             "diff": 15,
             "points": 46,
             "highlight": "#BBF3FF"
@@ -4347,29 +4359,17 @@
             "against": 89,
             "diff": 6,
             "points": 46,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Spartak Moscow",
-            "played": 38,
-            "win": 20,
-            "draw": null,
-            "loss": 13,
-            "for": 97,
-            "against": 82,
-            "diff": 15,
-            "points": 45,
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Dynamo Moscow",
-            "played": 37,
+            "team": "Spartak Moscow",
+            "played": 39,
             "win": 20,
             "draw": null,
-            "loss": 12,
-            "for": 80,
-            "against": 79,
-            "diff": 1,
+            "loss": 14,
+            "for": 97,
+            "against": 83,
+            "diff": 14,
             "points": 45,
             "highlight": "#BBF3BB"
           },
@@ -4391,8 +4391,8 @@
             "win": 18,
             "draw": null,
             "loss": 16,
-            "for": 113,
-            "against": 112,
+            "for": 114,
+            "against": 113,
             "diff": 1,
             "points": 39,
             "highlight": "#BBF3BB"
@@ -5819,13 +5819,13 @@
           {
             "team": "Bahçeşehir Koleji",
             "played": 11,
-            "win": 10,
+            "win": 9,
             "draw": null,
-            "loss": 1,
+            "loss": 2,
             "for": 974,
-            "against": 787,
-            "diff": 187,
-            "points": 21,
+            "against": 790,
+            "diff": 184,
+            "points": 20,
             "highlight": "#BBF3BB"
           },
           {
@@ -5891,13 +5891,13 @@
           {
             "team": "KK Bosna",
             "played": 11,
-            "win": 3,
+            "win": 4,
             "draw": null,
-            "loss": 8,
-            "for": 853,
+            "loss": 7,
+            "for": 856,
             "against": 889,
-            "diff": -36,
-            "points": 14,
+            "diff": -33,
+            "points": 15,
             "highlight": null
           },
           {
@@ -62593,7 +62593,7 @@
       "league": "eurocup-2026-27",
       "home": "Bahçeşehir Koleji",
       "away": "KK Bosna",
-      "score": "49-48",
+      "score": "49-51",
       "date": "2026-12-22",
       "time": "16:00",
       "utc": "2026-12-22T16:00:00+00:00",
@@ -62601,8 +62601,7 @@
       "attendance": null,
       "source_id": "365scores:4922842",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "0:22"
+      "period": "HT"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -62622,7 +62621,7 @@
       "league": "khl-2026-27",
       "home": "Torpedo Nizhny Novgorod",
       "away": "SKA St. Petersburg",
-      "score": "0-1",
+      "score": "1-2",
       "date": "2026-12-22",
       "time": "16:30",
       "utc": "2026-12-22T16:30:00+00:00",
@@ -62631,7 +62630,7 @@
       "source_id": "365scores:4925766",
       "status": "live",
       "period": "P1",
-      "game_clock": "11:57"
+      "game_clock": "7:00"
     },
     {
       "league": "khl-2026-27",
@@ -62646,19 +62645,22 @@
       "source_id": "365scores:4925768",
       "status": "live",
       "period": "P1",
-      "game_clock": "14:01"
+      "game_clock": "6:19"
     },
     {
       "league": "khl-2026-27",
       "home": "Spartak Moscow",
       "away": "Dynamo Moscow",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-22",
       "time": "16:46",
       "utc": "2026-12-22T16:46:00+00:00",
       "venue": "Megasport Arena",
       "attendance": null,
-      "source_id": "365scores:4925767"
+      "source_id": "365scores:4925767",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:57"
     },
     {
       "league": "bcl-2026-27",
