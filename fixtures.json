@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T16:42:50+00:00",
+  "updated": "2026-12-23T16:52:49+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4066,14 +4066,14 @@
         "rows": [
           {
             "team": "Joventut de Badalona",
-            "played": 5,
-            "win": 5,
+            "played": 6,
+            "win": 6,
             "draw": null,
             "loss": 0,
-            "for": 412,
-            "against": 356,
-            "diff": 56,
-            "points": 10,
+            "for": 429,
+            "against": 367,
+            "diff": 62,
+            "points": 12,
             "highlight": "#BBF3BB"
           },
           {
@@ -4102,14 +4102,14 @@
           },
           {
             "team": "Bnei Penlink Herzliya",
-            "played": 5,
+            "played": 6,
             "win": 0,
             "draw": null,
-            "loss": 5,
-            "for": 389,
-            "against": 447,
-            "diff": -58,
-            "points": 5,
+            "loss": 6,
+            "for": 400,
+            "against": 464,
+            "diff": -64,
+            "points": 6,
             "highlight": null
           }
         ],
@@ -4379,9 +4379,9 @@
             "win": 19,
             "draw": null,
             "loss": 12,
-            "for": 98,
+            "for": 99,
             "against": 90,
-            "diff": 8,
+            "diff": 9,
             "points": 45,
             "highlight": "#BBF3BB"
           },
@@ -4416,8 +4416,8 @@
             "draw": null,
             "loss": 26,
             "for": 66,
-            "against": 133,
-            "diff": -67,
+            "against": 134,
+            "diff": -68,
             "points": 24,
             "highlight": null
           },
@@ -5688,9 +5688,9 @@
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 810,
-            "against": 884,
-            "diff": -74,
+            "for": 820,
+            "against": 893,
+            "diff": -73,
             "points": 15,
             "highlight": null
           },
@@ -5700,9 +5700,9 @@
             "win": 3,
             "draw": null,
             "loss": 8,
-            "for": 835,
-            "against": 866,
-            "diff": -31,
+            "for": 844,
+            "against": 876,
+            "diff": -32,
             "points": 14,
             "highlight": null
           }
@@ -7567,9 +7567,9 @@
             "win": 13,
             "draw": null,
             "loss": 6,
-            "for": 1568,
-            "against": 1456,
-            "diff": 112,
+            "for": 1576,
+            "against": 1462,
+            "diff": 114,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -7579,9 +7579,9 @@
             "win": 13,
             "draw": null,
             "loss": 6,
-            "for": 1606,
-            "against": 1549,
-            "diff": 57,
+            "for": 1612,
+            "against": 1557,
+            "diff": 55,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -63034,13 +63034,14 @@
       "attendance": null,
       "source_id": "365scores:4927009",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "19:33"
     },
     {
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "Panathinaikos BC",
-      "score": "33-23",
+      "score": "39-31",
       "date": "2026-12-23",
       "time": "16:00",
       "utc": "2026-12-23T16:00:00+00:00",
@@ -63049,7 +63050,7 @@
       "source_id": "365scores:4798528",
       "status": "live",
       "period": "Q2",
-      "game_clock": "4:15"
+      "game_clock": "0:40"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -63063,14 +63064,13 @@
       "attendance": null,
       "source_id": "365scores:4865133",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "0:15"
+      "period": "HT"
     },
     {
       "league": "khl-2026-27",
       "home": "Dinamo Minsk",
       "away": "HC Sochi",
-      "score": "4-0",
+      "score": "5-0",
       "date": "2026-12-23",
       "time": "16:10",
       "utc": "2026-12-23T16:10:00+00:00",
@@ -63078,8 +63078,7 @@
       "attendance": null,
       "source_id": "365scores:4927004",
       "status": "live",
-      "period": "P1",
-      "game_clock": "2:57"
+      "period": "P1"
     },
     {
       "league": "khl-2026-27",
@@ -63094,13 +63093,13 @@
       "source_id": "365scores:4927005",
       "status": "live",
       "period": "P1",
-      "game_clock": "14:34"
+      "game_clock": "5:37"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Siauliai",
       "away": "Turk Telekom",
-      "score": "10-8",
+      "score": "22-14",
       "date": "2026-12-23",
       "time": "16:30",
       "utc": "2026-12-23T16:30:00+00:00",
@@ -63108,14 +63107,14 @@
       "attendance": null,
       "source_id": "365scores:4771498",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "4:34"
+      "period": "Q2",
+      "game_clock": "9:30"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Neftchi BC",
       "away": "Lokomotiv Plovdiv 1926",
-      "score": "22-7",
+      "score": "38-11",
       "date": "2026-12-23",
       "time": "16:30",
       "utc": "2026-12-23T16:30:00+00:00",
@@ -63123,20 +63122,22 @@
       "attendance": null,
       "source_id": "365scores:4874161",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "5:06"
+      "period": "Q1"
     },
     {
       "league": "bcl-2026-27",
       "home": "Bnei Penlink Herzliya",
       "away": "Joventut de Badalona",
-      "score": null,
+      "score": "11-15",
       "date": "2026-12-23",
       "time": "16:45",
       "utc": "2026-12-23T16:45:00+00:00",
       "venue": "Hayovel Herzeliya",
       "attendance": null,
-      "source_id": "365scores:4772781"
+      "source_id": "365scores:4772781",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "5:15"
     },
     {
       "league": "bcl-2026-27",
@@ -68755,6 +68756,30 @@
       "source_id": "365scores:4771522"
     },
     {
+      "league": "bcl-2026-27",
+      "home": "Windrose Giants Antwerp",
+      "away": "UCAM Murcia",
+      "score": null,
+      "date": "2027-01-12",
+      "time": "18:00",
+      "utc": "2027-01-12T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4929849"
+    },
+    {
+      "league": "bcl-2026-27",
+      "home": "Pallacanestro Varese",
+      "away": "Salon Vilpas Vikings",
+      "score": null,
+      "date": "2027-01-12",
+      "time": "18:00",
+      "utc": "2027-01-12T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4929850"
+    },
+    {
       "league": "eurocup-2026-27",
       "home": "Slask Wroclaw",
       "away": "Neptūnas",
@@ -70709,6 +70734,30 @@
       "venue": "Barona Areena",
       "attendance": null,
       "source_id": "sofascore:16337611"
+    },
+    {
+      "league": "bcl-2026-27",
+      "home": "Salon Vilpas Vikings",
+      "away": "Pallacanestro Varese",
+      "score": null,
+      "date": "2027-01-19",
+      "time": "18:00",
+      "utc": "2027-01-19T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4929868"
+    },
+    {
+      "league": "bcl-2026-27",
+      "home": "UCAM Murcia",
+      "away": "Windrose Giants Antwerp",
+      "score": null,
+      "date": "2027-01-19",
+      "time": "18:00",
+      "utc": "2027-01-19T18:00:00+00:00",
+      "venue": null,
+      "attendance": null,
+      "source_id": "365scores:4929869"
     },
     {
       "league": "u20-wjc-d2b-2027",
