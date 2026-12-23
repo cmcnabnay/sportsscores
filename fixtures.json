@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T12:58:27+00:00",
+  "updated": "2026-12-23T13:08:22+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -62985,20 +62985,22 @@
       "attendance": null,
       "source_id": "365scores:4927008",
       "status": "live",
-      "period": "P1",
-      "game_clock": "4:45"
+      "period": "P1"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Landau Lions",
       "away": "SL Benfica",
-      "score": null,
+      "score": "8-12",
       "date": "2026-12-23",
       "time": "13:00",
       "utc": "2026-12-23T13:00:00+00:00",
       "venue": "Bakı İdman Sarayı",
       "attendance": null,
-      "source_id": "365scores:4865136"
+      "source_id": "365scores:4865136",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "5:58"
     },
     {
       "league": "khl-2026-27",
