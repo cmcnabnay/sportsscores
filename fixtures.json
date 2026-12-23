@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T12:25:29+00:00",
+  "updated": "2026-12-23T12:36:12+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4552,7 +4552,7 @@
           },
           {
             "team": "Sibir Novosibirsk",
-            "played": 37,
+            "played": 38,
             "win": 14,
             "draw": null,
             "loss": 19,
@@ -4564,7 +4564,7 @@
           },
           {
             "team": "Admiral Vladivostok",
-            "played": 36,
+            "played": 37,
             "win": 13,
             "draw": null,
             "loss": 18,
@@ -62977,13 +62977,16 @@
       "league": "khl-2026-27",
       "home": "Sibir Novosibirsk",
       "away": "Admiral Vladivostok",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-23",
       "time": "12:30",
       "utc": "2026-12-23T12:30:00+00:00",
       "venue": "Ice Sports Palace Sibir",
       "attendance": null,
-      "source_id": "365scores:4927008"
+      "source_id": "365scores:4927008",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "17:13"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -63682,6 +63685,18 @@
       "source_id": "365scores:4928028"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Salavat Yulayev Ufa",
+      "away": "Avtomobilist Yekaterinburg",
+      "score": null,
+      "date": "2026-12-26",
+      "time": "11:30",
+      "utc": "2026-12-26T11:30:00+00:00",
+      "venue": "Ufa Arena",
+      "attendance": null,
+      "source_id": "365scores:4929544"
+    },
+    {
       "league": "championship-2026",
       "home": "Ampthill RUFC",
       "away": "Blackheath Rugby",
@@ -63692,6 +63707,30 @@
       "venue": "Dillingham Park",
       "attendance": null,
       "source_id": "sofascore:16662842"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Lada Togliatti",
+      "away": "Torpedo Nizhny Novgorod",
+      "score": null,
+      "date": "2026-12-26",
+      "time": "13:00",
+      "utc": "2026-12-26T13:00:00+00:00",
+      "venue": "Lada Arena",
+      "attendance": null,
+      "source_id": "365scores:4929535"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Lokomotiv Yaroslavl",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2026-12-26",
+      "time": "13:30",
+      "utc": "2026-12-26T13:30:00+00:00",
+      "venue": "Arena 2000",
+      "attendance": null,
+      "source_id": "365scores:4929545"
     },
     {
       "league": "bbl-2026-27",
@@ -63716,6 +63755,18 @@
       "venue": "Krollmann Arena",
       "attendance": null,
       "source_id": "365scores:4811137"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Severstal Cherepovets",
+      "away": "CSKA Moscow",
+      "score": null,
+      "date": "2026-12-26",
+      "time": "14:00",
+      "utc": "2026-12-26T14:00:00+00:00",
+      "venue": "Ice Palace",
+      "attendance": null,
+      "source_id": "365scores:4929534"
     },
     {
       "league": "shl-2026-27",
