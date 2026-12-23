@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T21:20:55+00:00",
+  "updated": "2026-12-23T21:32:15+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3899,26 +3899,14 @@
           {
             "team": "Unicaja Málaga",
             "played": 6,
-            "win": 5,
+            "win": 6,
             "draw": null,
-            "loss": 1,
-            "for": 537,
-            "against": 452,
-            "diff": 85,
-            "points": 11,
+            "loss": 0,
+            "for": 540,
+            "against": 453,
+            "diff": 87,
+            "points": 12,
             "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Utenos Juventus",
-            "played": 6,
-            "win": 4,
-            "draw": null,
-            "loss": 2,
-            "for": 521,
-            "against": 554,
-            "diff": -33,
-            "points": 10,
-            "highlight": "#BBF3FF"
           },
           {
             "team": "Pallacanestro Reggiana",
@@ -3929,6 +3917,18 @@
             "for": 531,
             "against": 502,
             "diff": 29,
+            "points": 9,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Utenos Juventus",
+            "played": 6,
+            "win": 3,
+            "draw": null,
+            "loss": 3,
+            "for": 522,
+            "against": 557,
+            "diff": -35,
             "points": 9,
             "highlight": "#BBF3FF"
           },
@@ -5616,9 +5616,9 @@
             "win": 10,
             "draw": null,
             "loss": 1,
-            "for": 963,
-            "against": 835,
-            "diff": 128,
+            "for": 976,
+            "against": 846,
+            "diff": 130,
             "points": 21,
             "highlight": "#BBF3BB"
           },
@@ -5628,9 +5628,9 @@
             "win": 7,
             "draw": null,
             "loss": 4,
-            "for": 860,
-            "against": 821,
-            "diff": 39,
+            "for": 867,
+            "against": 831,
+            "diff": 36,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -5664,9 +5664,9 @@
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 930,
-            "against": 1001,
-            "diff": -71,
+            "for": 941,
+            "against": 1014,
+            "diff": -73,
             "points": 15,
             "highlight": null
           },
@@ -5676,9 +5676,9 @@
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 900,
-            "against": 1005,
-            "diff": -105,
+            "for": 910,
+            "against": 1012,
+            "diff": -102,
             "points": 15,
             "highlight": null
           },
@@ -7663,9 +7663,9 @@
             "win": 10,
             "draw": null,
             "loss": 9,
-            "for": 1660,
-            "against": 1701,
-            "diff": -41,
+            "for": 1673,
+            "against": 1710,
+            "diff": -37,
             "points": 1,
             "highlight": null
           },
@@ -7682,18 +7682,6 @@
             "highlight": null
           },
           {
-            "team": "Olimpia Milano",
-            "played": 19,
-            "win": 9,
-            "draw": null,
-            "loss": 10,
-            "for": 1568,
-            "against": 1580,
-            "diff": -12,
-            "points": 2,
-            "highlight": null
-          },
-          {
             "team": "Barcelona",
             "played": 19,
             "win": 9,
@@ -7703,6 +7691,18 @@
             "against": 1677,
             "diff": -13,
             "points": 0,
+            "highlight": null
+          },
+          {
+            "team": "Olimpia Milano",
+            "played": 19,
+            "win": 9,
+            "draw": null,
+            "loss": 10,
+            "for": 1577,
+            "against": 1593,
+            "diff": -16,
+            "points": 2,
             "highlight": null
           },
           {
@@ -63526,36 +63526,31 @@
       "league": "bcl-2026-27",
       "home": "BK JIP Pardubice",
       "away": "Pallacanestro Reggiana",
-      "score": "77-81",
+      "score": "93-105",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
       "venue": "Sports Hall Dasicka",
       "attendance": null,
-      "source_id": "365scores:4773694",
-      "status": "live",
-      "period": "Q3"
+      "source_id": "365scores:4773694"
     },
     {
       "league": "bcl-2026-27",
       "home": "Unicaja Málaga",
       "away": "Utenos Juventus",
-      "score": "86-87",
+      "score": "89-88",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
       "venue": "Palacio de Deportes José María Martín Carpena",
       "attendance": null,
-      "source_id": "365scores:4773693",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:07"
+      "source_id": "365scores:4773693"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Olimpia Milano",
       "away": "Paris Basketball",
-      "score": "83-71",
+      "score": "92-82",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63564,13 +63559,13 @@
       "source_id": "365scores:4798532",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:22"
+      "game_clock": "2:45"
     },
     {
       "league": "eurocup-2026-27",
       "home": "London Lions",
       "away": "Cluj Napoca",
-      "score": "65-60",
+      "score": "75-68",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63579,13 +63574,13 @@
       "source_id": "365scores:4770094",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:06"
+      "game_clock": "1:45"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Sporting CP",
       "away": "Esenler Erokspor",
-      "score": "57-84",
+      "score": "62-104",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63594,28 +63589,25 @@
       "source_id": "365scores:4865144",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:30"
+      "game_clock": "0:54"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Dijon",
       "away": "Chorale de Roanne",
-      "score": "98-69",
+      "score": "100-72",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
       "venue": "Palais des Sports Jean-Michel Geoffroy",
       "attendance": null,
-      "source_id": "365scores:4846985",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:45"
+      "source_id": "365scores:4846985"
     },
     {
       "league": "eurocup-2026-27",
       "home": "La Laguna Tenerife",
       "away": "Skyliners Frankfurt",
-      "score": "57-47",
+      "score": "68-55",
       "date": "2026-12-23",
       "time": "20:00",
       "utc": "2026-12-23T20:00:00+00:00",
@@ -63623,8 +63615,8 @@
       "attendance": null,
       "source_id": "365scores:4771495",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "3:13"
+      "period": "Q4",
+      "game_clock": "9:40"
     },
     {
       "league": "khl-2026-27",
