@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T18:27:50+00:00",
+  "updated": "2026-12-23T18:38:37+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3734,9 +3734,9 @@
             "win": 4,
             "draw": null,
             "loss": 2,
-            "for": 485,
-            "against": 471,
-            "diff": 14,
+            "for": 499,
+            "against": 477,
+            "diff": 22,
             "points": 10,
             "highlight": "#BBF3BB"
           },
@@ -3746,9 +3746,9 @@
             "win": 3,
             "draw": null,
             "loss": 3,
-            "for": 463,
-            "against": 471,
-            "diff": -8,
+            "for": 469,
+            "against": 485,
+            "diff": -16,
             "points": 9,
             "highlight": "#BBF3FF"
           },
@@ -3758,9 +3758,9 @@
             "win": 3,
             "draw": null,
             "loss": 3,
-            "for": 432,
-            "against": 465,
-            "diff": -33,
+            "for": 439,
+            "against": 471,
+            "diff": -32,
             "points": 9,
             "highlight": "#BBF3FF"
           },
@@ -3770,9 +3770,9 @@
             "win": 2,
             "draw": null,
             "loss": 4,
-            "for": 498,
-            "against": 471,
-            "diff": 27,
+            "for": 504,
+            "against": 478,
+            "diff": 26,
             "points": 8,
             "highlight": null
           }
@@ -4070,9 +4070,9 @@
             "win": 5,
             "draw": null,
             "loss": 1,
-            "for": 508,
-            "against": 458,
-            "diff": 50,
+            "for": 510,
+            "against": 462,
+            "diff": 48,
             "points": 11,
             "highlight": "#BBF3BB"
           },
@@ -4082,8 +4082,8 @@
             "win": 4,
             "draw": null,
             "loss": 2,
-            "for": 454,
-            "against": 452,
+            "for": 468,
+            "against": 466,
             "diff": 2,
             "points": 10,
             "highlight": "#BBF3FF"
@@ -4094,8 +4094,8 @@
             "win": 2,
             "draw": null,
             "loss": 4,
-            "for": 422,
-            "against": 422,
+            "for": 436,
+            "against": 436,
             "diff": 0,
             "points": 8,
             "highlight": "#BBF3FF"
@@ -4106,9 +4106,9 @@
             "win": 1,
             "draw": null,
             "loss": 5,
-            "for": 491,
-            "against": 543,
-            "diff": -52,
+            "for": 495,
+            "against": 545,
+            "diff": -50,
             "points": 7,
             "highlight": null
           }
@@ -5513,9 +5513,9 @@
             "win": 11,
             "draw": null,
             "loss": 0,
-            "for": 912,
-            "against": 760,
-            "diff": 152,
+            "for": 921,
+            "against": 762,
+            "diff": 159,
             "points": 22,
             "highlight": "#BBF3BB"
           },
@@ -5573,9 +5573,9 @@
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 822,
-            "against": 915,
-            "diff": -93,
+            "for": 824,
+            "against": 924,
+            "diff": -100,
             "points": 15,
             "highlight": null
           },
@@ -5688,9 +5688,9 @@
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 883,
+            "for": 885,
             "against": 958,
-            "diff": -75,
+            "diff": -73,
             "points": 15,
             "highlight": null
           },
@@ -5701,8 +5701,8 @@
             "draw": null,
             "loss": 8,
             "for": 909,
-            "against": 939,
-            "diff": -30,
+            "against": 941,
+            "diff": -32,
             "points": 14,
             "highlight": null
           }
@@ -5719,9 +5719,9 @@
             "win": 10,
             "draw": null,
             "loss": 1,
-            "for": 995,
-            "against": 896,
-            "diff": 99,
+            "for": 998,
+            "against": 903,
+            "diff": 95,
             "points": 21,
             "highlight": "#BBF3BB"
           },
@@ -5743,9 +5743,9 @@
             "win": 7,
             "draw": null,
             "loss": 4,
-            "for": 955,
-            "against": 917,
-            "diff": 38,
+            "for": 962,
+            "against": 920,
+            "diff": 42,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -5831,25 +5831,13 @@
           {
             "team": "PAOK",
             "played": 11,
-            "win": 8,
+            "win": 9,
             "draw": null,
-            "loss": 3,
-            "for": 905,
-            "against": 829,
-            "diff": 76,
-            "points": 19,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Ratiopharm Ulm",
-            "played": 11,
-            "win": 6,
-            "draw": null,
-            "loss": 5,
-            "for": 899,
-            "against": 878,
-            "diff": 21,
-            "points": 17,
+            "loss": 2,
+            "for": 915,
+            "against": 835,
+            "diff": 80,
+            "points": 20,
             "highlight": "#BBF3BB"
           },
           {
@@ -5873,6 +5861,18 @@
             "for": 929,
             "against": 946,
             "diff": -17,
+            "points": 16,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Ratiopharm Ulm",
+            "played": 11,
+            "win": 5,
+            "draw": null,
+            "loss": 6,
+            "for": 905,
+            "against": 888,
+            "diff": 17,
             "points": 16,
             "highlight": null
           },
@@ -7579,8 +7579,8 @@
             "win": 13,
             "draw": null,
             "loss": 6,
-            "for": 1716,
-            "against": 1617,
+            "for": 1729,
+            "against": 1630,
             "diff": 99,
             "points": 2,
             "highlight": "#BBF3BB"
@@ -7663,8 +7663,8 @@
             "win": 10,
             "draw": null,
             "loss": 9,
-            "for": 1633,
-            "against": 1644,
+            "for": 1646,
+            "against": 1657,
             "diff": -11,
             "points": 1,
             "highlight": null
@@ -63032,6 +63032,7 @@
       "utc": "2026-12-23T16:00:00+00:00",
       "venue": "Ice Palace",
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4927009"
     },
     {
@@ -63056,6 +63057,7 @@
       "utc": "2026-12-23T16:00:00+00:00",
       "venue": "Hallmann Dome",
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4865133"
     },
     {
@@ -63068,10 +63070,7 @@
       "utc": "2026-12-23T16:10:00+00:00",
       "venue": "Minsk-Arena",
       "attendance": null,
-      "source_id": "365scores:4927004",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "0:01"
+      "source_id": "365scores:4927004"
     },
     {
       "league": "khl-2026-27",
@@ -63086,22 +63085,19 @@
       "source_id": "365scores:4927005",
       "status": "live",
       "period": "P3",
-      "game_clock": "10:15"
+      "game_clock": "3:55"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Siauliai",
       "away": "Turk Telekom",
-      "score": "85-84",
+      "score": "87-84",
       "date": "2026-12-23",
       "time": "16:30",
       "utc": "2026-12-23T16:30:00+00:00",
       "venue": "Šiauliai Arena",
       "attendance": null,
-      "source_id": "365scores:4771498",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:03"
+      "source_id": "365scores:4771498"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -63119,22 +63115,19 @@
       "league": "bcl-2026-27",
       "home": "Bnei Penlink Herzliya",
       "away": "Joventut de Badalona",
-      "score": "102-96",
+      "score": "106-98",
       "date": "2026-12-23",
       "time": "16:45",
       "utc": "2026-12-23T16:45:00+00:00",
       "venue": "Hayovel Herzeliya",
       "attendance": null,
-      "source_id": "365scores:4772781",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:46"
+      "source_id": "365scores:4772781"
     },
     {
       "league": "bcl-2026-27",
       "home": "Galatasaray MCT Technic",
       "away": "KK Cibona",
-      "score": "71-50",
+      "score": "85-56",
       "date": "2026-12-23",
       "time": "17:00",
       "utc": "2026-12-23T17:00:00+00:00",
@@ -63143,13 +63136,13 @@
       "source_id": "365scores:4773690",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:15"
+      "game_clock": "0:04"
     },
     {
       "league": "bcl-2026-27",
       "home": "Legia Warszawa",
       "away": "Strasbourg",
-      "score": "60-59",
+      "score": "67-65",
       "date": "2026-12-23",
       "time": "17:00",
       "utc": "2026-12-23T17:00:00+00:00",
@@ -63158,13 +63151,13 @@
       "source_id": "365scores:4773691",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:00"
+      "game_clock": "0:25"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Tofas",
       "away": "Napoli Basket",
-      "score": "57-72",
+      "score": "64-75",
       "date": "2026-12-23",
       "time": "17:00",
       "utc": "2026-12-23T17:00:00+00:00",
@@ -63172,14 +63165,13 @@
       "attendance": null,
       "source_id": "365scores:4771499",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "3:04"
+      "period": "Q3"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Rīgas Zelli",
       "away": "Hapoel Jerusalem",
-      "score": "47-57",
+      "score": "49-66",
       "date": "2026-12-23",
       "time": "17:00",
       "utc": "2026-12-23T17:00:00+00:00",
@@ -63187,13 +63179,14 @@
       "attendance": null,
       "source_id": "365scores:4771494",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "6:24"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "VEF Rīga",
       "away": "Fribourg Olympic Basket",
-      "score": "62-53",
+      "score": "70-67",
       "date": "2026-12-23",
       "time": "17:00",
       "utc": "2026-12-23T17:00:00+00:00",
@@ -63202,13 +63195,13 @@
       "source_id": "365scores:4865141",
       "status": "live",
       "period": "Q4",
-      "game_clock": "7:01"
+      "game_clock": "3:01"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "CSM Oradea",
       "away": "AO Mykonou",
-      "score": "49-45",
+      "score": "55-56",
       "date": "2026-12-23",
       "time": "17:00",
       "utc": "2026-12-23T17:00:00+00:00",
@@ -63216,13 +63209,14 @@
       "attendance": null,
       "source_id": "365scores:4865134",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "4:58"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "AEK Larnaca B.C.",
       "away": "Iraklis BC",
-      "score": "57-56",
+      "score": "67-65",
       "date": "2026-12-23",
       "time": "17:00",
       "utc": "2026-12-23T17:00:00+00:00",
@@ -63231,13 +63225,13 @@
       "source_id": "365scores:4865140",
       "status": "live",
       "period": "Q4",
-      "game_clock": "7:28"
+      "game_clock": "3:10"
     },
     {
       "league": "bcl-2026-27",
       "home": "Porto",
       "away": "Telekom Baskets Bonn",
-      "score": "39-43",
+      "score": "53-57",
       "date": "2026-12-23",
       "time": "17:30",
       "utc": "2026-12-23T17:30:00+00:00",
@@ -63245,7 +63239,8 @@
       "attendance": null,
       "source_id": "365scores:4773692",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "5:04"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -63265,7 +63260,7 @@
       "league": "fiba-europe-cup-2026-27",
       "home": "KB Trepça",
       "away": "Gladiators Trier",
-      "score": "32-41",
+      "score": "37-45",
       "date": "2026-12-23",
       "time": "17:30",
       "utc": "2026-12-23T17:30:00+00:00",
@@ -63273,13 +63268,14 @@
       "attendance": null,
       "source_id": "365scores:4865130",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "6:58"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Bakken Bears",
       "away": "Denizli Basket Spor Kulübü",
-      "score": "45-39",
+      "score": "52-41",
       "date": "2026-12-23",
       "time": "17:30",
       "utc": "2026-12-23T17:30:00+00:00",
@@ -63287,7 +63283,8 @@
       "attendance": null,
       "source_id": "365scores:4895088",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "8:19"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -63321,7 +63318,7 @@
       "league": "euroleague-2026-27",
       "home": "Kauno Žalgiris",
       "away": "Valencia Basket",
-      "score": "23-25",
+      "score": "36-38",
       "date": "2026-12-23",
       "time": "18:00",
       "utc": "2026-12-23T18:00:00+00:00",
@@ -63329,13 +63326,14 @@
       "attendance": null,
       "source_id": "365scores:4798529",
       "status": "live",
-      "period": "Q2"
+      "period": "Q2",
+      "game_clock": "5:00"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Ratiopharm Ulm",
       "away": "PAOK",
-      "score": "26-23",
+      "score": "30-33",
       "date": "2026-12-23",
       "time": "18:00",
       "utc": "2026-12-23T18:00:00+00:00",
@@ -63344,13 +63342,13 @@
       "source_id": "365scores:4771502",
       "status": "live",
       "period": "Q2",
-      "game_clock": "7:00"
+      "game_clock": "4:45"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "KB Bashkimi",
       "away": "Biotekno Körfez Basket",
-      "score": "41-37",
+      "score": "53-51",
       "date": "2026-12-23",
       "time": "18:00",
       "utc": "2026-12-23T18:00:00+00:00",
@@ -63359,13 +63357,13 @@
       "source_id": "365scores:4867571",
       "status": "live",
       "period": "Q2",
-      "game_clock": "5:31"
+      "game_clock": "0:58"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "BC Prievidza",
       "away": "Lions de Genève pwd by Grand-Saconnex",
-      "score": "27-32",
+      "score": "41-39",
       "date": "2026-12-23",
       "time": "18:00",
       "utc": "2026-12-23T18:00:00+00:00",
@@ -63374,13 +63372,13 @@
       "source_id": "365scores:4869354",
       "status": "live",
       "period": "Q2",
-      "game_clock": "6:15"
+      "game_clock": "1:00"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "King Wilki Morskie Szczecin",
       "away": "BC Pärnu",
-      "score": "32-39",
+      "score": "45-51",
       "date": "2026-12-23",
       "time": "18:00",
       "utc": "2026-12-23T18:00:00+00:00",
@@ -63389,91 +63387,112 @@
       "source_id": "365scores:4868526",
       "status": "live",
       "period": "Q2",
-      "game_clock": "6:01"
+      "game_clock": "1:40"
     },
     {
       "league": "del-2026-27",
       "home": "Iserlohn Roosters",
       "away": "Eisbären Berlin",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-23",
       "time": "18:30",
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "Eissporthalle Iserlohn",
       "attendance": null,
-      "source_id": "sofascore:16422670"
+      "source_id": "sofascore:16422670",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:07"
     },
     {
       "league": "del-2026-27",
       "home": "Pinguins Bremerhaven",
       "away": "ERC Ingolstadt",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-23",
       "time": "18:30",
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "Eisarena Bremerhaven",
       "attendance": null,
-      "source_id": "sofascore:16422669"
+      "source_id": "sofascore:16422669",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "15:31"
     },
     {
       "league": "del-2026-27",
       "home": "Krefeld Pinguine",
       "away": "Grizzlys Wolfsburg",
-      "score": null,
+      "score": "1-0",
       "date": "2026-12-23",
       "time": "18:30",
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "Yayla-Arena",
       "attendance": null,
-      "source_id": "sofascore:16422667"
+      "source_id": "sofascore:16422667",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "17:44"
     },
     {
       "league": "del-2026-27",
       "home": "Kölner Haie",
       "away": "Augsburger Panther",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-23",
       "time": "18:30",
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "Lanxess Arena",
       "attendance": null,
-      "source_id": "sofascore:16422665"
+      "source_id": "sofascore:16422665",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:15"
     },
     {
       "league": "del-2026-27",
       "home": "EHC Red Bull München",
       "away": "Schwenningen Wild Wings",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-23",
       "time": "18:30",
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "SAP Garden",
       "attendance": null,
-      "source_id": "sofascore:16422671"
+      "source_id": "sofascore:16422671",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "15:34"
     },
     {
       "league": "del-2026-27",
       "home": "Adler Mannheim",
       "away": "Straubing Tigers",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-23",
       "time": "18:30",
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "SAP Arena",
       "attendance": null,
-      "source_id": "sofascore:16422668"
+      "source_id": "sofascore:16422668",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:51"
     },
     {
       "league": "del-2026-27",
       "home": "Nürnberg Ice Tigers",
       "away": "Löwen Frankfurt",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-23",
       "time": "18:30",
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "Arena Nuernberger Versicherung",
       "attendance": null,
-      "source_id": "sofascore:16422666"
+      "source_id": "sofascore:16422666",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "16:19"
     },
     {
       "league": "bcl-2026-27",
@@ -67215,7 +67234,7 @@
       "date": "2027-01-06",
       "time": "18:30",
       "utc": "2027-01-06T18:30:00+00:00",
-      "venue": null,
+      "venue": "Süwag Energie Arena",
       "attendance": null,
       "source_id": "365scores:4771516"
     },
@@ -67227,7 +67246,7 @@
       "date": "2027-01-06",
       "time": "18:30",
       "utc": "2027-01-06T18:30:00+00:00",
-      "venue": null,
+      "venue": "Nova Arena",
       "attendance": null,
       "source_id": "365scores:4771513"
     },
@@ -67239,7 +67258,7 @@
       "date": "2027-01-06",
       "time": "18:30",
       "utc": "2027-01-06T18:30:00+00:00",
-      "venue": null,
+      "venue": "Ekinox",
       "attendance": null,
       "source_id": "365scores:4770104"
     },
@@ -76448,6 +76467,54 @@
       "source_id": "sofascore:16422784"
     },
     {
+      "league": "del-2026-27",
+      "home": "Iserlohn Roosters",
+      "away": "Pinguins Bremerhaven",
+      "score": null,
+      "date": "2027-02-17",
+      "time": "18:30",
+      "utc": "2027-02-17T18:30:00+00:00",
+      "venue": "Eissporthalle Iserlohn",
+      "attendance": null,
+      "source_id": "sofascore:16422786"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "ERC Ingolstadt",
+      "away": "Schwenningen Wild Wings",
+      "score": null,
+      "date": "2027-02-17",
+      "time": "18:30",
+      "utc": "2027-02-17T18:30:00+00:00",
+      "venue": "Saturn-Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422785"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Löwen Frankfurt",
+      "away": "Krefeld Pinguine",
+      "score": null,
+      "date": "2027-02-17",
+      "time": "18:30",
+      "utc": "2027-02-17T18:30:00+00:00",
+      "venue": "Eissporthalle Frankfurt",
+      "attendance": null,
+      "source_id": "sofascore:16422783"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Nürnberg Ice Tigers",
+      "away": "Grizzlys Wolfsburg",
+      "score": null,
+      "date": "2027-02-17",
+      "time": "18:30",
+      "utc": "2027-02-17T18:30:00+00:00",
+      "venue": "Arena Nuernberger Versicherung",
+      "attendance": null,
+      "source_id": "sofascore:16422782"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Alba Berlin",
       "away": "Telekom Baskets Bonn",
@@ -76806,6 +76873,42 @@
       "venue": "Yayla-Arena",
       "attendance": null,
       "source_id": "sofascore:16422791"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Eisbären Berlin",
+      "away": "Pinguins Bremerhaven",
+      "score": null,
+      "date": "2027-02-19",
+      "time": "18:30",
+      "utc": "2027-02-19T18:30:00+00:00",
+      "venue": "Uber Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422790"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Kölner Haie",
+      "away": "Iserlohn Roosters",
+      "score": null,
+      "date": "2027-02-19",
+      "time": "18:30",
+      "utc": "2027-02-19T18:30:00+00:00",
+      "venue": "Lanxess Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422789"
+    },
+    {
+      "league": "del-2026-27",
+      "home": "Schwenningen Wild Wings",
+      "away": "EHC Red Bull München",
+      "score": null,
+      "date": "2027-02-19",
+      "time": "18:30",
+      "utc": "2027-02-19T18:30:00+00:00",
+      "venue": "Helios Arena",
+      "attendance": null,
+      "source_id": "sofascore:16422794"
     },
     {
       "league": "del-2026-27",
