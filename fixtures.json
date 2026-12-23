@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T20:58:48+00:00",
+  "updated": "2026-12-23T21:11:01+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3902,9 +3902,9 @@
             "win": 6,
             "draw": null,
             "loss": 0,
-            "for": 521,
-            "against": 434,
-            "diff": 87,
+            "for": 532,
+            "against": 441,
+            "diff": 91,
             "points": 12,
             "highlight": "#BBF3BB"
           },
@@ -3914,9 +3914,9 @@
             "win": 3,
             "draw": null,
             "loss": 3,
-            "for": 503,
-            "against": 538,
-            "diff": -35,
+            "for": 510,
+            "against": 549,
+            "diff": -39,
             "points": 9,
             "highlight": "#BBF3FF"
           },
@@ -3926,9 +3926,9 @@
             "win": 3,
             "draw": null,
             "loss": 3,
-            "for": 507,
-            "against": 486,
-            "diff": 21,
+            "for": 525,
+            "against": 493,
+            "diff": 32,
             "points": 9,
             "highlight": "#BBF3FF"
           },
@@ -3938,9 +3938,9 @@
             "win": 0,
             "draw": null,
             "loss": 6,
-            "for": 457,
-            "against": 530,
-            "diff": -73,
+            "for": 464,
+            "against": 548,
+            "diff": -84,
             "points": 6,
             "highlight": null
           }
@@ -4135,6 +4135,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Eisbären Berlin",
+            "played": 29,
+            "win": 20,
+            "draw": null,
+            "loss": 9,
+            "for": 102,
+            "against": 66,
+            "diff": 36,
+            "points": 57,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Nürnberg Ice Tigers",
             "played": 30,
             "win": 18,
@@ -4144,18 +4156,6 @@
             "against": 72,
             "diff": 29,
             "points": 56,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Eisbären Berlin",
-            "played": 28,
-            "win": 19,
-            "draw": null,
-            "loss": 9,
-            "for": 99,
-            "against": 64,
-            "diff": 35,
-            "points": 55,
             "highlight": "#BBF3BB"
           },
           {
@@ -4231,6 +4231,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Iserlohn Roosters",
+            "played": 29,
+            "win": 12,
+            "draw": null,
+            "loss": 17,
+            "for": 77,
+            "against": 99,
+            "diff": -22,
+            "points": 37,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Schwenningen Wild Wings",
             "played": 31,
             "win": 13,
@@ -4240,18 +4252,6 @@
             "against": 105,
             "diff": -25,
             "points": 37,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Iserlohn Roosters",
-            "played": 28,
-            "win": 12,
-            "draw": null,
-            "loss": 16,
-            "for": 75,
-            "against": 96,
-            "diff": -21,
-            "points": 36,
             "highlight": null
           },
           {
@@ -5616,22 +5616,10 @@
             "win": 10,
             "draw": null,
             "loss": 1,
-            "for": 955,
-            "against": 825,
-            "diff": 130,
+            "for": 957,
+            "against": 828,
+            "diff": 129,
             "points": 21,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "London Lions",
-            "played": 11,
-            "win": 7,
-            "draw": null,
-            "loss": 4,
-            "for": 845,
-            "against": 811,
-            "diff": 34,
-            "points": 18,
             "highlight": "#BBF3BB"
           },
           {
@@ -5647,6 +5635,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "London Lions",
+            "played": 11,
+            "win": 6,
+            "draw": null,
+            "loss": 5,
+            "for": 849,
+            "against": 819,
+            "diff": 30,
+            "points": 17,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Maxima Roma",
             "played": 11,
             "win": 5,
@@ -5659,26 +5659,26 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Cluj Napoca",
+            "played": 11,
+            "win": 5,
+            "draw": null,
+            "loss": 6,
+            "for": 898,
+            "against": 994,
+            "diff": -96,
+            "points": 16,
+            "highlight": null
+          },
+          {
             "team": "Skyliners Frankfurt",
             "played": 11,
             "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 920,
-            "against": 993,
-            "diff": -73,
-            "points": 15,
-            "highlight": null
-          },
-          {
-            "team": "Cluj Napoca",
-            "played": 11,
-            "win": 4,
-            "draw": null,
-            "loss": 7,
-            "for": 890,
-            "against": 990,
-            "diff": -100,
+            "for": 923,
+            "against": 995,
+            "diff": -72,
             "points": 15,
             "highlight": null
           },
@@ -6472,9 +6472,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1172,
-            "against": 1078,
-            "diff": 94,
+            "for": 1184,
+            "against": 1099,
+            "diff": 85,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -6496,9 +6496,9 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1035,
-            "against": 1047,
-            "diff": -12,
+            "for": 1056,
+            "against": 1059,
+            "diff": -3,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -7663,9 +7663,9 @@
             "win": 10,
             "draw": null,
             "loss": 9,
-            "for": 1643,
-            "against": 1677,
-            "diff": -34,
+            "for": 1650,
+            "against": 1690,
+            "diff": -40,
             "points": 1,
             "highlight": null
           },
@@ -7699,9 +7699,9 @@
             "win": 9,
             "draw": null,
             "loss": 10,
-            "for": 1544,
-            "against": 1563,
-            "diff": -19,
+            "for": 1557,
+            "against": 1570,
+            "diff": -13,
             "points": 2,
             "highlight": null
           },
@@ -7711,9 +7711,9 @@
             "win": 7,
             "draw": null,
             "loss": 12,
-            "for": 1617,
-            "against": 1622,
-            "diff": -5,
+            "for": 1620,
+            "against": 1630,
+            "diff": -10,
             "points": 1,
             "highlight": null
           },
@@ -7742,6 +7742,18 @@
             "highlight": null
           },
           {
+            "team": "Maccabi Tel Aviv",
+            "played": 19,
+            "win": 5,
+            "draw": null,
+            "loss": 14,
+            "for": 1599,
+            "against": 1743,
+            "diff": -144,
+            "points": 2,
+            "highlight": null
+          },
+          {
             "team": "Bayern Munich",
             "played": 19,
             "win": 5,
@@ -7751,18 +7763,6 @@
             "against": 1778,
             "diff": -146,
             "points": 0,
-            "highlight": null
-          },
-          {
-            "team": "Maccabi Tel Aviv",
-            "played": 19,
-            "win": 5,
-            "draw": null,
-            "loss": 14,
-            "for": 1591,
-            "against": 1740,
-            "diff": -149,
-            "points": 2,
             "highlight": null
           },
           {
@@ -63341,16 +63341,15 @@
       "league": "del-2026-27",
       "home": "Iserlohn Roosters",
       "away": "Eisbären Berlin",
-      "score": "2-2",
+      "score": "2-3",
       "date": "2026-12-23",
       "time": "18:30",
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "Eissporthalle Iserlohn",
       "attendance": null,
-      "source_id": "sofascore:16422670",
-      "status": "live",
-      "period": "OT",
-      "game_clock": "2:16"
+      "ot": true,
+      "status": "so",
+      "source_id": "sofascore:16422670"
     },
     {
       "league": "del-2026-27",
@@ -63362,9 +63361,9 @@
       "utc": "2026-12-23T18:30:00+00:00",
       "venue": "Eisarena Bremerhaven",
       "attendance": null,
-      "source_id": "sofascore:16422669",
       "status": "live",
-      "period": "Awaiting ext"
+      "source_id": "sofascore:16422669",
+      "period": "Penalties"
     },
     {
       "league": "del-2026-27",
@@ -63515,22 +63514,19 @@
       "league": "euroleague-2026-27",
       "home": "Maccabi Tel Aviv",
       "away": "Anadolu Efes",
-      "score": "95-91",
+      "score": "103-94",
       "date": "2026-12-23",
       "time": "19:05",
       "utc": "2026-12-23T19:05:00+00:00",
       "venue": "Aleksandar Nikolić Hall, Belgrade",
       "attendance": null,
-      "source_id": "365scores:4798531",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "2:57"
+      "source_id": "365scores:4798531"
     },
     {
       "league": "bcl-2026-27",
       "home": "BK JIP Pardubice",
       "away": "Pallacanestro Reggiana",
-      "score": "77-81",
+      "score": "84-98",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63538,13 +63534,14 @@
       "attendance": null,
       "source_id": "365scores:4773694",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "5:21"
     },
     {
       "league": "bcl-2026-27",
       "home": "Unicaja Málaga",
       "away": "Utenos Juventus",
-      "score": "70-69",
+      "score": "80-76",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63553,13 +63550,13 @@
       "source_id": "365scores:4773693",
       "status": "live",
       "period": "Q4",
-      "game_clock": "8:45"
+      "game_clock": "3:13"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Olimpia Milano",
       "away": "Paris Basketball",
-      "score": "61-54",
+      "score": "74-61",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63567,14 +63564,13 @@
       "attendance": null,
       "source_id": "365scores:4798532",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "4:39"
+      "period": "Q4"
     },
     {
       "league": "eurocup-2026-27",
       "home": "London Lions",
       "away": "Cluj Napoca",
-      "score": "50-50",
+      "score": "57-58",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63582,14 +63578,13 @@
       "attendance": null,
       "source_id": "365scores:4770094",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "2:36"
+      "period": "Q3"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Sporting CP",
       "away": "Esenler Erokspor",
-      "score": "44-59",
+      "score": "52-73",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63598,13 +63593,13 @@
       "source_id": "365scores:4865144",
       "status": "live",
       "period": "Q3",
-      "game_clock": "5:00"
+      "game_clock": "0:01"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Dijon",
       "away": "Chorale de Roanne",
-      "score": "82-46",
+      "score": "94-63",
       "date": "2026-12-23",
       "time": "19:30",
       "utc": "2026-12-23T19:30:00+00:00",
@@ -63612,13 +63607,14 @@
       "attendance": null,
       "source_id": "365scores:4846985",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "4:48"
     },
     {
       "league": "eurocup-2026-27",
       "home": "La Laguna Tenerife",
       "away": "Skyliners Frankfurt",
-      "score": "49-37",
+      "score": "51-40",
       "date": "2026-12-23",
       "time": "20:00",
       "utc": "2026-12-23T20:00:00+00:00",
@@ -63626,7 +63622,8 @@
       "attendance": null,
       "source_id": "365scores:4771495",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "7:18"
     },
     {
       "league": "khl-2026-27",
