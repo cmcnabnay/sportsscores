@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T16:31:38+00:00",
+  "updated": "2026-12-23T16:42:50+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4379,9 +4379,9 @@
             "win": 19,
             "draw": null,
             "loss": 12,
-            "for": 96,
+            "for": 98,
             "against": 90,
-            "diff": 6,
+            "diff": 8,
             "points": 45,
             "highlight": "#BBF3BB"
           },
@@ -4416,8 +4416,8 @@
             "draw": null,
             "loss": 26,
             "for": 66,
-            "against": 131,
-            "diff": -65,
+            "against": 133,
+            "diff": -67,
             "points": 24,
             "highlight": null
           },
@@ -4455,6 +4455,18 @@
             "highlight": "#D6F9FF"
           },
           {
+            "team": "Neftekhimik Nizhnekamsk",
+            "played": 39,
+            "win": 20,
+            "draw": null,
+            "loss": 12,
+            "for": 104,
+            "against": 106,
+            "diff": -2,
+            "points": 47,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Traktor Chelyabinsk",
             "played": 38,
             "win": 20,
@@ -4476,18 +4488,6 @@
             "against": 82,
             "diff": 2,
             "points": 46,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Neftekhimik Nizhnekamsk",
-            "played": 39,
-            "win": 19,
-            "draw": null,
-            "loss": 12,
-            "for": 103,
-            "against": 106,
-            "diff": -3,
-            "points": 45,
             "highlight": "#BBF3FF"
           },
           {
@@ -4519,10 +4519,10 @@
             "played": 38,
             "win": 19,
             "draw": null,
-            "loss": 15,
+            "loss": 16,
             "for": 107,
-            "against": 113,
-            "diff": -6,
+            "against": 114,
+            "diff": -7,
             "points": 40,
             "highlight": "#BBF3BB"
           },
@@ -5684,26 +5684,26 @@
           },
           {
             "team": "Siauliai",
-            "played": 10,
-            "win": 3,
+            "played": 11,
+            "win": 4,
             "draw": null,
             "loss": 7,
-            "for": 798,
-            "against": 874,
-            "diff": -76,
-            "points": 13,
+            "for": 810,
+            "against": 884,
+            "diff": -74,
+            "points": 15,
             "highlight": null
           },
           {
             "team": "Turk Telekom",
-            "played": 10,
+            "played": 11,
             "win": 3,
             "draw": null,
-            "loss": 7,
-            "for": 825,
-            "against": 854,
-            "diff": -29,
-            "points": 13,
+            "loss": 8,
+            "for": 835,
+            "against": 866,
+            "diff": -31,
+            "points": 14,
             "highlight": null
           }
         ],
@@ -7567,9 +7567,9 @@
             "win": 13,
             "draw": null,
             "loss": 6,
-            "for": 1562,
-            "against": 1443,
-            "diff": 119,
+            "for": 1568,
+            "against": 1456,
+            "diff": 112,
             "points": 1,
             "highlight": "#BBF3BB"
           },
@@ -7579,9 +7579,9 @@
             "win": 13,
             "draw": null,
             "loss": 6,
-            "for": 1593,
-            "against": 1543,
-            "diff": 50,
+            "for": 1606,
+            "against": 1549,
+            "diff": 57,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -63034,14 +63034,13 @@
       "attendance": null,
       "source_id": "365scores:4927009",
       "status": "live",
-      "period": "P1",
-      "game_clock": "2:00"
+      "period": "P1"
     },
     {
       "league": "euroleague-2026-27",
       "home": "BC Dubai",
       "away": "Panathinaikos BC",
-      "score": "19-17",
+      "score": "33-23",
       "date": "2026-12-23",
       "time": "16:00",
       "utc": "2026-12-23T16:00:00+00:00",
@@ -63050,13 +63049,13 @@
       "source_id": "365scores:4798528",
       "status": "live",
       "period": "Q2",
-      "game_clock": "8:31"
+      "game_clock": "4:15"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "BC Vienna",
       "away": "Nitra Blue Wings",
-      "score": "42-31",
+      "score": "60-41",
       "date": "2026-12-23",
       "time": "16:00",
       "utc": "2026-12-23T16:00:00+00:00",
@@ -63065,13 +63064,13 @@
       "source_id": "365scores:4865133",
       "status": "live",
       "period": "Q2",
-      "game_clock": "6:00"
+      "game_clock": "0:15"
     },
     {
       "league": "khl-2026-27",
       "home": "Dinamo Minsk",
       "away": "HC Sochi",
-      "score": "2-0",
+      "score": "4-0",
       "date": "2026-12-23",
       "time": "16:10",
       "utc": "2026-12-23T16:10:00+00:00",
@@ -63080,43 +63079,52 @@
       "source_id": "365scores:4927004",
       "status": "live",
       "period": "P1",
-      "game_clock": "9:30"
+      "game_clock": "2:57"
     },
     {
       "league": "khl-2026-27",
       "home": "Neftekhimik Nizhnekamsk",
       "away": "Salavat Yulayev Ufa",
-      "score": null,
+      "score": "1-0",
       "date": "2026-12-23",
       "time": "16:30",
       "utc": "2026-12-23T16:30:00+00:00",
       "venue": "Neftekhim Arena",
       "attendance": null,
-      "source_id": "365scores:4927005"
+      "source_id": "365scores:4927005",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:34"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Siauliai",
       "away": "Turk Telekom",
-      "score": null,
+      "score": "10-8",
       "date": "2026-12-23",
       "time": "16:30",
       "utc": "2026-12-23T16:30:00+00:00",
       "venue": "Šiauliai Arena",
       "attendance": null,
-      "source_id": "365scores:4771498"
+      "source_id": "365scores:4771498",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "4:34"
     },
     {
       "league": "fiba-europe-cup-2026-27",
       "home": "Neftchi BC",
       "away": "Lokomotiv Plovdiv 1926",
-      "score": null,
+      "score": "22-7",
       "date": "2026-12-23",
       "time": "16:30",
       "utc": "2026-12-23T16:30:00+00:00",
       "venue": "Bakı İdman Sarayı",
       "attendance": null,
-      "source_id": "365scores:4874161"
+      "source_id": "365scores:4874161",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "5:06"
     },
     {
       "league": "bcl-2026-27",
@@ -65552,7 +65560,7 @@
       "utc": "2026-12-30T18:30:00+00:00",
       "venue": "Salle Gaston Médecin",
       "attendance": null,
-      "source_id": "365scores:4776632"
+      "source_id": "365scores:4929468"
     },
     {
       "league": "liga-acb-2026-27",
@@ -67086,7 +67094,7 @@
       "date": "2027-01-06",
       "time": "16:30",
       "utc": "2027-01-06T16:30:00+00:00",
-      "venue": null,
+      "venue": "Šiauliai Arena",
       "attendance": null,
       "source_id": "365scores:4771517"
     },
