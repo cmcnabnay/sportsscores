@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T14:44:20+00:00",
+  "updated": "2026-12-23T14:55:03+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4539,6 +4539,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Sibir Novosibirsk",
+            "played": 38,
+            "win": 15,
+            "draw": null,
+            "loss": 19,
+            "for": 85,
+            "against": 101,
+            "diff": -16,
+            "points": 34,
+            "highlight": null
+          },
+          {
             "team": "AK Bars",
             "played": 38,
             "win": 15,
@@ -4551,27 +4563,15 @@
             "highlight": null
           },
           {
-            "team": "Sibir Novosibirsk",
-            "played": 38,
-            "win": 14,
-            "draw": null,
-            "loss": 19,
-            "for": 84,
-            "against": 101,
-            "diff": -17,
-            "points": 32,
-            "highlight": null
-          },
-          {
             "team": "Admiral Vladivostok",
             "played": 37,
             "win": 13,
             "draw": null,
             "loss": 18,
             "for": 88,
-            "against": 109,
-            "diff": -21,
-            "points": 31,
+            "against": 110,
+            "diff": -22,
+            "points": 32,
             "highlight": null
           }
         ],
@@ -62977,16 +62977,13 @@
       "league": "khl-2026-27",
       "home": "Sibir Novosibirsk",
       "away": "Admiral Vladivostok",
-      "score": "1-1",
+      "score": "2-1",
       "date": "2026-12-23",
       "time": "12:30",
       "utc": "2026-12-23T12:30:00+00:00",
       "venue": "Ice Sports Palace Sibir",
       "attendance": null,
-      "source_id": "365scores:4927008",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "1:13"
+      "source_id": "365scores:4927008"
     },
     {
       "league": "fiba-europe-cup-2026-27",
@@ -62998,10 +62995,7 @@
       "utc": "2026-12-23T13:00:00+00:00",
       "venue": "Bakı İdman Sarayı",
       "attendance": null,
-      "source_id": "365scores:4865136",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:01"
+      "source_id": "365scores:4865136"
     },
     {
       "league": "khl-2026-27",
@@ -63015,7 +63009,8 @@
       "attendance": null,
       "source_id": "365scores:4927006",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "16:55"
     },
     {
       "league": "khl-2026-27",
@@ -63029,7 +63024,8 @@
       "attendance": null,
       "source_id": "365scores:4927007",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "17:21"
     },
     {
       "league": "khl-2026-27",
