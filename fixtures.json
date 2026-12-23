@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-23T15:06:09+00:00",
+  "updated": "2026-12-23T15:16:16+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -11235,6 +11235,18 @@
       "Group G": {
         "rows": [
           {
+            "team": "SL Benfica",
+            "played": 10,
+            "win": 7,
+            "draw": null,
+            "loss": 3,
+            "for": 887,
+            "against": 811,
+            "diff": 76,
+            "points": 17,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Bakken Bears",
             "played": 9,
             "win": 7,
@@ -11244,18 +11256,6 @@
             "against": 733,
             "diff": 24,
             "points": 16,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "SL Benfica",
-            "played": 9,
-            "win": 6,
-            "draw": null,
-            "loss": 3,
-            "for": 805,
-            "against": 751,
-            "diff": 54,
-            "points": 15,
             "highlight": "#BBF3BB"
           },
           {
@@ -11296,14 +11296,14 @@
           },
           {
             "team": "Landau Lions",
-            "played": 9,
+            "played": 10,
             "win": 1,
             "draw": null,
-            "loss": 8,
-            "for": 760,
-            "against": 859,
-            "diff": -99,
-            "points": 10,
+            "loss": 9,
+            "for": 820,
+            "against": 941,
+            "diff": -121,
+            "points": 11,
             "highlight": null
           }
         ],
@@ -62983,6 +62983,7 @@
       "utc": "2026-12-23T12:30:00+00:00",
       "venue": "Ice Sports Palace Sibir",
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4927008"
     },
     {
@@ -63010,7 +63011,7 @@
       "source_id": "365scores:4927006",
       "status": "live",
       "period": "P2",
-      "game_clock": "11:40"
+      "game_clock": "4:16"
     },
     {
       "league": "khl-2026-27",
@@ -63025,7 +63026,7 @@
       "source_id": "365scores:4927007",
       "status": "live",
       "period": "P2",
-      "game_clock": "9:37"
+      "game_clock": "2:07"
     },
     {
       "league": "khl-2026-27",
