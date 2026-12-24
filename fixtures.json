@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-24T14:55:41+00:00",
+  "updated": "2026-12-24T15:06:29+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4423,13 +4423,13 @@
           },
           {
             "team": "Lada Togliatti",
-            "played": 37,
+            "played": 38,
             "win": 7,
             "draw": null,
-            "loss": 25,
+            "loss": 26,
             "for": 57,
-            "against": 120,
-            "diff": -63,
+            "against": 121,
+            "diff": -64,
             "points": 19,
             "highlight": null
           }
@@ -4492,14 +4492,14 @@
           },
           {
             "team": "Avtomobilist Yekaterinburg",
-            "played": 36,
-            "win": 19,
+            "played": 37,
+            "win": 20,
             "draw": null,
             "loss": 13,
-            "for": 97,
+            "for": 98,
             "against": 84,
-            "diff": 13,
-            "points": 42,
+            "diff": 14,
+            "points": 44,
             "highlight": "#BBF3BB"
           },
           {
@@ -63082,6 +63082,7 @@
       "utc": "2026-12-23T16:30:00+00:00",
       "venue": "Neftekhim Arena",
       "attendance": null,
+      "ot": true,
       "source_id": "365scores:4927005"
     },
     {
@@ -63610,13 +63611,16 @@
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "Avtomobilist Yekaterinburg",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-24",
       "time": "15:00",
       "utc": "2026-12-24T15:00:00+00:00",
       "venue": "Lada Arena",
       "attendance": null,
-      "source_id": "365scores:4927408"
+      "source_id": "365scores:4927408",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:25"
     },
     {
       "league": "khl-2026-27",
@@ -64207,6 +64211,30 @@
       "source_id": "sofascore:17314619"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Avangard Omsk",
+      "away": "Dynamo Moscow",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "11:00",
+      "utc": "2026-12-27T11:00:00+00:00",
+      "venue": "G-Drive Arena",
+      "attendance": null,
+      "source_id": "365scores:4931557"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Traktor Chelyabinsk",
+      "away": "Neftekhimik Nizhnekamsk",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "11:00",
+      "utc": "2026-12-27T11:00:00+00:00",
+      "venue": "Traktor Sport Palace",
+      "attendance": null,
+      "source_id": "365scores:4931558"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Breogán",
@@ -64349,6 +64377,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809103"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Shanghai Dragons",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "14:00",
+      "utc": "2026-12-27T14:00:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4931559"
     },
     {
       "league": "top14-2026",
