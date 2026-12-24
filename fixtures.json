@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-24T16:21:13+00:00",
+  "updated": "2026-12-24T16:33:28+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4303,7 +4303,7 @@
         "rows": [
           {
             "team": "CSKA Moscow",
-            "played": 37,
+            "played": 38,
             "win": 25,
             "draw": null,
             "loss": 8,
@@ -4315,7 +4315,7 @@
           },
           {
             "team": "Lokomotiv Yaroslavl",
-            "played": 36,
+            "played": 37,
             "win": 25,
             "draw": null,
             "loss": 9,
@@ -4351,7 +4351,7 @@
           },
           {
             "team": "Dynamo Moscow",
-            "played": 38,
+            "played": 39,
             "win": 21,
             "draw": null,
             "loss": 12,
@@ -4399,7 +4399,7 @@
           },
           {
             "team": "Shanghai Dragons",
-            "played": 35,
+            "played": 36,
             "win": 16,
             "draw": null,
             "loss": 16,
@@ -63620,31 +63620,37 @@
       "source_id": "365scores:4927408",
       "status": "live",
       "period": "P2",
-      "game_clock": "7:01"
+      "game_clock": "1:09"
     },
     {
       "league": "khl-2026-27",
       "home": "Lokomotiv Yaroslavl",
       "away": "CSKA Moscow",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-24",
       "time": "16:30",
       "utc": "2026-12-24T16:30:00+00:00",
       "venue": "Arena 2000",
       "attendance": null,
-      "source_id": "365scores:4927406"
+      "source_id": "365scores:4927406",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:19"
     },
     {
       "league": "khl-2026-27",
       "home": "Shanghai Dragons",
       "away": "Dynamo Moscow",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-24",
       "time": "16:30",
       "utc": "2026-12-24T16:30:00+00:00",
       "venue": "SKA Arena",
       "attendance": null,
-      "source_id": "365scores:4927407"
+      "source_id": "365scores:4927407",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "20:00"
     },
     {
       "league": "khl-2026-27",
