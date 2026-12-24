@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-24T16:43:16+00:00",
+  "updated": "2026-12-24T19:45:08+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4304,13 +4304,13 @@
           {
             "team": "CSKA Moscow",
             "played": 38,
-            "win": 25,
+            "win": 26,
             "draw": null,
             "loss": 8,
-            "for": 108,
-            "against": 67,
+            "for": 110,
+            "against": 69,
             "diff": 41,
-            "points": 54,
+            "points": 56,
             "highlight": "#D6F9FF"
           },
           {
@@ -4319,10 +4319,22 @@
             "win": 25,
             "draw": null,
             "loss": 9,
-            "for": 100,
-            "against": 59,
+            "for": 102,
+            "against": 61,
             "diff": 41,
-            "points": 52,
+            "points": 53,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Dynamo Moscow",
+            "played": 39,
+            "win": 22,
+            "draw": null,
+            "loss": 12,
+            "for": 85,
+            "against": 83,
+            "diff": 2,
+            "points": 49,
             "highlight": "#BBF3FF"
           },
           {
@@ -4347,18 +4359,6 @@
             "against": 90,
             "diff": 7,
             "points": 48,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Dynamo Moscow",
-            "played": 39,
-            "win": 21,
-            "draw": null,
-            "loss": 13,
-            "for": 82,
-            "against": 81,
-            "diff": 1,
-            "points": 47,
             "highlight": "#BBF3BB"
           },
           {
@@ -4400,13 +4400,13 @@
           {
             "team": "Shanghai Dragons",
             "played": 36,
-            "win": 17,
+            "win": 16,
             "draw": null,
             "loss": 16,
-            "for": 91,
-            "against": 100,
-            "diff": -9,
-            "points": 36,
+            "for": 93,
+            "against": 103,
+            "diff": -10,
+            "points": 35,
             "highlight": null
           },
           {
@@ -4427,9 +4427,9 @@
             "win": 7,
             "draw": null,
             "loss": 26,
-            "for": 57,
-            "against": 121,
-            "diff": -64,
+            "for": 58,
+            "against": 123,
+            "diff": -65,
             "points": 19,
             "highlight": null
           }
@@ -4496,9 +4496,9 @@
             "win": 20,
             "draw": null,
             "loss": 13,
-            "for": 98,
-            "against": 84,
-            "diff": 14,
+            "for": 100,
+            "against": 85,
+            "diff": 15,
             "points": 44,
             "highlight": "#BBF3BB"
           },
@@ -63611,45 +63611,41 @@
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "Avtomobilist Yekaterinburg",
-      "score": "0-1",
+      "score": "1-3",
       "date": "2026-12-24",
       "time": "15:00",
       "utc": "2026-12-24T15:00:00+00:00",
       "venue": "Lada Arena",
       "attendance": null,
-      "source_id": "365scores:4927408",
-      "status": "live",
-      "period": "P2"
+      "source_id": "365scores:4927408"
     },
     {
       "league": "khl-2026-27",
       "home": "Lokomotiv Yaroslavl",
       "away": "CSKA Moscow",
-      "score": "0-0",
+      "score": "2-3",
       "date": "2026-12-24",
       "time": "16:30",
       "utc": "2026-12-24T16:30:00+00:00",
       "venue": "Arena 2000",
       "attendance": null,
-      "source_id": "365scores:4927406",
-      "status": "live",
-      "period": "P1",
-      "game_clock": "11:58"
+      "ot": true,
+      "status": "so",
+      "source_id": "365scores:4927406"
     },
     {
       "league": "khl-2026-27",
       "home": "Shanghai Dragons",
       "away": "Dynamo Moscow",
-      "score": "1-0",
+      "score": "3-4",
       "date": "2026-12-24",
       "time": "16:30",
       "utc": "2026-12-24T16:30:00+00:00",
       "venue": "SKA Arena",
       "attendance": null,
-      "source_id": "365scores:4927407",
-      "status": "live",
-      "period": "P1",
-      "game_clock": "14:40"
+      "ot": true,
+      "status": "so",
+      "source_id": "365scores:4927407"
     },
     {
       "league": "khl-2026-27",
