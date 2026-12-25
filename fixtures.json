@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-25T08:52:45+00:00",
+  "updated": "2026-12-25T09:04:20+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4516,7 +4516,7 @@
           },
           {
             "team": "Amur Khabarovsk",
-            "played": 36,
+            "played": 37,
             "win": 18,
             "draw": null,
             "loss": 14,
@@ -4564,7 +4564,7 @@
           },
           {
             "team": "Admiral Vladivostok",
-            "played": 37,
+            "played": 38,
             "win": 13,
             "draw": null,
             "loss": 18,
@@ -63651,13 +63651,16 @@
       "league": "khl-2026-27",
       "home": "Amur Khabarovsk",
       "away": "Admiral Vladivostok",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-25",
       "time": "09:00",
       "utc": "2026-12-25T09:00:00+00:00",
       "venue": "Platinum Arena",
       "attendance": null,
-      "source_id": "365scores:4928031"
+      "source_id": "365scores:4928031",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "17:54"
     },
     {
       "league": "khl-2026-27",
@@ -64812,6 +64815,42 @@
       "source_id": "sofascore:17314623"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Amur Khabarovsk",
+      "away": "Sibir Novosibirsk",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "09:00",
+      "utc": "2026-12-28T09:00:00+00:00",
+      "venue": "Platinum Arena",
+      "attendance": null,
+      "source_id": "365scores:4932167"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Admiral Vladivostok",
+      "away": "HC Sochi",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "09:30",
+      "utc": "2026-12-28T09:30:00+00:00",
+      "venue": "Fetisov Arena",
+      "attendance": null,
+      "source_id": "365scores:4932165"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Salavat Yulayev Ufa",
+      "away": "Metallurg Magnitogorsk",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "14:00",
+      "utc": "2026-12-28T14:00:00+00:00",
+      "venue": "Ufa Arena",
+      "attendance": null,
+      "source_id": "365scores:4932168"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Kiekko-Espoo",
       "away": "Tappara Tampere",
@@ -64822,6 +64861,42 @@
       "venue": "Barona Areena",
       "attendance": null,
       "source_id": "sofascore:16337540"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Lokomotiv Yaroslavl",
+      "away": "Lada Togliatti",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "16:00",
+      "utc": "2026-12-28T16:00:00+00:00",
+      "venue": "Arena 2000",
+      "attendance": null,
+      "source_id": "365scores:4932166"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Dinamo Minsk",
+      "away": "Severstal Cherepovets",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "16:30",
+      "utc": "2026-12-28T16:30:00+00:00",
+      "venue": "Minsk-Arena",
+      "attendance": null,
+      "source_id": "365scores:4932164"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Torpedo Nizhny Novgorod",
+      "away": "AK Bars",
+      "score": null,
+      "date": "2026-12-28",
+      "time": "16:30",
+      "utc": "2026-12-28T16:30:00+00:00",
+      "venue": "VOLGA Arena",
+      "attendance": null,
+      "source_id": "365scores:4932169"
     },
     {
       "league": "liiga-2026-27",
