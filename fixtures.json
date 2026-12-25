@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-25T09:47:22+00:00",
+  "updated": "2026-12-25T09:58:13+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4503,6 +4503,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Amur Khabarovsk",
+            "played": 37,
+            "win": 19,
+            "draw": null,
+            "loss": 14,
+            "for": 74,
+            "against": 65,
+            "diff": 9,
+            "points": 42,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Salavat Yulayev Ufa",
             "played": 38,
             "win": 19,
@@ -4512,18 +4524,6 @@
             "against": 115,
             "diff": -7,
             "points": 41,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Amur Khabarovsk",
-            "played": 37,
-            "win": 18,
-            "draw": null,
-            "loss": 14,
-            "for": 73,
-            "against": 65,
-            "diff": 8,
-            "points": 40,
             "highlight": "#BBF3BB"
           },
           {
@@ -4567,10 +4567,10 @@
             "played": 38,
             "win": 13,
             "draw": null,
-            "loss": 18,
+            "loss": 19,
             "for": 88,
-            "against": 110,
-            "diff": -22,
+            "against": 111,
+            "diff": -23,
             "points": 32,
             "highlight": null
           }
@@ -63651,7 +63651,7 @@
       "league": "khl-2026-27",
       "home": "Amur Khabarovsk",
       "away": "Admiral Vladivostok",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-25",
       "time": "09:00",
       "utc": "2026-12-25T09:00:00+00:00",
@@ -63659,7 +63659,8 @@
       "attendance": null,
       "source_id": "365scores:4928031",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "14:33"
     },
     {
       "league": "khl-2026-27",
