@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T13:01:47+00:00",
+  "updated": "2026-12-26T13:12:04+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -63707,19 +63707,22 @@
       "attendance": null,
       "source_id": "365scores:4929544",
       "status": "live",
-      "period": "P2"
+      "period": "P3",
+      "game_clock": "19:12"
     },
     {
       "league": "championship-2026",
       "home": "Ampthill RUFC",
       "away": "Blackheath Rugby",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-26",
       "time": "13:00",
       "utc": "2026-12-26T13:00:00+00:00",
       "venue": "Dillingham Park",
       "attendance": null,
-      "source_id": "sofascore:16662842"
+      "source_id": "sofascore:16662842",
+      "status": "live",
+      "period": "1H"
     },
     {
       "league": "khl-2026-27",
@@ -63734,7 +63737,7 @@
       "source_id": "365scores:4929535",
       "status": "live",
       "period": "P1",
-      "game_clock": "20:00"
+      "game_clock": "14:51"
     },
     {
       "league": "khl-2026-27",
@@ -64383,6 +64386,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809103"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Shanghai Dragons",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "14:00",
+      "utc": "2026-12-27T14:00:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4931559"
     },
     {
       "league": "top14-2026",
@@ -65106,18 +65121,6 @@
     },
     {
       "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Shanghai Dragons",
-      "score": null,
-      "date": "2026-12-29",
-      "time": "16:30",
-      "utc": "2026-12-29T16:30:00+00:00",
-      "venue": "SKA Arena",
-      "attendance": null,
-      "source_id": "365scores:4932573"
-    },
-    {
-      "league": "khl-2026-27",
       "home": "CSKA Moscow",
       "away": "Spartak Moscow",
       "score": null,
@@ -65127,6 +65130,18 @@
       "venue": "CSKA Arena",
       "attendance": null,
       "source_id": "365scores:4932576"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Shanghai Dragons",
+      "score": null,
+      "date": "2026-12-29",
+      "time": "16:30",
+      "utc": "2026-12-29T16:30:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4932573"
     },
     {
       "league": "eurocup-2026-27",
