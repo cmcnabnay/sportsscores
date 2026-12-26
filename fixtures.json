@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T18:58:47+00:00",
+  "updated": "2026-12-26T19:08:40+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3470,6 +3470,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Telekom Baskets Bonn",
+            "played": 13,
+            "win": 9,
+            "draw": null,
+            "loss": 4,
+            "for": 1047,
+            "against": 967,
+            "diff": 80,
+            "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Gladiators Trier",
             "played": 12,
             "win": 8,
@@ -3482,25 +3494,13 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Telekom Baskets Bonn",
-            "played": 12,
-            "win": 8,
-            "draw": null,
-            "loss": 4,
-            "for": 1040,
-            "against": 967,
-            "diff": 73,
-            "points": 16,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Skyliners Frankfurt",
             "played": 12,
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1030,
-            "against": 988,
+            "for": 1034,
+            "against": 992,
             "diff": 42,
             "points": 16,
             "highlight": "#BBF3BB"
@@ -3511,8 +3511,8 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1100,
-            "against": 1066,
+            "for": 1104,
+            "against": 1070,
             "diff": 34,
             "points": 16,
             "highlight": "#BBF3BB"
@@ -3531,13 +3531,13 @@
           },
           {
             "team": "Mitteldeutscher",
-            "played": 12,
+            "played": 13,
             "win": 7,
             "draw": null,
-            "loss": 5,
-            "for": 1010,
-            "against": 1002,
-            "diff": 8,
+            "loss": 6,
+            "for": 1016,
+            "against": 1009,
+            "diff": 7,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -3554,6 +3554,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Bv Chemnitz 99",
+            "played": 13,
+            "win": 6,
+            "draw": null,
+            "loss": 7,
+            "for": 1087,
+            "against": 1046,
+            "diff": 41,
+            "points": 12,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Ratiopharm Ulm",
             "played": 13,
             "win": 6,
@@ -3563,29 +3575,17 @@
             "against": 1112,
             "diff": -29,
             "points": 12,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "SC Rasta Vechta",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 1060,
-            "against": 1107,
-            "diff": -47,
-            "points": 10,
             "highlight": null
           },
           {
-            "team": "Bv Chemnitz 99",
-            "played": 12,
+            "team": "SC Rasta Vechta",
+            "played": 13,
             "win": 5,
             "draw": null,
-            "loss": 7,
-            "for": 1080,
-            "against": 1040,
-            "diff": 40,
+            "loss": 8,
+            "for": 1060,
+            "against": 1114,
+            "diff": -54,
             "points": 10,
             "highlight": null
           },
@@ -4623,14 +4623,14 @@
           },
           {
             "team": "Örebro HK",
-            "played": 25,
-            "win": 14,
+            "played": 26,
+            "win": 15,
             "draw": null,
             "loss": 11,
-            "for": 63,
+            "for": 66,
             "against": 71,
-            "diff": -8,
-            "points": 43,
+            "diff": -5,
+            "points": 46,
             "highlight": "#BBF3BB"
           },
           {
@@ -4671,13 +4671,13 @@
           },
           {
             "team": "Växjö Lakers HC",
-            "played": 24,
+            "played": 25,
             "win": 12,
             "draw": null,
-            "loss": 12,
+            "loss": 13,
             "for": 61,
-            "against": 66,
-            "diff": -5,
+            "against": 69,
+            "diff": -8,
             "points": 34,
             "highlight": "#BBF3FF"
           },
@@ -5196,12 +5196,12 @@
         "rows": [
           {
             "team": "Virtus Bologna",
-            "played": 12,
+            "played": 13,
             "win": 11,
             "draw": null,
             "loss": 1,
-            "for": 1177,
-            "against": 1023,
+            "for": 1186,
+            "against": 1032,
             "diff": 154,
             "points": 22,
             "highlight": "#BBF3BB"
@@ -5316,12 +5316,12 @@
           },
           {
             "team": "Derthona Basket Tortona",
-            "played": 12,
+            "played": 13,
             "win": 5,
             "draw": null,
             "loss": 7,
-            "for": 1027,
-            "against": 1081,
+            "for": 1036,
+            "against": 1090,
             "diff": -54,
             "points": 10,
             "highlight": null
@@ -6436,9 +6436,9 @@
             "win": 13,
             "draw": null,
             "loss": 1,
-            "for": 1369,
-            "against": 1167,
-            "diff": 202,
+            "for": 1380,
+            "against": 1170,
+            "diff": 210,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -6491,18 +6491,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Chorale de Roanne",
-            "played": 14,
-            "win": 9,
-            "draw": null,
-            "loss": 5,
-            "for": 1126,
-            "against": 1128,
-            "diff": -2,
-            "points": 2,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Strasbourg",
             "played": 14,
             "win": 8,
@@ -6511,6 +6499,30 @@
             "for": 1176,
             "against": 1210,
             "diff": -34,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Chorale de Roanne",
+            "played": 14,
+            "win": 8,
+            "draw": null,
+            "loss": 6,
+            "for": 1130,
+            "against": 1135,
+            "diff": -5,
+            "points": 1,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Chalon-sur-Saône",
+            "played": 13,
+            "win": 7,
+            "draw": null,
+            "loss": 6,
+            "for": 1187,
+            "against": 1123,
+            "diff": 64,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6524,18 +6536,6 @@
             "against": 1113,
             "diff": -43,
             "points": 0,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Chalon-sur-Saône",
-            "played": 13,
-            "win": 6,
-            "draw": null,
-            "loss": 7,
-            "for": 1180,
-            "against": 1119,
-            "diff": 61,
-            "points": 1,
             "highlight": "#FFFFBB"
           },
           {
@@ -6616,9 +6616,9 @@
             "win": 3,
             "draw": null,
             "loss": 11,
-            "for": 1197,
-            "against": 1338,
-            "diff": -141,
+            "for": 1200,
+            "against": 1349,
+            "diff": -149,
             "points": 1,
             "highlight": "#FFBBBB"
           }
@@ -64024,7 +64024,7 @@
       "source_id": "sofascore:16230875",
       "status": "live",
       "period": "P3",
-      "game_clock": "10:44"
+      "game_clock": "0:42"
     },
     {
       "league": "shl-2026-27",
@@ -64038,7 +64038,8 @@
       "attendance": null,
       "source_id": "sofascore:16230874",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "14:22"
     },
     {
       "league": "shl-2026-27",
@@ -64053,13 +64054,13 @@
       "source_id": "sofascore:16230877",
       "status": "live",
       "period": "P3",
-      "game_clock": "19:35"
+      "game_clock": "12:42"
     },
     {
       "league": "premiership-2026",
       "home": "Sale Sharks",
       "away": "Gloucester Rugby",
-      "score": "21-19",
+      "score": "21-26",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64068,13 +64069,13 @@
       "source_id": "sofascore:16662735",
       "status": "live",
       "period": "2H",
-      "game_clock": "53'"
+      "game_clock": "62'"
     },
     {
       "league": "urc-2026",
       "home": "Ospreys",
       "away": "Scarlets",
-      "score": "26-10",
+      "score": "38-10",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64083,13 +64084,13 @@
       "source_id": "sofascore:16527505",
       "status": "live",
       "period": "2H",
-      "game_clock": "61'"
+      "game_clock": "69'"
     },
     {
       "league": "bbl-2026-27",
       "home": "N.R. Ludwigsburg",
       "away": "Skyliners Frankfurt",
-      "score": "52-57",
+      "score": "56-61",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64097,14 +64098,14 @@
       "attendance": null,
       "source_id": "365scores:4809100",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "1:10"
+      "period": "Q4",
+      "game_clock": "7:30"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Paris Basketball",
       "away": "Saint Quentin",
-      "score": "84-68",
+      "score": "95-68",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64112,14 +64113,14 @@
       "attendance": null,
       "source_id": "365scores:4846995",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "1:30"
+      "period": "Q4",
+      "game_clock": "7:58"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Chalon-sur-Saône",
-      "score": "54-56",
+      "score": "66-65",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64127,8 +64128,8 @@
       "attendance": null,
       "source_id": "365scores:4846996",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "3:16"
+      "period": "Q4",
+      "game_clock": "9:51"
     },
     {
       "league": "u20-wjc-2027",
@@ -64148,37 +64149,46 @@
       "league": "bbl-2026-27",
       "home": "Mitteldeutscher",
       "away": "Bv Chemnitz 99",
-      "score": null,
+      "score": "2-5",
       "date": "2026-12-26",
       "time": "19:00",
       "utc": "2026-12-26T19:00:00+00:00",
       "venue": "Stadthalle Weissenfels",
       "attendance": null,
-      "source_id": "365scores:4809101"
+      "source_id": "365scores:4809101",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "8:58"
     },
     {
       "league": "bbl-2026-27",
       "home": "SC Rasta Vechta",
       "away": "Telekom Baskets Bonn",
-      "score": null,
+      "score": "0-4",
       "date": "2026-12-26",
       "time": "19:00",
       "utc": "2026-12-26T19:00:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4809102"
+      "source_id": "365scores:4809102",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "8:58"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Virtus Bologna",
       "away": "Derthona Basket Tortona",
-      "score": null,
+      "score": "3-0",
       "date": "2026-12-26",
       "time": "19:00",
       "utc": "2026-12-26T19:00:00+00:00",
       "venue": "PalaDozza",
       "attendance": null,
-      "source_id": "365scores:4810656"
+      "source_id": "365scores:4810656",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "9:22"
     },
     {
       "league": "lega-a-2026-27",
@@ -66545,6 +66555,18 @@
       "source_id": "365scores:4810677"
     },
     {
+      "league": "lega-a-2026-27",
+      "home": "Pallacanestro Reggiana",
+      "away": "BC Roma SPQR",
+      "score": null,
+      "date": "2027-01-02",
+      "time": "19:00",
+      "utc": "2027-01-02T19:00:00+00:00",
+      "venue": "Palabigi",
+      "attendance": null,
+      "source_id": "365scores:4810681"
+    },
+    {
       "league": "del-2026-27",
       "home": "Eisbären Berlin",
       "away": "Krefeld Pinguine",
@@ -66855,18 +66877,6 @@
       "venue": "EisArena Wolfsburg",
       "attendance": null,
       "source_id": "sofascore:16422693"
-    },
-    {
-      "league": "lega-a-2026-27",
-      "home": "Pallacanestro Reggiana",
-      "away": "BC Roma SPQR",
-      "score": null,
-      "date": "2027-01-03",
-      "time": "18:30",
-      "utc": "2027-01-03T18:30:00+00:00",
-      "venue": "Palabigi",
-      "attendance": null,
-      "source_id": "365scores:4810681"
     },
     {
       "league": "top14-2026",
@@ -68304,7 +68314,7 @@
       "date": "2027-01-09",
       "time": "19:00",
       "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
+      "venue": "Telekom Dome",
       "attendance": null,
       "source_id": "365scores:4809123"
     },
@@ -68316,7 +68326,7 @@
       "date": "2027-01-09",
       "time": "19:00",
       "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
+      "venue": "BLM Group Arena",
       "attendance": null,
       "source_id": "365scores:4810693"
     },
@@ -68328,7 +68338,7 @@
       "date": "2027-01-09",
       "time": "19:00",
       "utc": "2027-01-09T19:00:00+00:00",
-      "venue": null,
+      "venue": "Enerxenia Arena",
       "attendance": null,
       "source_id": "365scores:4810695"
     },
