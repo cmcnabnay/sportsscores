@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T17:56:28+00:00",
+  "updated": "2026-12-26T18:07:43+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3463,9 +3463,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1068,
-            "against": 1024,
-            "diff": 44,
+            "for": 1077,
+            "against": 1036,
+            "diff": 41,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -3535,9 +3535,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 988,
-            "against": 956,
-            "diff": 32,
+            "for": 1000,
+            "against": 965,
+            "diff": 35,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -6436,9 +6436,9 @@
             "win": 13,
             "draw": null,
             "loss": 1,
-            "for": 1307,
-            "against": 1123,
-            "diff": 184,
+            "for": 1324,
+            "against": 1135,
+            "diff": 189,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -6496,8 +6496,8 @@
             "win": 8,
             "draw": null,
             "loss": 6,
-            "for": 1163,
-            "against": 1200,
+            "for": 1169,
+            "against": 1206,
             "diff": -37,
             "points": 2,
             "highlight": "#BBF3BB"
@@ -6508,9 +6508,9 @@
             "win": 8,
             "draw": null,
             "loss": 6,
-            "for": 1081,
-            "against": 1088,
-            "diff": -7,
+            "for": 1085,
+            "against": 1095,
+            "diff": -10,
             "points": 1,
             "highlight": "#FFFFBB"
           },
@@ -6520,9 +6520,9 @@
             "win": 7,
             "draw": null,
             "loss": 6,
-            "for": 1140,
-            "against": 1074,
-            "diff": 66,
+            "for": 1147,
+            "against": 1078,
+            "diff": 69,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6556,8 +6556,8 @@
             "win": 4,
             "draw": null,
             "loss": 9,
-            "for": 1053,
-            "against": 1080,
+            "for": 1059,
+            "against": 1086,
             "diff": -27,
             "points": 1,
             "highlight": null
@@ -6616,9 +6616,9 @@
             "win": 3,
             "draw": null,
             "loss": 11,
-            "for": 1153,
-            "against": 1276,
-            "diff": -123,
+            "for": 1165,
+            "against": 1293,
+            "diff": -128,
             "points": 1,
             "highlight": "#FFBBBB"
           }
@@ -63917,16 +63917,14 @@
       "league": "liiga-2026-27",
       "home": "TPS Turku",
       "away": "Porin Ässät",
-      "score": "4-4",
+      "score": "5-4",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
       "venue": "Gatorade Center",
       "attendance": null,
-      "source_id": "sofascore:16337541",
-      "status": "live",
-      "period": "OT",
-      "game_clock": "2:12"
+      "ot": true,
+      "source_id": "sofascore:16337541"
     },
     {
       "league": "liiga-2026-27",
@@ -64005,7 +64003,7 @@
       "league": "lnb-elite-2026-27",
       "home": "Strasbourg",
       "away": "Nancy",
-      "score": "65-59",
+      "score": "71-66",
       "date": "2026-12-26",
       "time": "16:30",
       "utc": "2026-12-26T16:30:00+00:00",
@@ -64013,13 +64011,14 @@
       "attendance": null,
       "source_id": "365scores:4846998",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "4:30"
     },
     {
       "league": "shl-2026-27",
       "home": "Örebro HK",
       "away": "Växjö Lakers HC",
-      "score": "1-0",
+      "score": "2-0",
       "date": "2026-12-26",
       "time": "17:00",
       "utc": "2026-12-26T17:00:00+00:00",
@@ -64027,7 +64026,8 @@
       "attendance": null,
       "source_id": "sofascore:16230875",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "13:41"
     },
     {
       "league": "shl-2026-27",
@@ -64041,7 +64041,8 @@
       "attendance": null,
       "source_id": "sofascore:16230874",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "18:53"
     },
     {
       "league": "shl-2026-27",
@@ -64055,13 +64056,14 @@
       "attendance": null,
       "source_id": "sofascore:16230877",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "15:49"
     },
     {
       "league": "premiership-2026",
       "home": "Sale Sharks",
       "away": "Gloucester Rugby",
-      "score": "7-7",
+      "score": "14-12",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64070,13 +64072,13 @@
       "source_id": "sofascore:16662735",
       "status": "live",
       "period": "1H",
-      "game_clock": "19'"
+      "game_clock": "29'"
     },
     {
       "league": "urc-2026",
       "home": "Ospreys",
       "away": "Scarlets",
-      "score": "0-3",
+      "score": "7-3",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64085,13 +64087,13 @@
       "source_id": "sofascore:16527505",
       "status": "live",
       "period": "1H",
-      "game_clock": "19'"
+      "game_clock": "28'"
     },
     {
       "league": "bbl-2026-27",
       "home": "N.R. Ludwigsburg",
       "away": "Skyliners Frankfurt",
-      "score": "22-17",
+      "score": "27-24",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64099,13 +64101,14 @@
       "attendance": null,
       "source_id": "365scores:4809100",
       "status": "live",
-      "period": "Q1"
+      "period": "Q2",
+      "game_clock": "5:30"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Paris Basketball",
       "away": "Saint Quentin",
-      "score": "26-22",
+      "score": "37-34",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64113,14 +64116,14 @@
       "attendance": null,
       "source_id": "365scores:4846995",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "0:45"
+      "period": "Q2",
+      "game_clock": "7:00"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Chalon-sur-Saône",
-      "score": "18-20",
+      "score": "22-25",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64128,8 +64131,8 @@
       "attendance": null,
       "source_id": "365scores:4846996",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "1:46"
+      "period": "Q2",
+      "game_clock": "7:25"
     },
     {
       "league": "u20-wjc-2027",
@@ -64139,7 +64142,7 @@
       "date": "2026-12-26",
       "time": "18:00",
       "utc": "2026-12-26T18:00:00+00:00",
-      "venue": null,
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314620"
     },
@@ -64211,7 +64214,7 @@
       "date": "2026-12-26",
       "time": "20:30",
       "utc": "2026-12-26T20:30:00+00:00",
-      "venue": "Marchant Crane Centrium, Red Deer",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314621"
     },
@@ -64223,7 +64226,7 @@
       "date": "2026-12-26",
       "time": "23:00",
       "utc": "2026-12-26T23:00:00+00:00",
-      "venue": "Rogers Place, Edmonton",
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314618"
     },
@@ -64235,7 +64238,7 @@
       "date": "2026-12-27",
       "time": "01:30",
       "utc": "2026-12-27T01:30:00+00:00",
-      "venue": "Marchant Crane Centrium, Red Deer",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314619"
     },
@@ -64763,7 +64766,7 @@
       "date": "2026-12-27",
       "time": "18:00",
       "utc": "2026-12-27T18:00:00+00:00",
-      "venue": null,
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314624"
     },
@@ -64811,7 +64814,7 @@
       "date": "2026-12-27",
       "time": "20:30",
       "utc": "2026-12-27T20:30:00+00:00",
-      "venue": "EASTON Arena Piestany",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314625"
     },
@@ -64823,7 +64826,7 @@
       "date": "2026-12-27",
       "time": "23:00",
       "utc": "2026-12-27T23:00:00+00:00",
-      "venue": "Rogers Place, Edmonton",
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314622"
     },
@@ -64835,7 +64838,7 @@
       "date": "2026-12-28",
       "time": "01:30",
       "utc": "2026-12-28T01:30:00+00:00",
-      "venue": "Marchant Crane Centrium, Red Deer",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314623"
     },
@@ -65087,7 +65090,7 @@
       "date": "2026-12-28",
       "time": "20:30",
       "utc": "2026-12-28T20:30:00+00:00",
-      "venue": "EASTON Arena Piestany",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314628"
     },
@@ -65099,7 +65102,7 @@
       "date": "2026-12-28",
       "time": "23:00",
       "utc": "2026-12-28T23:00:00+00:00",
-      "venue": "Rogers Place, Edmonton",
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314626"
     },
@@ -65243,7 +65246,7 @@
       "date": "2026-12-29",
       "time": "18:00",
       "utc": "2026-12-29T18:00:00+00:00",
-      "venue": null,
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314631"
     },
@@ -65447,7 +65450,7 @@
       "date": "2026-12-29",
       "time": "20:30",
       "utc": "2026-12-29T20:30:00+00:00",
-      "venue": "Marchant Crane Centrium, Red Deer",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314632"
     },
@@ -65459,7 +65462,7 @@
       "date": "2026-12-29",
       "time": "23:00",
       "utc": "2026-12-29T23:00:00+00:00",
-      "venue": "Rogers Place, Edmonton",
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314629"
     },
@@ -65471,7 +65474,7 @@
       "date": "2026-12-30",
       "time": "01:30",
       "utc": "2026-12-30T01:30:00+00:00",
-      "venue": "Marchant Crane Centrium, Red Deer",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314630"
     },
@@ -65831,7 +65834,7 @@
       "date": "2026-12-30",
       "time": "19:00",
       "utc": "2026-12-30T19:00:00+00:00",
-      "venue": "Rogers Place, Edmonton",
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314633"
     },
@@ -65891,7 +65894,7 @@
       "date": "2026-12-30",
       "time": "22:30",
       "utc": "2026-12-30T22:30:00+00:00",
-      "venue": "Marchant Crane Centrium, Red Deer",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314634"
     },
@@ -65927,7 +65930,7 @@
       "date": "2026-12-31",
       "time": "18:00",
       "utc": "2026-12-31T18:00:00+00:00",
-      "venue": "Rogers Place, Edmonton",
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314637"
     },
@@ -65939,7 +65942,7 @@
       "date": "2026-12-31",
       "time": "20:30",
       "utc": "2026-12-31T20:30:00+00:00",
-      "venue": "Marchant Crane Centrium, Red Deer",
+      "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17314638"
     },
@@ -65951,7 +65954,7 @@
       "date": "2026-12-31",
       "time": "23:00",
       "utc": "2026-12-31T23:00:00+00:00",
-      "venue": null,
+      "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17314635"
     },
