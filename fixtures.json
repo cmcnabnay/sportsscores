@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T06:24:32+00:00",
+  "updated": "2026-12-26T13:01:47+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4339,7 +4339,7 @@
           },
           {
             "team": "Torpedo Nizhny Novgorod",
-            "played": 37,
+            "played": 38,
             "win": 22,
             "draw": null,
             "loss": 11,
@@ -4423,7 +4423,7 @@
           },
           {
             "team": "Lada Togliatti",
-            "played": 38,
+            "played": 39,
             "win": 7,
             "draw": null,
             "loss": 26,
@@ -4492,12 +4492,12 @@
           },
           {
             "team": "Avtomobilist Yekaterinburg",
-            "played": 37,
+            "played": 38,
             "win": 20,
             "draw": null,
             "loss": 13,
-            "for": 100,
-            "against": 85,
+            "for": 101,
+            "against": 86,
             "diff": 15,
             "points": 44,
             "highlight": "#BBF3BB"
@@ -4516,12 +4516,12 @@
           },
           {
             "team": "Salavat Yulayev Ufa",
-            "played": 38,
+            "played": 39,
             "win": 19,
             "draw": null,
             "loss": 15,
-            "for": 108,
-            "against": 115,
+            "for": 109,
+            "against": 116,
             "diff": -7,
             "points": 41,
             "highlight": "#BBF3BB"
@@ -13161,7 +13161,7 @@
             "for": 577,
             "against": 370,
             "diff": 207,
-            "points": 46,
+            "points": 47,
             "highlight": "#BBF3BB"
           },
           {
@@ -13197,7 +13197,7 @@
             "for": 444,
             "against": 343,
             "diff": 101,
-            "points": 37,
+            "points": 38,
             "highlight": "#DDFCDD"
           },
           {
@@ -13209,7 +13209,7 @@
             "for": 422,
             "against": 376,
             "diff": 46,
-            "points": 35,
+            "points": 36,
             "highlight": "#DDFCDD"
           },
           {
@@ -13233,7 +13233,7 @@
             "for": 370,
             "against": 341,
             "diff": 29,
-            "points": 28,
+            "points": 29,
             "highlight": null
           },
           {
@@ -63699,13 +63699,15 @@
       "league": "khl-2026-27",
       "home": "Salavat Yulayev Ufa",
       "away": "Avtomobilist Yekaterinburg",
-      "score": null,
+      "score": "1-1",
       "date": "2026-12-26",
       "time": "11:30",
       "utc": "2026-12-26T11:30:00+00:00",
       "venue": "Ufa Arena",
       "attendance": null,
-      "source_id": "365scores:4929544"
+      "source_id": "365scores:4929544",
+      "status": "live",
+      "period": "P2"
     },
     {
       "league": "championship-2026",
@@ -63723,13 +63725,16 @@
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "Torpedo Nizhny Novgorod",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-26",
       "time": "13:00",
       "utc": "2026-12-26T13:00:00+00:00",
       "venue": "Lada Arena",
       "attendance": null,
-      "source_id": "365scores:4929535"
+      "source_id": "365scores:4929535",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "20:00"
     },
     {
       "league": "khl-2026-27",
@@ -63823,7 +63828,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
-      "venue": "Sixways Stadium",
+      "venue": "Sixways",
       "attendance": null,
       "source_id": "sofascore:16662851"
     },
@@ -63847,7 +63852,7 @@
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
-      "venue": "Richmond Athletic Ground",
+      "venue": "Athletic Ground",
       "attendance": null,
       "source_id": "sofascore:16662847"
     },
@@ -64378,18 +64383,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809103"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Shanghai Dragons",
-      "score": null,
-      "date": "2026-12-27",
-      "time": "14:00",
-      "utc": "2026-12-27T14:00:00+00:00",
-      "venue": "SKA Arena",
-      "attendance": null,
-      "source_id": "365scores:4931559"
     },
     {
       "league": "top14-2026",
@@ -65076,6 +65069,30 @@
       "source_id": "sofascore:17314626"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Avangard Omsk",
+      "away": "Neftekhimik Nizhnekamsk",
+      "score": null,
+      "date": "2026-12-29",
+      "time": "13:30",
+      "utc": "2026-12-29T13:30:00+00:00",
+      "venue": "G-Drive Arena",
+      "attendance": null,
+      "source_id": "365scores:4932574"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Barys Astana",
+      "away": "Dynamo Moscow",
+      "score": null,
+      "date": "2026-12-29",
+      "time": "14:00",
+      "utc": "2026-12-29T14:00:00+00:00",
+      "venue": "Barys Arena",
+      "attendance": null,
+      "source_id": "365scores:4932575"
+    },
+    {
       "league": "liiga-2026-27",
       "home": "Porin Ässät",
       "away": "Mikkelin Jukurit",
@@ -65086,6 +65103,30 @@
       "venue": "Isomäki Areena",
       "attendance": null,
       "source_id": "sofascore:16337550"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Shanghai Dragons",
+      "score": null,
+      "date": "2026-12-29",
+      "time": "16:30",
+      "utc": "2026-12-29T16:30:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4932573"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "CSKA Moscow",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2026-12-29",
+      "time": "16:30",
+      "utc": "2026-12-29T16:30:00+00:00",
+      "venue": "CSKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4932576"
     },
     {
       "league": "eurocup-2026-27",
