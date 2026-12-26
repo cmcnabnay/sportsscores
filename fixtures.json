@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T18:15:02+00:00",
+  "updated": "2026-12-26T18:27:04+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3463,9 +3463,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1077,
-            "against": 1036,
-            "diff": 41,
+            "for": 1085,
+            "against": 1045,
+            "diff": 40,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -3535,9 +3535,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 1000,
-            "against": 965,
-            "diff": 35,
+            "for": 1009,
+            "against": 973,
+            "diff": 36,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -6436,9 +6436,9 @@
             "win": 13,
             "draw": null,
             "loss": 1,
-            "for": 1324,
-            "against": 1135,
-            "diff": 189,
+            "for": 1343,
+            "against": 1149,
+            "diff": 194,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -6491,38 +6491,26 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Chorale de Roanne",
+            "played": 14,
+            "win": 9,
+            "draw": null,
+            "loss": 5,
+            "for": 1104,
+            "against": 1106,
+            "diff": -2,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Strasbourg",
             "played": 14,
             "win": 8,
             "draw": null,
             "loss": 6,
-            "for": 1169,
-            "against": 1206,
-            "diff": -37,
-            "points": 2,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Chorale de Roanne",
-            "played": 14,
-            "win": 8,
-            "draw": null,
-            "loss": 6,
-            "for": 1085,
-            "against": 1095,
-            "diff": -10,
-            "points": 1,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Chalon-sur-Saône",
-            "played": 13,
-            "win": 7,
-            "draw": null,
-            "loss": 6,
-            "for": 1147,
-            "against": 1078,
-            "diff": 69,
+            "for": 1176,
+            "against": 1210,
+            "diff": -34,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6536,6 +6524,18 @@
             "against": 1113,
             "diff": -43,
             "points": 0,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Chalon-sur-Saône",
+            "played": 13,
+            "win": 6,
+            "draw": null,
+            "loss": 7,
+            "for": 1158,
+            "against": 1097,
+            "diff": 61,
+            "points": 1,
             "highlight": "#FFFFBB"
           },
           {
@@ -6556,9 +6556,9 @@
             "win": 4,
             "draw": null,
             "loss": 9,
-            "for": 1059,
-            "against": 1086,
-            "diff": -27,
+            "for": 1063,
+            "against": 1093,
+            "diff": -30,
             "points": 1,
             "highlight": null
           },
@@ -6616,9 +6616,9 @@
             "win": 3,
             "draw": null,
             "loss": 11,
-            "for": 1165,
-            "against": 1293,
-            "diff": -128,
+            "for": 1179,
+            "against": 1312,
+            "diff": -133,
             "points": 1,
             "highlight": "#FFBBBB"
           }
@@ -64003,22 +64003,19 @@
       "league": "lnb-elite-2026-27",
       "home": "Strasbourg",
       "away": "Nancy",
-      "score": "71-66",
+      "score": "80-72",
       "date": "2026-12-26",
       "time": "16:30",
       "utc": "2026-12-26T16:30:00+00:00",
       "venue": "Rhénus Sport",
       "attendance": null,
-      "source_id": "365scores:4846998",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "4:30"
+      "source_id": "365scores:4846998"
     },
     {
       "league": "shl-2026-27",
       "home": "Örebro HK",
       "away": "Växjö Lakers HC",
-      "score": "2-0",
+      "score": "3-0",
       "date": "2026-12-26",
       "time": "17:00",
       "utc": "2026-12-26T17:00:00+00:00",
@@ -64027,7 +64024,7 @@
       "source_id": "sofascore:16230875",
       "status": "live",
       "period": "P2",
-      "game_clock": "13:41"
+      "game_clock": "0:04"
     },
     {
       "league": "shl-2026-27",
@@ -64042,13 +64039,13 @@
       "source_id": "sofascore:16230874",
       "status": "live",
       "period": "P2",
-      "game_clock": "18:53"
+      "game_clock": "7:01"
     },
     {
       "league": "shl-2026-27",
       "home": "HV71",
       "away": "Rögle BK",
-      "score": "2-1",
+      "score": "2-3",
       "date": "2026-12-26",
       "time": "17:00",
       "utc": "2026-12-26T17:00:00+00:00",
@@ -64057,13 +64054,13 @@
       "source_id": "sofascore:16230877",
       "status": "live",
       "period": "P2",
-      "game_clock": "15:49"
+      "game_clock": "4:19"
     },
     {
       "league": "premiership-2026",
       "home": "Sale Sharks",
       "away": "Gloucester Rugby",
-      "score": "14-19",
+      "score": "19-19",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64072,13 +64069,13 @@
       "source_id": "sofascore:16662735",
       "status": "live",
       "period": "1H",
-      "game_clock": "39'"
+      "game_clock": "40'"
     },
     {
       "league": "urc-2026",
       "home": "Ospreys",
       "away": "Scarlets",
-      "score": "14-3",
+      "score": "19-3",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64086,14 +64083,13 @@
       "attendance": null,
       "source_id": "sofascore:16527505",
       "status": "live",
-      "period": "1H",
-      "game_clock": "37'"
+      "period": "HT"
     },
     {
       "league": "bbl-2026-27",
       "home": "N.R. Ludwigsburg",
       "away": "Skyliners Frankfurt",
-      "score": "27-24",
+      "score": "39-38",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64101,14 +64097,13 @@
       "attendance": null,
       "source_id": "365scores:4809100",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "5:30"
+      "period": "HT"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Paris Basketball",
       "away": "Saint Quentin",
-      "score": "37-34",
+      "score": "63-50",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64116,14 +64111,13 @@
       "attendance": null,
       "source_id": "365scores:4846995",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "7:00"
+      "period": "HT"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Chalon-sur-Saône",
-      "score": "22-25",
+      "score": "40-41",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64132,19 +64126,22 @@
       "source_id": "365scores:4846996",
       "status": "live",
       "period": "Q2",
-      "game_clock": "7:25"
+      "game_clock": "0:37"
     },
     {
       "league": "u20-wjc-2027",
       "home": "Czech Republic",
       "away": "Norway",
-      "score": null,
+      "score": "2-1",
       "date": "2026-12-26",
       "time": "18:00",
       "utc": "2026-12-26T18:00:00+00:00",
       "venue": "Rogers Place",
       "attendance": null,
-      "source_id": "sofascore:17314620"
+      "source_id": "sofascore:17314620",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:24"
     },
     {
       "league": "bbl-2026-27",
