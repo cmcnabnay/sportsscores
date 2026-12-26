@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T15:29:12+00:00",
+  "updated": "2026-12-26T15:40:06+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3451,8 +3451,8 @@
             "win": 11,
             "draw": null,
             "loss": 2,
-            "for": 1202,
-            "against": 918,
+            "for": 1206,
+            "against": 922,
             "diff": 284,
             "points": 22,
             "highlight": "#BBF3BB"
@@ -3463,21 +3463,21 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1143,
-            "against": 1040,
-            "diff": 103,
+            "for": 1147,
+            "against": 1050,
+            "diff": 97,
             "points": 18,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Gladiators Trier",
-            "played": 11,
+            "played": 12,
             "win": 8,
             "draw": null,
-            "loss": 3,
+            "loss": 4,
             "for": 1042,
-            "against": 952,
-            "diff": 90,
+            "against": 954,
+            "diff": 88,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -3554,28 +3554,16 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Bv Chemnitz 99",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 7,
-            "for": 1080,
-            "against": 1040,
-            "diff": 40,
-            "points": 10,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Ratiopharm Ulm",
-            "played": 12,
-            "win": 5,
+            "played": 13,
+            "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 993,
+            "for": 995,
             "against": 1027,
-            "diff": -34,
-            "points": 10,
-            "highlight": null
+            "diff": -32,
+            "points": 12,
+            "highlight": "#BBF3FF"
           },
           {
             "team": "SC Rasta Vechta",
@@ -3586,6 +3574,18 @@
             "for": 1060,
             "against": 1107,
             "diff": -47,
+            "points": 10,
+            "highlight": null
+          },
+          {
+            "team": "Bv Chemnitz 99",
+            "played": 12,
+            "win": 5,
+            "draw": null,
+            "loss": 7,
+            "for": 1080,
+            "against": 1040,
+            "diff": 40,
             "points": 10,
             "highlight": null
           },
@@ -3619,8 +3619,8 @@
             "win": 4,
             "draw": null,
             "loss": 9,
-            "for": 1085,
-            "against": 1175,
+            "for": 1089,
+            "against": 1179,
             "diff": -90,
             "points": 8,
             "highlight": null
@@ -3643,9 +3643,9 @@
             "win": 4,
             "draw": null,
             "loss": 10,
-            "for": 1160,
-            "against": 1319,
-            "diff": -159,
+            "for": 1170,
+            "against": 1323,
+            "diff": -153,
             "points": 8,
             "highlight": "#FFBBBB"
           },
@@ -4320,8 +4320,8 @@
             "draw": null,
             "loss": 10,
             "for": 102,
-            "against": 63,
-            "diff": 39,
+            "against": 64,
+            "diff": 38,
             "points": 53,
             "highlight": "#BBF3FF"
           },
@@ -4367,9 +4367,9 @@
             "win": 21,
             "draw": null,
             "loss": 14,
-            "for": 100,
+            "for": 101,
             "against": 84,
-            "diff": 16,
+            "diff": 17,
             "points": 47,
             "highlight": "#BBF3BB"
           },
@@ -63739,7 +63739,7 @@
       "league": "khl-2026-27",
       "home": "Lokomotiv Yaroslavl",
       "away": "Spartak Moscow",
-      "score": "0-2",
+      "score": "0-3",
       "date": "2026-12-26",
       "time": "13:30",
       "utc": "2026-12-26T13:30:00+00:00",
@@ -63748,13 +63748,13 @@
       "source_id": "365scores:4929545",
       "status": "live",
       "period": "P3",
-      "game_clock": "12:54"
+      "game_clock": "7:01"
     },
     {
       "league": "bbl-2026-27",
       "home": "Rostock Seawolves",
       "away": "Basketball Lowen Braunschweig",
-      "score": "71-78",
+      "score": "75-89",
       "date": "2026-12-26",
       "time": "14:00",
       "utc": "2026-12-26T14:00:00+00:00",
@@ -63763,13 +63763,13 @@
       "source_id": "365scores:4809098",
       "status": "live",
       "period": "Q3",
-      "game_clock": "4:15"
+      "game_clock": "1:46"
     },
     {
       "league": "bbl-2026-27",
       "home": "Phoenix Hagen",
       "away": "Bayern Munich",
-      "score": "76-75",
+      "score": "84-82",
       "date": "2026-12-26",
       "time": "14:00",
       "utc": "2026-12-26T14:00:00+00:00",
@@ -63778,7 +63778,7 @@
       "source_id": "365scores:4811137",
       "status": "live",
       "period": "Q4",
-      "game_clock": "8:13"
+      "game_clock": "4:00"
     },
     {
       "league": "khl-2026-27",
@@ -63806,8 +63806,7 @@
       "attendance": null,
       "source_id": "sofascore:16230873",
       "status": "live",
-      "period": "P2",
-      "game_clock": "7:01"
+      "period": "Break"
     },
     {
       "league": "shl-2026-27",
@@ -63822,13 +63821,13 @@
       "source_id": "sofascore:16230876",
       "status": "live",
       "period": "P2",
-      "game_clock": "9:48"
+      "game_clock": "3:25"
     },
     {
       "league": "shl-2026-27",
       "home": "Brynäs IF",
       "away": "Timrå IK",
-      "score": "2-1",
+      "score": "4-1",
       "date": "2026-12-26",
       "time": "14:15",
       "utc": "2026-12-26T14:15:00+00:00",
@@ -63837,7 +63836,7 @@
       "source_id": "sofascore:16230872",
       "status": "live",
       "period": "P2",
-      "game_clock": "7:14"
+      "game_clock": "1:40"
     },
     {
       "league": "championship-2026",
@@ -63857,7 +63856,7 @@
       "league": "championship-2026",
       "home": "Coventry Rugby",
       "away": "Hartpury College",
-      "score": "7-0",
+      "score": "19-0",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -63871,7 +63870,7 @@
       "league": "championship-2026",
       "home": "Richmond",
       "away": "Bedford Blues",
-      "score": "5-0",
+      "score": "5-7",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -63885,7 +63884,7 @@
       "league": "championship-2026",
       "home": "Doncaster Knights",
       "away": "Caldy RFC",
-      "score": "0-10",
+      "score": "0-13",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -63908,13 +63907,13 @@
       "source_id": "sofascore:16527504",
       "status": "live",
       "period": "1H",
-      "game_clock": "18'"
+      "game_clock": "27'"
     },
     {
       "league": "liiga-2026-27",
       "home": "Kiekko-Espoo",
       "away": "Lahti Pelicans",
-      "score": "0-2",
+      "score": "1-2",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -63923,13 +63922,13 @@
       "source_id": "sofascore:16337534",
       "status": "live",
       "period": "P1",
-      "game_clock": "6:43"
+      "game_clock": "0:09"
     },
     {
       "league": "liiga-2026-27",
       "home": "Oulun Kärpät",
       "away": "JYP Jyväskylä",
-      "score": "0-1",
+      "score": "0-2",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -63938,7 +63937,7 @@
       "source_id": "sofascore:16337536",
       "status": "live",
       "period": "P1",
-      "game_clock": "7:40"
+      "game_clock": "2:53"
     },
     {
       "league": "liiga-2026-27",
@@ -63952,14 +63951,13 @@
       "attendance": null,
       "source_id": "sofascore:16337535",
       "status": "live",
-      "period": "P1",
-      "game_clock": "7:30"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
       "home": "TPS Turku",
       "away": "Porin Ässät",
-      "score": "1-0",
+      "score": "1-2",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -63968,13 +63966,13 @@
       "source_id": "sofascore:16337541",
       "status": "live",
       "period": "P1",
-      "game_clock": "13:48"
+      "game_clock": "8:57"
     },
     {
       "league": "liiga-2026-27",
       "home": "KalPa Kuopio",
       "away": "HIFK Helsinki",
-      "score": "1-1",
+      "score": "1-2",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -63983,13 +63981,13 @@
       "source_id": "sofascore:16337538",
       "status": "live",
       "period": "P1",
-      "game_clock": "8:24"
+      "game_clock": "3:08"
     },
     {
       "league": "liiga-2026-27",
       "home": "Mikkelin Jukurit",
       "away": "SaiPa Lappeenranta",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -63997,8 +63995,7 @@
       "attendance": null,
       "source_id": "sofascore:16337532",
       "status": "live",
-      "period": "P1",
-      "game_clock": "6:29"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -64012,14 +64009,13 @@
       "attendance": null,
       "source_id": "sofascore:16337539",
       "status": "live",
-      "period": "P1",
-      "game_clock": "7:15"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
       "home": "Vaasan Sport",
       "away": "Rauman Lukko",
-      "score": "1-0",
+      "score": "1-1",
       "date": "2026-12-26",
       "time": "15:00",
       "utc": "2026-12-26T15:00:00+00:00",
@@ -64028,13 +64024,13 @@
       "source_id": "sofascore:16337537",
       "status": "live",
       "period": "P1",
-      "game_clock": "8:32"
+      "game_clock": "1:57"
     },
     {
       "league": "premiership-2026",
       "home": "Bristol Bears",
       "away": "Newcastle Red Bulls",
-      "score": "7-0",
+      "score": "12-0",
       "date": "2026-12-26",
       "time": "15:05",
       "utc": "2026-12-26T15:05:00+00:00",
@@ -64043,19 +64039,22 @@
       "source_id": "sofascore:16662741",
       "status": "live",
       "period": "1H",
-      "game_clock": "13'"
+      "game_clock": "24'"
     },
     {
       "league": "bbl-2026-27",
       "home": "Ratiopharm Ulm",
       "away": "Gladiators Trier",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-26",
       "time": "15:30",
       "utc": "2026-12-26T15:30:00+00:00",
       "venue": "Ratiopharm Arena",
       "attendance": null,
-      "source_id": "365scores:4809099"
+      "source_id": "365scores:4809099",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "9:30"
     },
     {
       "league": "lnb-elite-2026-27",
@@ -64440,18 +64439,6 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809103"
-    },
-    {
-      "league": "khl-2026-27",
-      "home": "SKA St. Petersburg",
-      "away": "Shanghai Dragons",
-      "score": null,
-      "date": "2026-12-27",
-      "time": "14:00",
-      "utc": "2026-12-27T14:00:00+00:00",
-      "venue": "SKA Arena",
-      "attendance": null,
-      "source_id": "365scores:4931559"
     },
     {
       "league": "top14-2026",
