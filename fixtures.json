@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T17:45:47+00:00",
+  "updated": "2026-12-26T17:56:28+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3458,6 +3458,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "N.R. Ludwigsburg",
+            "played": 13,
+            "win": 9,
+            "draw": null,
+            "loss": 4,
+            "for": 1068,
+            "against": 1024,
+            "diff": 44,
+            "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Rostock Seawolves",
             "played": 13,
             "win": 9,
@@ -3494,18 +3506,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "N.R. Ludwigsburg",
-            "played": 13,
-            "win": 8,
-            "draw": null,
-            "loss": 4,
-            "for": 1059,
-            "against": 1020,
-            "diff": 39,
-            "points": 16,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Alba Berlin",
             "played": 13,
             "win": 8,
@@ -3518,18 +3518,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Skyliners Frankfurt",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 4,
-            "for": 984,
-            "against": 947,
-            "diff": 37,
-            "points": 14,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Brose Bamberg",
             "played": 12,
             "win": 7,
@@ -3538,6 +3526,18 @@
             "for": 1051,
             "against": 1014,
             "diff": 37,
+            "points": 14,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Skyliners Frankfurt",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 988,
+            "against": 956,
+            "diff": 32,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -5064,6 +5064,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "TPS Turku",
+            "played": 35,
+            "win": 19,
+            "draw": null,
+            "loss": 16,
+            "for": 97,
+            "against": 100,
+            "diff": -3,
+            "points": 54,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Oulun Kärpät",
             "played": 36,
             "win": 17,
@@ -5073,18 +5085,6 @@
             "against": 109,
             "diff": -14,
             "points": 53,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "TPS Turku",
-            "played": 34,
-            "win": 18,
-            "draw": null,
-            "loss": 16,
-            "for": 92,
-            "against": 96,
-            "diff": -4,
-            "points": 52,
             "highlight": "#BBF3FF"
           },
           {
@@ -5101,14 +5101,14 @@
           },
           {
             "team": "Porin Ässät",
-            "played": 35,
+            "played": 36,
             "win": 16,
             "draw": null,
-            "loss": 19,
-            "for": 78,
-            "against": 92,
-            "diff": -14,
-            "points": 49,
+            "loss": 20,
+            "for": 82,
+            "against": 97,
+            "diff": -15,
+            "points": 50,
             "highlight": "#BBF3FF"
           },
           {
@@ -6436,9 +6436,9 @@
             "win": 13,
             "draw": null,
             "loss": 1,
-            "for": 1301,
-            "against": 1109,
-            "diff": 192,
+            "for": 1307,
+            "against": 1123,
+            "diff": 184,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -6491,26 +6491,38 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Chorale de Roanne",
-            "played": 14,
-            "win": 9,
-            "draw": null,
-            "loss": 5,
-            "for": 1075,
-            "against": 1076,
-            "diff": -1,
-            "points": 2,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Strasbourg",
             "played": 14,
             "win": 8,
             "draw": null,
             "loss": 6,
-            "for": 1157,
-            "against": 1191,
-            "diff": -34,
+            "for": 1163,
+            "against": 1200,
+            "diff": -37,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Chorale de Roanne",
+            "played": 14,
+            "win": 8,
+            "draw": null,
+            "loss": 6,
+            "for": 1081,
+            "against": 1088,
+            "diff": -7,
+            "points": 1,
+            "highlight": "#FFFFBB"
+          },
+          {
+            "team": "Chalon-sur-Saône",
+            "played": 13,
+            "win": 7,
+            "draw": null,
+            "loss": 6,
+            "for": 1140,
+            "against": 1074,
+            "diff": 66,
             "points": 2,
             "highlight": "#FFFFBB"
           },
@@ -6524,18 +6536,6 @@
             "against": 1113,
             "diff": -43,
             "points": 0,
-            "highlight": "#FFFFBB"
-          },
-          {
-            "team": "Chalon-sur-Saône",
-            "played": 13,
-            "win": 6,
-            "draw": null,
-            "loss": 7,
-            "for": 1128,
-            "against": 1068,
-            "diff": 60,
-            "points": 1,
             "highlight": "#FFFFBB"
           },
           {
@@ -6556,9 +6556,9 @@
             "win": 4,
             "draw": null,
             "loss": 9,
-            "for": 1044,
-            "against": 1074,
-            "diff": -30,
+            "for": 1053,
+            "against": 1080,
+            "diff": -27,
             "points": 1,
             "highlight": null
           },
@@ -6616,9 +6616,9 @@
             "win": 3,
             "draw": null,
             "loss": 11,
-            "for": 1139,
-            "against": 1270,
-            "diff": -131,
+            "for": 1153,
+            "against": 1276,
+            "diff": -123,
             "points": 1,
             "highlight": "#FFBBBB"
           }
@@ -63925,8 +63925,8 @@
       "attendance": null,
       "source_id": "sofascore:16337541",
       "status": "live",
-      "period": "P3",
-      "game_clock": "3:23"
+      "period": "OT",
+      "game_clock": "2:12"
     },
     {
       "league": "liiga-2026-27",
@@ -64005,7 +64005,7 @@
       "league": "lnb-elite-2026-27",
       "home": "Strasbourg",
       "away": "Nancy",
-      "score": "59-51",
+      "score": "65-59",
       "date": "2026-12-26",
       "time": "16:30",
       "utc": "2026-12-26T16:30:00+00:00",
@@ -64013,8 +64013,7 @@
       "attendance": null,
       "source_id": "365scores:4846998",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "4:30"
+      "period": "Q3"
     },
     {
       "league": "shl-2026-27",
@@ -64062,7 +64061,7 @@
       "league": "premiership-2026",
       "home": "Sale Sharks",
       "away": "Gloucester Rugby",
-      "score": "5-0",
+      "score": "7-7",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64071,13 +64070,13 @@
       "source_id": "sofascore:16662735",
       "status": "live",
       "period": "1H",
-      "game_clock": "9'"
+      "game_clock": "19'"
     },
     {
       "league": "urc-2026",
       "home": "Ospreys",
       "away": "Scarlets",
-      "score": "0-0",
+      "score": "0-3",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64086,13 +64085,13 @@
       "source_id": "sofascore:16527505",
       "status": "live",
       "period": "1H",
-      "game_clock": "7'"
+      "game_clock": "19'"
     },
     {
       "league": "bbl-2026-27",
       "home": "N.R. Ludwigsburg",
       "away": "Skyliners Frankfurt",
-      "score": "13-9",
+      "score": "22-17",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64100,14 +64099,13 @@
       "attendance": null,
       "source_id": "365scores:4809100",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "4:13"
+      "period": "Q1"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Paris Basketball",
       "away": "Saint Quentin",
-      "score": "17-6",
+      "score": "26-22",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64116,13 +64114,13 @@
       "source_id": "365scores:4846995",
       "status": "live",
       "period": "Q1",
-      "game_clock": "5:09"
+      "game_clock": "0:45"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Chalon-sur-Saône",
-      "score": "8-6",
+      "score": "18-20",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64131,7 +64129,7 @@
       "source_id": "365scores:4846996",
       "status": "live",
       "period": "Q1",
-      "game_clock": "5:48"
+      "game_clock": "1:46"
     },
     {
       "league": "u20-wjc-2027",
