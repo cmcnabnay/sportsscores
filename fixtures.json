@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T13:43:02+00:00",
+  "updated": "2026-12-26T14:10:12+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3447,26 +3447,26 @@
         "rows": [
           {
             "team": "Bayern Munich",
-            "played": 12,
-            "win": 11,
+            "played": 13,
+            "win": 12,
             "draw": null,
             "loss": 1,
-            "for": 1124,
-            "against": 838,
-            "diff": 286,
-            "points": 22,
+            "for": 1137,
+            "against": 845,
+            "diff": 292,
+            "points": 24,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Rostock Seawolves",
-            "played": 12,
-            "win": 9,
+            "played": 13,
+            "win": 10,
             "draw": null,
             "loss": 3,
-            "for": 1072,
-            "against": 961,
-            "diff": 111,
-            "points": 18,
+            "for": 1087,
+            "against": 970,
+            "diff": 117,
+            "points": 20,
             "highlight": "#BBF3BB"
           },
           {
@@ -3627,25 +3627,25 @@
           },
           {
             "team": "Phoenix Hagen",
-            "played": 12,
+            "played": 13,
             "win": 3,
             "draw": null,
-            "loss": 9,
-            "for": 1005,
-            "against": 1097,
-            "diff": -92,
+            "loss": 10,
+            "for": 1012,
+            "against": 1110,
+            "diff": -98,
             "points": 6,
             "highlight": null
           },
           {
             "team": "Basketball Lowen Braunschweig",
-            "played": 13,
+            "played": 14,
             "win": 3,
             "draw": null,
-            "loss": 10,
-            "for": 1081,
-            "against": 1248,
-            "diff": -167,
+            "loss": 11,
+            "for": 1090,
+            "against": 1263,
+            "diff": -173,
             "points": 6,
             "highlight": "#FFBBBB"
           },
@@ -4303,14 +4303,14 @@
         "rows": [
           {
             "team": "CSKA Moscow",
-            "played": 38,
-            "win": 26,
+            "played": 39,
+            "win": 27,
             "draw": null,
             "loss": 8,
-            "for": 110,
+            "for": 111,
             "against": 69,
-            "diff": 41,
-            "points": 56,
+            "diff": 42,
+            "points": 58,
             "highlight": "#D6F9FF"
           },
           {
@@ -4343,21 +4343,21 @@
             "win": 22,
             "draw": null,
             "loss": 11,
-            "for": 96,
-            "against": 78,
+            "for": 97,
+            "against": 79,
             "diff": 18,
             "points": 48,
             "highlight": "#BBF3FF"
           },
           {
             "team": "Severstal Cherepovets",
-            "played": 39,
+            "played": 40,
             "win": 23,
             "draw": null,
-            "loss": 14,
+            "loss": 15,
             "for": 97,
-            "against": 90,
-            "diff": 7,
+            "against": 91,
+            "diff": 6,
             "points": 48,
             "highlight": "#BBF3BB"
           },
@@ -4427,8 +4427,8 @@
             "win": 7,
             "draw": null,
             "loss": 26,
-            "for": 58,
-            "against": 123,
+            "for": 59,
+            "against": 124,
             "diff": -65,
             "points": 19,
             "highlight": null
@@ -4499,7 +4499,19 @@
             "for": 102,
             "against": 87,
             "diff": 15,
-            "points": 44,
+            "points": 45,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Salavat Yulayev Ufa",
+            "played": 39,
+            "win": 20,
+            "draw": null,
+            "loss": 15,
+            "for": 110,
+            "against": 117,
+            "diff": -7,
+            "points": 43,
             "highlight": "#BBF3BB"
           },
           {
@@ -4512,18 +4524,6 @@
             "against": 66,
             "diff": 9,
             "points": 42,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Salavat Yulayev Ufa",
-            "played": 39,
-            "win": 19,
-            "draw": null,
-            "loss": 15,
-            "for": 110,
-            "against": 117,
-            "diff": -7,
-            "points": 41,
             "highlight": "#BBF3BB"
           },
           {
@@ -63699,21 +63699,19 @@
       "league": "khl-2026-27",
       "home": "Salavat Yulayev Ufa",
       "away": "Avtomobilist Yekaterinburg",
-      "score": "2-2",
+      "score": "3-2",
       "date": "2026-12-26",
       "time": "11:30",
       "utc": "2026-12-26T11:30:00+00:00",
       "venue": "Ufa Arena",
       "attendance": null,
-      "source_id": "365scores:4929544",
-      "status": "live",
-      "period": "P3"
+      "source_id": "365scores:4929544"
     },
     {
       "league": "championship-2026",
       "home": "Ampthill RUFC",
       "away": "Blackheath Rugby",
-      "score": "14-0",
+      "score": "33-0",
       "date": "2026-12-26",
       "time": "13:00",
       "utc": "2026-12-26T13:00:00+00:00",
@@ -63727,7 +63725,7 @@
       "league": "khl-2026-27",
       "home": "Lada Togliatti",
       "away": "Torpedo Nizhny Novgorod",
-      "score": "0-0",
+      "score": "1-1",
       "date": "2026-12-26",
       "time": "13:00",
       "utc": "2026-12-26T13:00:00+00:00",
@@ -63735,7 +63733,8 @@
       "attendance": null,
       "source_id": "365scores:4929535",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "9:07"
     },
     {
       "league": "khl-2026-27",
@@ -63749,44 +63748,52 @@
       "attendance": null,
       "source_id": "365scores:4929545",
       "status": "live",
-      "period": "P1",
-      "game_clock": "14:04"
+      "period": "P1"
     },
     {
       "league": "bbl-2026-27",
       "home": "Rostock Seawolves",
       "away": "Basketball Lowen Braunschweig",
-      "score": null,
+      "score": "15-9",
       "date": "2026-12-26",
       "time": "14:00",
       "utc": "2026-12-26T14:00:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4809098"
+      "source_id": "365scores:4809098",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "6:04"
     },
     {
       "league": "bbl-2026-27",
       "home": "Phoenix Hagen",
       "away": "Bayern Munich",
-      "score": null,
+      "score": "7-10",
       "date": "2026-12-26",
       "time": "14:00",
       "utc": "2026-12-26T14:00:00+00:00",
       "venue": "Krollmann Arena",
       "attendance": null,
-      "source_id": "365scores:4811137"
+      "source_id": "365scores:4811137",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "5:37"
     },
     {
       "league": "khl-2026-27",
       "home": "Severstal Cherepovets",
       "away": "CSKA Moscow",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-26",
       "time": "14:00",
       "utc": "2026-12-26T14:00:00+00:00",
       "venue": "Ice Palace",
       "attendance": null,
-      "source_id": "365scores:4929534"
+      "source_id": "365scores:4929534",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:22"
     },
     {
       "league": "shl-2026-27",
@@ -64387,6 +64394,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809103"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Shanghai Dragons",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "14:00",
+      "utc": "2026-12-27T14:00:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4931559"
     },
     {
       "league": "top14-2026",
