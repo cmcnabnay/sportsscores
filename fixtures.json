@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T13:22:08+00:00",
+  "updated": "2026-12-26T13:32:28+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4315,7 +4315,7 @@
           },
           {
             "team": "Lokomotiv Yaroslavl",
-            "played": 37,
+            "played": 38,
             "win": 25,
             "draw": null,
             "loss": 9,
@@ -4363,7 +4363,7 @@
           },
           {
             "team": "Spartak Moscow",
-            "played": 39,
+            "played": 40,
             "win": 20,
             "draw": null,
             "loss": 14,
@@ -4493,13 +4493,13 @@
           {
             "team": "Avtomobilist Yekaterinburg",
             "played": 38,
-            "win": 21,
+            "win": 20,
             "draw": null,
             "loss": 13,
             "for": 102,
-            "against": 86,
-            "diff": 16,
-            "points": 46,
+            "against": 87,
+            "diff": 15,
+            "points": 44,
             "highlight": "#BBF3BB"
           },
           {
@@ -4519,10 +4519,10 @@
             "played": 39,
             "win": 19,
             "draw": null,
-            "loss": 16,
-            "for": 109,
+            "loss": 15,
+            "for": 110,
             "against": 117,
-            "diff": -8,
+            "diff": -7,
             "points": 41,
             "highlight": "#BBF3BB"
           },
@@ -63699,7 +63699,7 @@
       "league": "khl-2026-27",
       "home": "Salavat Yulayev Ufa",
       "away": "Avtomobilist Yekaterinburg",
-      "score": "1-2",
+      "score": "2-2",
       "date": "2026-12-26",
       "time": "11:30",
       "utc": "2026-12-26T11:30:00+00:00",
@@ -63708,7 +63708,7 @@
       "source_id": "365scores:4929544",
       "status": "live",
       "period": "P3",
-      "game_clock": "11:40"
+      "game_clock": "6:07"
     },
     {
       "league": "championship-2026",
@@ -63737,19 +63737,22 @@
       "source_id": "365scores:4929535",
       "status": "live",
       "period": "P1",
-      "game_clock": "8:30"
+      "game_clock": "1:37"
     },
     {
       "league": "khl-2026-27",
       "home": "Lokomotiv Yaroslavl",
       "away": "Spartak Moscow",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-26",
       "time": "13:30",
       "utc": "2026-12-26T13:30:00+00:00",
       "venue": "Arena 2000",
       "attendance": null,
-      "source_id": "365scores:4929545"
+      "source_id": "365scores:4929545",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "20:00"
     },
     {
       "league": "bbl-2026-27",
@@ -64386,6 +64389,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809103"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Shanghai Dragons",
+      "score": null,
+      "date": "2026-12-27",
+      "time": "14:00",
+      "utc": "2026-12-27T14:00:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4931559"
     },
     {
       "league": "top14-2026",
