@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T18:47:33+00:00",
+  "updated": "2026-12-26T18:58:47+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -2507,21 +2507,6 @@
             "status": null
           },
           {
-            "team": "Connacht",
-            "played": 7,
-            "win": 4,
-            "draw": 0,
-            "loss": 3,
-            "for": 174,
-            "against": 213,
-            "diff": -39,
-            "points": 20,
-            "try_bonus": 4,
-            "losing_bonus": 0,
-            "highlight": "#BBF3BB",
-            "status": null
-          },
-          {
             "team": "Cardiff Rugby",
             "played": 8,
             "win": 4,
@@ -2537,6 +2522,21 @@
             "status": null
           },
           {
+            "team": "Connacht",
+            "played": 7,
+            "win": 4,
+            "draw": 0,
+            "loss": 3,
+            "for": 174,
+            "against": 213,
+            "diff": -39,
+            "points": 20,
+            "try_bonus": 4,
+            "losing_bonus": 0,
+            "highlight": "#BBF3BB",
+            "status": null
+          },
+          {
             "team": "Munster",
             "played": 7,
             "win": 3,
@@ -2545,6 +2545,21 @@
             "for": 129,
             "against": 118,
             "diff": 11,
+            "points": 19,
+            "try_bonus": 3,
+            "losing_bonus": 2,
+            "highlight": "white",
+            "status": null
+          },
+          {
+            "team": "Dragons",
+            "played": 8,
+            "win": 3,
+            "draw": 1,
+            "loss": 4,
+            "for": 195,
+            "against": 199,
+            "diff": -4,
             "points": 19,
             "try_bonus": 3,
             "losing_bonus": 2,
@@ -2578,21 +2593,6 @@
             "points": 17,
             "try_bonus": 2,
             "losing_bonus": 3,
-            "highlight": "white",
-            "status": null
-          },
-          {
-            "team": "Dragons",
-            "played": 8,
-            "win": 3,
-            "draw": 1,
-            "loss": 4,
-            "for": 195,
-            "against": 199,
-            "diff": -4,
-            "points": 19,
-            "try_bonus": 3,
-            "losing_bonus": 2,
             "highlight": "white",
             "status": null
           },
@@ -3499,9 +3499,9 @@
             "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 1021,
-            "against": 980,
-            "diff": 41,
+            "for": 1030,
+            "against": 988,
+            "diff": 42,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -3511,9 +3511,9 @@
             "win": 8,
             "draw": null,
             "loss": 5,
-            "for": 1092,
-            "against": 1057,
-            "diff": 35,
+            "for": 1100,
+            "against": 1066,
+            "diff": 34,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -6436,9 +6436,9 @@
             "win": 13,
             "draw": null,
             "loss": 1,
-            "for": 1356,
-            "against": 1163,
-            "diff": 193,
+            "for": 1369,
+            "against": 1167,
+            "diff": 202,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -6491,6 +6491,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Chorale de Roanne",
+            "played": 14,
+            "win": 9,
+            "draw": null,
+            "loss": 5,
+            "for": 1126,
+            "against": 1128,
+            "diff": -2,
+            "points": 2,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Strasbourg",
             "played": 14,
             "win": 8,
@@ -6500,18 +6512,6 @@
             "against": 1210,
             "diff": -34,
             "points": 2,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Chorale de Roanne",
-            "played": 14,
-            "win": 8,
-            "draw": null,
-            "loss": 5,
-            "for": 1111,
-            "against": 1115,
-            "diff": -4,
-            "points": 1,
             "highlight": "#FFFFBB"
           },
           {
@@ -6531,10 +6531,10 @@
             "played": 13,
             "win": 6,
             "draw": null,
-            "loss": 6,
-            "for": 1167,
-            "against": 1104,
-            "diff": 63,
+            "loss": 7,
+            "for": 1180,
+            "against": 1119,
+            "diff": 61,
             "points": 1,
             "highlight": "#FFFFBB"
           },
@@ -6616,9 +6616,9 @@
             "win": 3,
             "draw": null,
             "loss": 11,
-            "for": 1193,
-            "against": 1325,
-            "diff": -132,
+            "for": 1197,
+            "against": 1338,
+            "diff": -141,
             "points": 1,
             "highlight": "#FFBBBB"
           }
@@ -64024,7 +64024,7 @@
       "source_id": "sofascore:16230875",
       "status": "live",
       "period": "P3",
-      "game_clock": "17:52"
+      "game_clock": "10:44"
     },
     {
       "league": "shl-2026-27",
@@ -64052,7 +64052,8 @@
       "attendance": null,
       "source_id": "sofascore:16230877",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "19:35"
     },
     {
       "league": "premiership-2026",
@@ -64067,7 +64068,7 @@
       "source_id": "sofascore:16662735",
       "status": "live",
       "period": "2H",
-      "game_clock": "44'"
+      "game_clock": "53'"
     },
     {
       "league": "urc-2026",
@@ -64082,13 +64083,13 @@
       "source_id": "sofascore:16527505",
       "status": "live",
       "period": "2H",
-      "game_clock": "52'"
+      "game_clock": "61'"
     },
     {
       "league": "bbl-2026-27",
       "home": "N.R. Ludwigsburg",
       "away": "Skyliners Frankfurt",
-      "score": "46-48",
+      "score": "52-57",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64097,13 +64098,13 @@
       "source_id": "365scores:4809100",
       "status": "live",
       "period": "Q3",
-      "game_clock": "4:34"
+      "game_clock": "1:10"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Paris Basketball",
       "away": "Saint Quentin",
-      "score": "73-60",
+      "score": "84-68",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64112,13 +64113,13 @@
       "source_id": "365scores:4846995",
       "status": "live",
       "period": "Q3",
-      "game_clock": "6:36"
+      "game_clock": "1:30"
     },
     {
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Chalon-sur-Saône",
-      "score": "47-45",
+      "score": "54-56",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64127,7 +64128,7 @@
       "source_id": "365scores:4846996",
       "status": "live",
       "period": "Q3",
-      "game_clock": "7:45"
+      "game_clock": "3:16"
     },
     {
       "league": "u20-wjc-2027",
@@ -64141,8 +64142,7 @@
       "attendance": null,
       "source_id": "sofascore:17314620",
       "status": "live",
-      "period": "P1",
-      "game_clock": "2:47"
+      "period": "Break"
     },
     {
       "league": "bbl-2026-27",
