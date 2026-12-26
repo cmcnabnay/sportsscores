@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-26T18:27:04+00:00",
+  "updated": "2026-12-26T18:37:34+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3458,18 +3458,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "N.R. Ludwigsburg",
-            "played": 13,
-            "win": 9,
-            "draw": null,
-            "loss": 4,
-            "for": 1085,
-            "against": 1045,
-            "diff": 40,
-            "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Rostock Seawolves",
             "played": 13,
             "win": 9,
@@ -3506,6 +3494,30 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Skyliners Frankfurt",
+            "played": 12,
+            "win": 8,
+            "draw": null,
+            "loss": 4,
+            "for": 1012,
+            "against": 973,
+            "diff": 39,
+            "points": 16,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "N.R. Ludwigsburg",
+            "played": 13,
+            "win": 8,
+            "draw": null,
+            "loss": 5,
+            "for": 1085,
+            "against": 1048,
+            "diff": 37,
+            "points": 16,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Alba Berlin",
             "played": 13,
             "win": 8,
@@ -3515,30 +3527,6 @@
             "against": 1116,
             "diff": 32,
             "points": 16,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Brose Bamberg",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 1051,
-            "against": 1014,
-            "diff": 37,
-            "points": 14,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Skyliners Frankfurt",
-            "played": 12,
-            "win": 7,
-            "draw": null,
-            "loss": 5,
-            "for": 1009,
-            "against": 973,
-            "diff": 36,
-            "points": 14,
             "highlight": "#BBF3FF"
           },
           {
@@ -3550,6 +3538,18 @@
             "for": 1010,
             "against": 1002,
             "diff": 8,
+            "points": 14,
+            "highlight": "#BBF3FF"
+          },
+          {
+            "team": "Brose Bamberg",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1051,
+            "against": 1014,
+            "diff": 37,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -6436,8 +6436,8 @@
             "win": 13,
             "draw": null,
             "loss": 1,
-            "for": 1343,
-            "against": 1149,
+            "for": 1347,
+            "against": 1153,
             "diff": 194,
             "points": 2,
             "highlight": "#BBF3BB"
@@ -6616,8 +6616,8 @@
             "win": 3,
             "draw": null,
             "loss": 11,
-            "for": 1179,
-            "against": 1312,
+            "for": 1183,
+            "against": 1316,
             "diff": -133,
             "points": 1,
             "highlight": "#FFBBBB"
@@ -64023,8 +64023,7 @@
       "attendance": null,
       "source_id": "sofascore:16230875",
       "status": "live",
-      "period": "P2",
-      "game_clock": "0:04"
+      "period": "Break"
     },
     {
       "league": "shl-2026-27",
@@ -64039,7 +64038,7 @@
       "source_id": "sofascore:16230874",
       "status": "live",
       "period": "P2",
-      "game_clock": "7:01"
+      "game_clock": "0:49"
     },
     {
       "league": "shl-2026-27",
@@ -64053,14 +64052,13 @@
       "attendance": null,
       "source_id": "sofascore:16230877",
       "status": "live",
-      "period": "P2",
-      "game_clock": "4:19"
+      "period": "Break"
     },
     {
       "league": "premiership-2026",
       "home": "Sale Sharks",
       "away": "Gloucester Rugby",
-      "score": "19-19",
+      "score": "21-19",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64068,14 +64066,13 @@
       "attendance": null,
       "source_id": "sofascore:16662735",
       "status": "live",
-      "period": "1H",
-      "game_clock": "40'"
+      "period": "HT"
     },
     {
       "league": "urc-2026",
       "home": "Ospreys",
       "away": "Scarlets",
-      "score": "19-3",
+      "score": "19-10",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64083,7 +64080,8 @@
       "attendance": null,
       "source_id": "sofascore:16527505",
       "status": "live",
-      "period": "HT"
+      "period": "2H",
+      "game_clock": "43'"
     },
     {
       "league": "bbl-2026-27",
@@ -64117,7 +64115,7 @@
       "league": "lnb-elite-2026-27",
       "home": "Chorale de Roanne",
       "away": "Chalon-sur-Saône",
-      "score": "40-41",
+      "score": "43-41",
       "date": "2026-12-26",
       "time": "17:30",
       "utc": "2026-12-26T17:30:00+00:00",
@@ -64125,8 +64123,7 @@
       "attendance": null,
       "source_id": "365scores:4846996",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "0:37"
+      "period": "HT"
     },
     {
       "league": "u20-wjc-2027",
@@ -64141,7 +64138,7 @@
       "source_id": "sofascore:17314620",
       "status": "live",
       "period": "P1",
-      "game_clock": "14:24"
+      "game_clock": "8:50"
     },
     {
       "league": "bbl-2026-27",
@@ -68291,7 +68288,7 @@
       "date": "2027-01-09",
       "time": "18:30",
       "utc": "2027-01-09T18:30:00+00:00",
-      "venue": null,
+      "venue": "Palau Municipal d'Esports de Badalona",
       "attendance": null,
       "source_id": "365scores:4820029"
     },
