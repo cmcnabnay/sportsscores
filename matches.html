@@ -1278,7 +1278,11 @@ function getMatchStatus(m, now) {
   const elapsed = now - start;
   if (elapsed < 0) return 'upcoming';
   if (elapsed <= liveWindowMs(m)) return 'live';
-  return hasScore(m) ? 'final' : 'upcoming';
+  if (hasScore(m)) return 'final';
+  // Should be over, but no result yet (fixtures.json is behind): not
+  // "upcoming" - pollLiveGames() is asking the source for the score.
+  if (m.source_id && !m.note && elapsed <= RESULT_POLL_MAX_AGE_MS) return 'pending';
+  return 'upcoming';
 }
 
 function formatDateLabel(iso) {
@@ -1301,9 +1305,16 @@ function liveLabel(m, now) {
 // clock, so while a game is on (and the tab is visible) the page asks the
 // source directly, matching by m.source_id: 365Scores' games endpoint for
 // 365scores:* matches, and SofaScore's web API (www.sofascore.com/api/v1,
-// which allows cross-origin reads) for sofascore:* matches.
+// which allows cross-origin reads) for sofascore:* matches. Games that have
+// already finished are asked about too, until fixtures.json has the result
+// (it falls behind whenever the computer running the fetcher is asleep).
 const LIVE_POLL_MS = 20 * 1000;
-const LIVE_POLL_MAX_AGE_MS = 12 * 60 * 60 * 1000; // stop asking about a game this long after kickoff
+const RESULT_POLL_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000; // stop asking about a game this long after kickoff
+// SofaScore results take one request per game, so a backlog is worked
+// through a few at a time, and a game with no result yet is retried less often.
+const SOFASCORE_DETAILS_PER_POLL = 10;
+const SOFASCORE_DETAIL_RETRY_MS = 2 * 60 * 1000;
+const sofascoreDetailAskedAt = {}; // event id -> when its detail was last requested
 const MINUTE_CLOCK_SPORTS = new Set(['rugby', 'rugby-league', 'football']);
 const SOFASCORE_API = 'https://www.sofascore.com/api/v1';
 const SOFASCORE_SPORT_SLUGS = {
@@ -1338,7 +1349,9 @@ function scores365Clock(g, sport) {
 
 function applyLiveUpdate(m) {
   const u = m.source_id && liveUpdates[m.source_id];
-  if (!u || Date.now() - u.at > LIVE_FLAG_MAX_AGE_MS) return;
+  if (!u) return;
+  // A running score goes stale; a final one stands until fixtures.json has it.
+  if (!u.final && Date.now() - u.at > LIVE_FLAG_MAX_AGE_MS) return;
   if (m.status !== 'live' && hasScore(m)) return; // fixtures.json already has the result
   m.score = u.score;
   m._polledAt = u.at;
@@ -1348,6 +1361,7 @@ function applyLiveUpdate(m) {
     delete m.status;
     if (u.so) m.status = 'so';
     if (u.ot) m.ot = true;
+    if (u.pens) m.pens = u.pens;
     return;
   }
   m.status = 'live';
@@ -1357,7 +1371,13 @@ function applyLiveUpdate(m) {
 
 async function pollScores365(byId) {
   const ids = Object.keys(byId);
-  const r = await fetch('https://webws.365scores.com/web/games/?appTypeId=5&langId=1&timezoneName=UTC&games=' + ids.join(','));
+  // Without a date range 365Scores leaves out games that have finished.
+  // Padded a day each way in case a kickoff was moved.
+  const DAY_MS = 24 * 60 * 60 * 1000;
+  const kickoffs = Object.values(byId).map(m => new Date(m.utc).getTime());
+  const day = t => new Date(t).toISOString().slice(0, 10).split('-').reverse().join('/'); // DD/MM/YYYY
+  const r = await fetch('https://webws.365scores.com/web/games/?appTypeId=5&langId=1&timezoneName=UTC&games=' + ids.join(',')
+    + `&startDate=${day(Math.min(...kickoffs) - DAY_MS)}&endDate=${day(Math.max(...kickoffs) + DAY_MS)}`);
   if (!r.ok) throw new Error(`365Scores: HTTP ${r.status}`);
   for (const g of (await r.json()).games || []) {
     const m = byId[g.id];
@@ -1366,12 +1386,15 @@ async function pollScores365(byId) {
     if (!m || !(hs >= 0) || !(as >= 0) || ![3, 4].includes(g.statusGroup)) continue;
     const sport = (leagues[m.league] || {}).sport;
     const final = g.statusGroup === 4;
-    // Soccer/rugby finals can carry a penalty shootout; fetch_fixtures.py handles those.
-    if (final && MINUTE_CLOCK_SPORTS.has(sport)) continue;
+    // Penalty shootout after a level game - see fetch_fixtures.py's _scores365_pens().
+    let hp = (g.homeCompetitor || {}).penaltyScore, ap = (g.awayCompetitor || {}).penaltyScore;
+    if (SCORES365_SWAPPED_GAMES.has(g.id)) [hp, ap] = [ap, hp];
+    const pens = final && hs === as && hp >= 0 && ap >= 0 ? `${hp}-${ap}` : null;
     const text = g.statusText || '';
     liveUpdates[m.source_id] = {
       at: Date.now(), score: `${hs}-${as}`, final,
-      ot: final && /\/\s*(\d*OT|SO)\b/i.test(text),
+      pens,
+      ot: final && /\/\s*(\d*OT|SO)\b|\b(AET|After Pen)/i.test(text),
       so: final && sport === 'hockey' && /\/\s*SO\b/i.test(text),
       period: shortPeriodLabel(g.shortStatusText || text),
       clock: scores365Clock(g, sport),
@@ -1488,14 +1511,17 @@ async function pollSofascore(byId, sports) {
     if (byId[id]) recordSofascoreEvent(byId[id], e);
   }
 
-  // A game that just dropped off the live feed (or was already flagged
-  // live in fixtures.json) needs its event detail to find the final score,
-  // overtime/shootout code and winnerCode.
-  const detailIds = Object.keys(byId).filter(id => {
-    if (liveEvents[id]) return false;
-    const m = byId[id];
-    return m.status === 'live' || m._polledAt;
-  });
+  // A started game that isn't on the live feed has probably finished: its
+  // event detail has the final score, overtime/shootout code and winnerCode.
+  // The day being viewed goes first, then the most recent games.
+  const now = Date.now();
+  const viewed = id => (byId[id]._localDate === dateInput.value ? 1 : 0);
+  const detailIds = Object.keys(byId)
+    .filter(id => !liveEvents[id] && new Date(byId[id].utc) <= now
+      && now - (sofascoreDetailAskedAt[id] || 0) >= (byId[id]._polledAt ? 0 : SOFASCORE_DETAIL_RETRY_MS))
+    .sort((a, b) => viewed(b) - viewed(a) || new Date(byId[b].utc) - new Date(byId[a].utc))
+    .slice(0, SOFASCORE_DETAILS_PER_POLL);
+  for (const id of detailIds) sofascoreDetailAskedAt[id] = now;
   if (!detailIds.length) return;
   const details = await Promise.allSettled(detailIds.map(async id => {
     const data = await fetchSofascoreJson(`/event/${id}`);
@@ -1520,7 +1546,7 @@ async function pollLiveGames() {
   const sofaSports = new Set();
   for (const m of allMatches) {
     if (!m.source_id) continue;
-    if (!m.utc || now - new Date(m.utc) > LIVE_POLL_MAX_AGE_MS) continue;
+    if (!m.utc || now - new Date(m.utc) > RESULT_POLL_MAX_AGE_MS) continue;
     if (m.source_id.startsWith('365scores:')) {
       if (['live', 'pending'].includes(getMatchStatus(m, now))) {
         byId365[m.source_id.split(':')[1]] = m;
@@ -1531,7 +1557,7 @@ async function pollLiveGames() {
     const status = getMatchStatus(m, now);
     if (status === 'final' || status === 'postponed') continue;
     // Ask about games from an hour before kickoff (the live feed may
-    // already list them) through 12 hours after; not the whole schedule.
+    // already list them) until the result is in; not the whole schedule.
     if (status !== 'live' && status !== 'pending'
         && now - new Date(m.utc) < -60 * 60 * 1000) continue;
     const sport = (leagues[m.league] || {}).sport;
@@ -1599,7 +1625,7 @@ function render() {
     const card = document.createElement('div');
     card.className = 'match-card';
 
-    const status = getMatchStatus(m, now); // 'upcoming' | 'live' | 'final' | 'postponed'
+    const status = getMatchStatus(m, now); // 'upcoming' | 'live' | 'pending' | 'final' | 'postponed'
     const played = m.score !== null && m.score !== undefined;
     let homeScore = '', awayScore = '', homeWin = false, awayWin = false;
     if (played) {
