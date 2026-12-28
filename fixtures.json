@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-28T01:37:18+00:00",
+  "updated": "2026-12-28T01:47:32+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -13936,6 +13936,30 @@
             "highlight": "#ccffcc"
           },
           {
+            "team": "Switzerland",
+            "played": 2,
+            "win": 1,
+            "draw": null,
+            "loss": 1,
+            "for": 6,
+            "against": 9,
+            "diff": -3,
+            "points": 2,
+            "highlight": "#ccffcc"
+          },
+          {
+            "team": "Norway",
+            "played": 2,
+            "win": 0,
+            "draw": null,
+            "loss": 2,
+            "for": 5,
+            "against": 11,
+            "diff": -6,
+            "points": 1,
+            "highlight": "#ccffcc"
+          },
+          {
             "team": "Latvia",
             "played": 1,
             "win": 0,
@@ -13944,30 +13968,6 @@
             "for": 1,
             "against": 4,
             "diff": -3,
-            "points": 0,
-            "highlight": "#ccffcc"
-          },
-          {
-            "team": "Switzerland",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 3,
-            "against": 7,
-            "diff": -4,
-            "points": 0,
-            "highlight": "#ccffcc"
-          },
-          {
-            "team": "Norway",
-            "played": 1,
-            "win": 0,
-            "draw": null,
-            "loss": 1,
-            "for": 3,
-            "against": 8,
-            "diff": -5,
             "points": 0,
             "highlight": "#ffcccc"
           }
@@ -64803,28 +64803,29 @@
       "league": "u20-wjc-2027",
       "home": "Switzerland",
       "away": "Norway",
-      "score": "2-2",
+      "score": "3-2",
       "date": "2026-12-27",
       "time": "23:00",
       "utc": "2026-12-27T23:00:00+00:00",
       "venue": "Rogers Place",
       "attendance": null,
-      "source_id": "sofascore:17314622",
-      "status": "live",
-      "period": "OT",
-      "game_clock": "1:20"
+      "ot": true,
+      "source_id": "sofascore:17314622"
     },
     {
       "league": "u20-wjc-2027",
       "home": "Germany",
       "away": "Finland",
-      "score": null,
+      "score": "0-1",
       "date": "2026-12-28",
       "time": "01:30",
       "utc": "2026-12-28T01:30:00+00:00",
       "venue": "ENMAX Centrium",
       "attendance": null,
-      "source_id": "sofascore:17314623"
+      "source_id": "sofascore:17314623",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "16:51"
     },
     {
       "league": "khl-2026-27",
