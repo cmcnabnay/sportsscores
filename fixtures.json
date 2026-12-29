@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T16:47:24+00:00",
+  "updated": "2026-12-29T16:57:48+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4390,23 +4390,23 @@
             "played": 39,
             "win": 18,
             "draw": null,
-            "loss": 17,
+            "loss": 18,
             "for": 119,
-            "against": 120,
-            "diff": -1,
+            "against": 121,
+            "diff": -2,
             "points": 39,
             "highlight": "#BBF3BB"
           },
           {
             "team": "Shanghai Dragons",
             "played": 38,
-            "win": 16,
+            "win": 17,
             "draw": null,
             "loss": 17,
-            "for": 95,
+            "for": 96,
             "against": 106,
-            "diff": -11,
-            "points": 35,
+            "diff": -10,
+            "points": 37,
             "highlight": null
           },
           {
@@ -5623,18 +5623,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "London Lions",
-            "played": 12,
-            "win": 8,
-            "draw": null,
-            "loss": 4,
-            "for": 892,
-            "against": 855,
-            "diff": 37,
-            "points": 20,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Reyer Venezia",
             "played": 11,
             "win": 7,
@@ -5644,6 +5632,18 @@
             "against": 911,
             "diff": 86,
             "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "London Lions",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 892,
+            "against": 865,
+            "diff": 27,
+            "points": 19,
             "highlight": "#BBF3BB"
           },
           {
@@ -5697,13 +5697,13 @@
           {
             "team": "Turk Telekom",
             "played": 12,
-            "win": 3,
+            "win": 4,
             "draw": null,
-            "loss": 9,
-            "for": 924,
+            "loss": 8,
+            "for": 934,
             "against": 960,
-            "diff": -36,
-            "points": 15,
+            "diff": -26,
+            "points": 16,
             "highlight": null
           }
         ],
@@ -65131,7 +65131,7 @@
       "source_id": "sofascore:16337550",
       "status": "live",
       "period": "P2",
-      "game_clock": "10:04"
+      "game_clock": "2:41"
     },
     {
       "league": "khl-2026-27",
@@ -65146,13 +65146,13 @@
       "source_id": "365scores:4932576",
       "status": "live",
       "period": "P1",
-      "game_clock": "12:19"
+      "game_clock": "6:00"
     },
     {
       "league": "khl-2026-27",
       "home": "SKA St. Petersburg",
       "away": "Shanghai Dragons",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65161,13 +65161,13 @@
       "source_id": "365scores:4932573",
       "status": "live",
       "period": "P1",
-      "game_clock": "11:03"
+      "game_clock": "4:04"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "London Lions",
-      "score": "15-16",
+      "score": "23-19",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65175,8 +65175,8 @@
       "attendance": null,
       "source_id": "365scores:4770099",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "3:03"
+      "period": "Q2",
+      "game_clock": "9:00"
     },
     {
       "league": "liiga-2026-27",
@@ -65191,13 +65191,13 @@
       "source_id": "sofascore:16337546",
       "status": "live",
       "period": "P1",
-      "game_clock": "13:01"
+      "game_clock": "7:32"
     },
     {
       "league": "liiga-2026-27",
       "home": "Lahti Pelicans",
       "away": "KalPa Kuopio",
-      "score": "0-0",
+      "score": "1-1",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65206,7 +65206,7 @@
       "source_id": "sofascore:16337548",
       "status": "live",
       "period": "P1",
-      "game_clock": "11:51"
+      "game_clock": "7:06"
     },
     {
       "league": "liiga-2026-27",
@@ -65221,7 +65221,7 @@
       "source_id": "sofascore:16337547",
       "status": "live",
       "period": "P1",
-      "game_clock": "13:19"
+      "game_clock": "6:20"
     },
     {
       "league": "bbl-2026-27",
