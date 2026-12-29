@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T13:55:06+00:00",
+  "updated": "2026-12-29T14:06:07+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4339,7 +4339,7 @@
           },
           {
             "team": "Dynamo Moscow",
-            "played": 40,
+            "played": 41,
             "win": 22,
             "draw": null,
             "loss": 12,
@@ -4443,6 +4443,18 @@
       "Eastern Conference": {
         "rows": [
           {
+            "team": "Avangard Omsk",
+            "played": 39,
+            "win": 24,
+            "draw": null,
+            "loss": 10,
+            "for": 91,
+            "against": 86,
+            "diff": 5,
+            "points": 53,
+            "highlight": "#D6F9FF"
+          },
+          {
             "team": "Metallurg Magnitogorsk",
             "played": 40,
             "win": 24,
@@ -4452,18 +4464,6 @@
             "against": 110,
             "diff": 25,
             "points": 52,
-            "highlight": "#D6F9FF"
-          },
-          {
-            "team": "Avangard Omsk",
-            "played": 39,
-            "win": 23,
-            "draw": null,
-            "loss": 10,
-            "for": 90,
-            "against": 86,
-            "diff": 4,
-            "points": 51,
             "highlight": "#BBF3FF"
           },
           {
@@ -4483,10 +4483,10 @@
             "played": 42,
             "win": 20,
             "draw": null,
-            "loss": 14,
+            "loss": 15,
             "for": 108,
-            "against": 117,
-            "diff": -9,
+            "against": 118,
+            "diff": -10,
             "points": 47,
             "highlight": "#BBF3FF"
           },
@@ -4540,7 +4540,7 @@
           },
           {
             "team": "Barys Astana",
-            "played": 39,
+            "played": 40,
             "win": 18,
             "draw": null,
             "loss": 20,
@@ -65098,7 +65098,7 @@
       "league": "khl-2026-27",
       "home": "Avangard Omsk",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-29",
       "time": "13:30",
       "utc": "2026-12-29T13:30:00+00:00",
@@ -65106,20 +65106,22 @@
       "attendance": null,
       "source_id": "365scores:4932574",
       "status": "live",
-      "period": "P1",
-      "game_clock": "6:00"
+      "period": "P1"
     },
     {
       "league": "khl-2026-27",
       "home": "Barys Astana",
       "away": "Dynamo Moscow",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-29",
       "time": "14:00",
       "utc": "2026-12-29T14:00:00+00:00",
       "venue": "Barys Arena",
       "attendance": null,
-      "source_id": "365scores:4932575"
+      "source_id": "365scores:4932575",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:21"
     },
     {
       "league": "liiga-2026-27",
