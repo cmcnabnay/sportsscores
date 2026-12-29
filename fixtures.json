@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T17:31:09+00:00",
+  "updated": "2026-12-29T17:42:28+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3458,18 +3458,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "N.R. Ludwigsburg",
-            "played": 14,
-            "win": 9,
-            "draw": null,
-            "loss": 5,
-            "for": 1217,
-            "against": 1181,
-            "diff": 36,
-            "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Rostock Seawolves",
             "played": 13,
             "win": 9,
@@ -3483,14 +3471,26 @@
           },
           {
             "team": "Gladiators Trier",
-            "played": 12,
-            "win": 8,
+            "played": 13,
+            "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1127,
-            "against": 1042,
-            "diff": 85,
-            "points": 16,
+            "for": 1141,
+            "against": 1055,
+            "diff": 86,
+            "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "N.R. Ludwigsburg",
+            "played": 14,
+            "win": 9,
+            "draw": null,
+            "loss": 5,
+            "for": 1217,
+            "against": 1181,
+            "diff": 36,
+            "points": 18,
             "highlight": "#BBF3BB"
           },
           {
@@ -3543,13 +3543,13 @@
           },
           {
             "team": "Mitteldeutscher",
-            "played": 13,
+            "played": 14,
             "win": 7,
             "draw": null,
-            "loss": 6,
-            "for": 1084,
-            "against": 1089,
-            "diff": -5,
+            "loss": 7,
+            "for": 1097,
+            "against": 1103,
+            "diff": -6,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -5640,9 +5640,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 909,
-            "against": 881,
-            "diff": 28,
+            "for": 913,
+            "against": 891,
+            "diff": 22,
             "points": 19,
             "highlight": "#BBF3BB"
           },
@@ -5700,9 +5700,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 950,
-            "against": 977,
-            "diff": -27,
+            "for": 960,
+            "against": 981,
+            "diff": -21,
             "points": 16,
             "highlight": null
           }
@@ -65131,7 +65131,7 @@
       "source_id": "sofascore:16337550",
       "status": "live",
       "period": "P3",
-      "game_clock": "15:27"
+      "game_clock": "8:37"
     },
     {
       "league": "khl-2026-27",
@@ -65146,7 +65146,7 @@
       "source_id": "365scores:4932576",
       "status": "live",
       "period": "P2",
-      "game_clock": "16:43"
+      "game_clock": "10:22"
     },
     {
       "league": "khl-2026-27",
@@ -65161,13 +65161,13 @@
       "source_id": "365scores:4932573",
       "status": "live",
       "period": "P2",
-      "game_clock": "13:52"
+      "game_clock": "6:49"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "London Lions",
-      "score": "41-36",
+      "score": "49-40",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65175,13 +65175,14 @@
       "attendance": null,
       "source_id": "365scores:4770099",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "6:30"
     },
     {
       "league": "liiga-2026-27",
       "home": "HPK Hämeenlinna",
       "away": "TPS Turku",
-      "score": "1-0",
+      "score": "1-1",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65190,13 +65191,13 @@
       "source_id": "sofascore:16337546",
       "status": "live",
       "period": "P2",
-      "game_clock": "18:23"
+      "game_clock": "12:57"
     },
     {
       "league": "liiga-2026-27",
       "home": "Lahti Pelicans",
       "away": "KalPa Kuopio",
-      "score": "1-1",
+      "score": "1-2",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65205,13 +65206,13 @@
       "source_id": "sofascore:16337548",
       "status": "live",
       "period": "P2",
-      "game_clock": "16:49"
+      "game_clock": "11:17"
     },
     {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "Kiekko-Espoo",
-      "score": "1-0",
+      "score": "2-0",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65220,19 +65221,22 @@
       "source_id": "sofascore:16337547",
       "status": "live",
       "period": "P2",
-      "game_clock": "16:28"
+      "game_clock": "10:52"
     },
     {
       "league": "bbl-2026-27",
       "home": "Gladiators Trier",
       "away": "Mitteldeutscher",
-      "score": null,
+      "score": "12-13",
       "date": "2026-12-29",
       "time": "17:30",
       "utc": "2026-12-29T17:30:00+00:00",
       "venue": "Arena Trier",
       "attendance": null,
-      "source_id": "365scores:4809107"
+      "source_id": "365scores:4809107",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "3:45"
     },
     {
       "league": "euroleague-2026-27",
