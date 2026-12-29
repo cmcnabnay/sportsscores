@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T21:26:30+00:00",
+  "updated": "2026-12-29T21:36:52+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1031,7 +1031,7 @@
             },
             {
               "seed1": null,
-              "team1": null,
+              "team1": "Czechia",
               "score1": null,
               "seed2": null,
               "team2": null,
@@ -5847,8 +5847,8 @@
             "draw": null,
             "loss": 6,
             "for": 980,
-            "against": 991,
-            "diff": -11,
+            "against": 993,
+            "diff": -13,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -5906,9 +5906,9 @@
             "win": 2,
             "draw": null,
             "loss": 10,
-            "for": 840,
+            "for": 842,
             "against": 998,
-            "diff": -158,
+            "diff": -156,
             "points": 14,
             "highlight": null
           }
@@ -7579,9 +7579,9 @@
             "win": 14,
             "draw": null,
             "loss": 6,
-            "for": 1716,
-            "against": 1644,
-            "diff": 72,
+            "for": 1724,
+            "against": 1658,
+            "diff": 66,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7615,9 +7615,9 @@
             "win": 11,
             "draw": null,
             "loss": 9,
-            "for": 1597,
-            "against": 1574,
-            "diff": 23,
+            "for": 1601,
+            "against": 1586,
+            "diff": 15,
             "points": 2,
             "highlight": "#BBF3FF"
           },
@@ -7651,9 +7651,9 @@
             "win": 10,
             "draw": null,
             "loss": 10,
-            "for": 1869,
-            "against": 1800,
-            "diff": 69,
+            "for": 1883,
+            "against": 1808,
+            "diff": 75,
             "points": 1,
             "highlight": "#BBF3FF"
           },
@@ -7675,9 +7675,9 @@
             "win": 10,
             "draw": null,
             "loss": 10,
-            "for": 1755,
-            "against": 1788,
-            "diff": -33,
+            "for": 1767,
+            "against": 1792,
+            "diff": -25,
             "points": 1,
             "highlight": null
           },
@@ -65401,37 +65401,31 @@
       "league": "eurocup-2026-27",
       "home": "Baxi Manresa",
       "away": "BC Balkan Botevgrad",
-      "score": "77-66",
+      "score": "77-69",
       "date": "2026-12-29",
       "time": "19:30",
       "utc": "2026-12-29T19:30:00+00:00",
       "venue": "Pavelló Nou Congost",
       "attendance": null,
-      "source_id": "365scores:4771511",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:33"
+      "source_id": "365scores:4771511"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Maxima Roma",
       "away": "Siauliai",
-      "score": "119-84",
+      "score": "124-87",
       "date": "2026-12-29",
       "time": "19:30",
       "utc": "2026-12-29T19:30:00+00:00",
       "venue": "PalaLottomatica",
       "attendance": null,
-      "source_id": "365scores:4776631",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "1:13"
+      "source_id": "365scores:4776631"
     },
     {
       "league": "euroleague-2026-27",
       "home": "KK Partizan Mozzart Bet",
       "away": "Kauno Žalgiris",
-      "score": "75-56",
+      "score": "79-66",
       "date": "2026-12-29",
       "time": "19:45",
       "utc": "2026-12-29T19:45:00+00:00",
@@ -65439,13 +65433,14 @@
       "attendance": null,
       "source_id": "365scores:4798536",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "5:01"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Real Madrid",
       "away": "BC Dubai",
-      "score": "48-68",
+      "score": "59-76",
       "date": "2026-12-29",
       "time": "20:00",
       "utc": "2026-12-29T20:00:00+00:00",
@@ -65453,8 +65448,8 @@
       "attendance": null,
       "source_id": "365scores:4798537",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "3:46"
+      "period": "Q4",
+      "game_clock": "9:30"
     },
     {
       "league": "u20-wjc-2027",
@@ -67508,7 +67503,7 @@
       "utc": "2027-01-06T17:00:00+00:00",
       "venue": "Arena Botevgrad",
       "attendance": null,
-      "source_id": "365scores:4771520"
+      "source_id": "365scores:4933387"
     },
     {
       "league": "eurocup-2026-27",
