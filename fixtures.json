@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T16:24:15+00:00",
+  "updated": "2026-12-29T16:35:32+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4303,7 +4303,7 @@
         "rows": [
           {
             "team": "CSKA Moscow",
-            "played": 39,
+            "played": 40,
             "win": 26,
             "draw": null,
             "loss": 9,
@@ -4363,7 +4363,7 @@
           },
           {
             "team": "Spartak Moscow",
-            "played": 40,
+            "played": 41,
             "win": 21,
             "draw": null,
             "loss": 14,
@@ -4387,7 +4387,7 @@
           },
           {
             "team": "SKA St. Petersburg",
-            "played": 38,
+            "played": 39,
             "win": 18,
             "draw": null,
             "loss": 17,
@@ -4399,7 +4399,7 @@
           },
           {
             "team": "Shanghai Dragons",
-            "played": 37,
+            "played": 38,
             "win": 16,
             "draw": null,
             "loss": 17,
@@ -5623,18 +5623,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "London Lions",
-            "played": 11,
-            "win": 7,
-            "draw": null,
-            "loss": 4,
-            "for": 873,
-            "against": 840,
-            "diff": 33,
-            "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Reyer Venezia",
             "played": 11,
             "win": 7,
@@ -5644,6 +5632,18 @@
             "against": 911,
             "diff": 86,
             "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "London Lions",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 876,
+            "against": 845,
+            "diff": 31,
+            "points": 19,
             "highlight": "#BBF3BB"
           },
           {
@@ -5696,14 +5696,14 @@
           },
           {
             "team": "Turk Telekom",
-            "played": 11,
-            "win": 3,
+            "played": 12,
+            "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 909,
-            "against": 941,
-            "diff": -32,
-            "points": 14,
+            "for": 914,
+            "against": 944,
+            "diff": -30,
+            "points": 16,
             "highlight": null
           }
         ],
@@ -65130,79 +65130,98 @@
       "attendance": null,
       "source_id": "sofascore:16337550",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "17:02"
     },
     {
       "league": "khl-2026-27",
       "home": "CSKA Moscow",
       "away": "Spartak Moscow",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
       "venue": "CSKA Arena",
       "attendance": null,
-      "source_id": "365scores:4932576"
+      "source_id": "365scores:4932576",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:30"
     },
     {
       "league": "khl-2026-27",
       "home": "SKA St. Petersburg",
       "away": "Shanghai Dragons",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
       "venue": "SKA Arena",
       "attendance": null,
-      "source_id": "365scores:4932573"
+      "source_id": "365scores:4932573",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:28"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "London Lions",
-      "score": null,
+      "score": "5-3",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
       "venue": "Ankara Arena",
       "attendance": null,
-      "source_id": "365scores:4770099"
+      "source_id": "365scores:4770099",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "8:15"
     },
     {
       "league": "liiga-2026-27",
       "home": "HPK Hämeenlinna",
       "away": "TPS Turku",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
       "venue": "Ritarihalli",
       "attendance": null,
-      "source_id": "sofascore:16337546"
+      "source_id": "sofascore:16337546",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:32"
     },
     {
       "league": "liiga-2026-27",
       "home": "Lahti Pelicans",
       "away": "KalPa Kuopio",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
       "venue": "Isku Areena",
       "attendance": null,
-      "source_id": "sofascore:16337548"
+      "source_id": "sofascore:16337548",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:56"
     },
     {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "Kiekko-Espoo",
-      "score": null,
+      "score": "1-0",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
       "venue": "Helsinki Halli",
       "attendance": null,
-      "source_id": "sofascore:16337547"
+      "source_id": "sofascore:16337547",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:44"
     },
     {
       "league": "bbl-2026-27",
@@ -67401,18 +67420,6 @@
       "source_id": "365scores:4771515"
     },
     {
-      "league": "eurocup-2026-27",
-      "home": "London Lions",
-      "away": "Maxima Roma",
-      "score": null,
-      "date": "2027-01-05",
-      "time": "19:30",
-      "utc": "2027-01-05T19:30:00+00:00",
-      "venue": "Copper Box Arena",
-      "attendance": null,
-      "source_id": "365scores:4776657"
-    },
-    {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "Lahti Pelicans",
@@ -67435,30 +67442,6 @@
       "venue": "Nokia Arena",
       "attendance": null,
       "source_id": "sofascore:16337571"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "Bahçeşehir Koleji",
-      "away": "Ratiopharm Ulm",
-      "score": null,
-      "date": "2027-01-06",
-      "time": "16:00",
-      "utc": "2027-01-06T16:00:00+00:00",
-      "venue": "Sinan Erdem Dom",
-      "attendance": null,
-      "source_id": "365scores:4770107"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "Siauliai",
-      "away": "Reyer Venezia",
-      "score": null,
-      "date": "2027-01-06",
-      "time": "16:30",
-      "utc": "2027-01-06T16:30:00+00:00",
-      "venue": "Šiauliai Arena",
-      "attendance": null,
-      "source_id": "365scores:4771517"
     },
     {
       "league": "liiga-2026-27",
@@ -67485,30 +67468,6 @@
       "source_id": "sofascore:16337568"
     },
     {
-      "league": "eurocup-2026-27",
-      "home": "BC Balkan Botevgrad",
-      "away": "KK Bosna",
-      "score": null,
-      "date": "2027-01-06",
-      "time": "17:00",
-      "utc": "2027-01-06T17:00:00+00:00",
-      "venue": "Arena Botevgrad",
-      "attendance": null,
-      "source_id": "365scores:4771520"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "Baxi Manresa",
-      "away": "Lietkabelis",
-      "score": null,
-      "date": "2027-01-06",
-      "time": "18:00",
-      "utc": "2027-01-06T18:00:00+00:00",
-      "venue": "Pavelló Nou Congost",
-      "attendance": null,
-      "source_id": "365scores:4770106"
-    },
-    {
       "league": "liga-acb-2026-27",
       "home": "Casademont Zaragoza",
       "away": "Baskonia Vitoria",
@@ -67519,54 +67478,6 @@
       "venue": "Pabellón Príncipe Felipe",
       "attendance": null,
       "source_id": "365scores:4820021"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "Skyliners Frankfurt",
-      "away": "Turk Telekom",
-      "score": null,
-      "date": "2027-01-06",
-      "time": "18:30",
-      "utc": "2027-01-06T18:30:00+00:00",
-      "venue": "Süwag Energie Arena",
-      "attendance": null,
-      "source_id": "365scores:4771516"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "Derthona Basket Tortona",
-      "away": "KK Cedevita Olimpija",
-      "score": null,
-      "date": "2027-01-06",
-      "time": "18:30",
-      "utc": "2027-01-06T18:30:00+00:00",
-      "venue": "Nova Arena",
-      "attendance": null,
-      "source_id": "365scores:4771513"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "JL Bourg",
-      "away": "Slask Wroclaw",
-      "score": null,
-      "date": "2027-01-06",
-      "time": "18:30",
-      "utc": "2027-01-06T18:30:00+00:00",
-      "venue": "Ekinox",
-      "attendance": null,
-      "source_id": "365scores:4770104"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "BC Roma SPQR",
-      "away": "PAOK",
-      "score": null,
-      "date": "2027-01-06",
-      "time": "19:00",
-      "utc": "2027-01-06T19:00:00+00:00",
-      "venue": "Pala Tiziano",
-      "attendance": null,
-      "source_id": "365scores:4776658"
     },
     {
       "league": "euroleague-2026-27",
@@ -69093,18 +69004,6 @@
       "source_id": "365scores:4771526"
     },
     {
-      "league": "eurocup-2026-27",
-      "home": "Rīgas Zelli",
-      "away": "Aris Bsa",
-      "score": null,
-      "date": "2027-01-12",
-      "time": "17:00",
-      "utc": "2027-01-12T17:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4771522"
-    },
-    {
       "league": "bcl-2026-27",
       "home": "Windrose Giants Antwerp",
       "away": "UCAM Murcia",
@@ -69175,18 +69074,6 @@
       "venue": "Belgrade Arena",
       "attendance": null,
       "source_id": "365scores:4798561"
-    },
-    {
-      "league": "eurocup-2026-27",
-      "home": "Reyer Venezia",
-      "away": "London Lions",
-      "score": null,
-      "date": "2027-01-12",
-      "time": "19:00",
-      "utc": "2027-01-12T19:00:00+00:00",
-      "venue": null,
-      "attendance": null,
-      "source_id": "365scores:4770108"
     },
     {
       "league": "euroleague-2026-27",
