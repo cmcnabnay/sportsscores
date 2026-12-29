@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T18:37:04+00:00",
+  "updated": "2026-12-29T18:47:16+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3475,9 +3475,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1186,
-            "against": 1079,
-            "diff": 107,
+            "for": 1200,
+            "against": 1096,
+            "diff": 104,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -3547,9 +3547,9 @@
             "win": 7,
             "draw": null,
             "loss": 7,
-            "for": 1121,
-            "against": 1148,
-            "diff": -27,
+            "for": 1138,
+            "against": 1162,
+            "diff": -24,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -4304,13 +4304,13 @@
           {
             "team": "CSKA Moscow",
             "played": 40,
-            "win": 27,
+            "win": 26,
             "draw": null,
             "loss": 9,
             "for": 113,
-            "against": 72,
-            "diff": 41,
-            "points": 58,
+            "against": 73,
+            "diff": 40,
+            "points": 56,
             "highlight": "#D6F9FF"
           },
           {
@@ -4366,10 +4366,10 @@
             "played": 41,
             "win": 21,
             "draw": null,
-            "loss": 15,
-            "for": 102,
+            "loss": 14,
+            "for": 103,
             "against": 85,
-            "diff": 17,
+            "diff": 18,
             "points": 47,
             "highlight": "#BBF3BB"
           },
@@ -4392,8 +4392,8 @@
             "draw": null,
             "loss": 18,
             "for": 120,
-            "against": 122,
-            "diff": -2,
+            "against": 123,
+            "diff": -3,
             "points": 39,
             "highlight": "#BBF3BB"
           },
@@ -4403,9 +4403,9 @@
             "win": 17,
             "draw": null,
             "loss": 17,
-            "for": 97,
+            "for": 98,
             "against": 107,
-            "diff": -10,
+            "diff": -9,
             "points": 37,
             "highlight": null
           },
@@ -5738,15 +5738,27 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Dolomiti Energia Trento",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1032,
+            "against": 1031,
+            "diff": 1,
+            "points": 19,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "KK Budućnost",
             "played": 12,
-            "win": 8,
+            "win": 7,
             "draw": null,
-            "loss": 4,
-            "for": 1033,
-            "against": 977,
-            "diff": 56,
-            "points": 20,
+            "loss": 5,
+            "for": 1035,
+            "against": 990,
+            "diff": 45,
+            "points": 19,
             "highlight": "#BBF3BB"
           },
           {
@@ -5755,21 +5767,9 @@
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 1000,
-            "against": 988,
-            "diff": 12,
-            "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Dolomiti Energia Trento",
-            "played": 12,
-            "win": 6,
-            "draw": null,
-            "loss": 6,
-            "for": 1019,
-            "against": 1029,
-            "diff": -10,
+            "for": 1004,
+            "against": 994,
+            "diff": 10,
             "points": 18,
             "highlight": null
           },
@@ -5779,9 +5779,9 @@
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 922,
-            "against": 933,
-            "diff": -11,
+            "for": 928,
+            "against": 937,
+            "diff": -9,
             "points": 18,
             "highlight": null
           },
@@ -5822,9 +5822,9 @@
             "win": 10,
             "draw": null,
             "loss": 2,
-            "for": 970,
-            "against": 886,
-            "diff": 84,
+            "for": 983,
+            "against": 890,
+            "diff": 93,
             "points": 22,
             "highlight": "#BBF3BB"
           },
@@ -5834,9 +5834,9 @@
             "win": 9,
             "draw": null,
             "loss": 3,
-            "for": 1024,
-            "against": 841,
-            "diff": 183,
+            "for": 1028,
+            "against": 854,
+            "diff": 174,
             "points": 21,
             "highlight": "#BBF3BB"
           },
@@ -65145,7 +65145,7 @@
       "source_id": "365scores:4932576",
       "status": "live",
       "period": "P3",
-      "game_clock": "6:36"
+      "game_clock": "0:36"
     },
     {
       "league": "khl-2026-27",
@@ -65187,7 +65187,7 @@
       "source_id": "sofascore:16337546",
       "status": "live",
       "period": "P3",
-      "game_clock": "14:15"
+      "game_clock": "8:40"
     },
     {
       "league": "liiga-2026-27",
@@ -65202,7 +65202,7 @@
       "source_id": "sofascore:16337548",
       "status": "live",
       "period": "P3",
-      "game_clock": "9:50"
+      "game_clock": "4:15"
     },
     {
       "league": "liiga-2026-27",
@@ -65217,13 +65217,13 @@
       "source_id": "sofascore:16337547",
       "status": "live",
       "period": "P3",
-      "game_clock": "7:25"
+      "game_clock": "5:38"
     },
     {
       "league": "bbl-2026-27",
       "home": "Gladiators Trier",
       "away": "Mitteldeutscher",
-      "score": "59-35",
+      "score": "73-54",
       "date": "2026-12-29",
       "time": "17:30",
       "utc": "2026-12-29T17:30:00+00:00",
@@ -65232,13 +65232,13 @@
       "source_id": "365scores:4809107",
       "status": "live",
       "period": "Q3",
-      "game_clock": "8:46"
+      "game_clock": "2:57"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Fenerbahçe Tarfin",
       "away": "Panathinaikos BC",
-      "score": "32-27",
+      "score": "34-27",
       "date": "2026-12-29",
       "time": "17:45",
       "utc": "2026-12-29T17:45:00+00:00",
@@ -65246,14 +65246,13 @@
       "attendance": null,
       "source_id": "365scores:4798533",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "0:36"
+      "period": "HT"
     },
     {
       "league": "eurocup-2026-27",
       "home": "KK Budućnost",
       "away": "Dolomiti Energia Trento",
-      "score": "32-27",
+      "score": "38-43",
       "date": "2026-12-29",
       "time": "18:00",
       "utc": "2026-12-29T18:00:00+00:00",
@@ -65262,7 +65261,7 @@
       "source_id": "365scores:4770100",
       "status": "live",
       "period": "Q2",
-      "game_clock": "4:51"
+      "game_clock": "0:07"
     },
     {
       "league": "u20-wjc-2027",
@@ -65276,14 +65275,13 @@
       "attendance": null,
       "source_id": "sofascore:17314631",
       "status": "live",
-      "period": "P1",
-      "game_clock": "6:21"
+      "period": "Break"
     },
     {
       "league": "eurocup-2026-27",
       "home": "PAOK",
       "away": "Bahçeşehir Koleji",
-      "score": "4-4",
+      "score": "17-10",
       "date": "2026-12-29",
       "time": "18:30",
       "utc": "2026-12-29T18:30:00+00:00",
@@ -65292,13 +65290,13 @@
       "source_id": "365scores:4771510",
       "status": "live",
       "period": "Q1",
-      "game_clock": "8:04"
+      "game_clock": "3:13"
     },
     {
       "league": "eurocup-2026-27",
       "home": "JL Bourg",
       "away": "Bv Chemnitz 99",
-      "score": "6-5",
+      "score": "12-9",
       "date": "2026-12-29",
       "time": "18:30",
       "utc": "2026-12-29T18:30:00+00:00",
@@ -65307,13 +65305,13 @@
       "source_id": "365scores:4770101",
       "status": "live",
       "period": "Q1",
-      "game_clock": "7:52"
+      "game_clock": "4:45"
     },
     {
       "league": "del-2026-27",
       "home": "Kölner Haie",
       "away": "EHC Red Bull München",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-29",
       "time": "18:30",
       "utc": "2026-12-29T18:30:00+00:00",
@@ -65322,7 +65320,7 @@
       "source_id": "sofascore:16422680",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:56"
+      "game_clock": "12:51"
     },
     {
       "league": "del-2026-27",
@@ -65337,7 +65335,7 @@
       "source_id": "sofascore:16422681",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:24"
+      "game_clock": "9:11"
     },
     {
       "league": "del-2026-27",
@@ -65352,7 +65350,7 @@
       "source_id": "sofascore:16422682",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:47"
+      "game_clock": "14:04"
     },
     {
       "league": "del-2026-27",
@@ -65367,13 +65365,13 @@
       "source_id": "sofascore:16422684",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:56"
+      "game_clock": "12:48"
     },
     {
       "league": "del-2026-27",
       "home": "Straubing Tigers",
       "away": "Grizzlys Wolfsburg",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-29",
       "time": "18:30",
       "utc": "2026-12-29T18:30:00+00:00",
@@ -65382,7 +65380,7 @@
       "source_id": "sofascore:16422683",
       "status": "live",
       "period": "P1",
-      "game_clock": "17:42"
+      "game_clock": "11:11"
     },
     {
       "league": "bbl-2026-27",
