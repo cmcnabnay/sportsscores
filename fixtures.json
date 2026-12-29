@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T17:20:28+00:00",
+  "updated": "2026-12-29T17:31:09+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4304,13 +4304,13 @@
           {
             "team": "CSKA Moscow",
             "played": 40,
-            "win": 26,
+            "win": 27,
             "draw": null,
             "loss": 9,
-            "for": 112,
+            "for": 113,
             "against": 72,
-            "diff": 40,
-            "points": 56,
+            "diff": 41,
+            "points": 58,
             "highlight": "#D6F9FF"
           },
           {
@@ -4366,10 +4366,10 @@
             "played": 41,
             "win": 21,
             "draw": null,
-            "loss": 14,
+            "loss": 15,
             "for": 102,
-            "against": 84,
-            "diff": 18,
+            "against": 85,
+            "diff": 17,
             "points": 47,
             "highlight": "#BBF3BB"
           },
@@ -65130,13 +65130,14 @@
       "attendance": null,
       "source_id": "sofascore:16337550",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "15:27"
     },
     {
       "league": "khl-2026-27",
       "home": "CSKA Moscow",
       "away": "Spartak Moscow",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65144,7 +65145,8 @@
       "attendance": null,
       "source_id": "365scores:4932576",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "16:43"
     },
     {
       "league": "khl-2026-27",
@@ -65158,7 +65160,8 @@
       "attendance": null,
       "source_id": "365scores:4932573",
       "status": "live",
-      "period": "P1"
+      "period": "P2",
+      "game_clock": "13:52"
     },
     {
       "league": "eurocup-2026-27",
@@ -65186,7 +65189,8 @@
       "attendance": null,
       "source_id": "sofascore:16337546",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "18:23"
     },
     {
       "league": "liiga-2026-27",
@@ -65200,7 +65204,8 @@
       "attendance": null,
       "source_id": "sofascore:16337548",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "16:49"
     },
     {
       "league": "liiga-2026-27",
@@ -65214,7 +65219,8 @@
       "attendance": null,
       "source_id": "sofascore:16337547",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "16:28"
     },
     {
       "league": "bbl-2026-27",
