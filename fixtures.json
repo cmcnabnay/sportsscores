@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T13:22:14+00:00",
+  "updated": "2026-12-29T13:32:14+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4456,7 +4456,7 @@
           },
           {
             "team": "Avangard Omsk",
-            "played": 38,
+            "played": 39,
             "win": 23,
             "draw": null,
             "loss": 10,
@@ -4480,7 +4480,7 @@
           },
           {
             "team": "Neftekhimik Nizhnekamsk",
-            "played": 41,
+            "played": 42,
             "win": 20,
             "draw": null,
             "loss": 14,
@@ -65098,13 +65098,16 @@
       "league": "khl-2026-27",
       "home": "Avangard Omsk",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-29",
       "time": "13:30",
       "utc": "2026-12-29T13:30:00+00:00",
       "venue": "G-Drive Arena",
       "attendance": null,
-      "source_id": "365scores:4932574"
+      "source_id": "365scores:4932574",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "20:00"
     },
     {
       "league": "khl-2026-27",
@@ -66703,6 +66706,30 @@
       "source_id": "365scores:4820009"
     },
     {
+      "league": "khl-2026-27",
+      "home": "Sibir Novosibirsk",
+      "away": "Amur Khabarovsk",
+      "score": null,
+      "date": "2027-01-03",
+      "time": "10:30",
+      "utc": "2027-01-03T10:30:00+00:00",
+      "venue": "Ice Sports Palace Sibir",
+      "attendance": null,
+      "source_id": "365scores:4933188"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "CSKA Moscow",
+      "away": "Shanghai Dragons",
+      "score": null,
+      "date": "2027-01-03",
+      "time": "11:00",
+      "utc": "2027-01-03T11:00:00+00:00",
+      "venue": "CSKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4933187"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Breogán",
       "away": "UCAM Murcia",
@@ -66737,6 +66764,18 @@
       "venue": "PalaBarbuto",
       "attendance": null,
       "source_id": "365scores:4810680"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Metallurg Magnitogorsk",
+      "away": "Dynamo Moscow",
+      "score": null,
+      "date": "2027-01-03",
+      "time": "11:30",
+      "utc": "2027-01-03T11:30:00+00:00",
+      "venue": "Arena Metallurg",
+      "attendance": null,
+      "source_id": "365scores:4933184"
     },
     {
       "league": "liga-acb-2026-27",
@@ -66785,6 +66824,30 @@
       "venue": "Stadthalle Weissenfels",
       "attendance": null,
       "source_id": "365scores:4811139"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Torpedo Nizhny Novgorod",
+      "away": "Lada Togliatti",
+      "score": null,
+      "date": "2027-01-03",
+      "time": "14:00",
+      "utc": "2027-01-03T14:00:00+00:00",
+      "venue": "VOLGA Arena",
+      "attendance": null,
+      "source_id": "365scores:4933185"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "AK Bars",
+      "away": "Avtomobilist Yekaterinburg",
+      "score": null,
+      "date": "2027-01-03",
+      "time": "14:00",
+      "utc": "2027-01-03T14:00:00+00:00",
+      "venue": "Tatneft Arena",
+      "attendance": null,
+      "source_id": "365scores:4933186"
     },
     {
       "league": "premiership-2026",
@@ -66953,6 +67016,54 @@
       "venue": "Stade Felix Mayol",
       "attendance": null,
       "source_id": "sofascore:16535015"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Traktor Chelyabinsk",
+      "away": "Dinamo Minsk",
+      "score": null,
+      "date": "2027-01-04",
+      "time": "11:00",
+      "utc": "2027-01-04T11:00:00+00:00",
+      "venue": "Traktor Sport Palace",
+      "attendance": null,
+      "source_id": "365scores:4933197"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Neftekhimik Nizhnekamsk",
+      "away": "Salavat Yulayev Ufa",
+      "score": null,
+      "date": "2027-01-04",
+      "time": "11:00",
+      "utc": "2027-01-04T11:00:00+00:00",
+      "venue": "Neftekhim Arena",
+      "attendance": null,
+      "source_id": "365scores:4933199"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "SKA St. Petersburg",
+      "away": "Spartak Moscow",
+      "score": null,
+      "date": "2027-01-04",
+      "time": "14:00",
+      "utc": "2027-01-04T14:00:00+00:00",
+      "venue": "SKA Arena",
+      "attendance": null,
+      "source_id": "365scores:4933196"
+    },
+    {
+      "league": "khl-2026-27",
+      "home": "Lokomotiv Yaroslavl",
+      "away": "Admiral Vladivostok",
+      "score": null,
+      "date": "2027-01-04",
+      "time": "14:00",
+      "utc": "2027-01-04T14:00:00+00:00",
+      "venue": "Arena 2000",
+      "attendance": null,
+      "source_id": "365scores:4933198"
     },
     {
       "league": "bbl-2026-27",
