@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T15:20:39+00:00",
+  "updated": "2026-12-29T15:31:48+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4448,9 +4448,9 @@
             "win": 24,
             "draw": null,
             "loss": 10,
-            "for": 92,
+            "for": 93,
             "against": 86,
-            "diff": 6,
+            "diff": 7,
             "points": 53,
             "highlight": "#D6F9FF"
           },
@@ -4485,8 +4485,8 @@
             "draw": null,
             "loss": 15,
             "for": 108,
-            "against": 119,
-            "diff": -11,
+            "against": 120,
+            "diff": -12,
             "points": 47,
             "highlight": "#BBF3FF"
           },
@@ -65098,7 +65098,7 @@
       "league": "khl-2026-27",
       "home": "Avangard Omsk",
       "away": "Neftekhimik Nizhnekamsk",
-      "score": "2-0",
+      "score": "3-0",
       "date": "2026-12-29",
       "time": "13:30",
       "utc": "2026-12-29T13:30:00+00:00",
@@ -65107,7 +65107,7 @@
       "source_id": "365scores:4932574",
       "status": "live",
       "period": "P3",
-      "game_clock": "11:10"
+      "game_clock": "5:04"
     },
     {
       "league": "khl-2026-27",
@@ -65121,8 +65121,7 @@
       "attendance": null,
       "source_id": "365scores:4932575",
       "status": "live",
-      "period": "P2",
-      "game_clock": "3:48"
+      "period": "P2"
     },
     {
       "league": "liiga-2026-27",
@@ -72697,6 +72696,18 @@
       "source_id": "sofascore:16337627"
     },
     {
+      "league": "liiga-2026-27",
+      "home": "Mikkelin Jukurit",
+      "away": "JYP Jyväskylä",
+      "score": null,
+      "date": "2027-01-26",
+      "time": "16:30",
+      "utc": "2027-01-26T16:30:00+00:00",
+      "venue": "Kalevankankaan jäähalli",
+      "attendance": null,
+      "source_id": "sofascore:16337630"
+    },
+    {
       "league": "shl-2026-27",
       "home": "Färjestad BK",
       "away": "Djurgårdens IF",
@@ -72733,6 +72744,42 @@
       "source_id": "365scores:4798571"
     },
     {
+      "league": "liiga-2026-27",
+      "home": "Tappara Tampere",
+      "away": "HPK Hämeenlinna",
+      "score": null,
+      "date": "2027-01-27",
+      "time": "16:30",
+      "utc": "2027-01-27T16:30:00+00:00",
+      "venue": "Nokia Arena",
+      "attendance": null,
+      "source_id": "sofascore:16337634"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "TPS Turku",
+      "away": "HIFK Helsinki",
+      "score": null,
+      "date": "2027-01-27",
+      "time": "16:30",
+      "utc": "2027-01-27T16:30:00+00:00",
+      "venue": "Gatorade Center",
+      "attendance": null,
+      "source_id": "sofascore:16337633"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Lahti Pelicans",
+      "away": "Porin Ässät",
+      "score": null,
+      "date": "2027-01-27",
+      "time": "16:30",
+      "utc": "2027-01-27T16:30:00+00:00",
+      "venue": "Isku Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337632"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Skyliners Frankfurt",
       "away": "Ratiopharm Ulm",
@@ -72743,6 +72790,18 @@
       "venue": null,
       "attendance": null,
       "source_id": "365scores:4809148"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Vaasan Sport",
+      "away": "KooKoo Kouvola",
+      "score": null,
+      "date": "2027-01-28",
+      "time": "16:30",
+      "utc": "2027-01-28T16:30:00+00:00",
+      "venue": "Vaasa Arena",
+      "attendance": null,
+      "source_id": "sofascore:16337635"
     },
     {
       "league": "euroleague-2026-27",
@@ -81116,12 +81175,48 @@
     },
     {
       "league": "liiga-2026-27",
-      "home": "Tappara Tampere",
-      "away": "Tampereen Ilves",
+      "home": "Kiekko-Espoo",
+      "away": "HIFK Helsinki",
       "score": null,
       "date": "2027-03-12",
       "time": "16:30",
       "utc": "2027-03-12T16:30:00+00:00",
+      "venue": "Barona Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337751"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "KooKoo Kouvola",
+      "away": "Porin Ässät",
+      "score": null,
+      "date": "2027-03-12",
+      "time": "16:30",
+      "utc": "2027-03-12T16:30:00+00:00",
+      "venue": "Lumon Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337753"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Mikkelin Jukurit",
+      "away": "TPS Turku",
+      "score": null,
+      "date": "2027-03-12",
+      "time": "16:30",
+      "utc": "2027-03-12T16:30:00+00:00",
+      "venue": "Kalevankankaan jäähalli",
+      "attendance": null,
+      "source_id": "sofascore:16337749"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Tappara Tampere",
+      "away": "Tampereen Ilves",
+      "score": null,
+      "date": "2027-03-12",
+      "time": "17:30",
+      "utc": "2027-03-12T17:30:00+00:00",
       "venue": "Nokia Arena",
       "attendance": null,
       "source_id": "sofascore:16337754"
@@ -81293,6 +81388,30 @@
       "venue": "LahiTapiola Areena",
       "attendance": null,
       "source_id": "sofascore:16337759"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "Porin Ässät",
+      "away": "Tampereen Ilves",
+      "score": null,
+      "date": "2027-03-13",
+      "time": "15:00",
+      "utc": "2027-03-13T15:00:00+00:00",
+      "venue": "Isomäki Areena",
+      "attendance": null,
+      "source_id": "sofascore:16337756"
+    },
+    {
+      "league": "liiga-2026-27",
+      "home": "HPK Hämeenlinna",
+      "away": "Tappara Tampere",
+      "score": null,
+      "date": "2027-03-13",
+      "time": "15:00",
+      "utc": "2027-03-13T15:00:00+00:00",
+      "venue": "Ritarihalli",
+      "attendance": null,
+      "source_id": "sofascore:16337755"
     },
     {
       "league": "liga-acb-2026-27",
