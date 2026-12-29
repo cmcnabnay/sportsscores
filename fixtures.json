@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T18:17:29+00:00",
+  "updated": "2026-12-29T18:26:06+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3475,9 +3475,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1180,
+            "for": 1183,
             "against": 1077,
-            "diff": 103,
+            "diff": 106,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -3548,8 +3548,8 @@
             "draw": null,
             "loss": 7,
             "for": 1119,
-            "against": 1142,
-            "diff": -23,
+            "against": 1145,
+            "diff": -26,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -4391,8 +4391,8 @@
             "win": 18,
             "draw": null,
             "loss": 18,
-            "for": 119,
-            "against": 121,
+            "for": 120,
+            "against": 122,
             "diff": -2,
             "points": 39,
             "highlight": "#BBF3BB"
@@ -4403,8 +4403,8 @@
             "win": 17,
             "draw": null,
             "loss": 17,
-            "for": 96,
-            "against": 106,
+            "for": 97,
+            "against": 107,
             "diff": -10,
             "points": 37,
             "highlight": null
@@ -5640,9 +5640,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 935,
-            "against": 922,
-            "diff": 13,
+            "for": 942,
+            "against": 930,
+            "diff": 12,
             "points": 19,
             "highlight": "#BBF3BB"
           },
@@ -5700,9 +5700,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 991,
-            "against": 1003,
-            "diff": -12,
+            "for": 999,
+            "against": 1010,
+            "diff": -11,
             "points": 16,
             "highlight": null
           }
@@ -5738,15 +5738,27 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Dolomiti Energia Trento",
+            "played": 12,
+            "win": 7,
+            "draw": null,
+            "loss": 5,
+            "for": 1013,
+            "against": 1016,
+            "diff": -3,
+            "points": 19,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "KK Budućnost",
             "played": 12,
-            "win": 8,
+            "win": 7,
             "draw": null,
-            "loss": 4,
-            "for": 1015,
-            "against": 958,
-            "diff": 57,
-            "points": 20,
+            "loss": 5,
+            "for": 1020,
+            "against": 971,
+            "diff": 49,
+            "points": 19,
             "highlight": "#BBF3BB"
           },
           {
@@ -5759,18 +5771,6 @@
             "against": 980,
             "diff": 15,
             "points": 17,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Dolomiti Energia Trento",
-            "played": 12,
-            "win": 6,
-            "draw": null,
-            "loss": 6,
-            "for": 1000,
-            "against": 1011,
-            "diff": -11,
-            "points": 18,
             "highlight": null
           },
           {
@@ -7555,8 +7555,8 @@
             "win": 15,
             "draw": null,
             "loss": 5,
-            "for": 1645,
-            "against": 1506,
+            "for": 1650,
+            "against": 1511,
             "diff": 139,
             "points": 2,
             "highlight": "#BBF3BB"
@@ -7591,8 +7591,8 @@
             "win": 13,
             "draw": null,
             "loss": 7,
-            "for": 1635,
-            "against": 1517,
+            "for": 1640,
+            "against": 1522,
             "diff": 118,
             "points": 1,
             "highlight": "#BBF3BB"
@@ -65122,15 +65122,15 @@
       "league": "liiga-2026-27",
       "home": "Porin Ässät",
       "away": "Mikkelin Jukurit",
-      "score": "4-4",
+      "score": "4-5",
       "date": "2026-12-29",
       "time": "15:30",
       "utc": "2026-12-29T15:30:00+00:00",
       "venue": "Isomäki Areena",
       "attendance": null,
-      "status": "live",
-      "source_id": "sofascore:16337550",
-      "period": "Penalties"
+      "ot": true,
+      "status": "so",
+      "source_id": "sofascore:16337550"
     },
     {
       "league": "khl-2026-27",
@@ -65144,13 +65144,14 @@
       "attendance": null,
       "source_id": "365scores:4932576",
       "status": "live",
-      "period": "P2"
+      "period": "P3",
+      "game_clock": "12:25"
     },
     {
       "league": "khl-2026-27",
       "home": "SKA St. Petersburg",
       "away": "Shanghai Dragons",
-      "score": "0-1",
+      "score": "0-2",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65159,13 +65160,13 @@
       "source_id": "365scores:4932573",
       "status": "live",
       "period": "P3",
-      "game_clock": "14:37"
+      "game_clock": "7:19"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "London Lions",
-      "score": "76-59",
+      "score": "88-68",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65174,7 +65175,7 @@
       "source_id": "365scores:4770099",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:10"
+      "game_clock": "1:30"
     },
     {
       "league": "liiga-2026-27",
@@ -65188,7 +65189,8 @@
       "attendance": null,
       "source_id": "sofascore:16337546",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "18:06"
     },
     {
       "league": "liiga-2026-27",
@@ -65202,13 +65204,14 @@
       "attendance": null,
       "source_id": "sofascore:16337548",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "16:53"
     },
     {
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "Kiekko-Espoo",
-      "score": "4-0",
+      "score": "4-1",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65216,13 +65219,14 @@
       "attendance": null,
       "source_id": "sofascore:16337547",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "15:05"
     },
     {
       "league": "bbl-2026-27",
       "home": "Gladiators Trier",
       "away": "Mitteldeutscher",
-      "score": "53-35",
+      "score": "56-35",
       "date": "2026-12-29",
       "time": "17:30",
       "utc": "2026-12-29T17:30:00+00:00",
@@ -65230,14 +65234,13 @@
       "attendance": null,
       "source_id": "365scores:4809107",
       "status": "live",
-      "period": "Q2",
-      "game_clock": "1:06"
+      "period": "HT"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Fenerbahçe Tarfin",
       "away": "Panathinaikos BC",
-      "score": "16-20",
+      "score": "26-25",
       "date": "2026-12-29",
       "time": "17:45",
       "utc": "2026-12-29T17:45:00+00:00",
@@ -65246,13 +65249,13 @@
       "source_id": "365scores:4798533",
       "status": "live",
       "period": "Q2",
-      "game_clock": "8:31"
+      "game_clock": "5:04"
     },
     {
       "league": "eurocup-2026-27",
       "home": "KK Budućnost",
       "away": "Dolomiti Energia Trento",
-      "score": "12-6",
+      "score": "23-19",
       "date": "2026-12-29",
       "time": "18:00",
       "utc": "2026-12-29T18:00:00+00:00",
@@ -65260,8 +65263,8 @@
       "attendance": null,
       "source_id": "365scores:4770100",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "4:01"
+      "period": "Q2",
+      "game_clock": "9:45"
     },
     {
       "league": "u20-wjc-2027",
@@ -65276,7 +65279,7 @@
       "source_id": "sofascore:17314631",
       "status": "live",
       "period": "P1",
-      "game_clock": "19:50"
+      "game_clock": "13:24"
     },
     {
       "league": "eurocup-2026-27",
