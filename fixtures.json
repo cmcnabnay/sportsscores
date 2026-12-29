@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T23:44:34+00:00",
+  "updated": "2026-12-29T23:55:35+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1031,7 +1031,7 @@
             },
             {
               "seed1": null,
-              "team1": "Czechia",
+              "team1": null,
               "score1": null,
               "seed2": null,
               "team2": null,
@@ -65454,7 +65454,7 @@
       "time": "20:30",
       "utc": "2026-12-29T20:30:00+00:00",
       "venue": "ENMAX Centrium",
-      "attendance": null,
+      "attendance": "6634",
       "ot": true,
       "source_id": "sofascore:17314632"
     },
@@ -65470,8 +65470,7 @@
       "attendance": null,
       "source_id": "sofascore:17314629",
       "status": "live",
-      "period": "P1",
-      "game_clock": "0:48"
+      "period": "Break"
     },
     {
       "league": "u20-wjc-2027",
