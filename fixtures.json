@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T23:23:35+00:00",
+  "updated": "2026-12-29T23:34:23+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1031,7 +1031,7 @@
             },
             {
               "seed1": null,
-              "team1": null,
+              "team1": "Czechia",
               "score1": null,
               "seed2": null,
               "team2": null,
@@ -65449,22 +65449,20 @@
       "league": "u20-wjc-2027",
       "home": "Finland",
       "away": "United States",
-      "score": "1-1",
+      "score": "1-2",
       "date": "2026-12-29",
       "time": "20:30",
       "utc": "2026-12-29T20:30:00+00:00",
       "venue": "ENMAX Centrium",
       "attendance": null,
-      "source_id": "sofascore:17314632",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "0:41"
+      "ot": true,
+      "source_id": "sofascore:17314632"
     },
     {
       "league": "u20-wjc-2027",
       "home": "Norway",
       "away": "Canada",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-29",
       "time": "23:00",
       "utc": "2026-12-29T23:00:00+00:00",
@@ -65473,7 +65471,7 @@
       "source_id": "sofascore:17314629",
       "status": "live",
       "period": "P1",
-      "game_clock": "13:06"
+      "game_clock": "7:25"
     },
     {
       "league": "u20-wjc-2027",
