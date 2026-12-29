@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T14:27:15+00:00",
+  "updated": "2026-12-29T14:38:24+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -4326,6 +4326,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Dynamo Moscow",
+            "played": 41,
+            "win": 23,
+            "draw": null,
+            "loss": 12,
+            "for": 87,
+            "against": 84,
+            "diff": 3,
+            "points": 52,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Severstal Cherepovets",
             "played": 41,
             "win": 24,
@@ -4334,18 +4346,6 @@
             "for": 100,
             "against": 94,
             "diff": 6,
-            "points": 50,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Dynamo Moscow",
-            "played": 41,
-            "win": 22,
-            "draw": null,
-            "loss": 12,
-            "for": 86,
-            "against": 84,
-            "diff": 2,
             "points": 50,
             "highlight": "#BBF3FF"
           },
@@ -4543,10 +4543,10 @@
             "played": 40,
             "win": 18,
             "draw": null,
-            "loss": 20,
+            "loss": 21,
             "for": 114,
-            "against": 117,
-            "diff": -3,
+            "against": 118,
+            "diff": -4,
             "points": 37,
             "highlight": null
           },
@@ -65107,13 +65107,13 @@
       "source_id": "365scores:4932574",
       "status": "live",
       "period": "P2",
-      "game_clock": "16:31"
+      "game_clock": "9:55"
     },
     {
       "league": "khl-2026-27",
       "home": "Barys Astana",
       "away": "Dynamo Moscow",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2026-12-29",
       "time": "14:00",
       "utc": "2026-12-29T14:00:00+00:00",
@@ -65122,7 +65122,7 @@
       "source_id": "365scores:4932575",
       "status": "live",
       "period": "P1",
-      "game_clock": "5:58"
+      "game_clock": "0:09"
     },
     {
       "league": "liiga-2026-27",
