@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T18:04:03+00:00",
+  "updated": "2026-12-29T18:17:29+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3475,9 +3475,9 @@
             "win": 9,
             "draw": null,
             "loss": 4,
-            "for": 1171,
-            "against": 1072,
-            "diff": 99,
+            "for": 1180,
+            "against": 1077,
+            "diff": 103,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -3547,9 +3547,9 @@
             "win": 7,
             "draw": null,
             "loss": 7,
-            "for": 1114,
-            "against": 1133,
-            "diff": -19,
+            "for": 1119,
+            "against": 1142,
+            "diff": -23,
             "points": 14,
             "highlight": "#BBF3FF"
           },
@@ -5029,14 +5029,14 @@
           },
           {
             "team": "Mikkelin Jukurit",
-            "played": 36,
-            "win": 21,
+            "played": 37,
+            "win": 22,
             "draw": null,
             "loss": 15,
-            "for": 94,
-            "against": 85,
-            "diff": 9,
-            "points": 59,
+            "for": 99,
+            "against": 89,
+            "diff": 10,
+            "points": 61,
             "highlight": "#BBF3FF"
           },
           {
@@ -5101,14 +5101,14 @@
           },
           {
             "team": "Porin Ässät",
-            "played": 36,
+            "played": 37,
             "win": 16,
             "draw": null,
-            "loss": 20,
-            "for": 82,
-            "against": 97,
-            "diff": -15,
-            "points": 50,
+            "loss": 21,
+            "for": 86,
+            "against": 102,
+            "diff": -16,
+            "points": 51,
             "highlight": "#BBF3FF"
           },
           {
@@ -5640,9 +5640,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 928,
-            "against": 911,
-            "diff": 17,
+            "for": 935,
+            "against": 922,
+            "diff": 13,
             "points": 19,
             "highlight": "#BBF3BB"
           },
@@ -5700,9 +5700,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 980,
-            "against": 996,
-            "diff": -16,
+            "for": 991,
+            "against": 1003,
+            "diff": -12,
             "points": 16,
             "highlight": null
           }
@@ -5740,13 +5740,13 @@
           {
             "team": "KK Budućnost",
             "played": 12,
-            "win": 7,
+            "win": 8,
             "draw": null,
             "loss": 4,
-            "for": 997,
-            "against": 947,
-            "diff": 50,
-            "points": 19,
+            "for": 1015,
+            "against": 958,
+            "diff": 57,
+            "points": 20,
             "highlight": "#BBF3BB"
           },
           {
@@ -5766,10 +5766,10 @@
             "played": 12,
             "win": 6,
             "draw": null,
-            "loss": 5,
-            "for": 989,
-            "against": 993,
-            "diff": -4,
+            "loss": 6,
+            "for": 1000,
+            "against": 1011,
+            "diff": -11,
             "points": 18,
             "highlight": null
           },
@@ -7552,24 +7552,12 @@
           {
             "team": "Fenerbahçe Tarfin",
             "played": 20,
-            "win": 14,
+            "win": 15,
             "draw": null,
-            "loss": 6,
-            "for": 1638,
-            "against": 1501,
-            "diff": 137,
-            "points": 1,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Panathinaikos BC",
-            "played": 20,
-            "win": 14,
-            "draw": null,
-            "loss": 6,
-            "for": 1630,
-            "against": 1510,
-            "diff": 120,
+            "loss": 5,
+            "for": 1645,
+            "against": 1506,
+            "diff": 139,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7595,6 +7583,18 @@
             "against": 1596,
             "diff": 50,
             "points": 0,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Panathinaikos BC",
+            "played": 20,
+            "win": 13,
+            "draw": null,
+            "loss": 7,
+            "for": 1635,
+            "against": 1517,
+            "diff": 118,
+            "points": 1,
             "highlight": "#BBF3BB"
           },
           {
@@ -65128,10 +65128,9 @@
       "utc": "2026-12-29T15:30:00+00:00",
       "venue": "Isomäki Areena",
       "attendance": null,
-      "source_id": "sofascore:16337550",
       "status": "live",
-      "period": "OT",
-      "game_clock": "5:00"
+      "source_id": "sofascore:16337550",
+      "period": "Penalties"
     },
     {
       "league": "khl-2026-27",
@@ -65159,13 +65158,14 @@
       "attendance": null,
       "source_id": "365scores:4932573",
       "status": "live",
-      "period": "P3"
+      "period": "P3",
+      "game_clock": "14:37"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "London Lions",
-      "score": "70-55",
+      "score": "76-59",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65174,7 +65174,7 @@
       "source_id": "365scores:4770099",
       "status": "live",
       "period": "Q4",
-      "game_clock": "8:15"
+      "game_clock": "6:10"
     },
     {
       "league": "liiga-2026-27",
@@ -65188,8 +65188,7 @@
       "attendance": null,
       "source_id": "sofascore:16337546",
       "status": "live",
-      "period": "P2",
-      "game_clock": "1:35"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -65223,7 +65222,7 @@
       "league": "bbl-2026-27",
       "home": "Gladiators Trier",
       "away": "Mitteldeutscher",
-      "score": "44-30",
+      "score": "53-35",
       "date": "2026-12-29",
       "time": "17:30",
       "utc": "2026-12-29T17:30:00+00:00",
@@ -65232,13 +65231,13 @@
       "source_id": "365scores:4809107",
       "status": "live",
       "period": "Q2",
-      "game_clock": "4:27"
+      "game_clock": "1:06"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Fenerbahçe Tarfin",
       "away": "Panathinaikos BC",
-      "score": "14-15",
+      "score": "16-20",
       "date": "2026-12-29",
       "time": "17:45",
       "utc": "2026-12-29T17:45:00+00:00",
@@ -65246,14 +65245,14 @@
       "attendance": null,
       "source_id": "365scores:4798533",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "2:00"
+      "period": "Q2",
+      "game_clock": "8:31"
     },
     {
       "league": "eurocup-2026-27",
       "home": "KK Budućnost",
       "away": "Dolomiti Energia Trento",
-      "score": "0-0",
+      "score": "12-6",
       "date": "2026-12-29",
       "time": "18:00",
       "utc": "2026-12-29T18:00:00+00:00",
@@ -65262,19 +65261,22 @@
       "source_id": "365scores:4770100",
       "status": "live",
       "period": "Q1",
-      "game_clock": "9:37"
+      "game_clock": "4:01"
     },
     {
       "league": "u20-wjc-2027",
       "home": "Switzerland",
       "away": "Czech Republic",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-29",
       "time": "18:00",
       "utc": "2026-12-29T18:00:00+00:00",
       "venue": "Rogers Place",
       "attendance": null,
-      "source_id": "sofascore:17314631"
+      "source_id": "sofascore:17314631",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:50"
     },
     {
       "league": "eurocup-2026-27",
