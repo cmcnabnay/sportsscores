@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T16:57:48+00:00",
+  "updated": "2026-12-29T17:08:34+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5640,9 +5640,9 @@
             "win": 7,
             "draw": null,
             "loss": 5,
-            "for": 892,
-            "against": 865,
-            "diff": 27,
+            "for": 899,
+            "against": 870,
+            "diff": 29,
             "points": 19,
             "highlight": "#BBF3BB"
           },
@@ -5700,9 +5700,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 934,
-            "against": 960,
-            "diff": -26,
+            "for": 939,
+            "against": 967,
+            "diff": -28,
             "points": 16,
             "highlight": null
           }
@@ -65130,8 +65130,7 @@
       "attendance": null,
       "source_id": "sofascore:16337550",
       "status": "live",
-      "period": "P2",
-      "game_clock": "2:41"
+      "period": "Break"
     },
     {
       "league": "khl-2026-27",
@@ -65145,8 +65144,7 @@
       "attendance": null,
       "source_id": "365scores:4932576",
       "status": "live",
-      "period": "P1",
-      "game_clock": "6:00"
+      "period": "P1"
     },
     {
       "league": "khl-2026-27",
@@ -65160,14 +65158,13 @@
       "attendance": null,
       "source_id": "365scores:4932573",
       "status": "live",
-      "period": "P1",
-      "game_clock": "4:04"
+      "period": "P1"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Turk Telekom",
       "away": "London Lions",
-      "score": "23-19",
+      "score": "30-26",
       "date": "2026-12-29",
       "time": "16:30",
       "utc": "2026-12-29T16:30:00+00:00",
@@ -65176,7 +65173,7 @@
       "source_id": "365scores:4770099",
       "status": "live",
       "period": "Q2",
-      "game_clock": "9:00"
+      "game_clock": "4:16"
     },
     {
       "league": "liiga-2026-27",
@@ -65191,7 +65188,7 @@
       "source_id": "sofascore:16337546",
       "status": "live",
       "period": "P1",
-      "game_clock": "7:32"
+      "game_clock": "0:30"
     },
     {
       "league": "liiga-2026-27",
@@ -65205,8 +65202,7 @@
       "attendance": null,
       "source_id": "sofascore:16337548",
       "status": "live",
-      "period": "P1",
-      "game_clock": "7:06"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -65220,8 +65216,7 @@
       "attendance": null,
       "source_id": "sofascore:16337547",
       "status": "live",
-      "period": "P1",
-      "game_clock": "6:20"
+      "period": "Break"
     },
     {
       "league": "bbl-2026-27",
@@ -69107,7 +69102,7 @@
       "date": "2027-01-12",
       "time": "17:00",
       "utc": "2027-01-12T17:00:00+00:00",
-      "venue": null,
+      "venue": "Tofaş Nilüfer Spor Salonu",
       "attendance": null,
       "source_id": "365scores:4771526"
     },
@@ -69119,7 +69114,7 @@
       "date": "2027-01-12",
       "time": "17:00",
       "utc": "2027-01-12T17:00:00+00:00",
-      "venue": null,
+      "venue": "Xiaomi Arena",
       "attendance": null,
       "source_id": "365scores:4771522"
     },
