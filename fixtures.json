@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-29T21:05:20+00:00",
+  "updated": "2026-12-29T21:16:17+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5652,9 +5652,9 @@
             "win": 6,
             "draw": null,
             "loss": 6,
-            "for": 1056,
-            "against": 997,
-            "diff": 59,
+            "for": 1076,
+            "against": 1013,
+            "diff": 63,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -5688,9 +5688,9 @@
             "win": 4,
             "draw": null,
             "loss": 8,
-            "for": 956,
-            "against": 1060,
-            "diff": -104,
+            "for": 972,
+            "against": 1080,
+            "diff": -108,
             "points": 16,
             "highlight": null
           },
@@ -5841,6 +5841,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Baxi Manresa",
+            "played": 12,
+            "win": 6,
+            "draw": null,
+            "loss": 6,
+            "for": 972,
+            "against": 986,
+            "diff": -14,
+            "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "BC Roma SPQR",
             "played": 11,
             "win": 5,
@@ -5862,7 +5874,7 @@
             "against": 936,
             "diff": 14,
             "points": 16,
-            "highlight": "#BBF3BB"
+            "highlight": null
           },
           {
             "team": "Lietkabelis",
@@ -5874,18 +5886,6 @@
             "against": 927,
             "diff": -62,
             "points": 16,
-            "highlight": null
-          },
-          {
-            "team": "Baxi Manresa",
-            "played": 12,
-            "win": 5,
-            "draw": null,
-            "loss": 6,
-            "for": 962,
-            "against": 983,
-            "diff": -21,
-            "points": 17,
             "highlight": null
           },
           {
@@ -5905,10 +5905,10 @@
             "played": 12,
             "win": 2,
             "draw": null,
-            "loss": 9,
-            "for": 832,
-            "against": 980,
-            "diff": -148,
+            "loss": 10,
+            "for": 835,
+            "against": 990,
+            "diff": -155,
             "points": 14,
             "highlight": null
           }
@@ -7567,9 +7567,9 @@
             "win": 14,
             "draw": null,
             "loss": 6,
-            "for": 1877,
-            "against": 1759,
-            "diff": 118,
+            "for": 1886,
+            "against": 1770,
+            "diff": 116,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7579,9 +7579,9 @@
             "win": 14,
             "draw": null,
             "loss": 6,
-            "for": 1699,
-            "against": 1629,
-            "diff": 70,
+            "for": 1703,
+            "against": 1638,
+            "diff": 65,
             "points": 2,
             "highlight": "#BBF3BB"
           },
@@ -7615,9 +7615,9 @@
             "win": 11,
             "draw": null,
             "loss": 9,
-            "for": 1584,
-            "against": 1561,
-            "diff": 23,
+            "for": 1592,
+            "against": 1567,
+            "diff": 25,
             "points": 2,
             "highlight": "#BBF3FF"
           },
@@ -7651,9 +7651,9 @@
             "win": 10,
             "draw": null,
             "loss": 10,
-            "for": 1854,
-            "against": 1783,
-            "diff": 71,
+            "for": 1863,
+            "against": 1787,
+            "diff": 76,
             "points": 1,
             "highlight": "#BBF3FF"
           },
@@ -7664,8 +7664,8 @@
             "draw": null,
             "loss": 10,
             "for": 1804,
-            "against": 1767,
-            "diff": 37,
+            "against": 1770,
+            "diff": 34,
             "points": 2,
             "highlight": null
           },
@@ -7675,9 +7675,9 @@
             "win": 10,
             "draw": null,
             "loss": 10,
-            "for": 1742,
-            "against": 1775,
-            "diff": -33,
+            "for": 1748,
+            "against": 1783,
+            "diff": -35,
             "points": 1,
             "highlight": null
           },
@@ -7735,9 +7735,9 @@
             "win": 6,
             "draw": null,
             "loss": 14,
-            "for": 1651,
-            "against": 1763,
-            "diff": -112,
+            "for": 1662,
+            "against": 1772,
+            "diff": -110,
             "points": 1,
             "highlight": null
           },
@@ -7759,9 +7759,9 @@
             "win": 5,
             "draw": null,
             "loss": 15,
-            "for": 1685,
+            "for": 1688,
             "against": 1834,
-            "diff": -149,
+            "diff": -146,
             "points": 1,
             "highlight": null
           },
@@ -65353,16 +65353,13 @@
       "league": "euroleague-2026-27",
       "home": "Hapoel Tel-Aviv",
       "away": "Maccabi Tel Aviv",
-      "score": "89-86",
+      "score": "91-89",
       "date": "2026-12-29",
       "time": "19:00",
       "utc": "2026-12-29T19:00:00+00:00",
       "venue": "Shlomo Group Arena",
       "attendance": null,
-      "source_id": "365scores:4798534",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "0:10"
+      "source_id": "365scores:4798534"
     },
     {
       "league": "eurocup-2026-27",
@@ -65392,7 +65389,7 @@
       "league": "euroleague-2026-27",
       "home": "Baskonia Vitoria",
       "away": "Valencia Basket",
-      "score": "76-92",
+      "score": "87-99",
       "date": "2026-12-29",
       "time": "19:30",
       "utc": "2026-12-29T19:30:00+00:00",
@@ -65401,13 +65398,13 @@
       "source_id": "365scores:4798535",
       "status": "live",
       "period": "Q4",
-      "game_clock": "6:36"
+      "game_clock": "3:01"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Baxi Manresa",
       "away": "BC Balkan Botevgrad",
-      "score": "59-59",
+      "score": "69-62",
       "date": "2026-12-29",
       "time": "19:30",
       "utc": "2026-12-29T19:30:00+00:00",
@@ -65416,13 +65413,13 @@
       "source_id": "365scores:4771511",
       "status": "live",
       "period": "Q4",
-      "game_clock": "7:46"
+      "game_clock": "3:16"
     },
     {
       "league": "eurocup-2026-27",
       "home": "Maxima Roma",
       "away": "Siauliai",
-      "score": "100-71",
+      "score": "119-84",
       "date": "2026-12-29",
       "time": "19:30",
       "utc": "2026-12-29T19:30:00+00:00",
@@ -65431,13 +65428,13 @@
       "source_id": "365scores:4776631",
       "status": "live",
       "period": "Q4",
-      "game_clock": "7:15"
+      "game_clock": "1:13"
     },
     {
       "league": "euroleague-2026-27",
       "home": "KK Partizan Mozzart Bet",
       "away": "Kauno Žalgiris",
-      "score": "60-41",
+      "score": "70-49",
       "date": "2026-12-29",
       "time": "19:45",
       "utc": "2026-12-29T19:45:00+00:00",
@@ -65446,13 +65443,13 @@
       "source_id": "365scores:4798536",
       "status": "live",
       "period": "Q3",
-      "game_clock": "6:15"
+      "game_clock": "2:40"
     },
     {
       "league": "euroleague-2026-27",
       "home": "Real Madrid",
       "away": "BC Dubai",
-      "score": "33-53",
+      "score": "42-57",
       "date": "2026-12-29",
       "time": "20:00",
       "utc": "2026-12-29T20:00:00+00:00",
@@ -65460,13 +65457,14 @@
       "attendance": null,
       "source_id": "365scores:4798537",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "6:18"
     },
     {
       "league": "u20-wjc-2027",
       "home": "Finland",
       "away": "United States",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2026-12-29",
       "time": "20:30",
       "utc": "2026-12-29T20:30:00+00:00",
@@ -65475,7 +65473,7 @@
       "source_id": "sofascore:17314632",
       "status": "live",
       "period": "P1",
-      "game_clock": "9:40"
+      "game_clock": "5:50"
     },
     {
       "league": "u20-wjc-2027",
