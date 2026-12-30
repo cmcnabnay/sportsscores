@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-30T01:31:34+00:00",
+  "updated": "2026-12-30T01:41:53+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -13912,6 +13912,18 @@
       "Group B": {
         "rows": [
           {
+            "team": "Canada",
+            "played": 3,
+            "win": 3,
+            "draw": null,
+            "loss": 0,
+            "for": 22,
+            "against": 5,
+            "diff": 17,
+            "points": 9,
+            "highlight": "#ccffcc"
+          },
+          {
             "team": "Czech Republic",
             "played": 3,
             "win": 3,
@@ -13921,18 +13933,6 @@
             "against": 5,
             "diff": 11,
             "points": 9,
-            "highlight": "#ccffcc"
-          },
-          {
-            "team": "Canada",
-            "played": 2,
-            "win": 2,
-            "draw": null,
-            "loss": 0,
-            "for": 15,
-            "against": 4,
-            "diff": 11,
-            "points": 6,
             "highlight": "#ccffcc"
           },
           {
@@ -13949,13 +13949,13 @@
           },
           {
             "team": "Norway",
-            "played": 2,
+            "played": 3,
             "win": 0,
             "draw": null,
-            "loss": 2,
-            "for": 5,
-            "against": 11,
-            "diff": -6,
+            "loss": 3,
+            "for": 6,
+            "against": 18,
+            "diff": -12,
             "points": 1,
             "highlight": "#ccffcc"
           },
@@ -65468,22 +65468,22 @@
       "utc": "2026-12-29T23:00:00+00:00",
       "venue": "Rogers Place",
       "attendance": null,
-      "source_id": "sofascore:17314629",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "3:28"
+      "source_id": "sofascore:17314629"
     },
     {
       "league": "u20-wjc-2027",
       "home": "Sweden",
       "away": "Germany",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-30",
       "time": "01:30",
       "utc": "2026-12-30T01:30:00+00:00",
       "venue": "ENMAX Centrium",
       "attendance": null,
-      "source_id": "sofascore:17314630"
+      "source_id": "sofascore:17314630",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:55"
     },
     {
       "league": "khl-2026-27",
