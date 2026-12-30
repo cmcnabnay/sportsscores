@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-30T03:53:46+00:00",
+  "updated": "2026-12-30T04:04:47+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -13869,14 +13869,14 @@
           },
           {
             "team": "Sweden",
-            "played": 2,
-            "win": 1,
+            "played": 3,
+            "win": 2,
             "draw": null,
             "loss": 1,
-            "for": 7,
-            "against": 7,
-            "diff": 0,
-            "points": 3,
+            "for": 9,
+            "against": 8,
+            "diff": 1,
+            "points": 6,
             "highlight": "#ccffcc"
           },
           {
@@ -13893,13 +13893,13 @@
           },
           {
             "team": "Germany",
-            "played": 2,
+            "played": 3,
             "win": 0,
             "draw": null,
-            "loss": 2,
-            "for": 5,
-            "against": 11,
-            "diff": -6,
+            "loss": 3,
+            "for": 6,
+            "against": 13,
+            "diff": -7,
             "points": 0,
             "highlight": "#ffcccc"
           }
@@ -65480,10 +65480,7 @@
       "utc": "2026-12-30T01:30:00+00:00",
       "venue": "ENMAX Centrium",
       "attendance": null,
-      "source_id": "sofascore:17314630",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "3:59"
+      "source_id": "sofascore:17314630"
     },
     {
       "league": "khl-2026-27",
