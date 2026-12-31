@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-31T14:14:24+00:00",
+  "updated": "2026-12-31T14:25:26+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3463,9 +3463,9 @@
             "win": 10,
             "draw": null,
             "loss": 4,
-            "for": 1235,
-            "against": 1110,
-            "diff": 125,
+            "for": 1242,
+            "against": 1128,
+            "diff": 114,
             "points": 20,
             "highlight": "#BBF3BB"
           },
@@ -3511,9 +3511,9 @@
             "win": 8,
             "draw": null,
             "loss": 7,
-            "for": 1279,
-            "against": 1268,
-            "diff": 11,
+            "for": 1297,
+            "against": 1275,
+            "diff": 22,
             "points": 16,
             "highlight": "#BBF3BB"
           },
@@ -4195,6 +4195,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Pinguins Bremerhaven",
+            "played": 32,
+            "win": 15,
+            "draw": null,
+            "loss": 17,
+            "for": 84,
+            "against": 86,
+            "diff": -2,
+            "points": 47,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "ERC Ingolstadt",
             "played": 32,
             "win": 16,
@@ -4207,27 +4219,15 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Pinguins Bremerhaven",
-            "played": 31,
-            "win": 14,
-            "draw": null,
-            "loss": 17,
-            "for": 81,
-            "against": 84,
-            "diff": -3,
-            "points": 45,
-            "highlight": "#BBF3FF"
-          },
-          {
             "team": "Kölner Haie",
-            "played": 32,
+            "played": 33,
             "win": 14,
             "draw": null,
-            "loss": 18,
-            "for": 97,
-            "against": 107,
-            "diff": -10,
-            "points": 41,
+            "loss": 19,
+            "for": 99,
+            "against": 110,
+            "diff": -11,
+            "points": 42,
             "highlight": "#BBF3FF"
           },
           {
@@ -65989,21 +65989,20 @@
       "league": "del-2026-27",
       "home": "Kölner Haie",
       "away": "Pinguins Bremerhaven",
-      "score": "2-2",
+      "score": "2-3",
       "date": "2026-12-31",
       "time": "12:00",
       "utc": "2026-12-31T12:00:00+00:00",
       "venue": "Lanxess Arena",
       "attendance": null,
-      "source_id": "sofascore:16422723",
-      "status": "live",
-      "period": "Awaiting ext"
+      "ot": true,
+      "source_id": "sofascore:16422723"
     },
     {
       "league": "bbl-2026-27",
       "home": "Alba Berlin",
       "away": "Rostock Seawolves",
-      "score": "40-56",
+      "score": "56-64",
       "date": "2026-12-31",
       "time": "13:00",
       "utc": "2026-12-31T13:00:00+00:00",
@@ -66012,7 +66011,7 @@
       "source_id": "365scores:4809111",
       "status": "live",
       "period": "Q3",
-      "game_clock": "7:55"
+      "game_clock": "4:06"
     },
     {
       "league": "u20-wjc-2027",
