@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-31T11:53:05+00:00",
+  "updated": "2026-12-31T12:04:08+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -65989,13 +65989,16 @@
       "league": "del-2026-27",
       "home": "Kölner Haie",
       "away": "Pinguins Bremerhaven",
-      "score": null,
+      "score": "0-0",
       "date": "2026-12-31",
       "time": "12:00",
       "utc": "2026-12-31T12:00:00+00:00",
       "venue": "Lanxess Arena",
       "attendance": null,
-      "source_id": "sofascore:16422723"
+      "source_id": "sofascore:16422723",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "18:47"
     },
     {
       "league": "bbl-2026-27",
