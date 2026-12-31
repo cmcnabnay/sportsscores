@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2026-12-31T12:58:31+00:00",
+  "updated": "2026-12-31T13:09:34+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3458,18 +3458,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Rostock Seawolves",
-            "played": 13,
-            "win": 9,
-            "draw": null,
-            "loss": 4,
-            "for": 1178,
-            "against": 1070,
-            "diff": 108,
-            "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Gladiators Trier",
             "played": 13,
             "win": 9,
@@ -3478,6 +3466,18 @@
             "for": 1233,
             "against": 1126,
             "diff": 107,
+            "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Rostock Seawolves",
+            "played": 14,
+            "win": 9,
+            "draw": null,
+            "loss": 5,
+            "for": 1183,
+            "against": 1084,
+            "diff": 99,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -3494,6 +3494,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Alba Berlin",
+            "played": 15,
+            "win": 9,
+            "draw": null,
+            "loss": 6,
+            "for": 1253,
+            "against": 1216,
+            "diff": 37,
+            "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "N.R. Ludwigsburg",
             "played": 14,
             "win": 9,
@@ -3503,18 +3515,6 @@
             "against": 1181,
             "diff": 36,
             "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Alba Berlin",
-            "played": 14,
-            "win": 8,
-            "draw": null,
-            "loss": 6,
-            "for": 1239,
-            "against": 1211,
-            "diff": 28,
-            "points": 16,
             "highlight": "#BBF3BB"
           },
           {
@@ -65989,7 +65989,7 @@
       "league": "del-2026-27",
       "home": "Kölner Haie",
       "away": "Pinguins Bremerhaven",
-      "score": "0-1",
+      "score": "1-2",
       "date": "2026-12-31",
       "time": "12:00",
       "utc": "2026-12-31T12:00:00+00:00",
@@ -65998,19 +65998,22 @@
       "source_id": "sofascore:16422723",
       "status": "live",
       "period": "P2",
-      "game_clock": "13:31"
+      "game_clock": "8:39"
     },
     {
       "league": "bbl-2026-27",
       "home": "Alba Berlin",
       "away": "Rostock Seawolves",
-      "score": null,
+      "score": "14-5",
       "date": "2026-12-31",
       "time": "13:00",
       "utc": "2026-12-31T13:00:00+00:00",
       "venue": null,
       "attendance": null,
-      "source_id": "365scores:4809111"
+      "source_id": "365scores:4809111",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "6:10"
     },
     {
       "league": "u20-wjc-2027",
