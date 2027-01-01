@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-01T01:45:01+00:00",
+  "updated": "2027-01-01T01:55:18+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -1054,7 +1054,7 @@
               "team1": "Canada",
               "score1": null,
               "seed2": null,
-              "team2": null,
+              "team2": "Slovakia",
               "score2": null,
               "date": "2027-01-02",
               "venue": "Rogers Place, Edmonton"
@@ -13913,25 +13913,25 @@
         "rows": [
           {
             "team": "Canada",
-            "played": 3,
-            "win": 3,
+            "played": 4,
+            "win": 4,
             "draw": null,
             "loss": 0,
-            "for": 22,
-            "against": 5,
-            "diff": 17,
-            "points": 9,
+            "for": 27,
+            "against": 6,
+            "diff": 21,
+            "points": 12,
             "highlight": "#ccffcc"
           },
           {
             "team": "Czech Republic",
-            "played": 3,
+            "played": 4,
             "win": 3,
             "draw": null,
-            "loss": 0,
-            "for": 16,
-            "against": 5,
-            "diff": 11,
+            "loss": 1,
+            "for": 17,
+            "against": 10,
+            "diff": 7,
             "points": 9,
             "highlight": "#ccffcc"
           },
@@ -66044,10 +66044,7 @@
       "utc": "2026-12-31T23:00:00+00:00",
       "venue": "Rogers Place",
       "attendance": null,
-      "source_id": "sofascore:17314635",
-      "status": "live",
-      "period": "P3",
-      "game_clock": "1:38"
+      "source_id": "sofascore:17314635"
     },
     {
       "league": "u20-wjc-2027",
@@ -66062,7 +66059,7 @@
       "source_id": "sofascore:17314636",
       "status": "live",
       "period": "P1",
-      "game_clock": "18:41"
+      "game_clock": "13:17"
     },
     {
       "league": "championship-2026",
