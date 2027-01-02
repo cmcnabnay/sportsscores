@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T14:08:16+00:00",
+  "updated": "2027-01-02T14:19:07+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3448,13 +3448,13 @@
           {
             "team": "Bayern Munich",
             "played": 15,
-            "win": 13,
+            "win": 12,
             "draw": null,
-            "loss": 2,
-            "for": 1320,
-            "against": 1028,
-            "diff": 292,
-            "points": 26,
+            "loss": 3,
+            "for": 1329,
+            "against": 1040,
+            "diff": 289,
+            "points": 24,
             "highlight": "#BBF3BB"
           },
           {
@@ -3566,27 +3566,15 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Bv Chemnitz 99",
-            "played": 13,
-            "win": 6,
-            "draw": null,
-            "loss": 7,
-            "for": 1167,
-            "against": 1114,
-            "diff": 53,
-            "points": 12,
-            "highlight": null
-          },
-          {
             "team": "Ratiopharm Ulm",
             "played": 14,
-            "win": 6,
+            "win": 7,
             "draw": null,
-            "loss": 8,
-            "for": 1090,
-            "against": 1121,
-            "diff": -31,
-            "points": 12,
+            "loss": 7,
+            "for": 1102,
+            "against": 1130,
+            "diff": -28,
+            "points": 14,
             "highlight": null
           },
           {
@@ -3598,6 +3586,18 @@
             "for": 1207,
             "against": 1273,
             "diff": -66,
+            "points": 12,
+            "highlight": null
+          },
+          {
+            "team": "Bv Chemnitz 99",
+            "played": 13,
+            "win": 6,
+            "draw": null,
+            "loss": 7,
+            "for": 1167,
+            "against": 1114,
+            "diff": 53,
             "points": 12,
             "highlight": null
           },
@@ -66110,7 +66110,7 @@
       "league": "championship-2026",
       "home": "Caldy RFC",
       "away": "Doncaster Knights",
-      "score": "18-0",
+      "score": "23-0",
       "date": "2027-01-02",
       "time": "13:00",
       "utc": "2027-01-02T13:00:00+00:00",
@@ -66118,13 +66118,13 @@
       "attendance": null,
       "source_id": "sofascore:16662858",
       "status": "live",
-      "period": "HT"
+      "period": "2H"
     },
     {
       "league": "top14-2026",
       "home": "La Rochelle",
       "away": "Pau",
-      "score": "22-11",
+      "score": "27-16",
       "date": "2027-01-02",
       "time": "13:30",
       "utc": "2027-01-02T13:30:00+00:00",
@@ -66132,14 +66132,13 @@
       "attendance": null,
       "source_id": "sofascore:16535007",
       "status": "live",
-      "period": "1H",
-      "game_clock": "35'"
+      "period": "HT"
     },
     {
       "league": "bbl-2026-27",
       "home": "Bayern Munich",
       "away": "Ratiopharm Ulm",
-      "score": "9-7",
+      "score": "18-17",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66147,8 +66146,7 @@
       "attendance": null,
       "source_id": "365scores:4809117",
       "status": "live",
-      "period": "Q1",
-      "game_clock": "5:15"
+      "period": "Q1"
     },
     {
       "league": "liiga-2026-27",
@@ -66163,19 +66161,22 @@
       "source_id": "sofascore:16337554",
       "status": "live",
       "period": "P1",
-      "game_clock": "15:56"
+      "game_clock": "7:28"
     },
     {
       "league": "shl-2026-27",
       "home": "Färjestad BK",
       "away": "Timrå IK",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "14:15",
       "utc": "2027-01-02T14:15:00+00:00",
       "venue": "Löfbergs Arena",
       "attendance": null,
-      "source_id": "sofascore:16230889"
+      "source_id": "sofascore:16230889",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:11"
     },
     {
       "league": "shl-2026-27",
@@ -66193,13 +66194,16 @@
       "league": "shl-2026-27",
       "home": "Luleå Hockey",
       "away": "IF Björklöven",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "14:15",
       "utc": "2027-01-02T14:15:00+00:00",
       "venue": "Coop Norrbotten Arena",
       "attendance": null,
-      "source_id": "sofascore:16230887"
+      "source_id": "sofascore:16230887",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "19:24"
     },
     {
       "league": "championship-2026",
@@ -80380,6 +80384,42 @@
       "source_id": "365scores:4820102"
     },
     {
+      "league": "shl-2026-27",
+      "home": "Djurgårdens IF",
+      "away": "Brynäs IF",
+      "score": null,
+      "date": "2027-03-06",
+      "time": "17:00",
+      "utc": "2027-03-06T17:00:00+00:00",
+      "venue": "Hovet",
+      "attendance": null,
+      "source_id": "sofascore:16231036"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "Rögle BK",
+      "away": "Luleå Hockey",
+      "score": null,
+      "date": "2027-03-06",
+      "time": "17:00",
+      "utc": "2027-03-06T17:00:00+00:00",
+      "venue": "Catena Arena",
+      "attendance": null,
+      "source_id": "sofascore:16231035"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "Linköping HC",
+      "away": "Skellefteå AIK",
+      "score": null,
+      "date": "2027-03-06",
+      "time": "17:00",
+      "utc": "2027-03-06T17:00:00+00:00",
+      "venue": "Saab Arena",
+      "attendance": null,
+      "source_id": "sofascore:16231034"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "N.R. Ludwigsburg",
       "away": "Ratiopharm Ulm",
@@ -80728,6 +80768,18 @@
       "source_id": "365scores:4809192"
     },
     {
+      "league": "shl-2026-27",
+      "home": "Malmö Redhawks",
+      "away": "Färjestad BK",
+      "score": null,
+      "date": "2027-03-07",
+      "time": "15:00",
+      "utc": "2027-03-07T15:00:00+00:00",
+      "venue": "Malmö Arena",
+      "attendance": null,
+      "source_id": "sofascore:16231037"
+    },
+    {
       "league": "liga-acb-2026-27",
       "home": "Joventut de Badalona",
       "away": "Unicaja Málaga",
@@ -81002,6 +81054,30 @@
       "venue": "Löfbergs Arena",
       "attendance": null,
       "source_id": "sofascore:16231043"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "Frölunda HC",
+      "away": "HV71",
+      "score": null,
+      "date": "2027-03-09",
+      "time": "18:00",
+      "utc": "2027-03-09T18:00:00+00:00",
+      "venue": "Scandinavium",
+      "attendance": null,
+      "source_id": "sofascore:16231042"
+    },
+    {
+      "league": "shl-2026-27",
+      "home": "Brynäs IF",
+      "away": "Rögle BK",
+      "score": null,
+      "date": "2027-03-09",
+      "time": "18:00",
+      "utc": "2027-03-09T18:00:00+00:00",
+      "venue": "Monitor ERP Arena",
+      "attendance": null,
+      "source_id": "sofascore:16231040"
     },
     {
       "league": "euroleague-2026-27",
