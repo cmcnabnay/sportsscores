@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T14:19:07+00:00",
+  "updated": "2027-01-02T14:29:59+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3448,13 +3448,13 @@
           {
             "team": "Bayern Munich",
             "played": 15,
-            "win": 12,
+            "win": 13,
             "draw": null,
-            "loss": 3,
-            "for": 1329,
-            "against": 1040,
-            "diff": 289,
-            "points": 24,
+            "loss": 2,
+            "for": 1346,
+            "against": 1047,
+            "diff": 299,
+            "points": 26,
             "highlight": "#BBF3BB"
           },
           {
@@ -3566,15 +3566,27 @@
             "highlight": "#BBF3FF"
           },
           {
-            "team": "Ratiopharm Ulm",
-            "played": 14,
-            "win": 7,
+            "team": "Bv Chemnitz 99",
+            "played": 13,
+            "win": 6,
             "draw": null,
             "loss": 7,
-            "for": 1102,
-            "against": 1130,
-            "diff": -28,
-            "points": 14,
+            "for": 1167,
+            "against": 1114,
+            "diff": 53,
+            "points": 12,
+            "highlight": null
+          },
+          {
+            "team": "Ratiopharm Ulm",
+            "played": 14,
+            "win": 6,
+            "draw": null,
+            "loss": 8,
+            "for": 1109,
+            "against": 1147,
+            "diff": -38,
+            "points": 12,
             "highlight": null
           },
           {
@@ -3586,18 +3598,6 @@
             "for": 1207,
             "against": 1273,
             "diff": -66,
-            "points": 12,
-            "highlight": null
-          },
-          {
-            "team": "Bv Chemnitz 99",
-            "played": 13,
-            "win": 6,
-            "draw": null,
-            "loss": 7,
-            "for": 1167,
-            "against": 1114,
-            "diff": 53,
             "points": 12,
             "highlight": null
           },
@@ -66110,7 +66110,7 @@
       "league": "championship-2026",
       "home": "Caldy RFC",
       "away": "Doncaster Knights",
-      "score": "23-0",
+      "score": "23-7",
       "date": "2027-01-02",
       "time": "13:00",
       "utc": "2027-01-02T13:00:00+00:00",
@@ -66138,7 +66138,7 @@
       "league": "bbl-2026-27",
       "home": "Bayern Munich",
       "away": "Ratiopharm Ulm",
-      "score": "18-17",
+      "score": "35-26",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66146,13 +66146,14 @@
       "attendance": null,
       "source_id": "365scores:4809117",
       "status": "live",
-      "period": "Q1"
+      "period": "Q2",
+      "game_clock": "4:16"
     },
     {
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "Tappara Tampere",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66161,7 +66162,7 @@
       "source_id": "sofascore:16337554",
       "status": "live",
       "period": "P1",
-      "game_clock": "7:28"
+      "game_clock": "1:55"
     },
     {
       "league": "shl-2026-27",
@@ -66176,19 +66177,22 @@
       "source_id": "sofascore:16230889",
       "status": "live",
       "period": "P1",
-      "game_clock": "19:11"
+      "game_clock": "12:14"
     },
     {
       "league": "shl-2026-27",
       "home": "Djurgårdens IF",
       "away": "Malmö Redhawks",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "14:15",
       "utc": "2027-01-02T14:15:00+00:00",
       "venue": "Hovet",
       "attendance": null,
-      "source_id": "sofascore:16230893"
+      "source_id": "sofascore:16230893",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "13:48"
     },
     {
       "league": "shl-2026-27",
@@ -66203,7 +66207,7 @@
       "source_id": "sofascore:16230887",
       "status": "live",
       "period": "P1",
-      "game_clock": "19:24"
+      "game_clock": "12:22"
     },
     {
       "league": "championship-2026",
