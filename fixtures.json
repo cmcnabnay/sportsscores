@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-01T07:10:59+00:00",
+  "updated": "2027-01-02T02:26:47+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -6316,14 +6316,26 @@
             "highlight": null
           },
           {
-            "team": "Bristol Bears",
-            "played": 8,
+            "team": "Gloucester Rugby",
+            "played": 9,
             "win": 6,
             "draw": null,
-            "loss": 2,
-            "for": 219,
-            "against": 164,
-            "diff": 55,
+            "loss": 3,
+            "for": 301,
+            "against": 184,
+            "diff": 117,
+            "points": 30,
+            "highlight": null
+          },
+          {
+            "team": "Bristol Bears",
+            "played": 9,
+            "win": 6,
+            "draw": null,
+            "loss": 3,
+            "for": 224,
+            "against": 198,
+            "diff": 26,
             "points": 30,
             "highlight": null
           },
@@ -6340,18 +6352,6 @@
             "highlight": null
           },
           {
-            "team": "Gloucester Rugby",
-            "played": 8,
-            "win": 5,
-            "draw": null,
-            "loss": 3,
-            "for": 267,
-            "against": 179,
-            "diff": 88,
-            "points": 26,
-            "highlight": null
-          },
-          {
             "team": "Northampton Saints",
             "played": 8,
             "win": 4,
@@ -6360,7 +6360,7 @@
             "for": 278,
             "against": 242,
             "diff": 36,
-            "points": 24,
+            "points": 25,
             "highlight": null
           },
           {
@@ -6408,7 +6408,7 @@
             "for": 183,
             "against": 251,
             "diff": -68,
-            "points": 14,
+            "points": 16,
             "highlight": null
           },
           {
@@ -13142,14 +13142,14 @@
         "rows": [
           {
             "team": "Ealing Trailfinders",
-            "played": 13,
-            "win": 11,
+            "played": 14,
+            "win": 12,
             "draw": null,
             "loss": 2,
-            "for": 564,
-            "against": 321,
-            "diff": 243,
-            "points": 53,
+            "for": 589,
+            "against": 338,
+            "diff": 251,
+            "points": 58,
             "highlight": "#BBF3BB"
           },
           {
@@ -13161,7 +13161,7 @@
             "for": 638,
             "against": 389,
             "diff": 249,
-            "points": 51,
+            "points": 52,
             "highlight": "#BBF3BB"
           },
           {
@@ -13178,13 +13178,13 @@
           },
           {
             "team": "Bedford Blues",
-            "played": 13,
+            "played": 14,
             "win": 8,
             "draw": null,
-            "loss": 5,
-            "for": 441,
-            "against": 381,
-            "diff": 60,
+            "loss": 6,
+            "for": 465,
+            "against": 408,
+            "diff": 57,
             "points": 40,
             "highlight": "#DDFCDD"
           },
@@ -13233,7 +13233,19 @@
             "for": 405,
             "against": 360,
             "diff": 45,
-            "points": 33,
+            "points": 34,
+            "highlight": null
+          },
+          {
+            "team": "Ampthill RUFC",
+            "played": 14,
+            "win": 6,
+            "draw": null,
+            "loss": 8,
+            "for": 398,
+            "against": 527,
+            "diff": -129,
+            "points": 26,
             "highlight": null
           },
           {
@@ -13249,50 +13261,38 @@
             "highlight": null
           },
           {
-            "team": "Ampthill RUFC",
-            "played": 13,
-            "win": 5,
-            "draw": null,
-            "loss": 8,
-            "for": 373,
-            "against": 511,
-            "diff": -138,
-            "points": 21,
-            "highlight": null
-          },
-          {
             "team": "Richmond",
-            "played": 13,
-            "win": 3,
+            "played": 14,
+            "win": 4,
             "draw": 1,
             "loss": 9,
-            "for": 288,
-            "against": 425,
-            "diff": -137,
-            "points": 15,
+            "for": 315,
+            "against": 449,
+            "diff": -134,
+            "points": 19,
             "highlight": null
           },
           {
             "team": "Nottingham",
-            "played": 13,
+            "played": 14,
             "win": 2,
             "draw": null,
-            "loss": 11,
-            "for": 329,
-            "against": 471,
-            "diff": -142,
+            "loss": 12,
+            "for": 346,
+            "against": 496,
+            "diff": -150,
             "points": 14,
             "highlight": "#FFDDDD"
           },
           {
             "team": "Blackheath Rugby",
-            "played": 13,
+            "played": 14,
             "win": 1,
             "draw": 1,
-            "loss": 11,
-            "for": 322,
-            "against": 463,
-            "diff": -141,
+            "loss": 12,
+            "for": 338,
+            "against": 488,
+            "diff": -150,
             "points": 11,
             "highlight": "#FFDDDD"
           },
@@ -66062,7 +66062,7 @@
       "league": "championship-2026",
       "home": "Nottingham",
       "away": "Ealing Trailfinders",
-      "score": null,
+      "score": "17-25",
       "date": "2027-01-01",
       "time": "15:00",
       "utc": "2027-01-01T15:00:00+00:00",
@@ -66074,7 +66074,7 @@
       "league": "championship-2026",
       "home": "Bedford Blues",
       "away": "Richmond",
-      "score": null,
+      "score": "24-27",
       "date": "2027-01-01",
       "time": "15:00",
       "utc": "2027-01-01T15:00:00+00:00",
@@ -66086,7 +66086,7 @@
       "league": "championship-2026",
       "home": "Blackheath Rugby",
       "away": "Ampthill RUFC",
-      "score": null,
+      "score": "16-25",
       "date": "2027-01-01",
       "time": "15:00",
       "utc": "2027-01-01T15:00:00+00:00",
@@ -66098,10 +66098,10 @@
       "league": "premiership-2026",
       "home": "Gloucester Rugby",
       "away": "Bristol Bears",
-      "score": null,
+      "score": "34-5",
       "date": "2027-01-01",
-      "time": "19:45",
-      "utc": "2027-01-01T19:45:00+00:00",
+      "time": "20:15",
+      "utc": "2027-01-01T20:15:00+00:00",
       "venue": "Kingsholm Stadium",
       "attendance": null,
       "source_id": "sofascore:16662747"
@@ -66210,7 +66210,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
-      "venue": "College Ground",
+      "venue": "Hartpury Stadium",
       "attendance": null,
       "source_id": "sofascore:16662870"
     },
@@ -66600,15 +66600,15 @@
     },
     {
       "league": "u20-wjc-2027",
-      "home": "Canada",
-      "away": "Slovakia",
+      "home": "Finland",
+      "away": "Switzerland",
       "score": null,
       "date": "2027-01-02",
       "time": "18:00",
       "utc": "2027-01-02T18:00:00+00:00",
-      "venue": "ENMAX Centrium",
+      "venue": "Rogers Place",
       "attendance": null,
-      "source_id": "sofascore:17642512"
+      "source_id": "sofascore:17642509"
     },
     {
       "league": "liga-acb-2026-27",
@@ -66744,24 +66744,12 @@
     },
     {
       "league": "u20-wjc-2027",
-      "home": "Finland",
-      "away": "Switzerland",
-      "score": null,
-      "date": "2027-01-02",
-      "time": "20:30",
-      "utc": "2027-01-02T20:30:00+00:00",
-      "venue": "Rogers Place",
-      "attendance": null,
-      "source_id": "sofascore:17642509"
-    },
-    {
-      "league": "u20-wjc-2027",
       "home": "Czech Republic",
       "away": "Sweden",
       "score": null,
       "date": "2027-01-02",
-      "time": "23:00",
-      "utc": "2027-01-02T23:00:00+00:00",
+      "time": "20:30",
+      "utc": "2027-01-02T20:30:00+00:00",
       "venue": "ENMAX Centrium",
       "attendance": null,
       "source_id": "sofascore:17642508"
@@ -66771,12 +66759,24 @@
       "home": "United States",
       "away": "Latvia",
       "score": null,
-      "date": "2027-01-03",
-      "time": "01:30",
-      "utc": "2027-01-03T01:30:00+00:00",
+      "date": "2027-01-02",
+      "time": "23:00",
+      "utc": "2027-01-02T23:00:00+00:00",
       "venue": "Rogers Place",
       "attendance": null,
       "source_id": "sofascore:17642507"
+    },
+    {
+      "league": "u20-wjc-2027",
+      "home": "Canada",
+      "away": "Slovakia",
+      "score": null,
+      "date": "2027-01-03",
+      "time": "01:30",
+      "utc": "2027-01-03T01:30:00+00:00",
+      "venue": "ENMAX Centrium",
+      "attendance": null,
+      "source_id": "sofascore:17642512"
     },
     {
       "league": "khl-2026-27",
@@ -70038,7 +70038,7 @@
       "date": "2027-01-15",
       "time": "19:00",
       "utc": "2027-01-15T19:00:00+00:00",
-      "venue": null,
+      "venue": "Le Colisée",
       "attendance": null,
       "source_id": "365scores:4847012"
     },
