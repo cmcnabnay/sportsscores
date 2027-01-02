@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T13:25:21+00:00",
+  "updated": "2027-01-02T13:35:41+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3284,7 +3284,7 @@
             "for": 387,
             "against": 294,
             "diff": 93,
-            "points": 42,
+            "points": 43,
             "highlight": "#BBF3BB"
           },
           {
@@ -3296,7 +3296,7 @@
             "for": 371,
             "against": 266,
             "diff": 105,
-            "points": 37,
+            "points": 38,
             "highlight": "#CCF9CC"
           },
           {
@@ -3308,7 +3308,7 @@
             "for": 371,
             "against": 284,
             "diff": 87,
-            "points": 36,
+            "points": 37,
             "highlight": "#CCF9CC"
           },
           {
@@ -3320,7 +3320,7 @@
             "for": 389,
             "against": 347,
             "diff": 42,
-            "points": 36,
+            "points": 37,
             "highlight": "#CCF9CC"
           },
           {
@@ -3348,6 +3348,18 @@
             "highlight": "#BBF3FF"
           },
           {
+            "team": "Clermont Auvergne",
+            "played": 13,
+            "win": 6,
+            "draw": null,
+            "loss": 7,
+            "for": 324,
+            "against": 330,
+            "diff": -6,
+            "points": 29,
+            "highlight": "#BBF3FF"
+          },
+          {
             "team": "Stade Francais Paris",
             "played": 13,
             "win": 6,
@@ -3357,18 +3369,6 @@
             "against": 379,
             "diff": -50,
             "points": 29,
-            "highlight": "#BBF3FF"
-          },
-          {
-            "team": "Clermont Auvergne",
-            "played": 13,
-            "win": 6,
-            "draw": null,
-            "loss": 7,
-            "for": 324,
-            "against": 330,
-            "diff": -6,
-            "points": 28,
             "highlight": "#F8F9FA"
           },
           {
@@ -3380,7 +3380,7 @@
             "for": 310,
             "against": 346,
             "diff": -36,
-            "points": 26,
+            "points": 27,
             "highlight": "#F8F9FA"
           },
           {
@@ -3392,7 +3392,7 @@
             "for": 342,
             "against": 410,
             "diff": -68,
-            "points": 23,
+            "points": 24,
             "highlight": "#F8F9FA"
           },
           {
@@ -66110,7 +66110,7 @@
       "league": "championship-2026",
       "home": "Caldy RFC",
       "away": "Doncaster Knights",
-      "score": "3-0",
+      "score": "15-0",
       "date": "2027-01-02",
       "time": "13:00",
       "utc": "2027-01-02T13:00:00+00:00",
@@ -66124,13 +66124,16 @@
       "league": "top14-2026",
       "home": "La Rochelle",
       "away": "Pau",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "13:30",
       "utc": "2027-01-02T13:30:00+00:00",
       "venue": "Stade Marcel-Deflandre",
       "attendance": null,
-      "source_id": "sofascore:16535007"
+      "source_id": "sofascore:16535007",
+      "status": "live",
+      "period": "1H",
+      "game_clock": "4'"
     },
     {
       "league": "bbl-2026-27",
@@ -71845,6 +71848,18 @@
       "source_id": "sofascore:16662871"
     },
     {
+      "league": "top14-2026",
+      "home": "Vannes",
+      "away": "Perpignan",
+      "score": null,
+      "date": "2027-01-23",
+      "time": "13:30",
+      "utc": "2027-01-23T13:30:00+00:00",
+      "venue": "Stade de la Rabine",
+      "attendance": null,
+      "source_id": "sofascore:16535023"
+    },
+    {
       "league": "premiership-2026",
       "home": "Bath Rugby",
       "away": "Northampton Saints",
@@ -72078,8 +72093,8 @@
       "away": "Clermont Auvergne",
       "score": null,
       "date": "2027-01-23",
-      "time": "16:00",
-      "utc": "2027-01-23T16:00:00+00:00",
+      "time": "15:35",
+      "utc": "2027-01-23T15:35:00+00:00",
       "venue": "Stade Pierre Fabre",
       "attendance": null,
       "source_id": "sofascore:16535017"
@@ -72090,23 +72105,11 @@
       "away": "Stade Francais Paris",
       "score": null,
       "date": "2027-01-23",
-      "time": "16:00",
-      "utc": "2027-01-23T16:00:00+00:00",
+      "time": "15:35",
+      "utc": "2027-01-23T15:35:00+00:00",
       "venue": "GGL Stadium",
       "attendance": null,
       "source_id": "sofascore:16535016"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Vannes",
-      "away": "Perpignan",
-      "score": null,
-      "date": "2027-01-23",
-      "time": "16:00",
-      "utc": "2027-01-23T16:00:00+00:00",
-      "venue": "Stade de la Rabine",
-      "attendance": null,
-      "source_id": "sofascore:16535023"
     },
     {
       "league": "top14-2026",
@@ -72114,23 +72117,11 @@
       "away": "Bordeaux Begles",
       "score": null,
       "date": "2027-01-23",
-      "time": "16:00",
-      "utc": "2027-01-23T16:00:00+00:00",
+      "time": "15:35",
+      "utc": "2027-01-23T15:35:00+00:00",
       "venue": "Paris La Defense Arena",
       "attendance": null,
       "source_id": "sofascore:16535022"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Pau",
-      "away": "Lyon",
-      "score": null,
-      "date": "2027-01-23",
-      "time": "16:00",
-      "utc": "2027-01-23T16:00:00+00:00",
-      "venue": "Stade du Hameau",
-      "attendance": null,
-      "source_id": "sofascore:16535018"
     },
     {
       "league": "top14-2026",
@@ -72138,23 +72129,11 @@
       "away": "Bayonne",
       "score": null,
       "date": "2027-01-23",
-      "time": "16:00",
-      "utc": "2027-01-23T16:00:00+00:00",
+      "time": "15:35",
+      "utc": "2027-01-23T15:35:00+00:00",
       "venue": "Stade Felix Mayol",
       "attendance": null,
       "source_id": "sofascore:16535020"
-    },
-    {
-      "league": "top14-2026",
-      "home": "Stade Toulousain",
-      "away": "La Rochelle",
-      "score": null,
-      "date": "2027-01-23",
-      "time": "16:00",
-      "utc": "2027-01-23T16:00:00+00:00",
-      "venue": "Stade Ernest-Wallon",
-      "attendance": null,
-      "source_id": "sofascore:16535019"
     },
     {
       "league": "premiership-2026",
@@ -72431,6 +72410,18 @@
       "venue": "Thomond Park",
       "attendance": null,
       "source_id": "sofascore:16527536"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Pau",
+      "away": "Lyon",
+      "score": null,
+      "date": "2027-01-23",
+      "time": "20:00",
+      "utc": "2027-01-23T20:00:00+00:00",
+      "venue": "Stade du Hameau",
+      "attendance": null,
+      "source_id": "sofascore:16535018"
     },
     {
       "league": "liga-acb-2026-27",
@@ -72719,6 +72710,18 @@
       "venue": "SAP Arena",
       "attendance": null,
       "source_id": "sofascore:16422743"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Stade Toulousain",
+      "away": "La Rochelle",
+      "score": null,
+      "date": "2027-01-24",
+      "time": "20:05",
+      "utc": "2027-01-24T20:05:00+00:00",
+      "venue": "Stade Ernest-Wallon",
+      "attendance": null,
+      "source_id": "sofascore:16535019"
     },
     {
       "league": "lega-a-2026-27",
@@ -89453,6 +89456,54 @@
       "venue": "Stade Jean Bouin",
       "attendance": null,
       "source_id": "sofascore:16529086"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Perpignan",
+      "away": "Stade Toulousain",
+      "score": null,
+      "date": "2027-06-06",
+      "time": "19:05",
+      "utc": "2027-06-06T19:05:00+00:00",
+      "venue": "Stade Aime Giral",
+      "attendance": null,
+      "source_id": "sofascore:16529087"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Bordeaux Begles",
+      "away": "Castres Olympique",
+      "score": null,
+      "date": "2027-06-06",
+      "time": "19:05",
+      "utc": "2027-06-06T19:05:00+00:00",
+      "venue": "Stade Chaban-Delmas",
+      "attendance": null,
+      "source_id": "sofascore:16529083"
+    },
+    {
+      "league": "top14-2026",
+      "home": "La Rochelle",
+      "away": "Montpellier Herault",
+      "score": null,
+      "date": "2027-06-06",
+      "time": "19:05",
+      "utc": "2027-06-06T19:05:00+00:00",
+      "venue": "Stade Marcel-Deflandre",
+      "attendance": null,
+      "source_id": "sofascore:16529084"
+    },
+    {
+      "league": "top14-2026",
+      "home": "Racing 92",
+      "away": "Clermont Auvergne",
+      "score": null,
+      "date": "2027-06-06",
+      "time": "19:05",
+      "utc": "2027-06-06T19:05:00+00:00",
+      "venue": "Paris La Defense Arena",
+      "attendance": null,
+      "source_id": "sofascore:16529089"
     }
   ]
 }
