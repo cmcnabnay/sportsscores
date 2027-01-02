@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T15:23:02+00:00",
+  "updated": "2027-01-02T15:34:05+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3265,13 +3265,13 @@
         "rows": [
           {
             "team": "Pau",
-            "played": 13,
+            "played": 14,
             "win": 10,
             "draw": null,
-            "loss": 3,
-            "for": 488,
-            "against": 333,
-            "diff": 155,
+            "loss": 4,
+            "for": 519,
+            "against": 367,
+            "diff": 152,
             "points": 46,
             "highlight": "#BBF3BB"
           },
@@ -3324,6 +3324,18 @@
             "highlight": "#CCF9CC"
           },
           {
+            "team": "La Rochelle",
+            "played": 14,
+            "win": 7,
+            "draw": null,
+            "loss": 7,
+            "for": 344,
+            "against": 377,
+            "diff": -33,
+            "points": 31,
+            "highlight": "#CCF9CC"
+          },
+          {
             "team": "Toulon",
             "played": 13,
             "win": 6,
@@ -3333,7 +3345,7 @@
             "against": 302,
             "diff": -8,
             "points": 31,
-            "highlight": "#CCF9CC"
+            "highlight": "#BBF3FF"
           },
           {
             "team": "Bayonne",
@@ -3357,7 +3369,7 @@
             "against": 330,
             "diff": -6,
             "points": 29,
-            "highlight": "#BBF3FF"
+            "highlight": "#F8F9FA"
           },
           {
             "team": "Stade Francais Paris",
@@ -3369,18 +3381,6 @@
             "against": 379,
             "diff": -50,
             "points": 29,
-            "highlight": "#F8F9FA"
-          },
-          {
-            "team": "La Rochelle",
-            "played": 13,
-            "win": 6,
-            "draw": null,
-            "loss": 7,
-            "for": 310,
-            "against": 346,
-            "diff": -36,
-            "points": 27,
             "highlight": "#F8F9FA"
           },
           {
@@ -3451,9 +3451,9 @@
             "win": 13,
             "draw": null,
             "loss": 2,
-            "for": 1378,
-            "against": 1066,
-            "diff": 312,
+            "for": 1381,
+            "against": 1077,
+            "diff": 304,
             "points": 26,
             "highlight": "#BBF3BB"
           },
@@ -3583,9 +3583,9 @@
             "win": 6,
             "draw": null,
             "loss": 8,
-            "for": 1128,
-            "against": 1179,
-            "diff": -51,
+            "for": 1139,
+            "against": 1182,
+            "diff": -43,
             "points": 12,
             "highlight": null
           },
@@ -66134,7 +66134,7 @@
       "league": "bbl-2026-27",
       "home": "Bayern Munich",
       "away": "Ratiopharm Ulm",
-      "score": "67-45",
+      "score": "70-56",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66142,7 +66142,8 @@
       "attendance": null,
       "source_id": "365scores:4809117",
       "status": "live",
-      "period": "Q3"
+      "period": "Q4",
+      "game_clock": "5:21"
     },
     {
       "league": "liiga-2026-27",
@@ -66156,14 +66157,13 @@
       "attendance": null,
       "source_id": "sofascore:16337554",
       "status": "live",
-      "period": "P2",
-      "game_clock": "0:54"
+      "period": "Break"
     },
     {
       "league": "shl-2026-27",
       "home": "Färjestad BK",
       "away": "Timrå IK",
-      "score": "1-0",
+      "score": "2-0",
       "date": "2027-01-02",
       "time": "14:15",
       "utc": "2027-01-02T14:15:00+00:00",
@@ -66172,13 +66172,13 @@
       "source_id": "sofascore:16230889",
       "status": "live",
       "period": "P2",
-      "game_clock": "9:32"
+      "game_clock": "4:58"
     },
     {
       "league": "shl-2026-27",
       "home": "Djurgårdens IF",
       "away": "Malmö Redhawks",
-      "score": "1-1",
+      "score": "1-3",
       "date": "2027-01-02",
       "time": "14:15",
       "utc": "2027-01-02T14:15:00+00:00",
@@ -66187,7 +66187,7 @@
       "source_id": "sofascore:16230893",
       "status": "live",
       "period": "P2",
-      "game_clock": "12:26"
+      "game_clock": "5:50"
     },
     {
       "league": "shl-2026-27",
@@ -66202,7 +66202,7 @@
       "source_id": "sofascore:16230887",
       "status": "live",
       "period": "P2",
-      "game_clock": "14:33"
+      "game_clock": "8:19"
     },
     {
       "league": "championship-2026",
@@ -66236,7 +66236,7 @@
       "league": "urc-2026",
       "home": "Scarlets",
       "away": "Dragons",
-      "score": "19-0",
+      "score": "19-5",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66245,13 +66245,13 @@
       "source_id": "sofascore:16527519",
       "status": "live",
       "period": "1H",
-      "game_clock": "21'"
+      "game_clock": "30'"
     },
     {
       "league": "urc-2026",
       "home": "Zebre",
       "away": "Glasgow Warriors",
-      "score": "0-5",
+      "score": "0-10",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66260,13 +66260,13 @@
       "source_id": "sofascore:16527520",
       "status": "live",
       "period": "1H",
-      "game_clock": "18'"
+      "game_clock": "30'"
     },
     {
       "league": "urc-2026",
       "home": "Sharks",
       "away": "Lions",
-      "score": "7-7",
+      "score": "14-7",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66275,7 +66275,7 @@
       "source_id": "sofascore:16527515",
       "status": "live",
       "period": "1H",
-      "game_clock": "18'"
+      "game_clock": "26'"
     },
     {
       "league": "liiga-2026-27",
@@ -66290,7 +66290,7 @@
       "source_id": "sofascore:16337561",
       "status": "live",
       "period": "P1",
-      "game_clock": "7:34"
+      "game_clock": "2:06"
     },
     {
       "league": "liiga-2026-27",
@@ -66304,14 +66304,13 @@
       "attendance": null,
       "source_id": "sofascore:16337560",
       "status": "live",
-      "period": "P1",
-      "game_clock": "7:19"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
       "home": "Kiekko-Espoo",
       "away": "JYP Jyväskylä",
-      "score": "0-1",
+      "score": "0-2",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66320,7 +66319,7 @@
       "source_id": "sofascore:16337558",
       "status": "live",
       "period": "P1",
-      "game_clock": "8:12"
+      "game_clock": "1:55"
     },
     {
       "league": "liiga-2026-27",
@@ -66334,8 +66333,7 @@
       "attendance": null,
       "source_id": "sofascore:16337556",
       "status": "live",
-      "period": "P1",
-      "game_clock": "6:39"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -66350,7 +66348,7 @@
       "source_id": "sofascore:16337559",
       "status": "live",
       "period": "P1",
-      "game_clock": "11:54"
+      "game_clock": "4:13"
     },
     {
       "league": "liiga-2026-27",
@@ -66365,7 +66363,7 @@
       "source_id": "sofascore:16337562",
       "status": "live",
       "period": "P1",
-      "game_clock": "9:16"
+      "game_clock": "5:47"
     },
     {
       "league": "liiga-2026-27",
@@ -66380,13 +66378,13 @@
       "source_id": "sofascore:16337557",
       "status": "live",
       "period": "P1",
-      "game_clock": "14:24"
+      "game_clock": "7:26"
     },
     {
       "league": "premiership-2026",
       "home": "Saracens",
       "away": "Bath Rugby",
-      "score": "5-7",
+      "score": "19-12",
       "date": "2027-01-02",
       "time": "15:05",
       "utc": "2027-01-02T15:05:00+00:00",
@@ -66395,7 +66393,7 @@
       "source_id": "sofascore:16662742",
       "status": "live",
       "period": "1H",
-      "game_clock": "15'"
+      "game_clock": "25'"
     },
     {
       "league": "top14-2026",
