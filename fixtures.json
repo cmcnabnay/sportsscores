@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T15:55:10+00:00",
+  "updated": "2027-01-02T16:05:28+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -5207,6 +5207,18 @@
             "highlight": "#BBF3BB"
           },
           {
+            "team": "Olimpia Milano",
+            "played": 14,
+            "win": 10,
+            "draw": null,
+            "loss": 4,
+            "for": 1159,
+            "against": 1061,
+            "diff": 98,
+            "points": 20,
+            "highlight": "#BBF3BB"
+          },
+          {
             "team": "Napoli Basket",
             "played": 13,
             "win": 10,
@@ -5219,30 +5231,6 @@
             "highlight": "#BBF3BB"
           },
           {
-            "team": "Olimpia Milano",
-            "played": 13,
-            "win": 9,
-            "draw": null,
-            "loss": 4,
-            "for": 1155,
-            "against": 1059,
-            "diff": 96,
-            "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
-            "team": "Pallacanestro Varese",
-            "played": 13,
-            "win": 9,
-            "draw": null,
-            "loss": 4,
-            "for": 1191,
-            "against": 1112,
-            "diff": 79,
-            "points": 18,
-            "highlight": "#BBF3BB"
-          },
-          {
             "team": "Treviso Basket",
             "played": 13,
             "win": 9,
@@ -5251,6 +5239,18 @@
             "for": 1203,
             "against": 1195,
             "diff": 8,
+            "points": 18,
+            "highlight": "#BBF3BB"
+          },
+          {
+            "team": "Pallacanestro Varese",
+            "played": 14,
+            "win": 9,
+            "draw": null,
+            "loss": 5,
+            "for": 1193,
+            "against": 1116,
+            "diff": 77,
             "points": 18,
             "highlight": "#BBF3BB"
           },
@@ -66155,7 +66155,7 @@
       "source_id": "sofascore:16337554",
       "status": "live",
       "period": "P3",
-      "game_clock": "15:31"
+      "game_clock": "9:23"
     },
     {
       "league": "shl-2026-27",
@@ -66169,7 +66169,8 @@
       "attendance": null,
       "source_id": "sofascore:16230889",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "17:41"
     },
     {
       "league": "shl-2026-27",
@@ -66183,7 +66184,8 @@
       "attendance": null,
       "source_id": "sofascore:16230893",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "18:49"
     },
     {
       "league": "shl-2026-27",
@@ -66197,7 +66199,8 @@
       "attendance": null,
       "source_id": "sofascore:16230887",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "19:32"
     },
     {
       "league": "championship-2026",
@@ -66211,7 +66214,7 @@
       "attendance": null,
       "source_id": "sofascore:16662855",
       "status": "live",
-      "period": "HT"
+      "period": "2H"
     },
     {
       "league": "championship-2026",
@@ -66225,7 +66228,7 @@
       "attendance": null,
       "source_id": "sofascore:16662853",
       "status": "live",
-      "period": "1H"
+      "period": "2H"
     },
     {
       "league": "urc-2026",
@@ -66239,7 +66242,8 @@
       "attendance": null,
       "source_id": "sofascore:16527519",
       "status": "live",
-      "period": "HT"
+      "period": "2H",
+      "game_clock": "43'"
     },
     {
       "league": "urc-2026",
@@ -66253,13 +66257,14 @@
       "attendance": null,
       "source_id": "sofascore:16527520",
       "status": "live",
-      "period": "HT"
+      "period": "2H",
+      "game_clock": "46'"
     },
     {
       "league": "urc-2026",
       "home": "Sharks",
       "away": "Lions",
-      "score": "21-7",
+      "score": "26-7",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66267,7 +66272,8 @@
       "attendance": null,
       "source_id": "sofascore:16527515",
       "status": "live",
-      "period": "HT"
+      "period": "2H",
+      "game_clock": "43'"
     },
     {
       "league": "liiga-2026-27",
@@ -66281,7 +66287,8 @@
       "attendance": null,
       "source_id": "sofascore:16337561",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "15:57"
     },
     {
       "league": "liiga-2026-27",
@@ -66296,7 +66303,7 @@
       "source_id": "sofascore:16337560",
       "status": "live",
       "period": "P2",
-      "game_clock": "17:42"
+      "game_clock": "10:53"
     },
     {
       "league": "liiga-2026-27",
@@ -66310,7 +66317,8 @@
       "attendance": null,
       "source_id": "sofascore:16337558",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "13:33"
     },
     {
       "league": "liiga-2026-27",
@@ -66325,13 +66333,13 @@
       "source_id": "sofascore:16337556",
       "status": "live",
       "period": "P2",
-      "game_clock": "17:56"
+      "game_clock": "13:10"
     },
     {
       "league": "liiga-2026-27",
       "home": "Oulun Kärpät",
       "away": "HPK Hämeenlinna",
-      "score": "0-0",
+      "score": "0-1",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66339,7 +66347,8 @@
       "attendance": null,
       "source_id": "sofascore:16337559",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "16:33"
     },
     {
       "league": "liiga-2026-27",
@@ -66381,14 +66390,13 @@
       "attendance": null,
       "source_id": "sofascore:16662742",
       "status": "live",
-      "period": "1H",
-      "game_clock": "40'"
+      "period": "HT"
     },
     {
       "league": "top14-2026",
       "home": "Clermont Auvergne",
       "away": "Vannes",
-      "score": "5-3",
+      "score": "5-10",
       "date": "2027-01-02",
       "time": "15:35",
       "utc": "2027-01-02T15:35:00+00:00",
@@ -66397,13 +66405,13 @@
       "source_id": "sofascore:16535008",
       "status": "live",
       "period": "1H",
-      "game_clock": "15'"
+      "game_clock": "23'"
     },
     {
       "league": "top14-2026",
       "home": "Bordeaux Begles",
       "away": "Perpignan",
-      "score": "0-0",
+      "score": "0-10",
       "date": "2027-01-02",
       "time": "15:35",
       "utc": "2027-01-02T15:35:00+00:00",
@@ -66412,13 +66420,13 @@
       "source_id": "sofascore:16535011",
       "status": "live",
       "period": "1H",
-      "game_clock": "13'"
+      "game_clock": "22'"
     },
     {
       "league": "top14-2026",
       "home": "Lyon",
       "away": "Racing 92",
-      "score": "7-0",
+      "score": "7-7",
       "date": "2027-01-02",
       "time": "15:35",
       "utc": "2027-01-02T15:35:00+00:00",
@@ -66427,13 +66435,13 @@
       "source_id": "sofascore:16535014",
       "status": "live",
       "period": "1H",
-      "game_clock": "11'"
+      "game_clock": "17'"
     },
     {
       "league": "top14-2026",
       "home": "Stade Francais Paris",
       "away": "Castres Olympique",
-      "score": "0-0",
+      "score": "0-7",
       "date": "2027-01-02",
       "time": "15:35",
       "utc": "2027-01-02T15:35:00+00:00",
@@ -66442,19 +66450,22 @@
       "source_id": "sofascore:16535013",
       "status": "live",
       "period": "1H",
-      "game_clock": "13'"
+      "game_clock": "25'"
     },
     {
       "league": "lega-a-2026-27",
       "home": "Olimpia Milano",
       "away": "Pallacanestro Varese",
-      "score": null,
+      "score": "0-2",
       "date": "2027-01-02",
       "time": "16:00",
       "utc": "2027-01-02T16:00:00+00:00",
       "venue": "Unipol Forum",
       "attendance": null,
-      "source_id": "365scores:4810676"
+      "source_id": "365scores:4810676",
+      "status": "live",
+      "period": "Q1",
+      "game_clock": "8:42"
     },
     {
       "league": "u20-wjc-2027",
