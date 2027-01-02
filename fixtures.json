@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T15:44:21+00:00",
+  "updated": "2027-01-02T15:55:10+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3451,9 +3451,9 @@
             "win": 13,
             "draw": null,
             "loss": 2,
-            "for": 1387,
-            "against": 1087,
-            "diff": 300,
+            "for": 1396,
+            "against": 1089,
+            "diff": 307,
             "points": 26,
             "highlight": "#BBF3BB"
           },
@@ -3583,9 +3583,9 @@
             "win": 6,
             "draw": null,
             "loss": 8,
-            "for": 1149,
-            "against": 1188,
-            "diff": -39,
+            "for": 1151,
+            "against": 1197,
+            "diff": -46,
             "points": 12,
             "highlight": null
           },
@@ -66134,22 +66134,19 @@
       "league": "bbl-2026-27",
       "home": "Bayern Munich",
       "away": "Ratiopharm Ulm",
-      "score": "75-63",
+      "score": "85-68",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
       "venue": "BMW Park München",
       "attendance": null,
-      "source_id": "365scores:4809117",
-      "status": "live",
-      "period": "Q4",
-      "game_clock": "2:16"
+      "source_id": "365scores:4809117"
     },
     {
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "Tappara Tampere",
-      "score": "3-1",
+      "score": "4-1",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66157,7 +66154,8 @@
       "attendance": null,
       "source_id": "sofascore:16337554",
       "status": "live",
-      "period": "Break"
+      "period": "P3",
+      "game_clock": "15:31"
     },
     {
       "league": "shl-2026-27",
@@ -66185,8 +66183,7 @@
       "attendance": null,
       "source_id": "sofascore:16230893",
       "status": "live",
-      "period": "P2",
-      "game_clock": "0:17"
+      "period": "Break"
     },
     {
       "league": "shl-2026-27",
@@ -66200,14 +66197,13 @@
       "attendance": null,
       "source_id": "sofascore:16230887",
       "status": "live",
-      "period": "P2",
-      "game_clock": "0:29"
+      "period": "Break"
     },
     {
       "league": "championship-2026",
       "home": "Cornish Pirates",
       "away": "Worcester Warriors",
-      "score": "0-0",
+      "score": "0-3",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66215,13 +66211,13 @@
       "attendance": null,
       "source_id": "sofascore:16662855",
       "status": "live",
-      "period": "1H"
+      "period": "HT"
     },
     {
       "league": "championship-2026",
       "home": "Rotherham Titans",
       "away": "Chinnor",
-      "score": "7-7",
+      "score": "21-14",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66243,8 +66239,7 @@
       "attendance": null,
       "source_id": "sofascore:16527519",
       "status": "live",
-      "period": "1H",
-      "game_clock": "40'"
+      "period": "HT"
     },
     {
       "league": "urc-2026",
@@ -66258,8 +66253,7 @@
       "attendance": null,
       "source_id": "sofascore:16527520",
       "status": "live",
-      "period": "1H",
-      "game_clock": "38'"
+      "period": "HT"
     },
     {
       "league": "urc-2026",
@@ -66273,8 +66267,7 @@
       "attendance": null,
       "source_id": "sofascore:16527515",
       "status": "live",
-      "period": "1H",
-      "game_clock": "36'"
+      "period": "HT"
     },
     {
       "league": "liiga-2026-27",
@@ -66302,7 +66295,8 @@
       "attendance": null,
       "source_id": "sofascore:16337560",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "17:42"
     },
     {
       "league": "liiga-2026-27",
@@ -66322,7 +66316,7 @@
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "KalPa Kuopio",
-      "score": "0-0",
+      "score": "1-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66330,7 +66324,8 @@
       "attendance": null,
       "source_id": "sofascore:16337556",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "17:56"
     },
     {
       "league": "liiga-2026-27",
@@ -66358,8 +66353,7 @@
       "attendance": null,
       "source_id": "sofascore:16337562",
       "status": "live",
-      "period": "P1",
-      "game_clock": "1:06"
+      "period": "Break"
     },
     {
       "league": "liiga-2026-27",
@@ -66373,14 +66367,13 @@
       "attendance": null,
       "source_id": "sofascore:16337557",
       "status": "live",
-      "period": "P1",
-      "game_clock": "2:50"
+      "period": "Break"
     },
     {
       "league": "premiership-2026",
       "home": "Saracens",
       "away": "Bath Rugby",
-      "score": "26-12",
+      "score": "26-19",
       "date": "2027-01-02",
       "time": "15:05",
       "utc": "2027-01-02T15:05:00+00:00",
@@ -66389,13 +66382,13 @@
       "source_id": "sofascore:16662742",
       "status": "live",
       "period": "1H",
-      "game_clock": "34'"
+      "game_clock": "40'"
     },
     {
       "league": "top14-2026",
       "home": "Clermont Auvergne",
       "away": "Vannes",
-      "score": "0-3",
+      "score": "5-3",
       "date": "2027-01-02",
       "time": "15:35",
       "utc": "2027-01-02T15:35:00+00:00",
@@ -66404,7 +66397,7 @@
       "source_id": "sofascore:16535008",
       "status": "live",
       "period": "1H",
-      "game_clock": "7'"
+      "game_clock": "15'"
     },
     {
       "league": "top14-2026",
@@ -66419,13 +66412,13 @@
       "source_id": "sofascore:16535011",
       "status": "live",
       "period": "1H",
-      "game_clock": "7'"
+      "game_clock": "13'"
     },
     {
       "league": "top14-2026",
       "home": "Lyon",
       "away": "Racing 92",
-      "score": "0-0",
+      "score": "7-0",
       "date": "2027-01-02",
       "time": "15:35",
       "utc": "2027-01-02T15:35:00+00:00",
@@ -66434,7 +66427,7 @@
       "source_id": "sofascore:16535014",
       "status": "live",
       "period": "1H",
-      "game_clock": "5'"
+      "game_clock": "11'"
     },
     {
       "league": "top14-2026",
@@ -66449,7 +66442,7 @@
       "source_id": "sofascore:16535013",
       "status": "live",
       "period": "1H",
-      "game_clock": "6'"
+      "game_clock": "13'"
     },
     {
       "league": "lega-a-2026-27",
