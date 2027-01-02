@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T13:03:51+00:00",
+  "updated": "2027-01-02T13:14:32+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -66110,13 +66110,15 @@
       "league": "championship-2026",
       "home": "Caldy RFC",
       "away": "Doncaster Knights",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "13:00",
       "utc": "2027-01-02T13:00:00+00:00",
       "venue": "Paton Field",
       "attendance": null,
-      "source_id": "sofascore:16662858"
+      "source_id": "sofascore:16662858",
+      "status": "live",
+      "period": "1H"
     },
     {
       "league": "top14-2026",
