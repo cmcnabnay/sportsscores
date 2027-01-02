@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T15:02:21+00:00",
+  "updated": "2027-01-02T15:12:33+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3451,9 +3451,9 @@
             "win": 13,
             "draw": null,
             "loss": 2,
-            "for": 1361,
-            "against": 1052,
-            "diff": 309,
+            "for": 1373,
+            "against": 1054,
+            "diff": 319,
             "points": 26,
             "highlight": "#BBF3BB"
           },
@@ -3583,9 +3583,9 @@
             "win": 6,
             "draw": null,
             "loss": 8,
-            "for": 1114,
-            "against": 1162,
-            "diff": -48,
+            "for": 1116,
+            "against": 1174,
+            "diff": -58,
             "points": 12,
             "highlight": null
           },
@@ -66122,7 +66122,7 @@
       "league": "top14-2026",
       "home": "La Rochelle",
       "away": "Pau",
-      "score": "34-21",
+      "score": "34-31",
       "date": "2027-01-02",
       "time": "13:30",
       "utc": "2027-01-02T13:30:00+00:00",
@@ -66131,13 +66131,13 @@
       "source_id": "sofascore:16535007",
       "status": "live",
       "period": "2H",
-      "game_clock": "68'"
+      "game_clock": "79'"
     },
     {
       "league": "bbl-2026-27",
       "home": "Bayern Munich",
       "away": "Ratiopharm Ulm",
-      "score": "49-31",
+      "score": "60-33",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66146,7 +66146,7 @@
       "source_id": "365scores:4809117",
       "status": "live",
       "period": "Q3",
-      "game_clock": "9:00"
+      "game_clock": "5:27"
     },
     {
       "league": "liiga-2026-27",
@@ -66161,7 +66161,7 @@
       "source_id": "sofascore:16337554",
       "status": "live",
       "period": "P2",
-      "game_clock": "13:55"
+      "game_clock": "8:02"
     },
     {
       "league": "shl-2026-27",
@@ -66175,7 +66175,8 @@
       "attendance": null,
       "source_id": "sofascore:16230889",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "16:33"
     },
     {
       "league": "shl-2026-27",
@@ -66189,7 +66190,8 @@
       "attendance": null,
       "source_id": "sofascore:16230893",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "18:29"
     },
     {
       "league": "shl-2026-27",
@@ -66203,19 +66205,22 @@
       "attendance": null,
       "source_id": "sofascore:16230887",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "19:17"
     },
     {
       "league": "championship-2026",
       "home": "Cornish Pirates",
       "away": "Worcester Warriors",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Mennaye Field",
       "attendance": null,
-      "source_id": "sofascore:16662855"
+      "source_id": "sofascore:16662855",
+      "status": "live",
+      "period": "1H"
     },
     {
       "league": "championship-2026",
@@ -66233,19 +66238,21 @@
       "league": "championship-2026",
       "home": "Rotherham Titans",
       "away": "Chinnor",
-      "score": null,
+      "score": "0-7",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Clifton Lane",
       "attendance": null,
-      "source_id": "sofascore:16662853"
+      "source_id": "sofascore:16662853",
+      "status": "live",
+      "period": "1H"
     },
     {
       "league": "urc-2026",
       "home": "Scarlets",
       "away": "Dragons",
-      "score": "0-0",
+      "score": "19-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66254,67 +66261,82 @@
       "source_id": "sofascore:16527519",
       "status": "live",
       "period": "1H",
-      "game_clock": "1'"
+      "game_clock": "11'"
     },
     {
       "league": "urc-2026",
       "home": "Zebre",
       "away": "Glasgow Warriors",
-      "score": null,
+      "score": "0-5",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Stadio Sergio Lanfranchi",
       "attendance": null,
-      "source_id": "sofascore:16527520"
+      "source_id": "sofascore:16527520",
+      "status": "live",
+      "period": "1H",
+      "game_clock": "9'"
     },
     {
       "league": "urc-2026",
       "home": "Sharks",
       "away": "Lions",
-      "score": null,
+      "score": "0-7",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Kings Park Stadium",
       "attendance": null,
-      "source_id": "sofascore:16527515"
+      "source_id": "sofascore:16527515",
+      "status": "live",
+      "period": "1H",
+      "game_clock": "8'"
     },
     {
       "league": "liiga-2026-27",
       "home": "Rauman Lukko",
       "away": "KooKoo Kouvola",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Äijänsuo Arena",
       "attendance": null,
-      "source_id": "sofascore:16337561"
+      "source_id": "sofascore:16337561",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:05"
     },
     {
       "league": "liiga-2026-27",
       "home": "Lahti Pelicans",
       "away": "Mikkelin Jukurit",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Isku Areena",
       "attendance": null,
-      "source_id": "sofascore:16337560"
+      "source_id": "sofascore:16337560",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "12:45"
     },
     {
       "league": "liiga-2026-27",
       "home": "Kiekko-Espoo",
       "away": "JYP Jyväskylä",
-      "score": null,
+      "score": "0-1",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Barona Areena",
       "attendance": null,
-      "source_id": "sofascore:16337558"
+      "source_id": "sofascore:16337558",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "13:47"
     },
     {
       "league": "liiga-2026-27",
@@ -66328,31 +66350,38 @@
       "attendance": null,
       "source_id": "sofascore:16337556",
       "status": "live",
-      "period": "P1"
+      "period": "P1",
+      "game_clock": "11:58"
     },
     {
       "league": "liiga-2026-27",
       "home": "Oulun Kärpät",
       "away": "HPK Hämeenlinna",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Oulun Energia Areena",
       "attendance": null,
-      "source_id": "sofascore:16337559"
+      "source_id": "sofascore:16337559",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "16:52"
     },
     {
       "league": "liiga-2026-27",
       "home": "Porin Ässät",
       "away": "Vaasan Sport",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Isomäki Areena",
       "attendance": null,
-      "source_id": "sofascore:16337562"
+      "source_id": "sofascore:16337562",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "15:04"
     },
     {
       "league": "liiga-2026-27",
@@ -66370,13 +66399,16 @@
       "league": "premiership-2026",
       "home": "Saracens",
       "away": "Bath Rugby",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:05",
       "utc": "2027-01-02T15:05:00+00:00",
       "venue": "Allianz Park",
       "attendance": null,
-      "source_id": "sofascore:16662742"
+      "source_id": "sofascore:16662742",
+      "status": "live",
+      "period": "1H",
+      "game_clock": "4'"
     },
     {
       "league": "top14-2026",
@@ -71954,7 +71986,7 @@
       "date": "2027-01-23",
       "time": "15:00",
       "utc": "2027-01-23T15:00:00+00:00",
-      "venue": "Ealing Trailfinders Sports Ground",
+      "venue": "Trailfinders Sport Club",
       "attendance": null,
       "source_id": "sofascore:16662864"
     },
@@ -71978,7 +72010,7 @@
       "date": "2027-01-23",
       "time": "15:00",
       "utc": "2027-01-23T15:00:00+00:00",
-      "venue": "College Ground",
+      "venue": "Hartpury Stadium",
       "attendance": null,
       "source_id": "sofascore:16662874"
     },
@@ -76399,6 +76431,18 @@
       "source_id": "365scores:4820748"
     },
     {
+      "league": "championship-2026",
+      "home": "Ampthill RUFC",
+      "away": "Caldy RFC",
+      "score": null,
+      "date": "2027-02-14",
+      "time": "13:00",
+      "utc": "2027-02-14T13:00:00+00:00",
+      "venue": "Dillingham Park",
+      "attendance": null,
+      "source_id": "sofascore:16662880"
+    },
+    {
       "league": "bbl-2026-27",
       "home": "Gladiators Trier",
       "away": "N.R. Ludwigsburg",
@@ -77321,6 +77365,30 @@
       "venue": "Richmond Athletic Ground",
       "attendance": null,
       "source_id": "sofascore:16662892"
+    },
+    {
+      "league": "championship-2026",
+      "home": "Nottingham",
+      "away": "Worcester Warriors",
+      "score": null,
+      "date": "2027-02-19",
+      "time": "19:45",
+      "utc": "2027-02-19T19:45:00+00:00",
+      "venue": "Lady Bay Sports Ground",
+      "attendance": null,
+      "source_id": "sofascore:16662891"
+    },
+    {
+      "league": "championship-2026",
+      "home": "Hartpury College",
+      "away": "Ealing Trailfinders",
+      "score": null,
+      "date": "2027-02-19",
+      "time": "19:45",
+      "utc": "2027-02-19T19:45:00+00:00",
+      "venue": "College Ground",
+      "attendance": null,
+      "source_id": "sofascore:16662886"
     },
     {
       "league": "urc-2026",
