@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T14:50:59+00:00",
+  "updated": "2027-01-02T15:02:21+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3451,9 +3451,9 @@
             "win": 13,
             "draw": null,
             "loss": 2,
-            "for": 1358,
-            "against": 1050,
-            "diff": 308,
+            "for": 1361,
+            "against": 1052,
+            "diff": 309,
             "points": 26,
             "highlight": "#BBF3BB"
           },
@@ -3583,9 +3583,9 @@
             "win": 6,
             "draw": null,
             "loss": 8,
-            "for": 1112,
-            "against": 1159,
-            "diff": -47,
+            "for": 1114,
+            "against": 1162,
+            "diff": -48,
             "points": 12,
             "highlight": null
           },
@@ -13185,7 +13185,7 @@
             "for": 465,
             "against": 408,
             "diff": 57,
-            "points": 40,
+            "points": 41,
             "highlight": "#DDFCDD"
           },
           {
@@ -13226,13 +13226,13 @@
           },
           {
             "team": "Doncaster Knights",
-            "played": 13,
+            "played": 14,
             "win": 7,
             "draw": null,
-            "loss": 6,
-            "for": 405,
-            "against": 360,
-            "diff": 45,
+            "loss": 7,
+            "for": 419,
+            "against": 398,
+            "diff": 21,
             "points": 34,
             "highlight": null
           },
@@ -13285,6 +13285,18 @@
             "highlight": "#FFDDDD"
           },
           {
+            "team": "Caldy RFC",
+            "played": 14,
+            "win": 2,
+            "draw": null,
+            "loss": 12,
+            "for": 380,
+            "against": 549,
+            "diff": -169,
+            "points": 12,
+            "highlight": "#FFDDDD"
+          },
+          {
             "team": "Blackheath Rugby",
             "played": 14,
             "win": 1,
@@ -13294,18 +13306,6 @@
             "against": 488,
             "diff": -150,
             "points": 11,
-            "highlight": "#FFDDDD"
-          },
-          {
-            "team": "Caldy RFC",
-            "played": 13,
-            "win": 1,
-            "draw": null,
-            "loss": 12,
-            "for": 342,
-            "against": 535,
-            "diff": -193,
-            "points": 8,
             "highlight": "#FFBBBB"
           }
         ],
@@ -45838,7 +45838,7 @@
       "date": "2026-10-31",
       "time": "19:45",
       "utc": "2026-10-31T19:45:00+00:00",
-      "venue": "Swansea.com Stadium",
+      "venue": "St. Helen's Rugby and Cricket Ground",
       "attendance": "5592",
       "source_id": "sofascore:16527490"
     },
@@ -56136,7 +56136,7 @@
       "date": "2026-12-04",
       "time": "19:45",
       "utc": "2026-12-04T19:45:00+00:00",
-      "venue": "Swansea.com Stadium",
+      "venue": "St. Helen's Rugby and Cricket Ground",
       "attendance": "5459",
       "source_id": "sofascore:16527492"
     },
@@ -66116,15 +66116,13 @@
       "utc": "2027-01-02T13:00:00+00:00",
       "venue": "Paton Field",
       "attendance": null,
-      "source_id": "sofascore:16662858",
-      "status": "live",
-      "period": "2H"
+      "source_id": "sofascore:16662858"
     },
     {
       "league": "top14-2026",
       "home": "La Rochelle",
       "away": "Pau",
-      "score": "27-21",
+      "score": "34-21",
       "date": "2027-01-02",
       "time": "13:30",
       "utc": "2027-01-02T13:30:00+00:00",
@@ -66133,13 +66131,13 @@
       "source_id": "sofascore:16535007",
       "status": "live",
       "period": "2H",
-      "game_clock": "59'"
+      "game_clock": "68'"
     },
     {
       "league": "bbl-2026-27",
       "home": "Bayern Munich",
       "away": "Ratiopharm Ulm",
-      "score": "47-29",
+      "score": "49-31",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66147,13 +66145,14 @@
       "attendance": null,
       "source_id": "365scores:4809117",
       "status": "live",
-      "period": "HT"
+      "period": "Q3",
+      "game_clock": "9:00"
     },
     {
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "Tappara Tampere",
-      "score": "1-0",
+      "score": "2-0",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66161,7 +66160,8 @@
       "attendance": null,
       "source_id": "sofascore:16337554",
       "status": "live",
-      "period": "Break"
+      "period": "P2",
+      "game_clock": "13:55"
     },
     {
       "league": "shl-2026-27",
@@ -66189,14 +66189,13 @@
       "attendance": null,
       "source_id": "sofascore:16230893",
       "status": "live",
-      "period": "P1",
-      "game_clock": "0:55"
+      "period": "Break"
     },
     {
       "league": "shl-2026-27",
       "home": "Luleå Hockey",
       "away": "IF Björklöven",
-      "score": "1-0",
+      "score": "2-0",
       "date": "2027-01-02",
       "time": "14:15",
       "utc": "2027-01-02T14:15:00+00:00",
@@ -66204,8 +66203,7 @@
       "attendance": null,
       "source_id": "sofascore:16230887",
       "status": "live",
-      "period": "P1",
-      "game_clock": "0:31"
+      "period": "Break"
     },
     {
       "league": "championship-2026",
@@ -66247,13 +66245,16 @@
       "league": "urc-2026",
       "home": "Scarlets",
       "away": "Dragons",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Parc y Scarlets",
       "attendance": null,
-      "source_id": "sofascore:16527519"
+      "source_id": "sofascore:16527519",
+      "status": "live",
+      "period": "1H",
+      "game_clock": "1'"
     },
     {
       "league": "urc-2026",
@@ -66319,13 +66320,15 @@
       "league": "liiga-2026-27",
       "home": "Jokerit Helsinki",
       "away": "KalPa Kuopio",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Helsinki Halli",
       "attendance": null,
-      "source_id": "sofascore:16337556"
+      "source_id": "sofascore:16337556",
+      "status": "live",
+      "period": "P1"
     },
     {
       "league": "liiga-2026-27",
@@ -76396,18 +76399,6 @@
       "source_id": "365scores:4820748"
     },
     {
-      "league": "championship-2026",
-      "home": "Ampthill RUFC",
-      "away": "Caldy RFC",
-      "score": null,
-      "date": "2027-02-14",
-      "time": "13:00",
-      "utc": "2027-02-14T13:00:00+00:00",
-      "venue": "Dillingham Park",
-      "attendance": null,
-      "source_id": "sofascore:16662880"
-    },
-    {
       "league": "bbl-2026-27",
       "home": "Gladiators Trier",
       "away": "N.R. Ludwigsburg",
@@ -77318,30 +77309,6 @@
       "venue": "Curt-Frenzel-Stadion",
       "attendance": null,
       "source_id": "sofascore:16422793"
-    },
-    {
-      "league": "championship-2026",
-      "home": "Nottingham",
-      "away": "Worcester Warriors",
-      "score": null,
-      "date": "2027-02-19",
-      "time": "19:45",
-      "utc": "2027-02-19T19:45:00+00:00",
-      "venue": "Lady Bay Sports Ground",
-      "attendance": null,
-      "source_id": "sofascore:16662891"
-    },
-    {
-      "league": "championship-2026",
-      "home": "Hartpury College",
-      "away": "Ealing Trailfinders",
-      "score": null,
-      "date": "2027-02-19",
-      "time": "19:45",
-      "utc": "2027-02-19T19:45:00+00:00",
-      "venue": "College Ground",
-      "attendance": null,
-      "source_id": "sofascore:16662886"
     },
     {
       "league": "championship-2026",
