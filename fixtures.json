@@ -246,7 +246,7 @@
       "completed": false
     }
   },
-  "updated": "2027-01-02T15:12:33+00:00",
+  "updated": "2027-01-02T15:23:02+00:00",
   "playoffs": {
     "cfl-2026": {
       "name": "CFL 2026 · Playoffs",
@@ -3451,9 +3451,9 @@
             "win": 13,
             "draw": null,
             "loss": 2,
-            "for": 1373,
-            "against": 1054,
-            "diff": 319,
+            "for": 1378,
+            "against": 1066,
+            "diff": 312,
             "points": 26,
             "highlight": "#BBF3BB"
           },
@@ -3583,9 +3583,9 @@
             "win": 6,
             "draw": null,
             "loss": 8,
-            "for": 1116,
-            "against": 1174,
-            "diff": -58,
+            "for": 1128,
+            "against": 1179,
+            "diff": -51,
             "points": 12,
             "highlight": null
           },
@@ -66128,16 +66128,13 @@
       "utc": "2027-01-02T13:30:00+00:00",
       "venue": "Stade Marcel-Deflandre",
       "attendance": null,
-      "source_id": "sofascore:16535007",
-      "status": "live",
-      "period": "2H",
-      "game_clock": "79'"
+      "source_id": "sofascore:16535007"
     },
     {
       "league": "bbl-2026-27",
       "home": "Bayern Munich",
       "away": "Ratiopharm Ulm",
-      "score": "60-33",
+      "score": "67-45",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66145,14 +66142,13 @@
       "attendance": null,
       "source_id": "365scores:4809117",
       "status": "live",
-      "period": "Q3",
-      "game_clock": "5:27"
+      "period": "Q3"
     },
     {
       "league": "liiga-2026-27",
       "home": "HIFK Helsinki",
       "away": "Tappara Tampere",
-      "score": "2-0",
+      "score": "3-1",
       "date": "2027-01-02",
       "time": "14:00",
       "utc": "2027-01-02T14:00:00+00:00",
@@ -66161,7 +66157,7 @@
       "source_id": "sofascore:16337554",
       "status": "live",
       "period": "P2",
-      "game_clock": "8:02"
+      "game_clock": "0:54"
     },
     {
       "league": "shl-2026-27",
@@ -66176,7 +66172,7 @@
       "source_id": "sofascore:16230889",
       "status": "live",
       "period": "P2",
-      "game_clock": "16:33"
+      "game_clock": "9:32"
     },
     {
       "league": "shl-2026-27",
@@ -66191,13 +66187,13 @@
       "source_id": "sofascore:16230893",
       "status": "live",
       "period": "P2",
-      "game_clock": "18:29"
+      "game_clock": "12:26"
     },
     {
       "league": "shl-2026-27",
       "home": "Luleå Hockey",
       "away": "IF Björklöven",
-      "score": "2-0",
+      "score": "2-2",
       "date": "2027-01-02",
       "time": "14:15",
       "utc": "2027-01-02T14:15:00+00:00",
@@ -66206,7 +66202,7 @@
       "source_id": "sofascore:16230887",
       "status": "live",
       "period": "P2",
-      "game_clock": "19:17"
+      "game_clock": "14:33"
     },
     {
       "league": "championship-2026",
@@ -66224,21 +66220,9 @@
     },
     {
       "league": "championship-2026",
-      "home": "Hartpury College",
-      "away": "Coventry Rugby",
-      "score": null,
-      "date": "2027-01-02",
-      "time": "15:00",
-      "utc": "2027-01-02T15:00:00+00:00",
-      "venue": "Hartpury Stadium",
-      "attendance": null,
-      "source_id": "sofascore:16662870"
-    },
-    {
-      "league": "championship-2026",
       "home": "Rotherham Titans",
       "away": "Chinnor",
-      "score": "0-7",
+      "score": "7-7",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66261,7 +66245,7 @@
       "source_id": "sofascore:16527519",
       "status": "live",
       "period": "1H",
-      "game_clock": "11'"
+      "game_clock": "21'"
     },
     {
       "league": "urc-2026",
@@ -66276,13 +66260,13 @@
       "source_id": "sofascore:16527520",
       "status": "live",
       "period": "1H",
-      "game_clock": "9'"
+      "game_clock": "18'"
     },
     {
       "league": "urc-2026",
       "home": "Sharks",
       "away": "Lions",
-      "score": "0-7",
+      "score": "7-7",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
@@ -66291,7 +66275,7 @@
       "source_id": "sofascore:16527515",
       "status": "live",
       "period": "1H",
-      "game_clock": "8'"
+      "game_clock": "18'"
     },
     {
       "league": "liiga-2026-27",
@@ -66306,7 +66290,7 @@
       "source_id": "sofascore:16337561",
       "status": "live",
       "period": "P1",
-      "game_clock": "14:05"
+      "game_clock": "7:34"
     },
     {
       "league": "liiga-2026-27",
@@ -66321,7 +66305,7 @@
       "source_id": "sofascore:16337560",
       "status": "live",
       "period": "P1",
-      "game_clock": "12:45"
+      "game_clock": "7:19"
     },
     {
       "league": "liiga-2026-27",
@@ -66336,7 +66320,7 @@
       "source_id": "sofascore:16337558",
       "status": "live",
       "period": "P1",
-      "game_clock": "13:47"
+      "game_clock": "8:12"
     },
     {
       "league": "liiga-2026-27",
@@ -66351,7 +66335,7 @@
       "source_id": "sofascore:16337556",
       "status": "live",
       "period": "P1",
-      "game_clock": "11:58"
+      "game_clock": "6:39"
     },
     {
       "league": "liiga-2026-27",
@@ -66366,7 +66350,7 @@
       "source_id": "sofascore:16337559",
       "status": "live",
       "period": "P1",
-      "game_clock": "16:52"
+      "game_clock": "11:54"
     },
     {
       "league": "liiga-2026-27",
@@ -66381,25 +66365,28 @@
       "source_id": "sofascore:16337562",
       "status": "live",
       "period": "P1",
-      "game_clock": "15:04"
+      "game_clock": "9:16"
     },
     {
       "league": "liiga-2026-27",
       "home": "Tampereen Ilves",
       "away": "TPS Turku",
-      "score": null,
+      "score": "0-0",
       "date": "2027-01-02",
       "time": "15:00",
       "utc": "2027-01-02T15:00:00+00:00",
       "venue": "Nokia Arena",
       "attendance": null,
-      "source_id": "sofascore:16337557"
+      "source_id": "sofascore:16337557",
+      "status": "live",
+      "period": "P1",
+      "game_clock": "14:24"
     },
     {
       "league": "premiership-2026",
       "home": "Saracens",
       "away": "Bath Rugby",
-      "score": "0-0",
+      "score": "5-7",
       "date": "2027-01-02",
       "time": "15:05",
       "utc": "2027-01-02T15:05:00+00:00",
@@ -66408,7 +66395,7 @@
       "source_id": "sofascore:16662742",
       "status": "live",
       "period": "1H",
-      "game_clock": "4'"
+      "game_clock": "15'"
     },
     {
       "league": "top14-2026",
